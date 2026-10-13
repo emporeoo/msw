@@ -1,0 +1,50 @@
+# ==============================================================================
+# MARVEL Super War Revival - Git Ignore Rules
+# ==============================================================================
+
+# Local & Agent Environments
+.codex/
+.venv/
+*.log
+
+# Original & Revival Game Archives
+apk/
+obb/
+revival/
+
+# Extracted & Recovered Game Content
+extracted-apk/
+extracted-obb/
+revival-extracted/
+unpacked/
+dump/
+
+# Local Reverse-Engineering State
+ghidra-project/
+
+# Downloaded Tools & Local Third-Party Installs
+tools/ghidra_12.1.4_PUBLIC/
+tools/apktool_*.jar
+
+# Third-Party Reference Repositories & External Reference Code
+tools/unnpk/
+tools/references/
+
+# Caches & Build Artifacts
+__pycache__/
+**/__pycache__/
+*.pyc
+target/
+**/target/
+
+# denpk2 Generated Game Data & Extraction Outputs
+tools/denpk2/extracted/
+tools/denpk2/extracted-*/
+!tools/denpk2/extracted-original-backup/
+
+# Generic Package, Binary, and Recovered Dump Files
+*.apk
+*.obb
+*.npk
+*.bin
+*.marshal
