@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::algorithm_rsa::_import_key_path",
+    "address": "0129ca00"
+  },
+  "code": "\r\n/* async::algorithm_rsa::_import_key_path(std::__ndk1::basic_string<char,\r\n   std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> > const&) */\r\n\r\nundefined4 __thiscall\r\nasync::algorithm_rsa::_import_key_path(algorithm_rsa *this,basic_string *param_1)\r\n\r\n{\r\n  char *pcVar1;\r\n  FILE *fp;\r\n  RSA *rsa;\r\n  int iVar2;\r\n  undefined4 uVar3;\r\n  undefined4 uVar4;\r\n  \r\n  pcVar1 = *(char **)(param_1 + 8);\r\n  if ((*param_1 & 1) == 0) {\r\n    pcVar1 = param_1 + 1;\r\n  }\r\n  fp = fopen(pcVar1,\"r\");\r\n  if (fp == (FILE *)0x0) {\r\n    uVar3 = FUN_004d8e24(*(undefined4 *)(DAT_0129caa0 + 0x129ca48),\"_import_key_path\",0x10);\r\n    pcVar1 = \" open key file error\";\r\n    uVar4 = 0x14;\r\n  }\r\n  else {\r\n    rsa = PEM_read_RSAPrivateKey(fp,(RSA **)0x0,(undefined1 *)0x0,(void *)0x0);\r\n    *(RSA **)(this + 8) = rsa;\r\n    if (rsa != (RSA *)0x0) {\r\n      iVar2 = RSA_size(rsa);\r\n      *(int *)(this + 4) = iVar2;\r\n      fclose(fp);\r\n      return 1;\r\n    }\r\n    uVar3 = FUN_004d8e24(*(undefined4 *)(DAT_0129ca70 + 0x129ca5c),\"_import_key_path\",0x10);\r\n    pcVar1 = \" read rsa pub key error\";\r\n    uVar4 = 0x17;\r\n  }\r\n  FUN_004d8e24(uVar3,pcVar1,uVar4);\r\n  return 0;\r\n}\r\n\r\n",
+  "truncated": false
+}

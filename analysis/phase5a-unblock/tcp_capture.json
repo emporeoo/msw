@@ -1,0 +1,36 @@
+{
+  "traffic_origin": "live-client",
+  "connections": [
+    {
+      "event": "tcp_accept",
+      "timestamp_utc": "2026-10-14T03:18:46.418947+00:00",
+      "monotonic_ns": 8797464409400,
+      "elapsed_ms": 291399.3196,
+      "connection_id": 1,
+      "source": [
+        "192.168.1.42",
+        58162
+      ],
+      "destination": [
+        "192.168.1.42",
+        22104
+      ],
+      "chunks": [
+        {
+          "event": "tcp_bytes",
+          "timestamp_utc": "2026-10-14T03:18:46.454983+00:00",
+          "monotonic_ns": 8797500444200,
+          "elapsed_ms": 291435.3544,
+          "connection_id": 1,
+          "length": 40,
+          "hex": "24000000020010001a1836616365663439333432316161396231633731626361653022002a003200"
+        }
+      ],
+      "raw_hex": "24000000020010001a1836616365663439333432316161396231633731626361653022002a003200",
+      "raw_length": 40,
+      "closed": false,
+      "closed_by_harness": true
+    }
+  ],
+  "application_bytes_sent": 0
+}

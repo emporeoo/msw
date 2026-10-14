@@ -1,0 +1,362 @@
+{
+  "binary_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "descriptors": [
+    {
+      "name": "client_gate.proto",
+      "elf_va": "0x1f8ae38",
+      "file_offset": "0x1f8ae38",
+      "size": 1631,
+      "sha256": "c1f0a38845d6237939adecee4377840353b8e86600c353a965c75bfb6dd82c6c"
+    },
+    {
+      "name": "common.proto",
+      "elf_va": "0x1f8baa8",
+      "file_offset": "0x1f8baa8",
+      "size": 2168,
+      "sha256": "036f40213d9f9a919ca67a766649353584a59e0ec50e3aef474c50d2c5686c54"
+    }
+  ],
+  "messages": {
+    "ConnectServerRequest": {
+      "name": "ConnectServerRequest",
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "type",
+          "number": 2,
+          "label": 2,
+          "type": 14,
+          "type_name": ".mobile.server.ConnectServerRequest.RequestType",
+          "default": null
+        },
+        {
+          "name": "deviceid",
+          "number": 3,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "entityid",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "authmsg",
+          "number": 5,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "dstn",
+          "number": 6,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "enums": [
+        {
+          "name": "RequestType",
+          "values": {
+            "NEW_CONNECTION": 0,
+            "RE_CONNECTION": 1,
+            "BIND_AVATAR": 2,
+            "LOGIN_SERVICE": 3
+          }
+        }
+      ]
+    },
+    "ConnectServerReply": {
+      "name": "ConnectServerReply",
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "type",
+          "number": 2,
+          "label": 2,
+          "type": 14,
+          "type_name": ".mobile.server.ConnectServerReply.ReplyType",
+          "default": "BUSY"
+        },
+        {
+          "name": "entityid",
+          "number": 3,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "extramsg",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "enums": [
+        {
+          "name": "ReplyType",
+          "values": {
+            "BUSY": 0,
+            "CONNECTED": 1,
+            "RECONNECT_SUCCEEDED": 2,
+            "RECONNECT_FAILED": 3,
+            "FORBIDDEN": 4,
+            "MAX_CONNECTION": 5,
+            "INVALID": 6
+          }
+        }
+      ]
+    },
+    "EntityInfo": {
+      "name": "EntityInfo",
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "type",
+          "number": 2,
+          "label": 1,
+          "type": 11,
+          "type_name": ".mobile.server.Md5OrIndex",
+          "default": null
+        },
+        {
+          "name": "id",
+          "number": 3,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "info",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "enums": []
+    },
+    "Md5OrIndex": {
+      "name": "Md5OrIndex",
+      "fields": [
+        {
+          "name": "md5",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "index",
+          "number": 2,
+          "label": 1,
+          "type": 17,
+          "type_name": null,
+          "default": "-1"
+        }
+      ],
+      "enums": []
+    },
+    "EntityMessage": {
+      "name": "EntityMessage",
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "id",
+          "number": 2,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": ""
+        },
+        {
+          "name": "method",
+          "number": 3,
+          "label": 2,
+          "type": 11,
+          "type_name": ".mobile.server.Md5OrIndex",
+          "default": null
+        },
+        {
+          "name": "parameters",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "reliable",
+          "number": 5,
+          "label": 1,
+          "type": 8,
+          "type_name": null,
+          "default": "true"
+        }
+      ],
+      "enums": []
+    }
+  },
+  "services": {
+    "IGateService": [
+      {
+        "index": 0,
+        "name": "seed_request",
+        "input": ".mobile.server.Void",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 1,
+        "name": "session_key",
+        "input": ".mobile.server.EncryptString",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 2,
+        "name": "connect_server",
+        "input": ".mobile.server.ConnectServerRequest",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 3,
+        "name": "entity_message",
+        "input": ".mobile.server.EntityMessage",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 4,
+        "name": "service_message",
+        "input": ".mobile.server.ServiceMessage",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 5,
+        "name": "remote_message",
+        "input": ".mobile.server.ServiceMessage",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 6,
+        "name": "reg_md5_index",
+        "input": ".mobile.server.Md5OrIndex",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 7,
+        "name": "notify_message",
+        "input": ".mobile.server.NotifyMessage",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 8,
+        "name": "notifylist_message",
+        "input": ".mobile.server.NotifyListMessage",
+        "output": ".mobile.server.Void"
+      }
+    ],
+    "IGateClient": [
+      {
+        "index": 0,
+        "name": "seed_reply",
+        "input": ".mobile.server.SessionSeed",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 1,
+        "name": "session_key_ok",
+        "input": ".mobile.server.Void",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 2,
+        "name": "connect_reply",
+        "input": ".mobile.server.ConnectServerReply",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 3,
+        "name": "create_entity",
+        "input": ".mobile.server.EntityInfo",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 4,
+        "name": "destroy_entity",
+        "input": ".mobile.server.EntityInfo",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 5,
+        "name": "entity_message",
+        "input": ".mobile.server.EntityMessage",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 6,
+        "name": "chat_to_client",
+        "input": ".mobile.server.OutBandInfo",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 7,
+        "name": "reg_md5_index",
+        "input": ".mobile.server.Md5OrIndex",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 8,
+        "name": "notify_message",
+        "input": ".mobile.server.NotifyMessage",
+        "output": ".mobile.server.Void"
+      },
+      {
+        "index": 9,
+        "name": "notifylist_message",
+        "input": ".mobile.server.NotifyListMessage",
+        "output": ".mobile.server.Void"
+      }
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 This roadmap describes work in stages. A stage is complete when its exit criteria are met and the result is recorded. Order may change as evidence arrives.
 
-## 1. Preserve and inventory — in progress
+## 1. Preserve and inventory - in progress
 
 - [x] Extracted APK and OBB contents are present in the workspace.
 - [x] Script archive blobs have been unpacked with denpk2.
@@ -11,19 +11,29 @@ This roadmap describes work in stages. A stage is complete when its exit criteri
 
 **Exit:** the source inputs and derived outputs are identifiable and repeatable without overwriting originals.
 
-## 2. Understand the client — in progress
+## 2. Understand the client - in progress
 
 - [x] Recover redirect.nxs and document the script-loading pipeline.
 - [x] Decode representative Python scripts and determine whether their opcodes are shuffled.
-- [ ] Inventory boot, login, lobby, matchmaking, and gameplay client flows.
+- [x] Validate 300 diverse scripts plus the original 35 and prepare resumable batch recovery.
+- [x] Process both complete script archives, preserve normalized bytecode for every input, and publish verified source outputs with per-input manifests and failure records.
+- [x] Investigate the seven source gaps, recover six from preserved bytecode, and document the remaining noncanonical call-stack case.
+- [x] Complete Phase 3 overlay comparison: map all 988 inputs, generate mechanical diffs, classify changes and inspect all 21 revival-only scripts.
+- [x] Inventory initial boot, login, player/profile, lobby, matchmaking/offline and battle setup flows from recovered-source evidence, with explicit runtime and wire-format limits.
 - [ ] Identify network endpoints, message formats, state transitions, and client assumptions from evidence.
 - [ ] Keep a protocol reference with packet examples scrubbed of account secrets.
 
 **Exit:** there is a documented client flow and a tested local way to inspect relevant client behavior.
 
-See HANDOFF.md and dump/script-decoder/REPORT.md for the validated 35-script recovery pipeline.
+See HANDOFF.md and recovered-client/REPORT.md for full recovery: original 11,484/11,485 sources, revival 988/988 sources, all 12,473 normalized bytecode files, and one recorded source gap. The follow-up recovered revival login_main.py and corrected choose_friend.py. The earlier 335-script validation remains documented under dump/script-decoder/coverage300; the new 355-script regression is under dump/script-decoder/source-gaps.
 
-## 3. Define a playable first slice — not started
+Phase 3 analysis is complete under analysis/revival-diff: 7 identical bodies, 960 modified, 21 revival-only, zero unresolved comparisons; 61,257 added and 52,981 removed source lines. All 981 diffs reconstruct their overlay source bodies, and all original/overlay input, .pyc and .py hashes remain valid. The original global and overlay Taiwan build metadata differ, so not every edit is attributable to revival authors. The highest-signal change exposes an existing local-game path from login by removing internal-build UI restrictions. Normal online discovery/auth, player/profile, lobby, match and combat dependencies remain. All new scripts have evidence-linked role descriptions; alternate ability mode assignment remains untraced.
+
+Phase 4 bounded investigation is recorded under analysis/protocol-login. Confirmed: discovery URL construction and server-list gate selection, document server_list append override, KCP/TCP call chain and initial KCP probe, native protobuf length/method framing, MessagePack entity payloads, separate AccountAvatar creation/promotion, TryLoginGame request fields and the PlayerAvatar success boundary. Native descriptors differ from the recovered Python schema; use the extracted native descriptors for wire IDs. A bytecode audit confirms retry/TCP branches jump over failure cleanup despite misleading recovered source indentation.
+
+Phase 4 exit criteria remain partly open: packaged client config uses unsupported Oodle compression; active encryption/compression flags, native/Python session API compatibility, installed overlay precedence and full KCP data framing are unverified. The recommended first Phase 5 observation is a single dev gate with UDP logging and TCP accept on the same port: log the original KCP probe, allow timeout, capture the original TCP fallback's first seed_request/connect_server frame. See analysis/protocol-login/phase5_requirements.md. No live connection, server implementation or client patch was performed.
+
+## 3. Define a playable first slice - not started
 
 - [ ] Choose the smallest useful target flow, such as local boot to a lobby or a controlled practice session.
 - [ ] Identify which client screens and services that flow requires.
@@ -31,16 +41,21 @@ See HANDOFF.md and dump/script-decoder/REPORT.md for the validated 35-script rec
 
 **Exit:** the first playable slice has observable acceptance criteria and bounded scope.
 
-## 4. Build the replacement server — not started
+## 4. Build the replacement server - in progress
 
 - [ ] Document the server architecture and protocol boundaries before implementation hardens.
 - [ ] Implement only the services required for the first playable slice.
 - [ ] Add reproducible local setup and sample non-sensitive configuration.
-- [ ] Validate client/server behavior against captured or observed flows.
+- [x] Validate the first connect_server/connect_reply exchange against the installed ARM64 client.
+- [x] Validate one server-initiated AccountAvatar creation against the installed ARM64 client.
+- [x] Validate one AccountAvatar promotion and observe the original pre-TryLoginGame region boundary.
+- [x] Resolve region through the original default API and capture real TryLoginGame.
+- [x] Validate minimal PlayerAvatar creation and capture early GetHallActs boundary.
+- [x] Validate PlayerAvatar promotion, ONLINE and EventOnPlayerLogin.
 
 **Exit:** the chosen slice works in a local environment and its limitations are documented.
 
-## 5. Expand and preserve — not started
+## 5. Expand and preserve - not started
 
 - [ ] Add additional systems based on fan priorities and available evidence.
 - [ ] Document compatibility, missing features, and known defects.
@@ -50,7 +65,206 @@ See HANDOFF.md and dump/script-decoder/REPORT.md for the validated 35-script rec
 
 ## Current blockers
 
-- Full archive recovery and the 57 regular opcode mappings absent from the validated samples remain to be checked.
-- The decoder is ready for controlled batches and currently limits each invocation to 35 inputs.
-- No client protocol flows have yet been documented here.
-- The server directory has no implementation yet.
+- One source reconstruction gap remains: original lib/py_compile.py (d2e42803.bin). An adjacent JUMP_IF_TRUE_OR_POP creates different callable/argument stack positions on its two paths. Its validated .pyc is preserved. It is absent from the overlay, so it does not block the completed 988-file comparison or the next login investigation.
+- Seven regular mappings remain unobserved in real scripts; full recovery exercised 111 of 118, without unknown opcodes or mapping changes.
+- Phase 5 development login is complete: original MAS=4 default, real TryLoginGame, account/player creation and promotion, ONLINE, genv.player, original login callbacks, LoginUI -> HallUI and hall_main.Start are live-proven. The paired player write resolves the earlier 100ms retry ordering boundary. Official SDK identity/local account saving, complete KCP data framing and future hall responses remain outside this milestone. See analysis/phase5-login-success/REPORT.md.
+- The obsolete guest SDK failure persists in the normal client. A proven reversible development-only hook bypassed only error 10/code 1002 with empty identity for Phase 5A; it was removed after capture. This does not provide an authenticated SDK account.
+- Phase 6A stable minimal HallUI is complete: empty activity callback, hall pong/time responses, original IN_HALL FSM and responsive settings navigation proved over181s. Phase 6B subsequently added SQL guest/account/player persistence and restart proof. Optional shop/social/progression services and official SDK authentication remain unimplemented. See analysis/phase6b-persistence/REPORT.md.
+
+## Phase 5A transport observation - complete
+
+- [x] Resolve actual Android document directory and verify external write access without root or APK rebuild.
+- [x] Stage an isolated single-gate document row and confirm runtime discovery admits server 950104.
+- [x] Determine active PC address 192.168.1.42 and verify MuMu reachability to UDP/TCP port 22104 with separate synthetic traffic; no firewall changes.
+- [x] Build and validate the passive probe under server/dev_gate_probe; all eight checks passed.
+- [x] Record the SDK service-shutdown blocker, exact observation window and empty real-client captures under analysis/live-transport.
+- [x] Prove a harmless runtime override through the loose runtime neox.xml discrete loader and project-owned .nxs marker.
+- [x] Bypass only the observed obsolete SDK condition without creating account/player state or SDK credentials.
+- [x] Prove the development gate is selected and receives real client transport traffic.
+- [x] Capture the real 22-byte UDP probe, natural TCP fallback and first complete connect_server frame, method 2.
+- [x] Restore all document bytes and loose config; remove overrides and stop client/listeners.
+
+The initial attempt installed unchanged original APK/OBB and updated to script runtime 3.23.1327 on ARM64. The later development-only unblock captured a real 22-byte probe and nine one-byte retries, then TCP fallback after 5145.0978 ms and connect_server index 2. Runtime encryption is disabled; entityid/authmsg/dstn are empty. Phase 5A sent no protocol response and created no avatar. See analysis/phase5a-unblock/REPORT.md and dev-overrides/README.md. The matched-build audit and first response were completed in Phase 5B below.
+
+## Phase 5B first server response - complete
+
+- [x] Verify the exact installed ARM64 hash and native descriptors/method dispatch through a separate bounded Ghidra MCP project.
+- [x] Confirm connect_reply index 2, ConnectServerReply fields and minimum required type=CONNECTED(1).
+- [x] Measure zipped_enable=1 and compressor activation immediately after plain connect_server; verify stateful zlib and disabled encryption.
+- [x] Implement the bounded gateway under server/dev_gateway and pass all 15 frame/protobuf/compression/socket tests before live send.
+- [x] Receive real connect_server again, send one validated 16-byte zlib response, and observe original callback acceptance.
+- [x] Capture the immediate next state: CONNECTED gate, LOGIN stage/step, no account/player, no further TCP bytes/RPCs during 15 seconds.
+- [x] Restore all device files and stop task listeners/recorders, preserving hashes and evidence.
+
+This is the first implemented server RPC and first successful client/server
+request-response exchange. Plain frame 0400000002001001 became wire bytes
+4889626160606062106004000000ffff through zlib. No entity or further response was
+sent. The gateway's deliberate boundary close caused the later disconnect.
+See analysis/phase5b-connect-reply/REPORT.md. Next: audit matched ARM64
+create_entity index 3 and active AccountAvatar initialization/promotion before
+planning one bounded entity-creation experiment. No broad login, persistence,
+lobby, matchmaking or combat is part of this milestone.
+
+## Phase 5C AccountAvatar creation - complete
+
+- [x] Confirm matched ARM64 create_entity index 3, EntityInfo/Md5OrIndex schema and native dispatch.
+- [x] Verify active archive selection, AccountAvatar no-op init bytecode and component defaults without executing recovered Python.
+- [x] Establish a unique canonical 12-byte ObjectId ID and empty MessagePack init map.
+- [x] Extend gateway with separated entity encoding/bootstrap and persistent zlib continuation.
+- [x] Pass 25 tests, including all 15 unchanged Phase 5B tests, before live creation.
+- [x] Verify CONNECTED/class/empty-registry state, send one creation and observe original callbacks, registry and proxy installation.
+- [x] Capture 15 seconds with genv.account/player absent, LOGIN state and no next TCP bytes/RPC.
+- [x] Restore all original device files/hashes and stop client/listeners/recorders.
+
+This is the first accepted server-initiated entity. Minimal packet uses
+EntityInfo.type.index=1222445948 (sint32 ZigZag, salt '0'), ID
+4d5357354341434330303031 (12 raw bytes MSW5CACC0001), and info=80 ({}).
+No profile, UID, region or SDK init field is consumed. Original constructor,
+init and creation callback ran; EntityManager contains AccountAvatar and its
+AsioServerProxy has the correct owner/stub. See analysis/phase5c-account-avatar.
+
+become_player was deferred: the empty-identity diagnostic SDK flow has no
+UID-derived region, and immediate login continuation is not established.
+Exact next step: matched ARM64 entity_message/become_player and active SDK/UID-region
+audit before one bounded promotion experiment. No PlayerAvatar, TryLoginGame
+handler, persistence, lobby, matchmaking or combat work is authorized by this milestone.
+
+## Phase 5D AccountAvatar promotion - complete at the region boundary
+
+- [x] Verify matched ARM64 entity_message index 5, EntityMessage/Md5OrIndex schema and native forwarding.
+- [x] Verify active inherited become_player CLIENT_STUB/no-argument path and salt-0 index 1487976255.
+- [x] Audit AccountLogic.login, SDK identity/auth, original region/default fallback and reset semantics.
+- [x] Select and inspect the updater's two changed device-info modules without executing recovered code.
+- [x] Validate the smallest promotion and persistent zlib across all three server frames.
+- [x] Extend the bounded gateway with target/state/proof guards; pass all 34 tests, including 25 unchanged prior tests.
+- [x] Send one promotion to the proven created AccountAvatar and observe original callback, genv.account identity, sequence and hall status.
+- [x] Observe the exact region=0 early exit, account destruction, login reset and client-initiated disconnect.
+- [x] Confirm no TryLoginGame/outgoing entity RPC/post-reply TCP application bytes; implement no response.
+- [x] Restore original config and all 21 document hashes, remove temporary files and stop task processes/listeners.
+
+This task reached the allowed blocker boundary. genv.account became the actual
+AccountAvatar at original login entry; received_seq=2 and hall_net_status=NORMAL.
+SDK UID/UIN/SESSION and account auth remain absent, while the SDK supplied a real
+479-byte SAUTH_JSON. OVERSEA=True and resolved region=0 trigger GotoLoginStage,
+which destroys the active account and clears/disconnects the gate. Country MY
+does not fill that region automatically. No real login/player request was sent.
+
+Exact next step: an explicit original region/default continuation in a fresh
+development run, followed by one accepted promotion and capture of actual
+TryLoginGame. A default nonzero existing ERegionCode can pass the local no-UID
+guard without inventing authentication. Do not answer that first request in the
+capture task or fabricate PlayerAvatar. See analysis/phase5d-become-player/REPORT.md
+and phase5e_readiness.md. Broad login/game services remain outside this milestone.
+
+## Historical login completion attempt: early lobby boundary
+
+- [x] Use original MAS=4 default selection, without assigning SDK identity.
+- [x] Capture original TryLoginGame and its complete actual fields/wire bytes.
+- [x] Confirm failure-only TryLoginGameResult and source-backed player success path.
+- [x] Implement opt-in in-memory login state and minimal PlayerAvatar creation.
+- [x] Observe original PlayerAvatar init/creation, registry/proxy and sequence=3.
+- [x] Capture first lobby dataset request GetHallActs before player promotion.
+- [x] Stop without a lobby response; restore device hashes and pass 44 tests.
+- [ ] Prove PlayerAvatar promotion, genv.player, ONLINE and EventOnPlayerLogin.
+
+Login success is incomplete. The activity constructor's 100ms retry emits
+GetHallActs before the current proof watcher releases promotion. This is the
+required hard lobby boundary, so no further live run was attempted. See
+analysis/login-completion/REPORT.md and checkpoints/01 through 05.
+
+Exact next milestone: audit tightly ordered proven PlayerAvatar creation and
+promotion before that retry, verify ONLINE/EventOnPlayerLogin/genv.player/
+hall_main.Start, then stop with GetHallActs unanswered. First hall response
+implementation belongs to a later, explicitly scoped milestone.
+
+## Phase 5 login success: complete through actual lobby entry
+
+- [x] Audit inherited player promotion and contiguous creation/promotion ordering.
+- [x] Send both proven frames through one persistent compressor/TCP write.
+- [x] Observe original PlayerAvatar promotion, sequence 4 and ONLINE(11).
+- [x] Prove original genv.player assignment and EventOnPlayerLogin completion.
+- [x] Observe original OnLoginSucc and hall_main.Start entry/completion.
+- [x] Observe LoginUI exit, HallUI selection and HALL stage.
+- [x] Stop without answering GetHallActs or any post-promotion RPC.
+- [x] Pass 51 tests with all 44 earlier tests unchanged, restore all device hashes.
+
+One live attempt; no retries or native patch. Known limitation: auth.u absent
+makes OnLoginSucc skip local account-saving bookkeeping. Its caller still reaches
+HallUI. No official SDK authentication, persistence or lobby response is claimed.
+See analysis/phase5-login-success/REPORT.md and checkpoints/01 through 05.
+
+The separately scoped Phase 6A hall milestone was completed afterward, below.
+No Phase 6 response was implemented during the historical Phase 5 task.
+
+## Phase 6A stable minimal lobby: complete
+
+- [x] Map original hall initialization, rendering, callback and timer dependencies.
+- [x] Trace GetHallActs and its positional empty GetHallActivityCb response.
+- [x] Catalog all initial traffic through 60 s passive and 181 s responsive sessions.
+- [x] Implement only empty activities, HallPong and periodic UpdateServerTime.
+- [x] Supply source-defined LOAD_PLAYER metadata for original hall FSM entry.
+- [x] Prove loaded visible HallUI, completed entry, no blocking spinner/network wait.
+- [x] Prove real settings navigation, 18 pongs and the 120 s time refresh.
+- [x] Pass 60 tests with all 51 Phase 5 tests unchanged; verify persistent zlib.
+- [x] Restore original 21 document/config hashes, remove development files, stop
+  client/gateway/watchers and preserve normal updater assets unchanged.
+
+Three iterations, 30 distinct methods/95 captured post-login RPCs. 34 healthy
+post-entry samples span 165.581 s. Optional SDK/push/telemetry, store/social and
+progression traffic deliberately stays unanswered. No native patch, guessed
+fields, database, practice/match or combat implementation. See
+analysis/phase6a-hall-bootstrap/REPORT.md and stable_hall_state.json.
+
+## Phase 6B persistent guest/account/player data: complete
+
+- [x] Audit identity semantics before schema design; no auth/protocol guessing.
+- [x] Own one opaque project guest credential in a separate client document,
+  associated through trusted ADB and read-only current-gate runtime evidence.
+- [x] Provision isolated PostgreSQL18.1, loopback55432, persistent ignored data,
+  project SCRAM credentials and reproducible START/STOP/explicit RESET commands.
+- [x] Implement accounts/players, atomic create/idempotent load, SQL-owned IDs,
+  minimal JSONB profile and checksummed transactional migrations.
+- [x] Prove Session1 CREATE -> stable HallUI, account2/player2/aid2/role_guid2/MAS4.
+- [x] Restart client/backend and PostgreSQL, prove Session2 LOAD with identical
+  IDs/profile, unchanged timestamps and exactly one account/player, no duplicate.
+- [x] Validate original callbacks, hall health/time refresh and both zlib streams.
+- [x] Pass84 tests, all60 previous test sources unchanged, real PostgreSQL tests.
+- [x] Restore112 original document/config/package hashes, remove staging files,
+  stop clients/backends/database, retain SQL data and sole project credential.
+
+See analysis/phase6b-persistence/REPORT.md, restart_comparison.json and five
+checkpoints. No SDK identity recreation, public account platform, ownership/
+progression grant or Phase6C handler. Local ADB/single-client limitations remain.
+Startup workflow: server/persistence/README.md and server/dev_gateway/README.md.
+
+## Phase 6C practice/match setup: complete for original Hero Training
+
+- [x] Audit active exposed training entries and select visible single-player
+  HallUI -> Match -> Training -> Hero Training, match301/mapm1.
+- [x] Passively capture StartLocalGame351309359{} and prove no reply is awaited.
+- [x] Resolve public hero catalogue/integrity prerequisite using exact installed
+  openhero91 bootstrap data, keeping persisted/runtime ownership empty.
+- [x] Record only ephemeral local start/leave lifecycle; no DB match state.
+- [x] Prove original client-owned hero/bot selection, confirmation, map loading
+  and local battle start, with no game-server endpoint or handshake.
+- [x] Prove Captain America1001 joystick movement, local bot/minions,155.517s
+  sampled PLAYING observation and connected return HallUI/FSM[11,1,16,5].
+- [x] Catalog one-way local result/teardown reports without implementing rewards.
+- [x] Pass102 tests, all84 historical sources unchanged; preserve guest2/profile.
+- [x] Verify113 original document/config/package hashes, remove overrides, stop
+  clients/gateway/database, retain SQL data and guest, leave emulator running.
+
+See analysis/phase6c-practice/REPORT.md and five checkpoints. Five attempts,
+296 requests/36 methods,30 active sources and both zlib directions verified.
+Original visible entry shares the local combat initializer with the historical
+revival clue; no hidden-entry bypass or internal flag was forced. No continuous
+combat networking appeared. No room allocator/game_server service was needed.
+
+## Phase 7 online combat allocation/handoff: not started
+
+Next bounded milestone: audit one source-supported one-human online AI path
+from original RequestMatch through assignment/confirmation to the first combat
+connection packet. Capture endpoint/session/framing before implementing the
+handshake. Local Hero Training cannot establish online synchronization semantics.
+No generalized matching, public rooms, multiple-human or authoritative combat
+implementation has begun. See analysis/phase6c-practice/phase7_readiness.md.

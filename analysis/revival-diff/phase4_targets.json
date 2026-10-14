@@ -1,0 +1,441 @@
+{
+  "recommended_start": {
+    "priority": 1,
+    "virtual_filename": "game_hall/login_stage.py",
+    "archive": "original",
+    "overlay_status": "not-in-overlay",
+    "evidence": {
+      "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\76eb299e.py",
+      "blob": "76eb299e.bin",
+      "source_sha256": "793c256250632d02bb4c6b3a434af4e6a628e7bc719a30823e00a4e5832737ab",
+      "functions": [
+        {
+          "function": "ConnectGate",
+          "line": 1070
+        }
+      ]
+    },
+    "reason": "Start here: observed gate creation with msgpack and start_game(5, login_gs_name). Trace the first account-creation boundary before choosing any server implementation.",
+    "phase4_question": "What handshake and entity events must occur before AccountAvatar.on_become_player?",
+    "confidence": "high for named source boundary; wire behavior unverified"
+  },
+  "scope": "Shortlist only. No packet captures, full wire schema, protocol implementation or recovered-code execution in Phase 3.",
+  "targets": [
+    {
+      "priority": 1,
+      "virtual_filename": "game_hall/login_stage.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\76eb299e.py",
+        "blob": "76eb299e.bin",
+        "source_sha256": "793c256250632d02bb4c6b3a434af4e6a628e7bc719a30823e00a4e5832737ab",
+        "functions": [
+          {
+            "function": "ConnectGate",
+            "line": 1070
+          }
+        ]
+      },
+      "reason": "Start here: observed gate creation with msgpack and start_game(5, login_gs_name). Trace the first account-creation boundary before choosing any server implementation.",
+      "phase4_question": "What handshake and entity events must occur before AccountAvatar.on_become_player?",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 2,
+      "virtual_filename": "mbengine/client/AsioUdpGateClient.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\2a773c5f.py",
+        "blob": "2a773c5f.bin",
+        "source_sha256": "085a58da555d55a78a816d0142db34b4cd49d768ff7249b294d960597741120c",
+        "functions": [
+          {
+            "function": "start_game",
+            "line": 90
+          },
+          {
+            "function": "channel_cb",
+            "line": 147
+          },
+          {
+            "function": "_session_seed_request",
+            "line": 197
+          },
+          {
+            "function": "seed_reply",
+            "line": 201
+          },
+          {
+            "function": "_send_session_key",
+            "line": 206
+          },
+          {
+            "function": "session_key_ok",
+            "line": 226
+          },
+          {
+            "function": "_connect_server",
+            "line": 241
+          },
+          {
+            "function": "connect_reply",
+            "line": 332
+          },
+          {
+            "function": "create_entity",
+            "line": 371
+          },
+          {
+            "function": "entity_message",
+            "line": 404
+          }
+        ]
+      },
+      "reason": "Follow the transport called by ConnectGate. Only the creation/dispatch boundary was sampled in Phase 3.",
+      "phase4_question": "Separate native asiocore responsibilities, connection/session establishment and entity dispatch; wire bytes remain unverified.",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 3,
+      "virtual_filename": "game_hall/login_stage.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\76eb299e.py",
+        "blob": "76eb299e.bin",
+        "source_sha256": "793c256250632d02bb4c6b3a434af4e6a628e7bc719a30823e00a4e5832737ab",
+        "functions": [
+          {
+            "function": "RequestHttpData",
+            "line": 358
+          },
+          {
+            "function": "HttpCB_ServerList",
+            "line": 439
+          },
+          {
+            "function": "DoTryConnectServer",
+            "line": 860
+          },
+          {
+            "function": "_ConnectFailed",
+            "line": 1118
+          },
+          {
+            "function": "_ConnectReplyCb",
+            "line": 1166
+          }
+        ]
+      },
+      "reason": "Gate addresses originate from server discovery; online errors and retries remain in this module.",
+      "phase4_question": "Which HTTP data and selected cluster/gate entries are prerequisites for the chosen login attempt?",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 4,
+      "virtual_filename": "both/data/http_data.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\92744fad.py",
+        "blob": "92744fad.bin",
+        "source_sha256": "030376cd3ccb96d1f34aafb8b7da92a7461f6186c17062e7c0f2510e2fcd72de",
+        "functions": [
+          {
+            "function": "ParseHttpData_ServerList",
+            "line": 52
+          }
+        ]
+      },
+      "reason": "Parser invoked by HttpCB_ServerList; its full format was deliberately not reconstructed in Phase 3.",
+      "phase4_question": "What is the smallest accepted server-list response and how does it populate gate/GS selection?",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 5,
+      "virtual_filename": "mb/entities/account_avatar_class.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\70d9efcf.py",
+        "blob": "70d9efcf.bin",
+        "source_sha256": "ca0b260b3beb0075224ea294d69022468bd8d65a614f3f02c33bf3c9b0ead280",
+        "functions": [
+          {
+            "function": "on_become_player",
+            "line": 26
+          }
+        ]
+      },
+      "reason": "Confirmed account entity sets genv.account and invokes login().",
+      "phase4_question": "Which server-originated event makes the account entity become the local avatar?",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 6,
+      "virtual_filename": "mb/components/account_login_logic.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\d25f6b0e.py",
+        "blob": "d25f6b0e.bin",
+        "source_sha256": "554469706b67546496ccf50099196b1789904ecdb521b78bbf3a09b470b67be4",
+        "functions": [
+          {
+            "function": "login",
+            "line": 22
+          },
+          {
+            "function": "TryLoginGameResult",
+            "line": 80
+          },
+          {
+            "function": "RefreshLoginEntry",
+            "line": 189
+          },
+          {
+            "function": "AuthLoginCb",
+            "line": 200
+          }
+        ]
+      },
+      "reason": "Existing TryLoginGame request and error/auth callbacks are absent from the overlay.",
+      "phase4_question": "Which success sequence progresses to PlayerAvatar, and which SDK/session fields are actually required?",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 7,
+      "virtual_filename": "mbengine/client/ServerProxy.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\947ac97c.py",
+        "blob": "947ac97c.bin",
+        "source_sha256": "8201fa8c2a8b7e7aae156e95028f75deffd9aa632da89bb9791c134a2c0b317d",
+        "functions": [
+          {
+            "function": "ServerProxy.call_server_method",
+            "line": 28
+          },
+          {
+            "function": "ServerProxy.call_service_method",
+            "line": 43
+          }
+        ]
+      },
+      "reason": "Request wrapper used by account/player logic; observed entity messages use RPC indexing and packed parameters.",
+      "phase4_question": "Trace encoding and dispatch without assuming method names equal wire strings.",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 8,
+      "virtual_filename": "mb/entities/player_avatar_class.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\13631d22.py",
+        "blob": "13631d22.bin",
+        "source_sha256": "cc35ce054f165437fa6628679d1a6dcc25f10976ce95711ade97464fcb721f22",
+        "functions": [
+          {
+            "function": "init_from_dict",
+            "line": 40
+          },
+          {
+            "function": "on_become_player",
+            "line": 26
+          },
+          {
+            "function": "CallServerMethod",
+            "line": 181
+          }
+        ]
+      },
+      "reason": "Server-provided entity dictionary initializes profile components; no substitute PlayerAvatar appears in the overlay.",
+      "phase4_question": "Determine required versus optional fields and the event order needed for login completion.",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 9,
+      "virtual_filename": "mb/components/player_event_logic.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\95165a50.py",
+        "blob": "95165a50.bin",
+        "source_sha256": "3b628575d89972dd3588d4fe9e063f5292d68bf20c33ba6fd16e2ae875891c0b",
+        "functions": [
+          {
+            "function": "EventOnPlayerLogin",
+            "line": 30
+          }
+        ]
+      },
+      "reason": "Sets genv.player, records login success, enters hall and initiates post-login requests.",
+      "phase4_question": "Which immediate post-login requests block the first useful lobby screen?",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 10,
+      "virtual_filename": "game_hall/hall_main.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\cc60d163.py",
+        "blob": "cc60d163.bin",
+        "source_sha256": "b47500072f550b6efbc31e188b190e65b841bf6460e2cba0fccb3e19a43a4016",
+        "functions": [
+          {
+            "function": "Start",
+            "line": 27
+          },
+          {
+            "function": "EnterHall",
+            "line": 107
+          }
+        ]
+      },
+      "reason": "Confirmed hall UI initialization and player-dependent entry.",
+      "phase4_question": "Find the bounded lobby readiness condition and required player callbacks.",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 11,
+      "virtual_filename": "mb/components/player_hall_logic.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\dc47ce79.py",
+        "blob": "dc47ce79.bin",
+        "source_sha256": "1a0f90d1cbb76cc28b290693a2f540e7977c7f92426943c6c212c64aa03921d6",
+        "functions": [
+          {
+            "function": "ActionOnEnterHall",
+            "line": 48
+          },
+          {
+            "function": "_ActionOnEnterHall",
+            "line": 63
+          }
+        ]
+      },
+      "reason": "Hall entry coroutine runs profile/tutorial/status/UI steps.",
+      "phase4_question": "Which steps are mandatory for a minimal login-to-lobby slice?",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 12,
+      "virtual_filename": "mb/components/player_match_logic.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\02e972b5.py",
+        "blob": "02e972b5.bin",
+        "source_sha256": "b829a74373bb21c6cce562540f222d2751211716a1d75c49851c6e613dd0b81d",
+        "functions": [
+          {
+            "function": "DoRequestMatch",
+            "line": 123
+          },
+          {
+            "function": "RequestMatchResult",
+            "line": 210
+          },
+          {
+            "function": "ConfirmMatch",
+            "line": 186
+          },
+          {
+            "function": "MatchSuccess",
+            "line": 443
+          },
+          {
+            "function": "StartLocalGame",
+            "line": 347
+          }
+        ]
+      },
+      "reason": "Online matching requests remain separate from direct login-screen offline entry.",
+      "phase4_question": "After login/lobby, identify the smallest match request/result sequence; do not begin this until the login boundary is resolved.",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 13,
+      "virtual_filename": "game_hall/connect_combat.py",
+      "archive": "revival",
+      "overlay_status": "modified",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\a64e78ad.py",
+        "blob": "a64e78ad.bin",
+        "source_sha256": "8d7f26ad6c31f7e2cae4783637808c81536123eda02b27fca855189b99a748f8",
+        "functions": [
+          {
+            "function": "TryConnectServer",
+            "line": 27
+          },
+          {
+            "function": "ConnectGate",
+            "line": 97
+          },
+          {
+            "function": "_ConnectSucc",
+            "line": 112
+          },
+          {
+            "function": "_ConnectFailed",
+            "line": 167
+          }
+        ]
+      },
+      "reason": "Overlay adds only a hall-state assignment after connection success.",
+      "phase4_question": "Determine combat destination/auth handoff and whether the new assignment changes readiness.",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 14,
+      "virtual_filename": "gvisual/visual_main.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\f3ff2e5c.py",
+        "blob": "f3ff2e5c.bin",
+        "source_sha256": "d55a6cf88d2e9fc9f75ce975b0e48570f532f26097a07404e7f44f5dfe15cdae",
+        "functions": [
+          {
+            "function": "StartLocalGame",
+            "line": 35
+          }
+        ]
+      },
+      "reason": "Control path: existing local initialization with no player; not an overlay module.",
+      "phase4_question": "Use as a comparison boundary for offline versus online behavior, without inventing fake online responses.",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    },
+    {
+      "priority": 15,
+      "virtual_filename": "gcore/bases/notify_manager.py",
+      "archive": "original",
+      "overlay_status": "not-in-overlay",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\original\\py\\85a212ac.py",
+        "blob": "85a212ac.bin",
+        "source_sha256": "011f84abe2813948c85caa97f0ad9608cb4bf139622796201f22b56f0d852e29",
+        "functions": [
+          {
+            "function": "NotifyServer",
+            "line": 162
+          },
+          {
+            "function": "SetSyncMode",
+            "line": 228
+          }
+        ]
+      },
+      "reason": "Confirmed local dispatch in nonsync mode and combat notification send in sync mode.",
+      "phase4_question": "Keep local notifications separate from actual network sends.",
+      "confidence": "high for named source boundary; wire behavior unverified"
+    }
+  ]
+}

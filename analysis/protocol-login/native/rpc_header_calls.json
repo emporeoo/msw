@@ -1,0 +1,439 @@
+{
+  "function": {
+    "name": "async::rpc_channel::CallMethod",
+    "address": "0128a4cc"
+  },
+  "callers": null,
+  "callees": {
+    "items": [
+      {
+        "call_site": "0128a50c",
+        "target": "0042cd1c",
+        "name": "<EXTERNAL>::std::__ndk1::ios_base::init",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "0128a544",
+        "target": "0042cd28",
+        "name": "<EXTERNAL>::std::__ndk1::locale::locale",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "0128a57e",
+        "target": "004d8cc0",
+        "name": "FUN_004d8cc0",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a58c",
+        "target": "0042c8a8",
+        "name": "operator.delete",
+        "ref_type": "CONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a59a",
+        "target": "0052fa78",
+        "name": "FUN_0052fa78",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a5bc",
+        "target": "0052fa78",
+        "name": "FUN_0052fa78",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a5c6",
+        "target": "00441a64",
+        "name": "google::protobuf::Message::SerializeToOstream",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a600",
+        "target": "004d8e24",
+        "name": "FUN_004d8e24",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a60c",
+        "target": "004d8e24",
+        "name": "FUN_004d8e24",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a61a",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128a632",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128a65c",
+        "target": "004d9254",
+        "name": "FUN_004d9254",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a68c",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128a6ac",
+        "target": "0042cd70",
+        "name": "<EXTERNAL>::std::__ndk1::ios_base::clear",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "0128a6b2",
+        "target": "004d91a8",
+        "name": "FUN_004d91a8",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a6be",
+        "target": "0052fa78",
+        "name": "FUN_0052fa78",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a6e6",
+        "target": "004d9254",
+        "name": "FUN_004d9254",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a718",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128a738",
+        "target": "0042cd70",
+        "name": "<EXTERNAL>::std::__ndk1::ios_base::clear",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "0128a73e",
+        "target": "004d91a8",
+        "name": "FUN_004d91a8",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a744",
+        "target": "0042c890",
+        "name": "operator.new",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a74e",
+        "target": "004d94d0",
+        "name": "FUN_004d94d0",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a756",
+        "target": "00441a70",
+        "name": "boost::shared_ptr<std::__ndk1::basic_string<char,std::__ndk1::char_traits<char>,std::__ndk1::allocator<char>>>::shared_ptr<std::__ndk1::basic_string<char,std::__ndk1::char_traits<char>,std::__ndk1::allocator<char>>>",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a7b4",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128a7da",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128a800",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128a826",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128a856",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128a87c",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128a89a",
+        "target": "004d8e24",
+        "name": "FUN_004d8e24",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a8a6",
+        "target": "004d8e24",
+        "name": "FUN_004d8e24",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a8b4",
+        "target": "004d8e24",
+        "name": "FUN_004d8e24",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a8c0",
+        "target": "0042c890",
+        "name": "operator.new",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a8d8",
+        "target": "0042cd28",
+        "name": "<EXTERNAL>::std::__ndk1::locale::locale",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "0128a90e",
+        "target": "007e9aa0",
+        "name": "FUN_007e9aa0",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a92e",
+        "target": "00437408",
+        "name": "boost::detail::sp_pointer_construct<boost::asio::basic_streambuf<std::__ndk1::allocator<char>>,boost::asio::basic_streambuf<std::__ndk1::allocator<char>>>",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a94c",
+        "target": "0042cd1c",
+        "name": "<EXTERNAL>::std::__ndk1::ios_base::init",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "0128a96e",
+        "target": "0043af84",
+        "name": "async::rpc_convertor::handle_output_data",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a988",
+        "target": "0052fa78",
+        "name": "FUN_0052fa78",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a9a8",
+        "target": "0042c8a8",
+        "name": "operator.delete",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128a9c2",
+        "target": "0052fa78",
+        "name": "FUN_0052fa78",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128aa0a",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128aa32",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128aa58",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128aa5c",
+        "target": "0042cd64",
+        "name": "<EXTERNAL>::std::__ndk1::ios_base::~ios_base",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "0128aa86",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128aaac",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128aad4",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128aafa",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0128ab22",
+        "target": "0042c8a8",
+        "name": "operator.delete",
+        "ref_type": "CONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0128ab32",
+        "target": "0042cd4c",
+        "name": "<EXTERNAL>::std::__ndk1::locale::~locale",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "0128ab38",
+        "target": "0042cd64",
+        "name": "<EXTERNAL>::std::__ndk1::ios_base::~ios_base",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "0128ab52",
+        "target": "0042c86c",
+        "name": "<EXTERNAL>::__stack_chk_fail",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      }
+    ],
+    "offset": 0,
+    "limit": 100,
+    "total": 53,
+    "has_more": false
+  }
+}

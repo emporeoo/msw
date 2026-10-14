@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::mb_gate_client::seed_reply",
+    "address": "0123a3f8"
+  },
+  "code": "\r\n/* async::mb_gate_client::seed_reply(google::protobuf::RpcController*, mobile::server::SessionSeed\r\n   const*, mobile::server::Void*, google::protobuf::Closure*) */\r\n\r\nvoid async::mb_gate_client::seed_reply\r\n               (RpcController *param_1,SessionSeed *param_2,Void *param_3,Closure *param_4)\r\n\r\n{\r\n  int iVar1;\r\n  int *local_20;\r\n  char *pcStack_1c;\r\n  int *local_18;\r\n  int local_14;\r\n  \r\n  local_14 = **(int **)(DAT_0123a4a8 + 0x123a404);\r\n  local_20 = (int *)**(undefined4 **)(param_1 + 0x178);\r\n  *local_20 = *local_20 + 1;\r\n  pcStack_1c = \"seed_reply\";\r\n  boost::python::api::\r\n  object_operators<boost::python::api::proxy<boost::python::api::attribute_policies>>::operator()\r\n            ((object_operators<boost::python::api::proxy<boost::python::api::attribute_policies>> *)\r\n             &local_18,(longlong *)&local_20);\r\n  iVar1 = *local_18;\r\n  *local_18 = iVar1 + -1;\r\n  if (iVar1 + -1 == 0) {\r\n    (**(code **)(local_18[1] + 0x18))();\r\n  }\r\n  iVar1 = *local_20;\r\n  *local_20 = iVar1 + -1;\r\n  if (iVar1 + -1 == 0) {\r\n    (**(code **)(local_20[1] + 0x18))();\r\n  }\r\n  if (**(int **)(DAT_0123a4b8 + 0x123a454) != local_14) {\r\n                    /* WARNING: Subroutine does not return */\r\n    __stack_chk_fail();\r\n  }\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

@@ -1,0 +1,47 @@
+{
+  "function": {
+    "name": "async::mb_gate_client::create_entity",
+    "address": "0123a77c"
+  },
+  "callers": null,
+  "callees": {
+    "items": [
+      {
+        "call_site": "0123a7be",
+        "target": "0043d690",
+        "name": "boost::python::api::object_operators<boost::python::api::proxy<boost::python::api::attribute_policies>>::operator()",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "0123a7d0",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0123a7e0",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "0123a7f4",
+        "target": "0042c86c",
+        "name": "<EXTERNAL>::__stack_chk_fail",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      }
+    ],
+    "offset": 0,
+    "limit": 80,
+    "total": 4,
+    "has_more": false
+  }
+}

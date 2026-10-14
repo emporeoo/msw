@@ -1,0 +1,159 @@
+{
+  "function": {
+    "name": "async::mb_gate_client::send_session_key",
+    "address": "01236dbc"
+  },
+  "callers": null,
+  "callees": {
+    "items": [
+      {
+        "call_site": "01236ddc",
+        "target": "0043a864",
+        "name": "boost::python::api::object_operators<boost::python::api::object>::operator[]<int>",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236de6",
+        "target": "0042dd30",
+        "name": "boost::python::api::getitem",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236df8",
+        "target": "0042dc58",
+        "name": "boost::python::converter::rvalue_from_python_stage1",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236e1a",
+        "target": "0042dcac",
+        "name": "boost::python::converter::rvalue_from_python_stage2",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236e68",
+        "target": "0042c890",
+        "name": "operator.new",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236e7e",
+        "target": "0042c89c",
+        "name": "<EXTERNAL>::__aeabi_memcpy",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "01236e96",
+        "target": "0042c8a8",
+        "name": "operator.delete",
+        "ref_type": "CONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236ea8",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "01236eb8",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "01236ec8",
+        "target": null,
+        "name": null,
+        "ref_type": "COMPUTED_CALL",
+        "direct": false,
+        "external": false
+      },
+      {
+        "call_site": "01236ece",
+        "target": "0043d570",
+        "name": "mobile::server::EncryptString::EncryptString",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236f00",
+        "target": "004cddf4",
+        "name": "FUN_004cddf4",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236f0c",
+        "target": "0043bbe4",
+        "name": "google::protobuf::internal::ArenaStringPtr::CreateInstanceNoArena",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236f1e",
+        "target": "0043d57c",
+        "name": "mobile::server::IGateService_Stub::session_key",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236f24",
+        "target": "0043d588",
+        "name": "mobile::server::EncryptString::~EncryptString",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236f32",
+        "target": "0042c8a8",
+        "name": "operator.delete",
+        "ref_type": "CONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      },
+      {
+        "call_site": "01236f4c",
+        "target": "0042c86c",
+        "name": "<EXTERNAL>::__stack_chk_fail",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": true
+      },
+      {
+        "call_site": "01236f52",
+        "target": "004c7628",
+        "name": "FUN_004c7628",
+        "ref_type": "UNCONDITIONAL_CALL",
+        "direct": true,
+        "external": false
+      }
+    ],
+    "offset": 0,
+    "limit": 80,
+    "total": 18,
+    "has_more": false
+  }
+}

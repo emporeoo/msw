@@ -1,0 +1,147 @@
+{
+  "endpoints": [
+    {
+      "value": "https://g104na.update.easebar.com/server.list",
+      "role": "normal global/Taiwan formal Android discovery",
+      "origin": "Python URL constant + native get_oversea_package/get_build_version + Python URL assembly",
+      "condition": "gbform/twform with no week520 prefix override",
+      "evidence": [
+        "886bd78e.py:7-25",
+        "76eb299e.py:287-339",
+        "76eb299e.py:368-371"
+      ],
+      "confidence": "CONFIRMED branch; installed runtime branch unobserved"
+    },
+    {
+      "value": "https://g104.update.netease.com/cn_server.list",
+      "role": "mainland cnform/testform discovery",
+      "origin": "Python",
+      "condition": "mainland package with cnform/testform build",
+      "evidence": [
+        "886bd78e.py:20-21",
+        "76eb299e.py:315-318"
+      ],
+      "confidence": "CONFIRMED branch"
+    },
+    {
+      "value": [
+        "42.186.112.217:8660/list",
+        "g104.ops.nie.netease.com/proxy/g104/list_public",
+        "10.212.2.233:8660/list"
+      ],
+      "role": "internal/Win32 HTTP discovery fallbacks",
+      "origin": "Python",
+      "condition": "MakeFinalUrl internal/no-SSL path chooses admin, ops or inner_proxy",
+      "evidence": [
+        "886bd78e.py:26-28",
+        "76eb299e.py:322-338"
+      ],
+      "confidence": "CONFIRMED literals, reachability not checked"
+    },
+    {
+      "value": "/<http_prefix><http_postfix>account_control.list",
+      "role": "account-control/version/server availability data",
+      "origin": "HTTP discovery",
+      "evidence": [
+        "76eb299e.py:375",
+        "92744fad.py:91-151"
+      ],
+      "confidence": "CONFIRMED parsing path"
+    },
+    {
+      "value": "<server_no> <server_name> <server_type> <cluster_id> <host>:<port> ...",
+      "role": "gate hostname/IP and port",
+      "origin": "HTTP discovery or local configuration",
+      "evidence": [
+        "92744fad.py:52-86",
+        "76eb299e.py:874",
+        "76eb299e.py:1214"
+      ],
+      "confidence": "CONFIRMED shape; historical deployed host/port UNKNOWN without retained server.list"
+    },
+    {
+      "value": "<get_doc_dir()>/server_list",
+      "role": "local appended gate rows",
+      "origin": "local config",
+      "condition": "read only after incoming HTTP content passes footer check; appends gates, does not replace existing rows",
+      "evidence": [
+        "92744fad.py:54-62",
+        "92744fad.py:73-86"
+      ],
+      "confidence": "CONFIRMED hook; Android document path/access UNKNOWN"
+    },
+    {
+      "value": "conf/server<http_postfix>.list",
+      "role": "local complete server list when IS_LOCAL_HTTP",
+      "origin": "local config via native C_file resource lookup",
+      "evidence": [
+        "76eb299e.py:1214-1225",
+        "9a11f3f6.py:40"
+      ],
+      "confidence": "CONFIRMED branch; switch disabled in original"
+    },
+    {
+      "value": "genv.login_gs_name or empty",
+      "role": "destination game-server name, not a network hostname or login opcode",
+      "origin": "local config saved from server response, or RefreshLoginEntry server RPC",
+      "evidence": [
+        "fb079db3.py:143",
+        "76eb299e.py:630",
+        "76eb299e.py:964",
+        "d25f6b0e.py:188-195"
+      ],
+      "confidence": "CONFIRMED; fresh genv default None produces empty dstn"
+    },
+    {
+      "value": [
+        "conf/pub.conf",
+        "conf/local_test.conf"
+      ],
+      "role": "client session encryption/compression configuration",
+      "origin": "local packaged resource selected by script header",
+      "evidence": [
+        "76eb299e.py:1197-1210",
+        "asset_evidence.json"
+      ],
+      "confidence": "CONFIRMED locations; values UNKNOWN, Oodle compressed"
+    },
+    {
+      "value": [
+        "https://dns.update.netease.com/hdserver",
+        "https://dns.update.easebar.com/hdserver"
+      ],
+      "role": "HTTPDNS fallback for HTTP requests",
+      "origin": "Python + HTTP server response",
+      "evidence": [
+        "fb119976.py:99-103",
+        "fb119976.py:629"
+      ],
+      "confidence": "CONFIRMED fallback; do not mistake fallback IPs for gates"
+    },
+    {
+      "value": "NATManager.GetNat(...)",
+      "role": "optional rewritten gate destination",
+      "origin": "Python/config data + response",
+      "condition": "NATTransferEnable; original NATTRANSFER=False",
+      "evidence": [
+        "76eb299e.py:910-917",
+        "9a11f3f6.py:281",
+        "9a11f3f6.py:474-485"
+      ],
+      "confidence": "CONFIRMED inactive original branch"
+    },
+    {
+      "value": "Pharos SDK server list",
+      "role": "optional acceleration destination",
+      "origin": "native/SDK response",
+      "condition": "PharosEnabled; this original function always returns False",
+      "evidence": [
+        "76eb299e.py:829-836",
+        "76eb299e.py:896-900"
+      ],
+      "confidence": "CONFIRMED inactive original branch"
+    }
+  ],
+  "no_production_requests_made": true,
+  "installed_build_unverified": true
+}

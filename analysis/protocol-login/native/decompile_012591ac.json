@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "mobile::server::EncryptString::SerializeWithCachedSizes",
+    "address": "012591ac"
+  },
+  "code": "\r\n/* mobile::server::EncryptString::SerializeWithCachedSizes(google::protobuf::io::CodedOutputStream*)\r\n   const */\r\n\r\nvoid __thiscall\r\nmobile::server::EncryptString::SerializeWithCachedSizes\r\n          (EncryptString *this,CodedOutputStream *param_1)\r\n\r\n{\r\n  if (((byte)this[8] & 1) != 0) {\r\n    google::protobuf::internal::WireFormatLite::WriteBytesMaybeAliased\r\n              (1,*(basic_string **)(this + 0x10),param_1);\r\n  }\r\n  if ((*(uint *)(this + 4) & 1) != 0) {\r\n                    /* WARNING: Could not recover jumptable at 0x0142318c. Too many branches */\r\n                    /* WARNING: Treating indirect jump as call */\r\n    (*(code *)(DAT_01423190 + 0x1423194))(*(uint *)(this + 4) & 0xfffffffe,param_1);\r\n    return;\r\n  }\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

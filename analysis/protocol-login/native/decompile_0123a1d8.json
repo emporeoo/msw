@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::mb_gate_client::mb_gate_client",
+    "address": "0123a1d8"
+  },
+  "code": "\r\n/* async::mb_gate_client::mb_gate_client(async::async_connection*) */\r\n\r\nmb_gate_client * __thiscall\r\nasync::mb_gate_client::mb_gate_client(mb_gate_client *this,async_connection *param_1)\r\n\r\n{\r\n  int iVar1;\r\n  int iVar2;\r\n  \r\n  service::service((service *)this);\r\n  iVar2 = DAT_0123a254 + 0x123a1f2;\r\n  iVar1 = *(int *)(DAT_0123a250 + 0x123a1f0);\r\n  *(int *)this = iVar1 + 8;\r\n  *(int *)(this + 4) = iVar1 + 0xa4;\r\n  *(int *)(this + 0x180) = iVar1 + 0xb8;\r\n  *(int *)(this + 0x184) = iVar2;\r\n  *(async_connection **)(this + 0x188) = param_1;\r\n  mobile::server::IGateService_Stub::IGateService_Stub\r\n            ((IGateService_Stub *)(this + 0x18c),(RpcChannel *)(this + 0x10));\r\n  iVar1 = DAT_0123a258;\r\n  this[0x198] = (mb_gate_client)0x0;\r\n  iVar1 = *(int *)(iVar1 + 0x123a222);\r\n  *(int *)this = iVar1 + 8;\r\n  *(int *)(this + 4) = iVar1 + 0xcc;\r\n  *(int *)(this + 0x180) = iVar1 + 0xe0;\r\n  return this;\r\n}\r\n\r\n",
+  "truncated": false
+}

@@ -1,0 +1,78 @@
+{
+  "phase6a_complete": true,
+  "classification": "CONFIRMED runtime and packets",
+  "login_proof": {
+    "entity_id": "4d53574c4f47494e30303031",
+    "player_present": true,
+    "online": true,
+    "player_status": [
+      11,
+      0,
+      0,
+      0
+    ],
+    "event_on_player_login_completed": true,
+    "on_login_succ_completed": true,
+    "hall_start_completed": true,
+    "login_ui_exited": true,
+    "stage": 1,
+    "ui_type": 2,
+    "auth_uid_present": false
+  },
+  "callback_completions": {
+    "HallPong": 18,
+    "GetHallActivityCb": 1,
+    "UpdateServerTime": 1
+  },
+  "healthy_samples": 34,
+  "healthy_sample_duration_device_seconds": 165.581,
+  "connection_observation_host_seconds": 181.0179644000018,
+  "final_before_disconnect": {
+    "activities_count": 1,
+    "con_type": 1,
+    "current_ui": "HallUI",
+    "enter_hall_status": "entered",
+    "entering": false,
+    "event": "sample",
+    "gate_status": 5,
+    "hall_acts": [],
+    "hall_scene_present": true,
+    "hall_scene_visible": true,
+    "hall_waiting": false,
+    "is_pinging": false,
+    "loaded": true,
+    "loading_visible": false,
+    "login_type": 2,
+    "panels": [
+      "hall.hall_scene",
+      "hall.hall_touch_effect",
+      "loading.common_loading",
+      "store.store_supply_tips"
+    ],
+    "ping_time": 36,
+    "player_id": "4d53574c4f47494e30303031",
+    "player_present": true,
+    "status": [
+      11,
+      1,
+      16,
+      5
+    ],
+    "tick": 1791974670558,
+    "device_time": "18:44:28.676"
+  },
+  "settings_open_and_close_proven": true,
+  "activity_requests_per_session": 1,
+  "critical_initialization_retries": false,
+  "connection_healthy_before_planned_close": true,
+  "later_disconnect": "gateway observation deadline, not client failure",
+  "raw_stop_reason": "next_rpc_captured",
+  "raw_stop_reason_note": "legacy label retained after every capture; deadline actually ended run. Reporting fixed afterward without another live run.",
+  "limitations": [
+    "optional shop async timeout and SDK product 404",
+    "absent SDK auth.u",
+    "social/mail/talents/progression services unanswered",
+    "empty default display name",
+    "combat-server probes unavailable; not part of hall connection health"
+  ]
+}

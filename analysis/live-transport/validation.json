@@ -1,0 +1,51 @@
+{
+  "unit_and_socket_checks": {
+    "command": ".venv/Scripts/python.exe -m unittest discover -s server/dev_gate_probe -p test_probe.py -v",
+    "passed": 8,
+    "failed": 0,
+    "execution": "outside socket-restricted sandbox",
+    "synthetic_connect_capture": "validation/e164ffe57c80482e92d11694051cd081",
+    "synthetic_seed_capture": "validation/cf083a3e04a1436dad90aa21bdf74718",
+    "application_bytes_sent_by_harness": 0,
+    "udp_datagrams_sent_by_harness": 0
+  },
+  "earlier_sandbox_attempt": {
+    "result": "six parser tests passed; two socket tests blocked by WinError 10013",
+    "partial_runs": [
+      "validation/9d374df4de084dc888b1013e5603d2b4",
+      "validation/091d1c6e5269473fadb94bdf4d05f828"
+    ],
+    "successful_capture_evidence": false
+  },
+  "private_lan_bind_check": {
+    "path": "validation/lan-bind-20261014",
+    "bind": "192.168.1.42",
+    "port": 22104,
+    "udp_and_tcp_bound": true,
+    "windows_process_id": 26640,
+    "duration_seconds": 20,
+    "traffic_received": false
+  },
+  "emulator_reachability_check": {
+    "path": "validation/emulator-reachability-20261014",
+    "traffic_origin": "synthetic-test",
+    "udp_marker": "MSW_PHASE5A_REACHABILITY_ONLY",
+    "udp_marker_length": 29,
+    "udp_marker_hex": "4d53575f504841534535415f52454143484142494c4954595f4f4e4c59",
+    "manually_supplied_tcp_fixture_hex": "020000000000",
+    "udp_received": true,
+    "tcp_received": true,
+    "real_client_protocol_evidence": false,
+    "real_fallback_timing_evidence": false,
+    "active_encryption_branch_evidence": false
+  },
+  "real_client_run": {
+    "path": "runs/client-20261014-01",
+    "traffic_origin": "live-client",
+    "udp_packets": 0,
+    "tcp_connections": 0,
+    "first_rpc": null,
+    "minimum_transport_success_met": false,
+    "phase5a_complete": false
+  }
+}

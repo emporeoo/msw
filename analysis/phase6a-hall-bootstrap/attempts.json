@@ -1,0 +1,39 @@
+[
+  {
+    "iteration": 1,
+    "mode": "passive",
+    "observed_blocker": "Harness JSON capture rejected binary MessagePack map keys; sampler scheduled before HallEnv existed",
+    "evidence": "private/gateway-1.txt and private/live-1-runtime.txt",
+    "proposed_fix": "Preserve unknown MessagePack bytes as capture data; schedule samples after original hall.Start",
+    "exact_change": "hall.py raw=True decode and recursive JSON-safe capture; hall_observe.py post-Start scheduling",
+    "expected_result": "Capture initial hall traffic without closing connection and sample original hall state",
+    "actual_result": "Login through HallUI accepted; gateway closed at ngpush due logger error; zero hall replies. This was instrumentation failure, not a client/bootstrap rejection. Native privacy panel visible over rendered hall.",
+    "packet_values_changed": false,
+    "tests_passed_before_live": 56
+  },
+  {
+    "iteration": 2,
+    "mode": "passive",
+    "observed_blocker": "First iteration instrumentation errors prevented sustained passive capture",
+    "evidence": "iteration 1 logs",
+    "proposed_fix": "Repeat exact login with corrected capture/sampling",
+    "exact_change": "Same five login frames; no hall response enabled",
+    "expected_result": "60 seconds of initial hall traffic with loading/error/FSM evidence",
+    "actual_result": "60s connection observation completed; 37 post-login frames captured. HallUI loaded and visible, entry finished, common loading false. Missing activity callback caused caught 10s activity wait timeout; unanswered pings kept network wait active. No unknown method was answered.",
+    "tests_passed_before_live": 57
+  },
+  {
+    "iteration": 3,
+    "mode": "minimal responsive hall",
+    "observed_blocker": "Activity completion missing, unanswered heartbeat, login_type absent leaves hall FSM branches uninitialized",
+    "evidence": "passive iteration 2 and checkpoints/03-required-datasets.md",
+    "proposed_fix": "Empty activity callback, original ping time echo, periodic server time, source enum LOAD_PLAYER metadata",
+    "exact_change": "Three proven handlers in activities.py/hall.py; hall-only login_type=2; Phase5 profile remains intact",
+    "expected_result": "Original IN_HALL FSM, no activity wait timeout, healthy transport, 180s hall and settings navigation",
+    "actual_result": "181.018s connection window; 34 healthy post-entry samples spanning 165.581s; FSM [11,1,16,5]; empty activity callback once, 18 pongs, time refresh once; settings opened and closed; no required dataset retry; socket closed by planned deadline",
+    "responses_sent": 20,
+    "server_frames_total": 25,
+    "server_application_bytes": 512,
+    "tests_passed_before_live": 59
+  }
+]

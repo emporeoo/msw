@@ -1,0 +1,118 @@
+{
+  "binary_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "service": "IGateClient",
+  "method_index": 2,
+  "message": {
+    "name": "ConnectServerReply",
+    "fields": [
+      {
+        "name": "routes",
+        "number": 1,
+        "label": 1,
+        "type": 12,
+        "type_name": null,
+        "default": null
+      },
+      {
+        "name": "type",
+        "number": 2,
+        "label": 2,
+        "type": 14,
+        "type_name": ".mobile.server.ConnectServerReply.ReplyType",
+        "default": "BUSY"
+      },
+      {
+        "name": "entityid",
+        "number": 3,
+        "label": 1,
+        "type": 12,
+        "type_name": null,
+        "default": null
+      },
+      {
+        "name": "extramsg",
+        "number": 4,
+        "label": 1,
+        "type": 12,
+        "type_name": null,
+        "default": null
+      }
+    ],
+    "enums": [
+      {
+        "name": "ReplyType",
+        "values": {
+          "BUSY": 0,
+          "CONNECTED": 1,
+          "RECONNECT_SUCCEEDED": 2,
+          "RECONNECT_FAILED": 3,
+          "FORBIDDEN": 4,
+          "MAX_CONNECTION": 5,
+          "INVALID": 6
+        }
+      }
+    ]
+  },
+  "equal_phase4_native": true,
+  "equal_recovered_python": true,
+  "protobuf_message_type": "mobile.server.ConnectServerReply",
+  "syntax": "proto2 (descriptor absent syntax field defaults to proto2)",
+  "field_decisions": [
+    {
+      "name": "routes",
+      "number": 1,
+      "wire_type": 2,
+      "status": "optional",
+      "declared_default": null,
+      "effective_default": {
+        "hex": ""
+      },
+      "chosen_value": "omitted",
+      "classification": "safe default on CONNECTED branch",
+      "why": "Omitted: native client handler does not forward routes to Python."
+    },
+    {
+      "name": "type",
+      "number": 2,
+      "wire_type": 0,
+      "status": "required",
+      "declared_default": "BUSY",
+      "effective_default": "BUSY=0",
+      "chosen_value": 1,
+      "classification": "required",
+      "why": "Required: presence checked by IsInitialized; CONNECTED=1 selects the fresh-connection success branch."
+    },
+    {
+      "name": "entityid",
+      "number": 3,
+      "wire_type": 2,
+      "status": "optional",
+      "declared_default": null,
+      "effective_default": {
+        "hex": ""
+      },
+      "chosen_value": "omitted",
+      "classification": "safe default on CONNECTED branch",
+      "why": "Omitted: defaults to empty bytes; avatar lookup is restricted to RECONNECT_SUCCEEDED."
+    },
+    {
+      "name": "extramsg",
+      "number": 4,
+      "wire_type": 2,
+      "status": "optional",
+      "declared_default": null,
+      "effective_default": {
+        "hex": ""
+      },
+      "chosen_value": "omitted",
+      "classification": "safe default on CONNECTED branch",
+      "why": "Omitted: defaults to empty bytes; used only by the reconnect branch."
+    }
+  ],
+  "session_fields": [],
+  "account_fields": [],
+  "entity_fields": [
+    "entityid"
+  ],
+  "unknown_fields": []
+}

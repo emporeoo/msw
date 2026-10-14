@@ -58,7 +58,7 @@ class Marshal27:
             value = self.counted()
             if tag == b't': self.interned.append(value)
             return value
-        if tag == b'u': return self.counted().decode('utf8')
+        if tag == b'u': return self.counted().decode('utf8', 'surrogatepass')
         if tag == b'R':
             index = self.integer()
             if not 0 <= index < len(self.interned): raise ValueError('invalid string reference')

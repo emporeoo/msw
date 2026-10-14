@@ -1,0 +1,336 @@
+Derived mapped image SHA256: cc69ceb71f043935514b81f97e064cd523c7482c2cee3236326ea0051046f07c
+
+FUNCTION 013eed80 _ZN6mobile6server11IGateClient10CallMethodEPKN6google8protobuf16MethodDescriptorEPNS3_13RpcControllerEPKNS3_7MessageEPS9_PNS3_7ClosureE
+
+void _ZN6mobile6server11IGateClient10CallMethodEPKN6google8protobuf16MethodDescriptorEPNS3_13RpcControllerEPKNS3_7MessageEPS9_PNS3_7ClosureE
+               (long *param_1,long param_2,undefined8 param_3,undefined8 param_4,undefined8 param_5,
+               undefined8 param_6)
+
+{
+  long lVar1;
+  undefined8 uVar2;
+  code *pcVar3;
+  undefined1 auStack_60 [8];
+  undefined1 auStack_58 [48];
+  long lStack_28;
+  
+  lVar1 = tpidr_el0;
+  lStack_28 = *(long *)(lVar1 + 0x28);
+  switch((param_2 - *(long *)(*(long *)(param_2 + 0x10) + 0x28) >> 3) * 0x6db6db6db6db6db7 &
+         0xffffffff) {
+  case 0:
+    pcVar3 = *(code **)(*param_1 + 0x30);
+    break;
+  case 1:
+    pcVar3 = *(code **)(*param_1 + 0x38);
+    break;
+  case 2:
+    pcVar3 = *(code **)(*param_1 + 0x40);
+    break;
+  case 3:
+    pcVar3 = *(code **)(*param_1 + 0x48);
+    break;
+  case 4:
+    pcVar3 = *(code **)(*param_1 + 0x50);
+    break;
+  case 5:
+    pcVar3 = *(code **)(*param_1 + 0x58);
+    break;
+  case 6:
+    pcVar3 = *(code **)(*param_1 + 0x60);
+    break;
+  case 7:
+    pcVar3 = *(code **)(*param_1 + 0x68);
+    break;
+  case 8:
+    pcVar3 = *(code **)(*param_1 + 0x70);
+    break;
+  case 9:
+    pcVar3 = *(code **)(*param_1 + 0x78);
+    break;
+  default:
+    plt__ZN6google8protobuf8internal10LogMessageC1ENS0_8LogLevelEPKci(auStack_58,3,0x1f8add6,0x9e7);
+    uVar2 = plt__ZN6google8protobuf8internal10LogMessagelsEPKc(auStack_58,0x1f8a999);
+    plt__ZN6google8protobuf8internal11LogFinisheraSERNS1_10LogMessageE(auStack_60,uVar2);
+    plt__ZN6google8protobuf8internal10LogMessageD1Ev(auStack_58);
+    goto LAB_013eeea8;
+  }
+  (*pcVar3)(param_1,param_3,param_4,param_5,param_6);
+LAB_013eeea8:
+  if (*(long *)(lVar1 + 0x28) != lStack_28) {
+                    /* WARNING: Subroutine does not return */
+    plt___stack_chk_fail();
+  }
+  return;
+}
+
+013eed80 sub sp,sp,#0x60
+013eed84 str x19,[sp, #0x40]
+013eed88 stp x29,x30,[sp, #0x50]
+013eed8c add x29,sp,#0x50
+013eed90 mrs x19,tpidr_el0
+013eed94 ldr x8,[x19, #0x28]
+013eed98 mov x9,#0x6db7
+013eed9c movk x9,#0xb6db, LSL #16
+013eeda0 movk x9,#0xdb6d, LSL #32
+013eeda4 stur x8,[x29, #-0x18]
+013eeda8 ldr x8,[x1, #0x10]
+013eedac movk x9,#0x6db6, LSL #48
+013eedb0 ldr x8,[x8, #0x28]
+013eedb4 sub x8,x1,x8
+013eedb8 asr x8,x8,#0x3
+013eedbc mul x8,x8,x9
+013eedc0 cmp w8,#0x9
+013eedc4 b.hi 0x013eedec
+013eedc8 adrp x9,0x1f8a000
+013eedcc and x8,x8,#0xffffffff
+013eedd0 add x9,x9,#0xd4c
+013eedd4 ldrsw x8,[x9, x8, LSL #0x2]
+013eedd8 add x8,x8,x9
+013eeddc br x8
+013eedec adrp x2,0x1f8a000
+013eedf0 add x2,x2,#0xdd6
+013eedf4 add x0,sp,#0x8
+013eedf8 orr w1,wzr,#0x3
+013eedfc mov w3,#0x9e7
+013eee00 bl 0x006f5150
+013eee04 adrp x1,0x1f8a000
+013eee08 add x1,x1,#0x999
+013eee0c add x0,sp,#0x8
+013eee10 bl 0x006eb920
+013eee14 mov x1,x0
+013eee18 mov x0,sp
+013eee1c bl 0x0070e4b0
+013eee20 add x0,sp,#0x8
+013eee24 bl 0x006fb1c0
+013eee28 b 0x013eeea8
+013eeea8 ldr x8,[x19, #0x28]
+013eeeac ldur x9,[x29, #-0x18]
+013eeeb0 cmp x8,x9
+013eeeb4 b.ne 0x013eeec8
+013eeeb8 ldp x29,x30,[sp, #0x50]
+013eeebc ldr x19,[sp, #0x40]
+013eeec0 add sp,sp,#0x60
+013eeec4 ret
+013eeec8 bl 0x006ef630
+
+FUNCTION 013ef7b4 _ZN6mobile6server16IGateClient_Stub14entity_messageEPN6google8protobuf13RpcControllerEPKNS0_13EntityMessageEPNS0_4VoidEPNS3_7ClosureE
+
+void _ZN6mobile6server16IGateClient_Stub14entity_messageEPN6google8protobuf13RpcControllerEPKNS0_13EntityMessageEPNS0_4VoidEPNS3_7ClosureE
+               (long param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4,
+               undefined8 param_5)
+
+{
+  long lVar1;
+  long *plVar2;
+  code *pcVar3;
+  long lStack_70;
+  undefined8 uStack_68;
+  undefined1 uStack_60;
+  long lStack_58;
+  
+  lVar1 = tpidr_el0;
+  lStack_58 = *(long *)(lVar1 + 0x28);
+  plVar2 = *(long **)(param_1 + 8);
+  pcVar3 = *(code **)(*plVar2 + 0x10);
+  if (lRam0000000003716260 != 2) {
+    uStack_60 = 0;
+    lStack_70 = lRam00000000028c8e70 + 0x10;
+    uStack_68 = uRam00000000028d0ff8;
+    plt__ZN6google8protobuf18GoogleOnceInitImplEPlPNS0_7ClosureE(0x3716260,&lStack_70);
+    plt__ZN6google8protobuf8internal16FunctionClosure0D1Ev(&lStack_70);
+  }
+  (*pcVar3)(plVar2,*(long *)(lRam0000000003716150 + 0x28) + 0x118,param_2,param_3,param_4,param_5);
+  if (*(long *)(lVar1 + 0x28) == lStack_58) {
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  plt___stack_chk_fail();
+}
+
+013ef7b4 sub sp,sp,#0x70
+013ef7b8 str x25,[sp, #0x20]
+013ef7bc stp x24,x23,[sp, #0x30]
+013ef7c0 stp x22,x21,[sp, #0x40]
+013ef7c4 stp x20,x19,[sp, #0x50]
+013ef7c8 stp x29,x30,[sp, #0x60]
+013ef7cc add x29,sp,#0x60
+013ef7d0 mrs x24,tpidr_el0
+013ef7d4 ldr x8,[x24, #0x28]
+013ef7d8 adrp x9,0x3716000
+013ef7dc add x9,x9,#0x260
+013ef7e0 mov x19,x4
+013ef7e4 str x8,[sp, #0x18]
+013ef7e8 ldr x22,[x0, #0x8]
+013ef7ec mov x20,x3
+013ef7f0 mov x21,x2
+013ef7f4 mov x23,x1
+013ef7f8 ldr x8,[x22]
+013ef7fc ldr x25,[x8, #0x10]
+013ef800 ldar x8,[x9]
+013ef804 cmp x8,#0x2
+013ef808 b.eq 0x013ef840
+013ef80c adrp x8,0x28c8000
+013ef810 ldr x8,[x8, #0xe70]
+013ef814 adrp x9,0x28d0000
+013ef818 ldr x9,[x9, #0xff8]
+013ef81c strb wzr,[sp, #0x10]
+013ef820 add x8,x8,#0x10
+013ef824 stp x8,x9,[sp]
+013ef828 adrp x0,0x3716000
+013ef82c add x0,x0,#0x260
+013ef830 mov x1,sp
+013ef834 bl 0x007100e0
+013ef838 mov x0,sp
+013ef83c bl 0x007050f0
+013ef840 adrp x8,0x3716000
+013ef844 ldr x8,[x8, #0x150]
+013ef848 mov x0,x22
+013ef84c mov x2,x23
+013ef850 mov x3,x21
+013ef854 ldr x8,[x8, #0x28]
+013ef858 mov x4,x20
+013ef85c mov x5,x19
+013ef860 add x1,x8,#0x118
+013ef864 blr x25
+013ef868 ldr x8,[x24, #0x28]
+013ef86c ldr x9,[sp, #0x18]
+013ef870 cmp x8,x9
+013ef874 b.ne 0x013ef894
+013ef878 ldp x29,x30,[sp, #0x60]
+013ef87c ldp x20,x19,[sp, #0x50]
+013ef880 ldp x22,x21,[sp, #0x40]
+013ef884 ldp x24,x23,[sp, #0x30]
+013ef888 ldr x25,[sp, #0x20]
+013ef88c add sp,sp,#0x70
+013ef890 ret
+013ef894 bl 0x006ef630
+
+FUNCTION 013be9e4 _ZN5async14mb_gate_client14entity_messageEPN6google8protobuf13RpcControllerEPKN6mobile6server13EntityMessageEPNS6_4VoidEPNS2_7ClosureE
+
+void _ZN5async14mb_gate_client14entity_messageEPN6google8protobuf13RpcControllerEPKN6mobile6server13EntityMessageEPNS6_4VoidEPNS2_7ClosureE
+               (long param_1,undefined8 param_2,long param_3)
+
+{
+  long lVar1;
+  long lVar2;
+  undefined4 uStack_58;
+  undefined1 auStack_54 [4];
+  long *plStack_50;
+  undefined8 uStack_48;
+  long *plStack_40;
+  long lStack_38;
+  
+  lVar1 = tpidr_el0;
+  lStack_38 = *(long *)(lVar1 + 0x28);
+  plStack_50 = (long *)**(undefined8 **)(param_1 + 0x2d8);
+  *plStack_50 = *plStack_50 + 1;
+  uStack_48 = 0x1f88fad;
+  auStack_54[0] = *(undefined1 *)(param_3 + 0x38);
+  lVar2 = lRam00000000028cf088;
+  if (*(long *)(param_3 + 0x30) != 0) {
+    lVar2 = *(long *)(param_3 + 0x30);
+  }
+  uStack_58 = *(undefined4 *)(lVar2 + 0x20);
+  plt__ZNK5boost6python3api16object_operatorsINS1_5proxyINS1_18attribute_policiesEEEEclIbNSt6__ndk112basic_stringIcNS8_11char_traitsIcEENS8_9allocatorIcEEEESE_iSE_EENS0_6detail9dependentINS1_6objectET_E4typeERKSI_RKT0_RKT1_RKT2_RKT3_
+            (&plStack_40,&plStack_50,auStack_54,*(undefined8 *)(param_3 + 0x20),
+             *(undefined8 *)(lVar2 + 0x18),&uStack_58,*(undefined8 *)(param_3 + 0x28));
+  lVar2 = *plStack_40;
+  *plStack_40 = lVar2 + -1;
+  if (lVar2 + -1 == 0) {
+    (**(code **)(plStack_40[1] + 0x30))();
+  }
+  lVar2 = *plStack_50;
+  *plStack_50 = lVar2 + -1;
+  if (lVar2 + -1 == 0) {
+    (**(code **)(plStack_50[1] + 0x30))();
+  }
+  if (*(long *)(lVar1 + 0x28) == lStack_38) {
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  plt___stack_chk_fail();
+}
+
+013be9e4 sub sp,sp,#0x60
+013be9e8 str x21,[sp, #0x30]
+013be9ec stp x20,x19,[sp, #0x40]
+013be9f0 stp x29,x30,[sp, #0x50]
+013be9f4 add x29,sp,#0x50
+013be9f8 mrs x19,tpidr_el0
+013be9fc ldr x8,[x19, #0x28]
+013bea00 adrp x10,0x1f88000
+013bea04 add x10,x10,#0xfad
+013bea08 str x8,[sp, #0x28]
+013bea0c ldr x8,[x0, #0x2d8]
+013bea10 ldr x8,[x8]
+013bea14 ldr x9,[x8]
+013bea18 add x9,x9,#0x1
+013bea1c str x9,[x8]
+013bea20 stp x8,x10,[sp, #0x10]
+013bea24 ldrb w8,[x2, #0x38]
+013bea28 adrp x9,0x28cf000
+013bea2c strb w8,[sp, #0xc]
+013bea30 ldp x5,x8,[x2, #0x28]
+013bea34 ldr x9,[x9, #0x88]
+013bea38 cmp x8,#0x0
+013bea3c csel x8,x9,x8,eq
+013bea40 ldr w10,[x8, #0x20]
+013bea44 ldr x9,[x2, #0x20]
+013bea48 ldr x3,[x8, #0x18]
+013bea4c str w10,[sp, #0x8]
+013bea50 add x8,sp,#0x20
+013bea54 add x0,sp,#0x10
+013bea58 add x1,sp,#0xc
+013bea5c add x4,sp,#0x8
+013bea60 mov x2,x9
+013bea64 bl 0x006ff4b0
+013bea68 ldr x0,[sp, #0x20]
+013bea6c ldr x8,[x0]
+013bea70 sub x8,x8,#0x1
+013bea74 str x8,[x0]
+013bea78 cbnz x8,0x013bea88
+013bea7c ldr x8,[x0, #0x8]
+013bea80 ldr x8,[x8, #0x30]
+013bea84 blr x8
+013bea88 ldr x0,[sp, #0x10]
+013bea8c ldr x8,[x0]
+013bea90 sub x8,x8,#0x1
+013bea94 str x8,[x0]
+013bea98 cbnz x8,0x013beaa8
+013bea9c ldr x8,[x0, #0x8]
+013beaa0 ldr x8,[x8, #0x30]
+013beaa4 blr x8
+013beaa8 ldr x8,[x19, #0x28]
+013beaac ldr x9,[sp, #0x28]
+013beab0 cmp x8,x9
+013beab4 b.ne 0x013beacc
+013beab8 ldp x29,x30,[sp, #0x50]
+013beabc ldp x20,x19,[sp, #0x40]
+013beac0 ldr x21,[sp, #0x30]
+013beac4 add sp,sp,#0x60
+013beac8 ret
+013beacc bl 0x006ef630
+
+FUNCTION 013faacc _ZNK6mobile6server13EntityMessage13IsInitializedEv
+
+byte _ZNK6mobile6server13EntityMessage13IsInitializedEv(long param_1)
+
+{
+  return *(byte *)(param_1 + 0x10) >> 2 & 1;
+}
+
+013faacc ldrb w8,[x0, #0x10]
+013faad0 ubfx w0,w8,#0x2,#0x1
+013faad4 ret
+
+FUNCTION 013f6094 _ZNK6mobile6server10Md5OrIndex13IsInitializedEv
+
+undefined8 _ZNK6mobile6server10Md5OrIndex13IsInitializedEv(void)
+
+{
+  return 1;
+}
+
+013f6094 mov w0,#0x1
+013f6098 ret

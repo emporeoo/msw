@@ -1,0 +1,24 @@
+[
+  {
+    "id": "live-1",
+    "reason": "Phase 5D pre-request region=0 reset",
+    "hypothesis": "Original default region MAS=4 permits original TryLoginGame with no SDK identity",
+    "exact_change": "Guarded original SetDefaultLocation(ERegionCode.MAS), unchanged three validated server packets",
+    "expected": "Region=4, real ten-field TryLoginGame",
+    "actual": "Confirmed region=4, 1841-byte actual login frame, account active and is_doing_login=True; intentional gateway close after capture",
+    "tests_before_send": 37,
+    "protocol_responses": 3
+  },
+  {
+    "id": "live-2",
+    "reason": "Actual login captured; source confirms PlayerAvatar promotion success mechanism",
+    "hypothesis": "Six-component minimal bootstrap plus project-owned numeric identity permits PlayerAvatar creation and original ONLINE transition",
+    "exact_change": "Opt-in login experiment, strict actual request decode, player creation after account proof, player promotion after fresh creation proof",
+    "expected": "Registered PlayerAvatar then genv.player and hall_main.Start; stop at first post-login boundary",
+    "actual": "PlayerAvatar created with accepted original init/proxy/sequence=3. Original activity constructor emitted GetHallActs before promotion. Gateway captured and answered nothing. Stopped at the lobby dataset boundary. No PlayerAvatar promotion, genv.player or ONLINE.",
+    "tests_before_send": 43,
+    "protocol_responses": 4,
+    "stop_reason": "first lobby dataset request GetHallActs",
+    "further_live_iterations": false
+  }
+]

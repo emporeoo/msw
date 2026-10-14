@@ -1,0 +1,16 @@
+[14:31:27.365] M [SCRIPT] PHASE5C_BUILD class='AccountAvatar' class_index=1222445948 recv_salt='0' registry=[] init_code=8f000006
+[14:31:27.365] M [SCRIPT] PHASE5C_STATE gate_created status=1 con_type=0 compressor=False encrypted=False received_seq=0 registry=[] account_present=False player_present=False login_step=3 stage=0
+[14:31:32.542] M [SCRIPT] PHASE5C_BUILD class='AccountAvatar' class_index=1222445948 recv_salt='0' registry=[] init_code=8f000006
+[14:31:32.542] M [SCRIPT] PHASE5C_STATE gate_created status=1 con_type=0 compressor=False encrypted=False received_seq=0 registry=[] account_present=False player_present=False login_step=3 stage=0
+[14:31:32.598] M [SCRIPT] PHASE5B_CONNECT_REPLY type=1 entityid='' extramsg=''
+[14:31:32.598] M [SCRIPT] PHASE5C_STATE after_connect_reply status=5 con_type=1 compressor=True encrypted=False received_seq=0 registry=[] account_present=False player_present=False login_step=3 stage=0
+[14:31:32.598] M [SCRIPT] PHASE5C_CONNECTED class_index=1222445948 class_name='AccountAvatar' registry_empty=True received_seq=0
+[14:31:33.339] M [SCRIPT] PHASE5C_CREATE_DISPATCH raw_hex= index=1222445948 eid_hex=4d5357354341434330303031 info_hex=80
+[14:31:33.339] M [SCRIPT] PHASE5C_STATE before_create_entity status=5 con_type=1 compressor=True encrypted=False received_seq=0 registry=[] account_present=False player_present=False login_step=3 stage=0
+[14:31:33.340] M [SCRIPT] 2026-10-14 14:31:33,340 - MobileServer -  - server.EntityManager - INFO - [EntityManager.py:44] - addentity  entity id  4d5357354341434330303031 
+[14:31:33.340] M [SCRIPT] PHASE5C_CONSTRUCTOR id=4d5357354341434330303031 login_entries=[] is_doing_login=False login_in_combat=False hall_net_status=0 in_tutorial_map=False roll_name_times=-1
+[14:31:33.340] M [SCRIPT] PHASE5C_INIT_FROM_DICT id=4d5357354341434330303031 info={}
+[14:31:33.341] M [SCRIPT] INFO-[ClientEntity.py:26][on_entity_creation]on_entity_creation, id 4d5357354341434330303031
+[14:31:33.341] M [SCRIPT] PHASE5C_ENTITY_CREATED id=4d5357354341434330303031 server=AsioServerProxy stub_is_gate=True owner_is_self=True
+[14:31:33.341] M [SCRIPT] 2026-10-14 14:31:33,341 - MobileServer -  - server.AsioUdpGateClient - INFO - [AsioUdpGateClient.py:429] - create_entity:AccountAvatar (4d5357354341434330303031) successed
+[14:31:33.341] M [SCRIPT] PHASE5C_STATE after_create_entity status=5 con_type=1 compressor=True encrypted=False received_seq=1 registry=[('4d5357354341434330303031', 'AccountAvatar', 'AsioServerProxy', True, True)] account_present=False player_present=False login_step=3 stage=0

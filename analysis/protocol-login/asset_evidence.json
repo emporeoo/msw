@@ -1,0 +1,70 @@
+[
+  {
+    "path": "D:\\projects\\superwar\\extracted-obb\\script.npk",
+    "sha256": "1f9a5cb59ba781e8497f1e6b17e5c1a03b7ef30627724292b97051a47b04fa2a",
+    "header": [
+      1263556677,
+      11488,
+      3,
+      23,
+      1293,
+      26944160
+    ],
+    "matches": []
+  },
+  {
+    "path": "D:\\projects\\superwar\\extracted-obb\\res.npk",
+    "sha256": "622f7263e7281775981af41e6656dc23d72793e0e8b88a6061c8847077d0b5fd",
+    "header": [
+      1263556677,
+      6315,
+      3,
+      23,
+      1293,
+      221366848
+    ],
+    "matches": [
+      {
+        "name": "conf/local_test.conf",
+        "hash_input": "conf\\local_test.conf",
+        "entry_id": "07b9f86b",
+        "offset": 6459080,
+        "packed_size": 195,
+        "raw_size": 264,
+        "flags": 3,
+        "packed_sha256": "4b7835b352d0d5257646e4c9d7d28fe218638e721071eafa38d4b5d77868dbd9",
+        "packed_output": "D:\\projects\\superwar\\analysis\\protocol-login\\config\\res_conf_local_test.conf.packed.bin",
+        "expk_decoded_sha256": "2be4a5936b78d671a4a40a25e4a02644eb6eb45b3e044c35203e9c0e93be3147",
+        "expk_decoded_output": "D:\\projects\\superwar\\analysis\\protocol-login\\config\\res_conf_local_test.conf.expk.bin",
+        "error": "Oodle compression: native FUN_00efc530 case 3 calls OodleLZ_Decompress; existing tools do not decode it"
+      },
+      {
+        "name": "conf/pub.conf",
+        "hash_input": "conf\\pub.conf",
+        "entry_id": "68b54784",
+        "offset": 6459276,
+        "packed_size": 195,
+        "raw_size": 264,
+        "flags": 3,
+        "packed_sha256": "f8735f2bbacf31a2508c043bab2834408478dad5ea37df7d074272b165a7a135",
+        "packed_output": "D:\\projects\\superwar\\analysis\\protocol-login\\config\\res_conf_pub.conf.packed.bin",
+        "expk_decoded_sha256": "79935d61ce15fac2286d2e95c553af580dc16319d4f5a0017e3b6b45abd2a4bf",
+        "expk_decoded_output": "D:\\projects\\superwar\\analysis\\protocol-login\\config\\res_conf_pub.conf.expk.bin",
+        "error": "Oodle compression: native FUN_00efc530 case 3 calls OodleLZ_Decompress; existing tools do not decode it"
+      }
+    ]
+  },
+  {
+    "path": "D:\\projects\\superwar\\revival\\script.npk",
+    "sha256": "455b2a3807f5ec745793947136f2998772f58199f5744799ec369f59bd8cba37",
+    "header": [
+      1263556677,
+      988,
+      3,
+      23,
+      1311,
+      7030752
+    ],
+    "matches": []
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "started": {
+    "timestamp_utc": "2026-10-14T03:13:55.019628+00:00",
+    "monotonic_ns": 8506065090700,
+    "elapsed_ms": 0.0009
+  },
+  "ended": {
+    "timestamp_utc": "2026-10-14T03:18:46.459956+00:00",
+    "monotonic_ns": 8797505419000,
+    "elapsed_ms": 291440.3292
+  },
+  "bind": "192.168.1.42",
+  "port": 22104,
+  "traffic_origin": "live-client",
+  "stop_reason": "first_complete_rpc_captured",
+  "timing": {
+    "correlation": "same source IP; verify client selection separately",
+    "first_probe_to_tcp_accept_ms": 5145.0978,
+    "last_probe_to_tcp_accept_ms": 5145.0978,
+    "first_probe_to_complete_rpc_ms": 5183.1627
+  },
+  "udp_datagrams_sent": 0,
+  "tcp_application_bytes_sent": 0,
+  "phase5a_complete": true,
+  "active_server": {
+    "number": 950104,
+    "name": "Phase5A_DEV",
+    "host": "192.168.1.42",
+    "port": 22104,
+    "cluster": "dev5a"
+  },
+  "connect_gate_device_timestamp": "2026-10-14 11:18:38.302 +08:00",
+  "device_clock_note": "Device log is about 2.88 seconds behind host wall clock in this run; do not subtract across clocks. Probe timings use one host monotonic clock.",
+  "client_kcp_timeout_device_timestamp": "2026-10-14 11:18:43.397 +08:00",
+  "client_kcp_start_device_timestamp": "2026-10-14 11:18:38.390 +08:00",
+  "client_kcp_start_to_timeout_ms": 5007,
+  "client_tcp_fallback_device_timestamp": "2026-10-14 11:18:43.529 +08:00",
+  "client_timeout_to_tcp_fallback_ms": 132,
+  "raw_run_path": "analysis/live-transport/runs/client-unblock-20261014-0314",
+  "first_rpc": {
+    "method": "connect_server",
+    "index": 2,
+    "frame_length": 40,
+    "protobuf_length": 34
+  },
+  "udp_packet_count": 10,
+  "udp_initial_22_byte_packet_count": 1,
+  "udp_one_byte_retry_count": 9,
+  "last_udp_datagram_to_tcp_accept_ms": 633.2282,
+  "sdk_callback": {
+    "device_timestamp": "2026-10-14 11:17:27.103 +08:00",
+    "code": 1002,
+    "minor_status": 102,
+    "err_code": 10,
+    "message_origin": "SDK netease_global LoginCallback.onFailure received shutdown sentence; remote/local/cache origin upstream remains unproven"
+  }
+}

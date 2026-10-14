@@ -1,0 +1,15 @@
+[12:21:46.425] M [SCRIPT] PHASE5A_SDK_UNBLOCK err=10 code=1002 native_login=False UID_empty=True UIN_empty=True SESSION_empty=True
+[12:21:47.736] M [SCRIPT] PHASE5A_CONNECT_GATE server=950104 host=192.168.1.42 port=22104
+[12:21:47.827] M [SCRIPT] PHASE5B_STATE gate_created enforce_encryption=False encrypted=False zipped_enable=1 compressor=False sessionseed=None status=1 con_type=0 login_step=3 stage=0 account_present=False player_present=False reply_callbacks=1
+[12:21:52.839] M [SCRIPT] 2026-10-14 12:21:52,839 - MobileServer -  - server.AsioUdpChannelClient - SERR - [AsioUdpChannelClient.py:53] - connection timeout
+[12:21:52.974] M [SCRIPT] INFO-[login_stage.py:1372][_ConnectFailed]change tcp
+[12:21:52.976] M [SCRIPT] PHASE5A_CONNECT_GATE server=950104 host=192.168.1.42 port=22104
+[12:21:52.980] M [SCRIPT] PHASE5B_STATE gate_created enforce_encryption=False encrypted=False zipped_enable=1 compressor=False sessionseed=None status=1 con_type=0 login_step=3 stage=0 account_present=False player_present=False reply_callbacks=1
+[12:21:53.009] M [SCRIPT] 2026-10-14 12:21:53,009 - MobileServer -  - server.AsioUdpGateClient - WARNING - [AsioUdpGateClient.py:195] - session encryption is disabled
+[12:21:53.009] M [SCRIPT] PHASE5B_STATE before_connect_server enforce_encryption=False encrypted=False zipped_enable=1 compressor=False sessionseed=None status=5 con_type=0 login_step=3 stage=0 account_present=False player_present=False reply_callbacks=1
+[12:21:53.016] M [SCRIPT] PHASE5B_STATE after_connect_server enforce_encryption=False encrypted=False zipped_enable=1 compressor=True sessionseed=None status=5 con_type=0 login_step=3 stage=0 account_present=False player_present=False reply_callbacks=1
+[12:21:53.040] M [SCRIPT] PHASE5B_CONNECT_REPLY type=1 entityid='' extramsg=''
+[12:21:53.041] M [SCRIPT] PHASE5B_STATE before_connect_reply enforce_encryption=False encrypted=False zipped_enable=1 compressor=True sessionseed=None status=5 con_type=0 login_step=3 stage=0 account_present=False player_present=False reply_callbacks=1
+[12:21:53.041] M [SCRIPT] PHASE5B_STATE after_connect_reply enforce_encryption=False encrypted=False zipped_enable=1 compressor=True sessionseed=None status=5 con_type=1 login_step=3 stage=0 account_present=False player_present=False reply_callbacks=0
+[12:22:08.051] M [SCRIPT] 2026-10-14 12:22:08,050 - MobileServer -  - server.ChannelClient2 - SERR - [ChannelClient2.py:75] - connection failed
+[12:22:08.051] M [SCRIPT] on_channel_disconnected set set([])

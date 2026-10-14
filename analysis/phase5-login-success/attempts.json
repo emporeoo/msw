@@ -1,0 +1,17 @@
+[
+  {
+    "id": "live-1",
+    "reason": "Prior external proof polling missed constructor's 100ms activity retry",
+    "hypothesis": "Synchronous gate dispatch processes contiguous creation/promotion before timer callbacks",
+    "exact_change": "Opt-in --login-success, same proven profile and promotion packet, persistent-zlib continuations concatenated in one sendall; observation-only success/FSM/UI wrappers",
+    "expected": "Sequence 3 -> 4, original PlayerAvatar promotion, ONLINE, EventOnPlayerLogin, OnLoginSucc, UI switch and hall_main.Start; capture then stop without replies",
+    "actual": "Accepted player promotion, sequence=4, ONLINE(11), genv.player identity, original EventOnPlayerLogin/OnLoginSucc/hall_main.Start and LoginUI -> HallUI transition confirmed. Stopped after the fifth server frame and first post-promotion RPC, with no replies. No further live iteration.",
+    "tests_before_send": 49,
+    "server_frames_sent": 5,
+    "server_wire_bytes": 251,
+    "player_promotions_sent": 1,
+    "get_hall_acts_responses": 0,
+    "stop_boundary": "original hall_main.Start and hall UI transition",
+    "retry_required": false
+  }
+]

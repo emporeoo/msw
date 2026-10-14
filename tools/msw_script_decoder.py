@@ -3,7 +3,7 @@
 
 import argparse
 from collections import Counter
-from contextlib import redirect_stdout, redirect_stderr
+from contextlib import nullcontext, redirect_stdout, redirect_stderr
 import hashlib
 import io
 import json
@@ -44,14 +44,21 @@ def undo_reverse_xor(data):
     return (bytes(value ^ 0x9A for value in data[:128]) + data[128:])[::-1]
 
 
+def expand_zlib(data):
+    stream = zlib.decompressobj()
+    expanded = stream.decompress(data) + stream.flush()
+    if not stream.eof or stream.unconsumed_tail:
+        raise ValueError('incomplete zlib stream')
+    if any(stream.unused_data):
+        raise ValueError('nonzero trailing data after zlib stream')
+    return expanded, len(stream.unused_data)
+
+
 def decode_payload(data, stage='auto', rotor=None):
     if stage == 'expk' or (stage == 'auto' and data.startswith(bytes.fromhex('aa5b'))):
         data = undo_expk(data)
     decrypted = (rotor or Rotor(rotor_key())).decrypt(data)
-    stream = zlib.decompressobj()
-    expanded = stream.decompress(decrypted) + stream.flush()
-    if not stream.eof or stream.unused_data or stream.unconsumed_tail:
-        raise ValueError('expected one complete zlib stream without trailing data')
+    expanded, _ = expand_zlib(decrypted)
     return undo_reverse_xor(expanded)
 
 
@@ -83,7 +90,7 @@ class DecompilationError(ValueError):
 class UnicodeLiteral(UnicodeForPython3):
     def __repr__(self):
         # xdis 6.1.7's repr loses characters and emits unescaped control bytes.
-        return 'u' + ascii(self.value.decode('utf8'))
+        return 'u' + ascii(self.value.decode('utf8', 'surrogatepass'))
 
 
 def prepare_decompiler_constants(code):
@@ -99,15 +106,41 @@ def prepare_decompiler_constants(code):
 
 
 def decompile_payload(data, cache_dir):
+    try:
+        result = _decompile_payload(data, cache_dir, adapted=False)
+    except DecompilationError:
+        pass
+    else:
+        try:
+            validate_source(result[0], cache_dir)
+        except Exception:
+            pass
+        else:
+            return result
+    return _decompile_payload(data, cache_dir, adapted=True)
+
+
+def _decompile_payload(data, cache_dir, adapted):
+    from msw_decompiler import adaptations
     from xdis.unmarshal import load_code
     from uncompyle6.main import decompile
+    from uncompyle6.semantics.pysource import SourceWalker
+    from unittest.mock import patch
     stream = io.BytesIO(data)
     code = load_code(stream, 62211, code_objects={})
     if stream.tell() != len(data): raise ValueError('xdis did not consume complete normalized marshal')
     prepare_decompiler_constants(code)
     source, log = io.StringIO(), io.StringIO()
+    original_load_const = SourceWalker.n_LOAD_CONST
+    def load_const(walker, node):
+        # UnicodeForPython3 subclasses str, confusing the future-literals handler.
+        if isinstance(node.pattr, UnicodeLiteral):
+            walker.write(repr(node.pattr))
+            walker.prune()
+        else:
+            original_load_const(walker, node)
     try:
-        with redirect_stdout(log), redirect_stderr(log):
+        with (adaptations() if adapted else nullcontext()), patch.object(SourceWalker, 'n_LOAD_CONST', load_const), redirect_stdout(log), redirect_stderr(log):
             decompile(code, bytecode_version=(2, 7), out=source, magic_int=62211, code_objects={})
     except Exception as error:
         raise DecompilationError(error, log.getvalue() + source.getvalue()) from error
@@ -130,7 +163,10 @@ def validate_source(source, cache_dir):
     fissix.CACHE_DIR = cache_dir
     from fissix import pygram, pytree
     from fissix.pgen2 import driver
-    tree = driver.Driver(pygram.python_grammar, convert=pytree.convert).parse_string(source + '\n')
+    from fissix.refactor import _detect_future_features
+    grammar = (pygram.python_grammar_no_print_statement if
+               'print_function' in _detect_future_features(source) else pygram.python_grammar)
+    tree = driver.Driver(grammar, convert=pytree.convert).parse_string(source + '\n')
     def walk(node, in_function=False):
         if node.type == pygram.python_symbols.classdef:
             in_function = False
@@ -200,29 +236,33 @@ def process(path, output, stage, rotor, keep):
     current = 'input'
     destination = None
     folder = output / path.stem
+    (folder / 'normalized.pyc').unlink(missing_ok=True)
     try:
         data = path.read_bytes()
         row.update(size=len(data), sha256=hashlib.sha256(data).hexdigest(), input_head=data[:16].hex())
         stages['input'] = 'pass'
-        use_expk = stage == 'expk' or (stage == 'auto' and data[:2] == bytes.fromhex('aa5b'))
+        bootstrap = stage == 'auto' and data[:2] == bytes.fromhex('cfc3')
+        use_expk = stage == 'expk' or (stage == 'auto' and data[:2] in
+                                                     (bytes.fromhex('aa5b'), bytes.fromhex('cfc3')))
         current = 'expk'
         encrypted = undo_expk(data) if use_expk else data
         stages['expk'] = 'pass' if use_expk else 'not_needed'
         row['rotor_input_head'] = encrypted[:16].hex()
         current = 'rotor'
-        decrypted = rotor.decrypt(encrypted)
+        decrypted = encrypted if bootstrap else rotor.decrypt(encrypted)
         row['rotor_output_head'] = decrypted[:16].hex()
-        stages['rotor'] = 'pass'
+        stages['rotor'] = 'not_needed' if bootstrap else 'pass'
         current = 'zlib'
-        stream = zlib.decompressobj()
-        expanded = stream.decompress(decrypted) + stream.flush()
-        if not stream.eof or stream.unused_data or stream.unconsumed_tail:
-            raise ValueError('incomplete zlib stream or trailing bytes')
+        expanded, padding = expand_zlib(decrypted)
+        row['zlib_zero_padding_bytes'] = padding
+        if padding:
+            row['warnings'] = ['ignored %d zero padding byte(s) after complete zlib stream' % padding]
         stages['zlib'] = 'pass'
         current = 'reverse_xor'
-        payload = undo_reverse_xor(expanded)
+        payload = expanded if bootstrap else undo_reverse_xor(expanded)
         row['marshal_size'] = len(payload)
-        stages['reverse_xor'] = 'pass'
+        stages['reverse_xor'] = 'not_needed' if bootstrap else 'pass'
+        row['payload_kind'] = 'bootstrap' if bootstrap else 'normal_script'
         current = 'marshal'
         reader = Marshal27(payload)
         module = reader.load()
@@ -248,9 +288,12 @@ def process(path, output, stage, rotor, keep):
         row['instructions'] = sum(validate_code(code.co_code, code) for code in normalized_reader.codes)
         stages['validate'] = 'pass'
         row['success'] = True
+        bytecode = folder / 'normalized.pyc'
+        bytecode.write_bytes(PY27_HEADER + normalized)
+        row.update(pyc=str(bytecode.resolve()),
+                   pyc_sha256=hashlib.sha256(bytecode.read_bytes()).hexdigest())
         if keep:
             (folder / 'normalized.marshal').write_bytes(normalized)
-            (folder / 'normalized.pyc').write_bytes(PY27_HEADER + normalized)
         current = 'decompile'
         (folder / 'result.json').write_text(json.dumps(row, indent=2), encoding='utf8')
         try:
@@ -320,7 +363,7 @@ def main():
             except OSError:
                 paths.append(path)
                 continue
-            if args.input_stage == 'nxs' or header == bytes.fromhex('aa5b'):
+            if args.input_stage == 'nxs' or header in (bytes.fromhex('aa5b'), bytes.fromhex('cfc3')):
                 paths.append(path)
             else:
                 exclusions.append({'input': str(path.resolve()), 'reason': 'not an AA 5B normal script'})

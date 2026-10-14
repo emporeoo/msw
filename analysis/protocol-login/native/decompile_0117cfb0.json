@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async_add_timer",
+    "address": "0117cfb0"
+  },
+  "code": "\r\n/* async_add_timer(double) */\r\n\r\nvoid async_add_timer(double param_1)\r\n\r\n{\r\n  int iVar1;\r\n  int *piVar2;\r\n  undefined4 extraout_s0;\r\n  undefined4 uVar3;\r\n  \r\n  uVar3 = SUB84(param_1,0);\r\n  DataMemoryBarrier(0x1b);\r\n  if (((**(byte **)(DAT_0117d02c + 0x117cfbe) & 1) == 0) &&\r\n     (iVar1 = __cxa_guard_acquire(*(undefined4 *)(DAT_0117d030 + 0x117cfd0)), uVar3 = extraout_s0,\r\n     iVar1 != 0)) {\r\n    async::timer_manager::timer_manager(*(timer_manager **)(DAT_0117d034 + 0x117cfdc));\r\n    __cxa_atexit(*(undefined4 *)(DAT_0117d03c + 0x117cfe8),*(undefined4 *)(DAT_0117d040 + 0x117cfec)\r\n                 ,DAT_0117d044 + 0x117cff0);\r\n    uVar3 = __cxa_guard_release(*(undefined4 *)(DAT_0117d048 + 0x117cffa));\r\n  }\r\n  piVar2 = *(int **)(*(int *)(DAT_0117d04c + 0x117d008) + 8);\r\n                    /* WARNING: Could not recover jumptable at 0x0117d016. Too many branches */\r\n                    /* WARNING: Treating indirect jump as call */\r\n  (**(code **)(*piVar2 + 8))(uVar3,piVar2,0);\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

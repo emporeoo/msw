@@ -1,0 +1,43 @@
+{
+  "traffic_origin": "live-client",
+  "accepted": true,
+  "acceptance_signals": [
+    "original constructor completed",
+    "init_from_dict received {}",
+    "original on_entity_creation completed",
+    "EntityManager registry contains AccountAvatar",
+    "AsioServerProxy owner is entity and stub is live TCP gate",
+    "original gate success log"
+  ],
+  "entity": {
+    "id": "4d5357354341434330303031",
+    "class": "AccountAvatar",
+    "proxy": "AsioServerProxy",
+    "proxy_owner_matches": true,
+    "proxy_stub_matches": true
+  },
+  "gate_status": 5,
+  "con_type": 1,
+  "compression": true,
+  "encryption": false,
+  "received_seq_before": 0,
+  "received_seq_after": 1,
+  "genv_account_present": false,
+  "genv_account_changed": false,
+  "genv_player_present": false,
+  "login_step": 3,
+  "stage": 0,
+  "next_tcp_bytes": 0,
+  "next_rpc": null,
+  "dispatch_or_decode_error": false,
+  "client_close_before_boundary": false,
+  "observation_seconds": 15.002647199999046,
+  "ui": "login screen remains visible with Phase5A_DEV selected",
+  "ui_capture": "private/post-create-screen.png",
+  "become_player_attempted": false,
+  "become_player_result": null,
+  "stop_reason": "post_create_observation_complete",
+  "closed_by_gateway": true,
+  "evidence": "live_evidence.txt",
+  "runtime_times_are_device_local": true
+}

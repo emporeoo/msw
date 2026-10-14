@@ -1,0 +1,84 @@
+{
+  "new_practice_callback_sent": false,
+  "rationale": "StartLocalGame is a one-way local report; earliest blocking prerequisite is the bootstrap public catalogue",
+  "responses": [
+    {
+      "method": "create_entity",
+      "gate_index": 3,
+      "class_name": "PlayerAvatar",
+      "class_index": 1873386716,
+      "target_raw": "MSWLOGIN0001",
+      "target_hex": "4d53574c4f47494e30303031",
+      "schema": {
+        "type": "Md5OrIndex field2",
+        "id": "bytes field3",
+        "info": "MessagePack map bytes field4"
+      },
+      "added_field": {
+        "name": "open_heroes",
+        "type": "list of int",
+        "count": 91,
+        "source": "practice_catalogue.json / installed OpenHeroProto.openhero.heroes"
+      },
+      "ordering": "committed SQL LOAD, account proof, player creation then contiguous promotion, before UI entry",
+      "persisted_profile_changed": false,
+      "ownership_granted": false
+    },
+    {
+      "method": "GetHallActivityCb",
+      "gate_index": 5,
+      "index": 121271383,
+      "target": "same PlayerAvatar",
+      "parameters": {
+        "_": [
+          []
+        ]
+      }
+    },
+    {
+      "method": "HallPong",
+      "gate_index": 5,
+      "index": 24376704,
+      "target": "same PlayerAvatar",
+      "parameters": {
+        "time": "exact request integer"
+      }
+    },
+    {
+      "method": "UpdateServerTime",
+      "gate_index": 5,
+      "index": 755078075,
+      "target": "same PlayerAvatar",
+      "parameters": {
+        "t": "current epoch milliseconds"
+      }
+    }
+  ],
+  "practice_notifications": [
+    {
+      "method": "StartLocalGame",
+      "index": 351309359,
+      "gate_index": 3,
+      "parameters": {},
+      "response": null
+    },
+    {
+      "method": "ClientCombatGameOver",
+      "index": 749229985,
+      "gate_index": 3,
+      "parameters": {
+        "gi": "local result dict"
+      },
+      "response": null
+    },
+    {
+      "method": "LeaveCombatGame",
+      "index": 1376388969,
+      "gate_index": 3,
+      "parameters": {
+        "is_play_again": false
+      },
+      "response": null
+    }
+  ]
+}

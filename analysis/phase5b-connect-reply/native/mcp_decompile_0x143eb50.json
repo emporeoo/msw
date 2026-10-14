@@ -1,0 +1,20 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"function\": {\n    \"name\": \"_ZN5async15zlib_compressor8compressERNSt6__ndk112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKS7_\",\n    \"address\": \"0143eb50\"\n  },\n  \"code\": \"\\r\\nvoid _ZN5async15zlib_compressor8compressERNSt6__ndk112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKS7_\\r\\n               (long param_1,undefined8 param_2,byte *param_3)\\r\\n\\r\\n{\\r\\n  ulong uVar1;\\r\\n  \\r\\n  uVar1 = (ulong)(*param_3 >> 1);\\r\\n  if ((*param_3 & 1) != 0) {\\r\\n    uVar1 = *(ulong *)(param_3 + 8);\\r\\n  }\\r\\n  if (uVar1 != 0) {\\r\\n    plt__ZN5async17zlib_compress_obj8compressERNSt6__ndk112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKS7_\\r\\n              (*(undefined8 *)(param_1 + 8),param_2);\\r\\n                    /* WARNING: Could not recover jumptable at 0x0071093c. Too many branches */\\r\\n                    /* WARNING: Treating indirect jump as call */\\r\\n    (*pcRam00000000028c5aa0)(*(undefined8 *)(param_1 + 8),param_2,2);\\r\\n    return;\\r\\n  }\\r\\n  return;\\r\\n}\\r\\n\\r\\n\",\n  \"truncated\": false\n}",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "function": {
+      "name": "_ZN5async15zlib_compressor8compressERNSt6__ndk112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKS7_",
+      "address": "0143eb50"
+    },
+    "code": "\r\nvoid _ZN5async15zlib_compressor8compressERNSt6__ndk112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKS7_\r\n               (long param_1,undefined8 param_2,byte *param_3)\r\n\r\n{\r\n  ulong uVar1;\r\n  \r\n  uVar1 = (ulong)(*param_3 >> 1);\r\n  if ((*param_3 & 1) != 0) {\r\n    uVar1 = *(ulong *)(param_3 + 8);\r\n  }\r\n  if (uVar1 != 0) {\r\n    plt__ZN5async17zlib_compress_obj8compressERNSt6__ndk112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEERKS7_\r\n              (*(undefined8 *)(param_1 + 8),param_2);\r\n                    /* WARNING: Could not recover jumptable at 0x0071093c. Too many branches */\r\n                    /* WARNING: Treating indirect jump as call */\r\n    (*pcRam00000000028c5aa0)(*(undefined8 *)(param_1 + 8),param_2,2);\r\n    return;\r\n  }\r\n  return;\r\n}\r\n\r\n",
+    "truncated": false
+  },
+  "isError": false
+}

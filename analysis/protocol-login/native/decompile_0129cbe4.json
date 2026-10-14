@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::algorithm_rsa::encrypte",
+    "address": "0129cbe4"
+  },
+  "code": "\r\n/* async::algorithm_rsa::encrypte(char*, char const*, unsigned int) */\r\n\r\nint __thiscall\r\nasync::algorithm_rsa::encrypte(algorithm_rsa *this,char *param_1,char *param_2,uint param_3)\r\n\r\n{\r\n  int iVar1;\r\n  undefined4 uVar2;\r\n  \r\n  if (*(RSA **)(this + 8) != (RSA *)0x0) {\r\n    iVar1 = RSA_public_encrypt(param_3,(uchar *)param_2,(uchar *)param_1,*(RSA **)(this + 8),4);\r\n    return iVar1;\r\n  }\r\n  uVar2 = FUN_004d8e24(*(undefined4 *)(DAT_0129cc2c + 0x129cc14),DAT_0129cc30 + 0x129cc16,8);\r\n  FUN_004d8e24(uVar2,DAT_0129cc34 + 0x129cc22,0x24);\r\n  return -1;\r\n}\r\n\r\n",
+  "truncated": false
+}

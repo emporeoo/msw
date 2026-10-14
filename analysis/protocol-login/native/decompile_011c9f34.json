@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::async_kcp_connection::on_connected",
+    "address": "011c9f34"
+  },
+  "code": "\r\n/* async::async_kcp_connection::on_connected() */\r\n\r\nvoid __thiscall async::async_kcp_connection::on_connected(async_kcp_connection *this)\r\n\r\n{\r\n  DataMemoryBarrier(0x1b);\r\n  this[0x21c] = (async_kcp_connection)0x1;\r\n  DataMemoryBarrier(0x1b);\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

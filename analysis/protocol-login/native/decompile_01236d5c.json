@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::mb_gate_client::send_seed_request",
+    "address": "01236d5c"
+  },
+  "code": "\r\n/* async::mb_gate_client::send_seed_request(boost::python::tuple const&) */\r\n\r\nvoid async::mb_gate_client::send_seed_request(tuple *param_1)\r\n\r\n{\r\n  Void aVStack_24 [16];\r\n  int local_14;\r\n  \r\n  local_14 = **(int **)(DAT_01236db4 + 0x1236d6c);\r\n  mobile::server::Void::Void(aVStack_24);\r\n  mobile::server::IGateService_Stub::seed_request\r\n            ((IGateService_Stub *)(param_1 + 0x18c),(RpcController *)0x0,aVStack_24,(Void *)0x0,\r\n             (Closure *)0x0);\r\n  mobile::server::Void::~Void(aVStack_24);\r\n  if (**(int **)(DAT_01236db8 + 0x1236d96) != local_14) {\r\n                    /* WARNING: Subroutine does not return */\r\n    __stack_chk_fail();\r\n  }\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

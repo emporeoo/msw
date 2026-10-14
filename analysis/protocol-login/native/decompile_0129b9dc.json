@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::zlib_compressor::compress",
+    "address": "0129b9dc"
+  },
+  "code": "\r\n/* async::zlib_compressor::compress(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>,\r\n   std::__ndk1::allocator<char> >&, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>,\r\n   std::__ndk1::allocator<char> > const&) */\r\n\r\nvoid __thiscall\r\nasync::zlib_compressor::compress(zlib_compressor *this,basic_string *param_1,basic_string *param_2)\r\n\r\n{\r\n  uint uVar1;\r\n  \r\n  uVar1 = *(uint *)(param_2 + 4);\r\n  if ((*param_2 & 1) == 0) {\r\n    uVar1 = (uint)((byte)*param_2 >> 1);\r\n  }\r\n  if (uVar1 != 0) {\r\n    zlib_compress_obj::compress(*(zlib_compress_obj **)(this + 4),param_1,param_2);\r\n                    /* WARNING: Could not recover jumptable at 0x014235fc. Too many branches */\r\n                    /* WARNING: Treating indirect jump as call */\r\n    (*(code *)(DAT_01423600 + 0x1423604))(*(undefined4 *)(this + 4),param_1,2);\r\n    return;\r\n  }\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

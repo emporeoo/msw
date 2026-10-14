@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::algorithm_arc4::encrypte",
+    "address": "0129cdd6"
+  },
+  "code": "\r\n/* async::algorithm_arc4::encrypte(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>,\r\n   std::__ndk1::allocator<char> >&, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>,\r\n   std::__ndk1::allocator<char> > const&) */\r\n\r\nvoid __thiscall\r\nasync::algorithm_arc4::encrypte(algorithm_arc4 *this,basic_string *param_1,basic_string *param_2)\r\n\r\n{\r\n  byte bVar1;\r\n  byte bVar2;\r\n  basic_string *pbVar3;\r\n  uint uVar4;\r\n  basic_string *pbVar5;\r\n  uint uVar6;\r\n  uint uVar7;\r\n  \r\n  uVar6 = *(uint *)(param_2 + 4);\r\n  bVar1 = *param_2;\r\n  bVar2 = *param_1;\r\n  uVar4 = *(uint *)(param_1 + 4);\r\n  uVar7 = uVar6;\r\n  if ((bVar1 & 1) == 0) {\r\n    uVar7 = (uint)(bVar1 >> 1);\r\n  }\r\n  if ((bVar2 & 1) == 0) {\r\n    uVar4 = (uint)(bVar2 >> 1);\r\n  }\r\n  if (uVar4 < uVar7) {\r\n    FUN_004d8b68(param_1,uVar7 - uVar4,0);\r\n    uVar6 = *(uint *)(param_2 + 4);\r\n    bVar1 = *param_2;\r\n    bVar2 = *param_1;\r\n  }\r\n  if ((bVar1 & 1) == 0) {\r\n    uVar6 = (uint)(bVar1 >> 1);\r\n  }\r\n  pbVar3 = *(basic_string **)(param_1 + 8);\r\n  pbVar5 = *(basic_string **)(param_2 + 8);\r\n  if ((bVar2 & 1) == 0) {\r\n    pbVar3 = param_1 + 1;\r\n  }\r\n  if ((bVar1 & 1) == 0) {\r\n    pbVar5 = param_2 + 1;\r\n  }\r\n                    /* WARNING: Could not recover jumptable at 0x0129ce3e. Too many branches */\r\n                    /* WARNING: Treating indirect jump as call */\r\n  (**(code **)(*(int *)this + 8))(this,pbVar3,pbVar5,uVar6);\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

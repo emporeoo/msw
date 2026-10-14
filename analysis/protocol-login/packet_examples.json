@@ -1,0 +1,65 @@
+[
+  {
+    "name": "KCP initial sync_1 datagram",
+    "direction": "client -> server",
+    "kind": "transport datagram",
+    "evidence": "011c7688-011c76ae; disassemble_kcp_connect.json",
+    "assumptions": "None for the native initial send; retries are separate.",
+    "hex": "01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+    "length": 22
+  },
+  {
+    "name": "seed_request",
+    "direction": "client -> server",
+    "kind": "clear RPC frame",
+    "evidence": "01236d5c, 0128a4cc; native_descriptors.json",
+    "assumptions": "enforce_encryption enabled; transport established; no frame encryption yet.",
+    "hex": "02 00 00 00 00 00",
+    "length": 6
+  },
+  {
+    "name": "seed_reply with synthetic seed 1",
+    "direction": "server -> client",
+    "kind": "clear RPC frame",
+    "evidence": "native descriptor SessionSeed.seed=1 int64",
+    "assumptions": "Illustrative seed, not a captured server value; Python/native seed API mismatch unresolved.",
+    "hex": "04 00 00 00 00 00 08 01",
+    "length": 8
+  },
+  {
+    "name": "connect_server with synthetic device ID, no previous GS",
+    "direction": "client -> server",
+    "kind": "clear RPC frame",
+    "evidence": "2a773c5f.py:241-258; 01236ff4",
+    "assumptions": "enforce_encryption disabled, or bytes shown before encryption; synthetic 24-character ObjectId text.",
+    "hex": "24 00 00 00 02 00 10 00 1a 18 30 31 32 33 34 35 36 37 38 39 61 62 63 64 65 66 30 31 32 33 34 35 36 37 22 00 2a 00 32 00",
+    "length": 40
+  },
+  {
+    "name": "connect_reply CONNECTED",
+    "direction": "server -> client",
+    "kind": "clear RPC frame",
+    "evidence": "native ConnectServerReply; 2a773c5f.py:332",
+    "assumptions": "Before ARC4/zlib transforms when enabled; no entityid/extramsg required by the new-connect Python branch.",
+    "hex": "04 00 00 00 02 00 10 01",
+    "length": 8
+  },
+  {
+    "name": "create_entity AccountAvatar with empty map",
+    "direction": "server -> client",
+    "kind": "clear RPC frame",
+    "evidence": "70d9efcf.py:15-24; 2a773c5f.py:371-393",
+    "assumptions": "Salt 0, illustrative ObjectId bytes 00..0b, MessagePack empty map 80. Static minimal candidate, not live validated.",
+    "hex": "1b 00 00 00 03 00 12 06 10 f8 ad e8 8d 09 1a 0c 00 01 02 03 04 05 06 07 08 09 0a 0b 22 01 80",
+    "length": 31
+  },
+  {
+    "name": "entity_message become_player",
+    "direction": "server -> client",
+    "kind": "clear RPC frame",
+    "evidence": "4e3a1e41.py:73-75; 2a773c5f.py:404-447",
+    "assumptions": "Same illustrative entity ID, salt 0, account already created. Before enabled transforms.",
+    "hex": "1d 00 00 00 05 00 12 0c 00 01 02 03 04 05 06 07 08 09 0a 0b 1a 06 10 fe dc 85 8b 0b 22 01 80 28 01",
+    "length": 33
+  }
+]

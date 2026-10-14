@@ -1,0 +1,296 @@
+{
+  "items": [
+    {
+      "address": "011c83e4",
+      "bytes": "1d90",
+      "instruction": "str r0,[sp,#0x74]",
+      "comment": null
+    },
+    {
+      "address": "011c83e6",
+      "bytes": "a068",
+      "instruction": "ldr r0,[r4,#0x8]",
+      "comment": null
+    },
+    {
+      "address": "011c83e8",
+      "bytes": "0028",
+      "instruction": "cmp r0,#0x0",
+      "comment": null
+    },
+    {
+      "address": "011c83ea",
+      "bytes": "00f03082",
+      "instruction": "beq.w 0x011c884e",
+      "comment": null
+    },
+    {
+      "address": "011c83ee",
+      "bytes": "e668",
+      "instruction": "ldr r6,[r4,#0xc]",
+      "comment": null
+    },
+    {
+      "address": "011c83f0",
+      "bytes": "011d",
+      "instruction": "adds r1,r0,#0x4",
+      "comment": null
+    },
+    {
+      "address": "011c83f2",
+      "bytes": "4268",
+      "instruction": "ldr r2,[r0,#0x4]",
+      "comment": null
+    },
+    {
+      "address": "011c83f4",
+      "bytes": "02e0",
+      "instruction": "b 0x011c83fc",
+      "comment": null
+    },
+    {
+      "address": "011c83f6",
+      "bytes": "bff32f8f",
+      "instruction": "clrex",
+      "comment": null
+    },
+    {
+      "address": "011c83fa",
+      "bytes": "1a46",
+      "instruction": "mov r2,r3",
+      "comment": null
+    },
+    {
+      "address": "011c83fc",
+      "bytes": "002a",
+      "instruction": "cmp r2,#0x0",
+      "comment": null
+    },
+    {
+      "address": "011c83fe",
+      "bytes": "00f02682",
+      "instruction": "beq.w 0x011c884e",
+      "comment": null
+    },
+    {
+      "address": "011c8402",
+      "bytes": "51e8003f",
+      "instruction": "ldrex r3,[r1,#0x0]",
+      "comment": null
+    },
+    {
+      "address": "011c8406",
+      "bytes": "9342",
+      "instruction": "cmp r3,r2",
+      "comment": null
+    },
+    {
+      "address": "011c8408",
+      "bytes": "f5d1",
+      "instruction": "bne 0x011c83f6",
+      "comment": null
+    },
+    {
+      "address": "011c840a",
+      "bytes": "0132",
+      "instruction": "adds r2,#0x1",
+      "comment": null
+    },
+    {
+      "address": "011c840c",
+      "bytes": "41e80025",
+      "instruction": "strex r5,r2,[r1,#0x0]",
+      "comment": null
+    },
+    {
+      "address": "011c8410",
+      "bytes": "1a46",
+      "instruction": "mov r2,r3",
+      "comment": null
+    },
+    {
+      "address": "011c8412",
+      "bytes": "002d",
+      "instruction": "cmp r5,#0x0",
+      "comment": null
+    },
+    {
+      "address": "011c8414",
+      "bytes": "f2d1",
+      "instruction": "bne 0x011c83fc",
+      "comment": null
+    },
+    {
+      "address": "011c8416",
+      "bytes": "dff85017",
+      "instruction": "ldr.w r1,[0x011c8b68]",
+      "comment": null
+    },
+    {
+      "address": "011c841a",
+      "bytes": "6568",
+      "instruction": "ldr r5,[r4,#0x4]",
+      "comment": null
+    },
+    {
+      "address": "011c841c",
+      "bytes": "dff84027",
+      "instruction": "ldr.w r2,[0x011c8b60]",
+      "comment": null
+    },
+    {
+      "address": "011c8420",
+      "bytes": "7944",
+      "instruction": "add r1,pc",
+      "comment": null
+    },
+    {
+      "address": "011c8422",
+      "bytes": "dff84037",
+      "instruction": "ldr.w r3,[0x011c8b64]",
+      "comment": null
+    },
+    {
+      "address": "011c8426",
+      "bytes": "7a44",
+      "instruction": "add r2,pc",
+      "comment": null
+    },
+    {
+      "address": "011c8428",
+      "bytes": "cde91050",
+      "instruction": "strd r5,r0,[sp,#0x40]",
+      "comment": null
+    },
+    {
+      "address": "011c842c",
+      "bytes": "7b44",
+      "instruction": "add r3,pc",
+      "comment": null
+    },
+    {
+      "address": "011c842e",
+      "bytes": "1068",
+      "instruction": "ldr r0,[r2,#0x0]",
+      "comment": null
+    },
+    {
+      "address": "011c8430",
+      "bytes": "0025",
+      "instruction": "movs r5,#0x0",
+      "comment": null
+    },
+    {
+      "address": "011c8432",
+      "bytes": "0968",
+      "instruction": "ldr r1,[r1,#0x0]",
+      "comment": null
+    },
+    {
+      "address": "011c8434",
+      "bytes": "0190",
+      "instruction": "str r0,[sp,#0x4]",
+      "comment": null
+    },
+    {
+      "address": "011c8436",
+      "bytes": "12a8",
+      "instruction": "add r0,sp,#0x48",
+      "comment": null
+    },
+    {
+      "address": "011c8438",
+      "bytes": "1a68",
+      "instruction": "ldr r2,[r3,#0x0]",
+      "comment": null
+    },
+    {
+      "address": "011c843a",
+      "bytes": "10ab",
+      "instruction": "add r3,sp,#0x40",
+      "comment": null
+    },
+    {
+      "address": "011c843c",
+      "bytes": "0092",
+      "instruction": "str r2,[sp,#0x0]",
+      "comment": null
+    },
+    {
+      "address": "011c843e",
+      "bytes": "0022",
+      "instruction": "movs r2,#0x0",
+      "comment": null
+    },
+    {
+      "address": "011c8440",
+      "bytes": "6ff6a4c7",
+      "instruction": "blx 0x0043838c",
+      "comment": null
+    },
+    {
+      "address": "011c8444",
+      "bytes": "d6e90001",
+      "instruction": "ldrd r0,r1,[r6,#0x0]",
+      "comment": null
+    },
+    {
+      "address": "011c8448",
+      "bytes": "1791",
+      "instruction": "str r1,[sp,#0x5c]",
+      "comment": null
+    },
+    {
+      "address": "011c844a",
+      "bytes": "1399",
+      "instruction": "ldr r1,[sp,#0x4c]",
+      "comment": null
+    },
+    {
+      "address": "011c844c",
+      "bytes": "1690",
+      "instruction": "str r0,[sp,#0x58]",
+      "comment": null
+    },
+    {
+      "address": "011c844e",
+      "bytes": "1298",
+      "instruction": "ldr r0,[sp,#0x48]",
+      "comment": null
+    },
+    {
+      "address": "011c8450",
+      "bytes": "cde91801",
+      "instruction": "strd r0,r1,[sp,#0x60]",
+      "comment": null
+    },
+    {
+      "address": "011c8454",
+      "bytes": "dded140b",
+      "instruction": "vldr.64 d16,[sp,#0x50]",
+      "comment": null
+    },
+    {
+      "address": "011c8458",
+      "bytes": "cde91455",
+      "instruction": "strd r5,r5,[sp,#0x50]",
+      "comment": null
+    },
+    {
+      "address": "011c845c",
+      "bytes": "cded1a0b",
+      "instruction": "vstr.64 d16,[sp,#0x68]",
+      "comment": null
+    },
+    {
+      "address": "011c8460",
+      "bytes": "606a",
+      "instruction": "ldr r0,[r4,#0x24]",
+      "comment": null
+    }
+  ],
+  "offset": 85,
+  "limit": 48,
+  "total": 520,
+  "has_more": true
+}

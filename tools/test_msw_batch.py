@@ -36,10 +36,13 @@ class BatchTests(unittest.TestCase):
         folder.mkdir()
         source = folder / 'module.py'
         source.write_text('value = 1\n', encoding='utf8')
+        bytecode = folder / 'normalized.pyc'
+        bytecode.write_bytes(b'normalized bytecode fixture')
         row = dict(input=str(self.first.resolve()), source=str(source.resolve()), input_stage='auto',
                    decoder_fingerprint='version', fully_recovered=True, source_validated=True,
                    stages={'grammar': 'pass'}, sha256=hashlib.sha256(self.first.read_bytes()).hexdigest(),
-                   source_sha256=hashlib.sha256(source.read_bytes()).hexdigest())
+                   source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+                   pyc=str(bytecode.resolve()), pyc_sha256=hashlib.sha256(bytecode.read_bytes()).hexdigest())
         write_json(folder / 'result.json', row)
         return source
 
@@ -67,6 +70,14 @@ class BatchTests(unittest.TestCase):
         write_json(result_file, row)
         self.assertIsNone(cached_success(self.first, self.output, 'auto', 'version'))
         result_file.write_text('{')
+        self.assertIsNone(cached_success(self.first, self.output, 'auto', 'version'))
+
+    def test_changed_or_missing_pyc_is_retried(self):
+        self.cache()
+        bytecode = self.output / self.first.stem / 'normalized.pyc'
+        bytecode.write_bytes(b'changed')
+        self.assertIsNone(cached_success(self.first, self.output, 'auto', 'version'))
+        bytecode.unlink()
         self.assertIsNone(cached_success(self.first, self.output, 'auto', 'version'))
 
     def test_requested_intermediates_must_exist_before_skip(self):

@@ -1,0 +1,44 @@
+{
+  "timestamp_utc": "2026-10-14T12:45:12.010517+00:00",
+  "server_version": "18.1",
+  "database_start_time": "2026-10-14T20:27:56.891025+08:00",
+  "account_count": 1,
+  "player_count": 1,
+  "accounts": [
+    {
+      "id": 2,
+      "guest_hash_ref": "7d0c7ff35e9ff6c7...",
+      "created_at": "2026-10-14T19:52:25.724284+08:00"
+    }
+  ],
+  "players": [
+    {
+      "id": 2,
+      "account_id": 2,
+      "aid": 2,
+      "role_guid": 2,
+      "region": 4,
+      "profile": {
+        "base_comp": {
+          "name": "",
+          "level": 1,
+          "hall_stub": 0,
+          "login_entry": 950104
+        },
+        "hero_comp": {},
+        "rank_comp": {},
+        "combat_comp": {},
+        "display_comp": {}
+      },
+      "created_at": "2026-10-14T19:52:25.724284+08:00",
+      "updated_at": "2026-10-14T19:52:25.724284+08:00"
+    }
+  ],
+  "migrations": [
+    {
+      "version": "001_guest.sql",
+      "sha256": "a684c5e5c855981ab0de9e24229f9b2d46979acbe48ea74afaba2f07a94271d5",
+      "applied_at": "2026-10-14T19:45:18.347742+08:00"
+    }
+  ]
+}

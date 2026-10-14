@@ -1,0 +1,109 @@
+{
+  "total_live_attempts": 5,
+  "tcp_connected_attempts": 4,
+  "practice_entry_attempts": 3,
+  "control_proven_attempts": 1,
+  "protocol_field_guessing": false,
+  "attempts": [
+    {
+      "run": "passive-01",
+      "first_event_utc": "2026-10-14T12:33:19.546288+00:00",
+      "last_event_utc": "2026-10-14T12:37:09.959279+00:00",
+      "starting_state": "Retained guest; fresh observer staging",
+      "observed_blocker": "New observer used module hall_env instead of built-in environment",
+      "hypothesis": "Original hall path works; timer observer needs explicit built-in environment",
+      "change": "Read-only timer lookup corrected; no practice packet change",
+      "expected_result": "Stable hall and practice samples",
+      "actual_result": "Hall loaded; no practice action; observer-only callback error",
+      "next_conclusion": "Repeat passive practice with corrected observer",
+      "stop_reason": "client_closed",
+      "frames_sent": 15,
+      "bytes_sent": 403,
+      "persistent_guest": "LOAD",
+      "evidence": [
+        "private\\passive-01\\events.jsonl",
+        "private\\passive-01\\run.json"
+      ]
+    },
+    {
+      "run": "passive-02",
+      "first_event_utc": "2026-10-14T12:37:14.632095+00:00",
+      "last_event_utc": "2026-10-14T12:42:57.475750+00:00",
+      "starting_state": "Same persisted guest LOAD and stable hall",
+      "observed_blocker": "Hero selection empty after original practice entry",
+      "hypothesis": "Minimal profile clears public open_heroes and leaves integrity digest inconsistent",
+      "change": "Passive capture only; later add exact active public catalogue to opt-in bootstrap",
+      "expected_result": "Identify first blocking contract",
+      "actual_result": "StartLocalGame{} accepted locally; SelectUI; no hero list; Back returns hall without response",
+      "next_conclusion": "Supply public catalogue, preserve empty ownership",
+      "stop_reason": "client_closed",
+      "frames_sent": 25,
+      "bytes_sent": 522,
+      "persistent_guest": "LOAD",
+      "evidence": [
+        "private\\passive-02\\events.jsonl",
+        "private\\passive-02\\run.json"
+      ]
+    },
+    {
+      "run": "practice-03",
+      "first_event_utc": "2026-10-14T12:47:50.045913+00:00",
+      "last_event_utc": "2026-10-14T12:56:14.128074+00:00",
+      "starting_state": "Same guest LOAD; practice catalogue and lifecycle code;99 tests pass",
+      "observed_blocker": "Five-minute observation expires before control input",
+      "hypothesis": "Battle works locally but harness deadline is too short for interactive proof",
+      "change": "Practice-only cap raised to900s; bootstrap unchanged",
+      "expected_result": "Select, prepare and enter battle",
+      "actual_result": "CombatUI/PLAYING/m1/Captain America loaded; planned gateway expiry interrupts later control check",
+      "next_conclusion": "Repeat with sufficient bounded connection/observation window",
+      "stop_reason": "hall_observation_complete",
+      "frames_sent": 38,
+      "bytes_sent": 877,
+      "persistent_guest": "LOAD",
+      "evidence": [
+        "private\\practice-03\\events.jsonl",
+        "private\\practice-03\\run.json"
+      ]
+    },
+    {
+      "run": "practice-04",
+      "first_event_utc": "2026-10-14T13:14:44.141443+00:00",
+      "last_event_utc": "2026-10-14T13:24:44.139068+00:00",
+      "starting_state": "Client launched; same database/credential retained",
+      "observed_blocker": "Ten-minute listener expires before TCP connection",
+      "hypothesis": "Login UI delays exceeded listener wait, not a protocol rejection",
+      "change": "Restart listener with duration3600; same client retries ordinary Enter Game",
+      "expected_result": "Connect and test control",
+      "actual_result": "Zero UDP/TCP, no protocol responses or database lookup in this attempt",
+      "next_conclusion": "Retry known original connection with fresh account proofs",
+      "stop_reason": "duration_expired",
+      "frames_sent": 0,
+      "bytes_sent": 0,
+      "persistent_guest": null,
+      "evidence": [
+        "private\\practice-04\\events.jsonl",
+        "private\\practice-04\\run.json"
+      ]
+    },
+    {
+      "run": "practice-05",
+      "first_event_utc": "2026-10-14T13:34:04.580483+00:00",
+      "last_event_utc": "2026-10-14T13:43:59.296001+00:00",
+      "starting_state": "Same client after failed connection; retained guest LOAD;99 tests pass",
+      "observed_blocker": "None in selected practice path",
+      "hypothesis": "Original local simulation should remain controllable with public catalogue and responsive hall",
+      "change": "Same practice bootstrap; connection wait3600, observation900; no new packet semantics",
+      "expected_result": "Battle control and coherent teardown",
+      "actual_result": "Captain America moves; local bot/minions; local upgrade/attack;155.517s sampled play; connected return hall and empty session",
+      "next_conclusion": "Phase6C complete; preserve evidence and stop before online combat audit",
+      "stop_reason": "client_closed",
+      "frames_sent": 68,
+      "bytes_sent": 1212,
+      "persistent_guest": "LOAD",
+      "evidence": [
+        "private\\practice-05\\events.jsonl",
+        "private\\practice-05\\run.json"
+      ]
+    }
+  ]
+}

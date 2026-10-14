@@ -1,0 +1,37 @@
+{
+  "traffic_origin": "live-client",
+  "stop_reason": "post_reply_observation_complete",
+  "frames": [],
+  "chunks_after_reply": [],
+  "incomplete_hex": "",
+  "client_close_observed": false,
+  "closed_by_gateway": true,
+  "observation_seconds": 15.000592700000198,
+  "runtime_acceptance": {
+    "accepted": true,
+    "connect_reply_args": {
+      "type": 1,
+      "entityid": "",
+      "extramsg": ""
+    },
+    "con_type_before": 0,
+    "con_type_after": 1,
+    "reply_callbacks_before": 1,
+    "reply_callbacks_after": 0,
+    "status": 5,
+    "status_name": "ST_CONNECT_SUCCESSED",
+    "encrypted": false,
+    "compressor": true,
+    "sessionseed": null,
+    "login_step": 3,
+    "login_step_name": "LOGIN",
+    "stage": 0,
+    "stage_name": "LOGIN",
+    "account_present": false,
+    "player_present": false,
+    "evidence": "live_evidence.txt"
+  },
+  "next_rpc": null,
+  "ui": "login screen remains visible, development server selected; no reply error prompt",
+  "disconnect_after_observation": "gateway closes at its 15-second boundary, followed by ChannelClient2 connection failed / on_channel_disconnected"
+}

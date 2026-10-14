@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::service::service",
+    "address": "0128c438"
+  },
+  "code": "\r\n/* async::service::service() */\r\n\r\nservice * __thiscall async::service::service(service *this)\r\n\r\n{\r\n  int iVar1;\r\n  callback_guard_flag *pcVar2;\r\n  undefined4 *puVar3;\r\n  int *piVar4;\r\n  \r\n  iVar1 = *(int *)(DAT_0128c580 + 0x128c44c);\r\n  *(int *)this = *(int *)(DAT_0128c584 + 0x128c44a) + 8;\r\n  *(int *)(this + 4) = iVar1 + 8;\r\n  pcVar2 = operator_new(1);\r\n  *pcVar2 = (callback_guard_flag)0x1;\r\n  *(undefined4 *)(this + 0xc) = 0;\r\n  *(callback_guard_flag **)(this + 8) = pcVar2;\r\n  boost::detail::sp_pointer_construct<async::callback_guard_flag,async::callback_guard_flag>\r\n            (this + 8,pcVar2,(shared_count *)(this + 0xc));\r\n  iVar1 = *(int *)(DAT_0128c588 + 0x128c482);\r\n  *(int *)this = iVar1 + 8;\r\n  *(int *)(this + 4) = iVar1 + 0xa4;\r\n  rpc_channel::rpc_channel((rpc_channel *)(this + 0x10),(iservice *)this);\r\n  puVar3 = operator_new(4);\r\n  piVar4 = *(int **)(DAT_0128c590 + 0x128c4a0);\r\n  *puVar3 = piVar4;\r\n  *piVar4 = *piVar4 + 1;\r\n  *(undefined4 **)(this + 0x178) = puVar3;\r\n  *(service **)(this + 0x17c) = this;\r\n  return this;\r\n}\r\n\r\n",
+  "truncated": false
+}

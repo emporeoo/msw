@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::zlib_compressor::uncompress",
+    "address": "0129ba0c"
+  },
+  "code": "\r\n/* async::zlib_compressor::uncompress(std::__ndk1::basic_string<char,\r\n   std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> >&, std::__ndk1::basic_string<char,\r\n   std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> > const&) */\r\n\r\nvoid __thiscall\r\nasync::zlib_compressor::uncompress\r\n          (zlib_compressor *this,basic_string *param_1,basic_string *param_2)\r\n\r\n{\r\n  uint uVar1;\r\n  \r\n  uVar1 = *(uint *)(param_2 + 4);\r\n  if ((*param_2 & 1) == 0) {\r\n    uVar1 = (uint)((byte)*param_2 >> 1);\r\n  }\r\n  if (uVar1 != 0) {\r\n    (*(neox::ccmini::Close + DAT_01423610))(*(undefined4 *)(this + 8));\r\n    return;\r\n  }\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

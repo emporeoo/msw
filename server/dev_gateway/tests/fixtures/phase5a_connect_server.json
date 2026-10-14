@@ -1,0 +1,64 @@
+{
+  "status": "captured",
+  "traffic_origin": "live-client",
+  "timestamp_utc": "2026-10-14T03:18:46.457011+00:00",
+  "monotonic_ns": 8797502474300,
+  "elapsed_ms": 291437.3845,
+  "connection_id": 1,
+  "source": [
+    "192.168.1.42",
+    58162
+  ],
+  "frame_length": 40,
+  "body_length": 36,
+  "method_index": 2,
+  "method_name": "connect_server",
+  "expected_initial_method": true,
+  "protobuf_length": 34,
+  "frame_hex": "24000000020010001a1836616365663439333432316161396231633731626361653022002a003200",
+  "protobuf_hex": "10001a1836616365663439333432316161396231633731626361653022002a003200",
+  "trailing_bytes_hex": "",
+  "catalog_sha256": "4841ec335359c34015d145f67cdbffb71f5617ce6526e746e318cd9a6ed14042",
+  "native_binary_sha256": "08cbbe407ac2bb579d2993157ecefe748e03a1311a55da99e81064fd67a2c5e9",
+  "decoded": {
+    "fields": [
+      {
+        "number": 2,
+        "wire_type": 0,
+        "name": "type",
+        "value": 0,
+        "enum_name": "NEW_CONNECTION"
+      },
+      {
+        "number": 3,
+        "wire_type": 2,
+        "name": "deviceid",
+        "value_hex": "366163656634393334323161613962316337316263616530",
+        "value_ascii": "6acef493421aa9b1c71bcae0"
+      },
+      {
+        "number": 4,
+        "wire_type": 2,
+        "name": "entityid",
+        "value_hex": ""
+      },
+      {
+        "number": 5,
+        "wire_type": 2,
+        "name": "authmsg",
+        "value_hex": ""
+      },
+      {
+        "number": 6,
+        "wire_type": 2,
+        "name": "dstn",
+        "value_hex": ""
+      }
+    ],
+    "missing_required_fields": [],
+    "valid_required_fields": true
+  },
+  "protobuf_message": "ConnectServerRequest",
+  "descriptor_provenance_note": "native_binary_sha256 above belongs to the Phase 4 ARMv7 catalog, not the active ARM64 client. Known fields match this live frame; no matched ARM64 descriptor extraction was performed.",
+  "active_client_binary_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f"
+}

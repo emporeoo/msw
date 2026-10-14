@@ -1,0 +1,204 @@
+[
+  {
+    "stem": "70d9efcf",
+    "name": "init_from_dict",
+    "pyc_sha256": "1269ee67031a64eb79b1031185f8268cc1923aee2d9f3e9235000bc70a98f5a8",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 3,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ],
+    "native_opcode_hex": "8f000006"
+  },
+  {
+    "stem": "70d9efcf",
+    "name": "__init__",
+    "pyc_sha256": "1269ee67031a64eb79b1031185f8268cc1923aee2d9f3e9235000bc70a98f5a8",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "super"
+      },
+      {
+        "offset": 3,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "AccountAvatar"
+      },
+      {
+        "offset": 6,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 9,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 12,
+        "opname": "LOAD_ATTR",
+        "argrepr": "__init__"
+      },
+      {
+        "offset": 15,
+        "opname": "LOAD_FAST",
+        "argrepr": "entityid"
+      },
+      {
+        "offset": 18,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 21,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 22,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "logger"
+      },
+      {
+        "offset": 25,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 28,
+        "opname": "STORE_ATTR",
+        "argrepr": "logger"
+      },
+      {
+        "offset": 31,
+        "opname": "BUILD_LIST",
+        "argrepr": ""
+      },
+      {
+        "offset": 34,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 37,
+        "opname": "STORE_ATTR",
+        "argrepr": "login_entries"
+      },
+      {
+        "offset": 40,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "False"
+      },
+      {
+        "offset": 43,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 46,
+        "opname": "STORE_ATTR",
+        "argrepr": "is_doing_login"
+      },
+      {
+        "offset": 49,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 52,
+        "opname": "LOAD_ATTR",
+        "argrepr": "_callComponents"
+      },
+      {
+        "offset": 55,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"init\""
+      },
+      {
+        "offset": 58,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 61,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 62,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 65,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  },
+  {
+    "stem": "4e3a1e41",
+    "name": "on_entity_creation",
+    "pyc_sha256": "f9b85279725257176c12193ddd9dec5122ec2ec16eb640e4186fe37298b2b77a",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 3,
+        "opname": "LOAD_ATTR",
+        "argrepr": "logger"
+      },
+      {
+        "offset": 6,
+        "opname": "LOAD_ATTR",
+        "argrepr": "info"
+      },
+      {
+        "offset": 9,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"on_entity_creation, id %s\""
+      },
+      {
+        "offset": 12,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 15,
+        "opname": "LOAD_ATTR",
+        "argrepr": "id"
+      },
+      {
+        "offset": 18,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 21,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 22,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 25,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  }
+]

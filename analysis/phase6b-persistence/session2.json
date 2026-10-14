@@ -1,0 +1,158 @@
+{
+  "session": 2,
+  "classification": "CONFIRMED SQL rows, wire and original client runtime",
+  "path": "LOAD",
+  "account_id": 2,
+  "player_id": 2,
+  "account": "msw-guest-2",
+  "aid": 2,
+  "role_guid": 2,
+  "region": 4,
+  "profile": {
+    "base_comp": {
+      "name": "",
+      "level": 1,
+      "hall_stub": 0,
+      "login_entry": 950104
+    },
+    "hero_comp": {},
+    "rank_comp": {},
+    "combat_comp": {},
+    "display_comp": {}
+  },
+  "entity_id_hex": "4d53574c4f47494e30303031",
+  "guest_hash_ref": "7d0c7ff35e9ff6c7...",
+  "process": {
+    "gateway_start_time": "2026-10-14T11:55:45.4991305Z",
+    "gateway_pid": 3224,
+    "timestamp_utc": "2026-10-14T11:58:53.6332721Z",
+    "client_pid": "53337"
+  },
+  "database": {
+    "timestamp_utc": "2026-10-14T12:00:49.115677+00:00",
+    "server_version": "18.1",
+    "database_start_time": "2026-10-14T19:55:28.505936+08:00",
+    "account_count": 1,
+    "player_count": 1,
+    "accounts": [
+      {
+        "id": 2,
+        "guest_hash_ref": "7d0c7ff35e9ff6c7...",
+        "created_at": "2026-10-14T19:52:25.724284+08:00"
+      }
+    ],
+    "players": [
+      {
+        "id": 2,
+        "account_id": 2,
+        "aid": 2,
+        "role_guid": 2,
+        "region": 4,
+        "profile": {
+          "base_comp": {
+            "name": "",
+            "level": 1,
+            "hall_stub": 0,
+            "login_entry": 950104
+          },
+          "hero_comp": {},
+          "rank_comp": {},
+          "combat_comp": {},
+          "display_comp": {}
+        },
+        "created_at": "2026-10-14T19:52:25.724284+08:00",
+        "updated_at": "2026-10-14T19:52:25.724284+08:00"
+      }
+    ],
+    "migrations": [
+      {
+        "version": "001_guest.sql",
+        "sha256": "a684c5e5c855981ab0de9e24229f9b2d46979acbe48ea74afaba2f07a94271d5",
+        "applied_at": "2026-10-14T19:45:18.347742+08:00"
+      }
+    ]
+  },
+  "login_proof": {
+    "entity_id": "4d53574c4f47494e30303031",
+    "player_present": true,
+    "online": true,
+    "player_status": [
+      11,
+      0,
+      0,
+      0
+    ],
+    "event_on_player_login_completed": true,
+    "on_login_succ_completed": true,
+    "hall_start_completed": true,
+    "login_ui_exited": true,
+    "stage": 1,
+    "ui_type": 2,
+    "auth_uid_present": false
+  },
+  "accepted_minimal_profile": {
+    "base_comp": {
+      "login_entry": 950104,
+      "name": "",
+      "level": 1,
+      "hall_stub": 0
+    },
+    "display_comp": {},
+    "combat_comp": {},
+    "hero_comp": {},
+    "rank_comp": {}
+  },
+  "healthy_samples": 30,
+  "healthy_duration_device_seconds": 145.442,
+  "connection_observation_host_seconds": 161.34680590000062,
+  "final_connected_hall_sample": {
+    "activities_count": 1,
+    "con_type": 1,
+    "current_ui": "HallUI",
+    "enter_hall_status": "entered",
+    "entering": false,
+    "event": "sample",
+    "gate_status": 5,
+    "hall_acts": [],
+    "hall_scene_present": true,
+    "hall_scene_visible": true,
+    "hall_waiting": false,
+    "is_pinging": false,
+    "loaded": true,
+    "loading_visible": false,
+    "login_type": 2,
+    "panels": [
+      "hall.hall_scene",
+      "hall.hall_touch_effect",
+      "loading.common_loading",
+      "store.store_supply_tips"
+    ],
+    "ping_time": 34,
+    "player_id": "4d53574c4f47494e30303031",
+    "player_present": true,
+    "status": [
+      11,
+      1,
+      16,
+      5
+    ],
+    "tick": 1791979243416,
+    "device_time": "20:00:41.297"
+  },
+  "callback_completions": {
+    "HallPong": 16,
+    "GetHallActivityCb": 1,
+    "UpdateServerTime": 1
+  },
+  "settings_opened": false,
+  "stop_reason": "client_closed",
+  "wire": {
+    "outgoing_frames": 23,
+    "outgoing_wire_bytes": 501,
+    "incoming_frames": 53,
+    "both_persistent_zlib_streams_verified": true
+  },
+  "game_login_fields_unchanged": true,
+  "sdk_identity_absent": true,
+  "raw_guest_credential_published": false
+}

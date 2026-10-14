@@ -1,0 +1,154 @@
+{
+  "binary_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "syntax": "proto2",
+  "method": {
+    "index": 3,
+    "name": "create_entity",
+    "input": ".mobile.server.EntityInfo",
+    "output": ".mobile.server.Void"
+  },
+  "service": "IGateClient",
+  "descriptors": [
+    {
+      "name": "client_gate.proto",
+      "offset": "0x1f8ae38",
+      "sha256": "c1f0a38845d6237939adecee4377840353b8e86600c353a965c75bfb6dd82c6c"
+    },
+    {
+      "name": "common.proto",
+      "offset": "0x1f8baa8",
+      "sha256": "036f40213d9f9a919ca67a766649353584a59e0ec50e3aef474c50d2c5686c54"
+    }
+  ],
+  "messages": {
+    "EntityInfo": {
+      "name": "EntityInfo",
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "type",
+          "number": 2,
+          "label": 1,
+          "type": 11,
+          "type_name": ".mobile.server.Md5OrIndex",
+          "default": null
+        },
+        {
+          "name": "id",
+          "number": 3,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "info",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "enums": []
+    },
+    "Md5OrIndex": {
+      "name": "Md5OrIndex",
+      "fields": [
+        {
+          "name": "md5",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "index",
+          "number": 2,
+          "label": 1,
+          "type": 17,
+          "type_name": null,
+          "default": "-1"
+        }
+      ],
+      "enums": []
+    },
+    "EntityMessage": {
+      "name": "EntityMessage",
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "id",
+          "number": 2,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": ""
+        },
+        {
+          "name": "method",
+          "number": 3,
+          "label": 2,
+          "type": 11,
+          "type_name": ".mobile.server.Md5OrIndex",
+          "default": null
+        },
+        {
+          "name": "parameters",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "reliable",
+          "number": 5,
+          "label": 1,
+          "type": 8,
+          "type_name": null,
+          "default": "true"
+        }
+      ],
+      "enums": []
+    }
+  },
+  "equal_active_python_messages": true,
+  "protobuf_required_fields": [],
+  "application_requirements": [
+    "type resolving to AccountAvatar",
+    "valid unique ObjectId id",
+    "info decoding to an empty map"
+  ],
+  "wire_types": {
+    "EntityInfo": {
+      "routes": 2,
+      "type": 2,
+      "id": 2,
+      "info": 2
+    },
+    "Md5OrIndex": {
+      "md5": 2,
+      "index": 0
+    }
+  },
+  "class_index": 1222445948,
+  "class_salt": "0",
+  "index_encoding": "sint32 ZigZag varint, not int32",
+  "native_evidence": "native/create-entity.txt"
+}

@@ -2,49 +2,147 @@
 # MARVEL Super War Revival - Git Ignore Rules
 # ==============================================================================
 
-# Local & Agent Environments
+# ------------------------------------------------------------------------------
+# 1. Local Environments, Secrets, Credentials & Local Services
+# ------------------------------------------------------------------------------
 .codex/
 .venv/
-*.log
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+.local/
+*.pem
+*.key
+*.cert
+*.crt
 
-# Original & Revival Game Archives
+# ------------------------------------------------------------------------------
+# 2. Python Caches, Virtual Environments & Test Caches
+# ------------------------------------------------------------------------------
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.pickle
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# ------------------------------------------------------------------------------
+# 3. IDE, Editor & Operating System Metadata
+# ------------------------------------------------------------------------------
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+._*
+
+# ------------------------------------------------------------------------------
+# 4. Logs & Temporary Files
+# ------------------------------------------------------------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+
+# ------------------------------------------------------------------------------
+# 5. Local Database Files
+# ------------------------------------------------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+
+# ------------------------------------------------------------------------------
+# 6. Proprietary Game Archives & Installation Packages
+# ------------------------------------------------------------------------------
 apk/
 obb/
 revival/
+*.apk
+*.obb
+*.npk
+*.xapk
+*.apks
 
-# Extracted & Recovered Game Content
+# ------------------------------------------------------------------------------
+# 7. Extracted & Recovered Proprietary Client Trees
+# ------------------------------------------------------------------------------
 extracted-apk/
 extracted-obb/
 revival-extracted/
 unpacked/
 dump/
+recovered-client/
 
-# Local Reverse-Engineering State
-ghidra-project/
-
-# Downloaded Tools & Local Third-Party Installs
-tools/ghidra_12.1.4_PUBLIC/
-tools/apktool_*.jar
-
-# Third-Party Reference Repositories & External Reference Code
-tools/unnpk/
-tools/references/
-
-# Caches & Build Artifacts
-__pycache__/
-**/__pycache__/
-*.pyc
-target/
-**/target/
-
-# denpk2 Generated Game Data & Extraction Outputs
-tools/denpk2/extracted/
-tools/denpk2/extracted-*/
-!tools/denpk2/extracted-original-backup/
-
-# Generic Package, Binary, and Recovered Dump Files
-*.apk
-*.obb
-*.npk
+# ------------------------------------------------------------------------------
+# 8. Proprietary Binary Blobs, Memory Dumps & Serialized Objects
+# ------------------------------------------------------------------------------
 *.bin
 *.marshal
+*.blob
+*.dmp
+*.dump
+
+# ------------------------------------------------------------------------------
+# 9. Reverse-Engineering State, Ghidra Projects & Third-Party Tool Trees
+# ------------------------------------------------------------------------------
+ghidra-project/
+*.gpr
+*.gpr.lock
+*.rep/
+tools/ghidra_12.1.4_PUBLIC/
+tools/apktool_*.jar
+tools/unnpk/
+tools/references/
+target/
+**/target/
+tools/denpk2/extracted/
+tools/denpk2/extracted-*/
+
+# ------------------------------------------------------------------------------
+# 10. Development Overrides - Generated Assets & Device Backups
+# ------------------------------------------------------------------------------
+dev-overrides/generated/
+dev-overrides/backups/
+
+# ------------------------------------------------------------------------------
+# 11. Analysis - Private Runtime Evidence, Captures & Bulky Experiment Outputs
+# (Preserves concise reports, checkpoints, protocol catalogs, schemas, and summaries)
+# ------------------------------------------------------------------------------
+analysis/**/private/
+analysis/**/validation/
+analysis/**/runs/
+analysis/**/native/project/
+analysis/runtime-alignment/snapshot/
+analysis/runtime-alignment/extract-work/
+analysis/runtime-alignment/decoder_artifacts/
+analysis/revival-diff/diffs/
+analysis/**/screenshots/
+analysis/**/captures/
+analysis/**/raw/
+analysis/**/server_list
+*.pcap
+*.pcapng
+*.cap
+*.logcat
+*logcat*.txt

@@ -1,0 +1,1224 @@
+Derived mapped image SHA256: cc69ceb71f043935514b81f97e064cd523c7482c2cee3236326ea0051046f07c
+
+FUNCTION 013be694 _ZN5async14mb_gate_client13create_entityEPN6google8protobuf13RpcControllerEPKN6mobile6server10EntityInfoEPNS6_4VoidEPNS2_7ClosureE
+
+void _ZN5async14mb_gate_client13create_entityEPN6google8protobuf13RpcControllerEPKN6mobile6server10EntityInfoEPNS6_4VoidEPNS2_7ClosureE
+               (long param_1,undefined8 param_2,long param_3)
+
+{
+  long lVar1;
+  long lVar2;
+  undefined4 uStack_54;
+  long *plStack_50;
+  undefined8 uStack_48;
+  long *plStack_40;
+  long lStack_38;
+  
+  lVar1 = tpidr_el0;
+  lStack_38 = *(long *)(lVar1 + 0x28);
+  plStack_50 = (long *)**(undefined8 **)(param_1 + 0x2d8);
+  *plStack_50 = *plStack_50 + 1;
+  uStack_48 = 0x1f8a5b4;
+  lVar2 = lRam00000000028cf088;
+  if (*(long *)(param_3 + 0x30) != 0) {
+    lVar2 = *(long *)(param_3 + 0x30);
+  }
+  uStack_54 = *(undefined4 *)(lVar2 + 0x20);
+  plt__ZNK5boost6python3api16object_operatorsINS1_5proxyINS1_18attribute_policiesEEEEclINSt6__ndk112basic_stringIcNS8_11char_traitsIcEENS8_9allocatorIcEEEEiSE_SE_EENS0_6detail9dependentINS1_6objectET_E4typeERKSI_RKT0_RKT1_RKT2_
+            (&plStack_40,&plStack_50,*(undefined8 *)(lVar2 + 0x18),&uStack_54,
+             *(undefined8 *)(param_3 + 0x20),*(undefined8 *)(param_3 + 0x28));
+  lVar2 = *plStack_40;
+  *plStack_40 = lVar2 + -1;
+  if (lVar2 + -1 == 0) {
+    (**(code **)(plStack_40[1] + 0x30))();
+  }
+  lVar2 = *plStack_50;
+  *plStack_50 = lVar2 + -1;
+  if (lVar2 + -1 == 0) {
+    (**(code **)(plStack_50[1] + 0x30))();
+  }
+  if (*(long *)(lVar1 + 0x28) == lStack_38) {
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  plt___stack_chk_fail();
+}
+
+013be694 sub sp,sp,#0x60
+013be698 str x21,[sp, #0x30]
+013be69c stp x20,x19,[sp, #0x40]
+013be6a0 stp x29,x30,[sp, #0x50]
+013be6a4 add x29,sp,#0x50
+013be6a8 mrs x19,tpidr_el0
+013be6ac ldr x8,[x19, #0x28]
+013be6b0 str x8,[sp, #0x28]
+013be6b4 ldr x8,[x0, #0x2d8]
+013be6b8 ldr x8,[x8]
+013be6bc ldr x9,[x8]
+013be6c0 add x9,x9,#0x1
+013be6c4 str x9,[x8]
+013be6c8 adrp x9,0x1f8a000
+013be6cc add x9,x9,#0x5b4
+013be6d0 stp x8,x9,[sp, #0x10]
+013be6d4 ldp x4,x8,[x2, #0x28]
+013be6d8 adrp x9,0x28cf000
+013be6dc ldr x9,[x9, #0x88]
+013be6e0 cmp x8,#0x0
+013be6e4 csel x8,x9,x8,eq
+013be6e8 ldr w9,[x8, #0x20]
+013be6ec ldr x1,[x8, #0x18]
+013be6f0 str w9,[sp, #0xc]
+013be6f4 ldr x3,[x2, #0x20]
+013be6f8 add x8,sp,#0x20
+013be6fc add x0,sp,#0x10
+013be700 add x2,sp,#0xc
+013be704 bl 0x0070cd50
+013be708 ldr x0,[sp, #0x20]
+013be70c ldr x8,[x0]
+013be710 sub x8,x8,#0x1
+013be714 str x8,[x0]
+013be718 cbnz x8,0x013be728
+013be71c ldr x8,[x0, #0x8]
+013be720 ldr x8,[x8, #0x30]
+013be724 blr x8
+013be728 ldr x0,[sp, #0x10]
+013be72c ldr x8,[x0]
+013be730 sub x8,x8,#0x1
+013be734 str x8,[x0]
+013be738 cbnz x8,0x013be748
+013be73c ldr x8,[x0, #0x8]
+013be740 ldr x8,[x8, #0x30]
+013be744 blr x8
+013be748 ldr x8,[x19, #0x28]
+013be74c ldr x9,[sp, #0x28]
+013be750 cmp x8,x9
+013be754 b.ne 0x013be76c
+013be758 ldp x29,x30,[sp, #0x50]
+013be75c ldp x20,x19,[sp, #0x40]
+013be760 ldr x21,[sp, #0x30]
+013be764 add sp,sp,#0x60
+013be768 ret
+013be76c bl 0x006ef630
+
+FUNCTION 013ef5c4 _ZN6mobile6server16IGateClient_Stub13create_entityEPN6google8protobuf13RpcControllerEPKNS0_10EntityInfoEPNS0_4VoidEPNS3_7ClosureE
+
+void _ZN6mobile6server16IGateClient_Stub13create_entityEPN6google8protobuf13RpcControllerEPKNS0_10EntityInfoEPNS0_4VoidEPNS3_7ClosureE
+               (long param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4,
+               undefined8 param_5)
+
+{
+  long lVar1;
+  long *plVar2;
+  code *pcVar3;
+  long lStack_70;
+  undefined8 uStack_68;
+  undefined1 uStack_60;
+  long lStack_58;
+  
+  lVar1 = tpidr_el0;
+  lStack_58 = *(long *)(lVar1 + 0x28);
+  plVar2 = *(long **)(param_1 + 8);
+  pcVar3 = *(code **)(*plVar2 + 0x10);
+  if (lRam0000000003716260 != 2) {
+    uStack_60 = 0;
+    lStack_70 = lRam00000000028c8e70 + 0x10;
+    uStack_68 = uRam00000000028d0ff8;
+    plt__ZN6google8protobuf18GoogleOnceInitImplEPlPNS0_7ClosureE(0x3716260,&lStack_70);
+    plt__ZN6google8protobuf8internal16FunctionClosure0D1Ev(&lStack_70);
+  }
+  (*pcVar3)(plVar2,*(long *)(lRam0000000003716150 + 0x28) + 0xa8,param_2,param_3,param_4,param_5);
+  if (*(long *)(lVar1 + 0x28) == lStack_58) {
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  plt___stack_chk_fail();
+}
+
+013ef5c4 sub sp,sp,#0x70
+013ef5c8 str x25,[sp, #0x20]
+013ef5cc stp x24,x23,[sp, #0x30]
+013ef5d0 stp x22,x21,[sp, #0x40]
+013ef5d4 stp x20,x19,[sp, #0x50]
+013ef5d8 stp x29,x30,[sp, #0x60]
+013ef5dc add x29,sp,#0x60
+013ef5e0 mrs x24,tpidr_el0
+013ef5e4 ldr x8,[x24, #0x28]
+013ef5e8 adrp x9,0x3716000
+013ef5ec add x9,x9,#0x260
+013ef5f0 mov x19,x4
+013ef5f4 str x8,[sp, #0x18]
+013ef5f8 ldr x22,[x0, #0x8]
+013ef5fc mov x20,x3
+013ef600 mov x21,x2
+013ef604 mov x23,x1
+013ef608 ldr x8,[x22]
+013ef60c ldr x25,[x8, #0x10]
+013ef610 ldar x8,[x9]
+013ef614 cmp x8,#0x2
+013ef618 b.eq 0x013ef650
+013ef61c adrp x8,0x28c8000
+013ef620 ldr x8,[x8, #0xe70]
+013ef624 adrp x9,0x28d0000
+013ef628 ldr x9,[x9, #0xff8]
+013ef62c strb wzr,[sp, #0x10]
+013ef630 add x8,x8,#0x10
+013ef634 stp x8,x9,[sp]
+013ef638 adrp x0,0x3716000
+013ef63c add x0,x0,#0x260
+013ef640 mov x1,sp
+013ef644 bl 0x007100e0
+013ef648 mov x0,sp
+013ef64c bl 0x007050f0
+013ef650 adrp x8,0x3716000
+013ef654 ldr x8,[x8, #0x150]
+013ef658 mov x0,x22
+013ef65c mov x2,x23
+013ef660 mov x3,x21
+013ef664 ldr x8,[x8, #0x28]
+013ef668 mov x4,x20
+013ef66c mov x5,x19
+013ef670 add x1,x8,#0xa8
+013ef674 blr x25
+013ef678 ldr x8,[x24, #0x28]
+013ef67c ldr x9,[sp, #0x18]
+013ef680 cmp x8,x9
+013ef684 b.ne 0x013ef6a4
+013ef688 ldp x29,x30,[sp, #0x60]
+013ef68c ldp x20,x19,[sp, #0x50]
+013ef690 ldp x22,x21,[sp, #0x40]
+013ef694 ldp x24,x23,[sp, #0x30]
+013ef698 ldr x25,[sp, #0x20]
+013ef69c add sp,sp,#0x70
+013ef6a0 ret
+013ef6a4 bl 0x006ef630
+
+FUNCTION 013eed80 _ZN6mobile6server11IGateClient10CallMethodEPKN6google8protobuf16MethodDescriptorEPNS3_13RpcControllerEPKNS3_7MessageEPS9_PNS3_7ClosureE
+
+void _ZN6mobile6server11IGateClient10CallMethodEPKN6google8protobuf16MethodDescriptorEPNS3_13RpcControllerEPKNS3_7MessageEPS9_PNS3_7ClosureE
+               (long *param_1,long param_2,undefined8 param_3,undefined8 param_4,undefined8 param_5,
+               undefined8 param_6)
+
+{
+  long lVar1;
+  undefined8 uVar2;
+  code *pcVar3;
+  undefined1 auStack_60 [8];
+  undefined1 auStack_58 [48];
+  long lStack_28;
+  
+  lVar1 = tpidr_el0;
+  lStack_28 = *(long *)(lVar1 + 0x28);
+  switch((param_2 - *(long *)(*(long *)(param_2 + 0x10) + 0x28) >> 3) * 0x6db6db6db6db6db7 &
+         0xffffffff) {
+  case 0:
+    pcVar3 = *(code **)(*param_1 + 0x30);
+    break;
+  case 1:
+    pcVar3 = *(code **)(*param_1 + 0x38);
+    break;
+  case 2:
+    pcVar3 = *(code **)(*param_1 + 0x40);
+    break;
+  case 3:
+    pcVar3 = *(code **)(*param_1 + 0x48);
+    break;
+  case 4:
+    pcVar3 = *(code **)(*param_1 + 0x50);
+    break;
+  case 5:
+    pcVar3 = *(code **)(*param_1 + 0x58);
+    break;
+  case 6:
+    pcVar3 = *(code **)(*param_1 + 0x60);
+    break;
+  case 7:
+    pcVar3 = *(code **)(*param_1 + 0x68);
+    break;
+  case 8:
+    pcVar3 = *(code **)(*param_1 + 0x70);
+    break;
+  case 9:
+    pcVar3 = *(code **)(*param_1 + 0x78);
+    break;
+  default:
+    plt__ZN6google8protobuf8internal10LogMessageC1ENS0_8LogLevelEPKci(auStack_58,3,0x1f8add6,0x9e7);
+    uVar2 = plt__ZN6google8protobuf8internal10LogMessagelsEPKc(auStack_58,0x1f8a999);
+    plt__ZN6google8protobuf8internal11LogFinisheraSERNS1_10LogMessageE(auStack_60,uVar2);
+    plt__ZN6google8protobuf8internal10LogMessageD1Ev(auStack_58);
+    goto LAB_013eeea8;
+  }
+  (*pcVar3)(param_1,param_3,param_4,param_5,param_6);
+LAB_013eeea8:
+  if (*(long *)(lVar1 + 0x28) != lStack_28) {
+                    /* WARNING: Subroutine does not return */
+    plt___stack_chk_fail();
+  }
+  return;
+}
+
+013eed80 sub sp,sp,#0x60
+013eed84 str x19,[sp, #0x40]
+013eed88 stp x29,x30,[sp, #0x50]
+013eed8c add x29,sp,#0x50
+013eed90 mrs x19,tpidr_el0
+013eed94 ldr x8,[x19, #0x28]
+013eed98 mov x9,#0x6db7
+013eed9c movk x9,#0xb6db, LSL #16
+013eeda0 movk x9,#0xdb6d, LSL #32
+013eeda4 stur x8,[x29, #-0x18]
+013eeda8 ldr x8,[x1, #0x10]
+013eedac movk x9,#0x6db6, LSL #48
+013eedb0 ldr x8,[x8, #0x28]
+013eedb4 sub x8,x1,x8
+013eedb8 asr x8,x8,#0x3
+013eedbc mul x8,x8,x9
+013eedc0 cmp w8,#0x9
+013eedc4 b.hi 0x013eedec
+013eedc8 adrp x9,0x1f8a000
+013eedcc and x8,x8,#0xffffffff
+013eedd0 add x9,x9,#0xd4c
+013eedd4 ldrsw x8,[x9, x8, LSL #0x2]
+013eedd8 add x8,x8,x9
+013eeddc br x8
+013eedec adrp x2,0x1f8a000
+013eedf0 add x2,x2,#0xdd6
+013eedf4 add x0,sp,#0x8
+013eedf8 orr w1,wzr,#0x3
+013eedfc mov w3,#0x9e7
+013eee00 bl 0x006f5150
+013eee04 adrp x1,0x1f8a000
+013eee08 add x1,x1,#0x999
+013eee0c add x0,sp,#0x8
+013eee10 bl 0x006eb920
+013eee14 mov x1,x0
+013eee18 mov x0,sp
+013eee1c bl 0x0070e4b0
+013eee20 add x0,sp,#0x8
+013eee24 bl 0x006fb1c0
+013eee28 b 0x013eeea8
+013eeea8 ldr x8,[x19, #0x28]
+013eeeac ldur x9,[x29, #-0x18]
+013eeeb0 cmp x8,x9
+013eeeb4 b.ne 0x013eeec8
+013eeeb8 ldp x29,x30,[sp, #0x50]
+013eeebc ldr x19,[sp, #0x40]
+013eeec0 add sp,sp,#0x60
+013eeec4 ret
+013eeec8 bl 0x006ef630
+
+FUNCTION 013fec20 _ZNK6mobile6server10EntityInfo13IsInitializedEv
+
+undefined8 _ZNK6mobile6server10EntityInfo13IsInitializedEv(void)
+
+{
+  return 1;
+}
+
+013fec20 mov w0,#0x1
+013fec24 ret
+
+FUNCTION 013f6094 _ZNK6mobile6server10Md5OrIndex13IsInitializedEv
+
+undefined8 _ZNK6mobile6server10Md5OrIndex13IsInitializedEv(void)
+
+{
+  return 1;
+}
+
+013f6094 mov w0,#0x1
+013f6098 ret
+
+FUNCTION 013dd42c _ZN5async15mb_gate_service18send_create_entityERKN5boost6python5tupleE
+
+void _ZN5async15mb_gate_service18send_create_entityERKN5boost6python5tupleE
+               (long param_1,ulong param_2)
+
+{
+  int iVar1;
+  long lVar2;
+  undefined8 *puVar3;
+  undefined8 *puVar4;
+  bool bVar5;
+  ulong *puVar6;
+  int *piVar7;
+  undefined8 uVar8;
+  long lVar9;
+  ulong uVar10;
+  ulong uVar11;
+  ulong uVar12;
+  ulong uVar13;
+  undefined4 uStack_224;
+  long *plStack_220;
+  long *plStack_218;
+  ulong uStack_210;
+  ulong uStack_208;
+  ulong uStack_200;
+  long *plStack_1f0;
+  long *plStack_1e8;
+  ulong uStack_1e0;
+  ulong uStack_1d8;
+  ulong uStack_1d0;
+  long *plStack_1c0;
+  long *plStack_1b8;
+  long *plStack_1b0;
+  undefined1 auStack_1a8 [16];
+  int aiStack_198 [2];
+  long *plStack_190;
+  long *plStack_188;
+  ulong uStack_180;
+  ulong uStack_178;
+  ulong uStack_170;
+  long *aplStack_168 [2];
+  uint uStack_158;
+  ulong *puStack_148;
+  ulong *puStack_140;
+  long lStack_138;
+  long *plStack_130;
+  undefined1 auStack_120 [16];
+  byte abStack_110 [16];
+  undefined8 uStack_100;
+  long *plStack_f0;
+  undefined1 auStack_e0 [16];
+  byte abStack_d0 [16];
+  undefined8 uStack_c0;
+  long *plStack_b0;
+  undefined1 auStack_a0 [16];
+  byte abStack_90 [16];
+  undefined8 uStack_80;
+  long lStack_68;
+  
+  lVar2 = tpidr_el0;
+  lStack_68 = *(long *)(lVar2 + 0x28);
+  uStack_1e0 = uStack_1e0 & 0xffffffff00000000;
+  plt__ZNK5boost6python3api16object_operatorsINS1_6objectEEixIiEENS1_5proxyINS1_19const_item_policiesEEERKT_
+            (&plStack_190,param_2,&uStack_1e0);
+  plt__ZN5boost6python3api7getitemERKNS1_6objectES4_(aplStack_168,&plStack_190,&plStack_188);
+  puVar3 = puRam00000000028cd3d8;
+  plStack_b0 = aplStack_168[0];
+  auStack_a0 = plt__ZN5boost6python9converter25rvalue_from_python_stage1EP7_objectRKNS1_12registrationE
+                         (aplStack_168[0],*puRam00000000028cd3d8);
+  puVar6 = auStack_a0._0_8_;
+  if (puVar6 != (ulong *)abStack_90) {
+    puVar6 = (ulong *)plt__ZN5boost6python9converter25rvalue_from_python_stage2EP7_objectRNS1_30rvalue_from_python_stage1_dataERKNS1_12registrationE
+                                (plStack_b0,auStack_a0,*puVar3);
+  }
+  uStack_178 = 0;
+  uStack_170 = 0;
+  uStack_180 = 0;
+  if ((*puVar6 & 1) != 0) {
+    uVar10 = puVar6[1];
+    if (uVar10 < 0xfffffffffffffff0) {
+      uVar11 = puVar6[2];
+      if (uVar10 < 0x17) {
+        uVar12 = (ulong)&uStack_180 | 1;
+        uStack_180 = (uVar10 & 0x7f) << 1;
+        if (uVar10 != 0) goto LAB_013dd540;
+      }
+      else {
+        uVar13 = uVar10 + 0x10 & 0xfffffffffffffff0;
+        uVar12 = plt__Znwm(uVar13);
+        uStack_180 = uVar13 | 1;
+        uStack_178 = uVar10;
+        uStack_170 = uVar12;
+LAB_013dd540:
+        plt_memcpy(uVar12,uVar11,uVar10);
+      }
+      *(undefined1 *)(uVar12 + uVar10) = 0;
+      goto LAB_013dd554;
+    }
+    func_0x0076676c(&uStack_180);
+LAB_013ddbd0:
+    func_0x0076676c(&uStack_1e0);
+    goto LAB_013ddbd8;
+  }
+  uStack_170 = puVar6[2];
+  uStack_178 = puVar6[1];
+  uStack_180 = *puVar6;
+LAB_013dd554:
+  if (((byte *)auStack_a0._0_8_ == abStack_90) && ((abStack_90[0] & 1) != 0)) {
+    plt__ZdlPv(uStack_80);
+  }
+  lVar9 = *aplStack_168[0];
+  *aplStack_168[0] = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(aplStack_168[0][1] + 0x30))();
+  }
+  lVar9 = *plStack_188;
+  *plStack_188 = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(plStack_188[1] + 0x30))();
+  }
+  lVar9 = *plStack_190;
+  *plStack_190 = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(plStack_190[1] + 0x30))();
+  }
+  uStack_1e0 = CONCAT44(uStack_1e0._4_4_,1);
+  plt__ZNK5boost6python3api16object_operatorsINS1_6objectEEixIiEENS1_5proxyINS1_19const_item_policiesEEERKT_
+            (&plStack_1c0,param_2,&uStack_1e0);
+  plt__ZN5boost6python3api7getitemERKNS1_6objectES4_(aplStack_168,&plStack_1c0,&plStack_1b8);
+  puVar4 = puRam00000000028d1b40;
+  plStack_1b0 = aplStack_168[0];
+  auStack_1a8 = plt__ZN5boost6python9converter25rvalue_from_python_stage1EP7_objectRKNS1_12registrationE
+                          (aplStack_168[0],*puRam00000000028d1b40);
+  piVar7 = auStack_1a8._0_8_;
+  if (piVar7 != aiStack_198) {
+    piVar7 = (int *)plt__ZN5boost6python9converter25rvalue_from_python_stage2EP7_objectRNS1_30rvalue_from_python_stage1_dataERKNS1_12registrationE
+                              (plStack_1b0,auStack_1a8,*puVar4);
+  }
+  iVar1 = *piVar7;
+  lVar9 = *aplStack_168[0];
+  *aplStack_168[0] = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(aplStack_168[0][1] + 0x30))(aplStack_168[0]);
+  }
+  lVar9 = *plStack_1b8;
+  *plStack_1b8 = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(plStack_1b8[1] + 0x30))();
+  }
+  lVar9 = *plStack_1c0;
+  *plStack_1c0 = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(plStack_1c0[1] + 0x30))();
+  }
+  uStack_210 = CONCAT44(uStack_210._4_4_,2);
+  plt__ZNK5boost6python3api16object_operatorsINS1_6objectEEixIiEENS1_5proxyINS1_19const_item_policiesEEERKT_
+            (&plStack_1f0,param_2,&uStack_210);
+  plt__ZN5boost6python3api7getitemERKNS1_6objectES4_(aplStack_168,&plStack_1f0,&plStack_1e8);
+  plStack_f0 = aplStack_168[0];
+  auStack_e0 = plt__ZN5boost6python9converter25rvalue_from_python_stage1EP7_objectRKNS1_12registrationE
+                         (aplStack_168[0],*puVar3);
+  puVar6 = auStack_e0._0_8_;
+  if (puVar6 != (ulong *)abStack_d0) {
+    puVar6 = (ulong *)plt__ZN5boost6python9converter25rvalue_from_python_stage2EP7_objectRNS1_30rvalue_from_python_stage1_dataERKNS1_12registrationE
+                                (plStack_f0,auStack_e0,*puVar3);
+  }
+  uStack_1d8 = 0;
+  uStack_1d0 = 0;
+  uStack_1e0 = 0;
+  if ((*puVar6 & 1) == 0) {
+    uStack_1d0 = puVar6[2];
+    uStack_1d8 = puVar6[1];
+    uStack_1e0 = *puVar6;
+  }
+  else {
+    uVar10 = puVar6[1];
+    if (0xffffffffffffffef < uVar10) goto LAB_013ddbd0;
+    uVar11 = puVar6[2];
+    if (uVar10 < 0x17) {
+      uVar12 = (ulong)&uStack_1e0 | 1;
+      uStack_1e0 = (uVar10 & 0x7f) << 1;
+      if (uVar10 != 0) goto LAB_013dd778;
+    }
+    else {
+      uVar13 = uVar10 + 0x10 & 0xfffffffffffffff0;
+      uVar12 = plt__Znwm(uVar13);
+      uStack_1e0 = uVar13 | 1;
+      uStack_1d8 = uVar10;
+      uStack_1d0 = uVar12;
+LAB_013dd778:
+      plt_memcpy(uVar12,uVar11,uVar10);
+    }
+    *(undefined1 *)(uVar12 + uVar10) = 0;
+  }
+  if (((byte *)auStack_e0._0_8_ == abStack_d0) && ((abStack_d0[0] & 1) != 0)) {
+    plt__ZdlPv(uStack_c0);
+  }
+  lVar9 = *aplStack_168[0];
+  *aplStack_168[0] = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(aplStack_168[0][1] + 0x30))();
+  }
+  lVar9 = *plStack_1e8;
+  *plStack_1e8 = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(plStack_1e8[1] + 0x30))();
+  }
+  lVar9 = *plStack_1f0;
+  *plStack_1f0 = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(plStack_1f0[1] + 0x30))();
+  }
+  uStack_224 = 3;
+  plt__ZNK5boost6python3api16object_operatorsINS1_6objectEEixIiEENS1_5proxyINS1_19const_item_policiesEEERKT_
+            (&plStack_220,param_2,&uStack_224);
+  plt__ZN5boost6python3api7getitemERKNS1_6objectES4_(aplStack_168,&plStack_220,&plStack_218);
+  plStack_130 = aplStack_168[0];
+  auStack_120 = plt__ZN5boost6python9converter25rvalue_from_python_stage1EP7_objectRKNS1_12registrationE
+                          (aplStack_168[0],*puVar3);
+  puVar6 = auStack_120._0_8_;
+  if (puVar6 != (ulong *)abStack_110) {
+    puVar6 = (ulong *)plt__ZN5boost6python9converter25rvalue_from_python_stage2EP7_objectRNS1_30rvalue_from_python_stage1_dataERKNS1_12registrationE
+                                (plStack_130,auStack_120,*puVar3);
+  }
+  uStack_208 = 0;
+  uStack_200 = 0;
+  uStack_210 = 0;
+  if ((*puVar6 & 1) == 0) {
+    uStack_200 = puVar6[2];
+    uStack_208 = puVar6[1];
+    uStack_210 = *puVar6;
+    goto LAB_013dd8f0;
+  }
+  param_2 = puVar6[1];
+  if (0xffffffffffffffef < param_2) {
+LAB_013ddbd8:
+    uVar8 = func_0x0076676c(&uStack_210);
+    plt__ZdlPv(param_2);
+    plt__ZN6mobile6server10EntityInfoD1Ev(aplStack_168);
+    if ((uStack_210 & 1) != 0) {
+      plt__ZdlPv(uStack_200);
+    }
+    if ((uStack_1e0 & 1) != 0) {
+      plt__ZdlPv(uStack_1d0);
+    }
+    if ((uStack_180 & 1) != 0) {
+      plt__ZdlPv(uStack_170);
+    }
+                    /* WARNING: Subroutine does not return */
+    plt__Unwind_Resume(uVar8);
+  }
+  uVar10 = puVar6[2];
+  if (param_2 < 0x17) {
+    uVar11 = (ulong)&uStack_210 | 1;
+    uStack_210 = (param_2 & 0x7f) << 1;
+    if (param_2 != 0) goto LAB_013dd8dc;
+  }
+  else {
+    uVar12 = param_2 + 0x10 & 0xfffffffffffffff0;
+    uVar11 = plt__Znwm(uVar12);
+    uStack_210 = uVar12 | 1;
+    uStack_208 = param_2;
+    uStack_200 = uVar11;
+LAB_013dd8dc:
+    plt_memcpy(uVar11,uVar10,param_2);
+  }
+  *(undefined1 *)(uVar11 + param_2) = 0;
+LAB_013dd8f0:
+  if (((byte *)auStack_120._0_8_ == abStack_110) && ((abStack_110[0] & 1) != 0)) {
+    plt__ZdlPv(uStack_100);
+  }
+  lVar9 = *aplStack_168[0];
+  *aplStack_168[0] = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(aplStack_168[0][1] + 0x30))();
+  }
+  lVar9 = *plStack_218;
+  *plStack_218 = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(plStack_218[1] + 0x30))();
+  }
+  lVar9 = *plStack_220;
+  *plStack_220 = lVar9 + -1;
+  if (lVar9 + -1 == 0) {
+    (**(code **)(plStack_220[1] + 0x30))();
+  }
+  plt__ZN6mobile6server10EntityInfoC1Ev(aplStack_168);
+  uVar10 = uStack_180 >> 1 & 0x7f;
+  if ((uStack_180 & 1) != 0) {
+    uVar10 = uStack_178;
+  }
+  if (uVar10 != 0) {
+    uStack_158 = uStack_158 | 2;
+    if (lStack_138 == 0) {
+      lVar9 = plt__Znwm(0x28);
+      plt__ZN6mobile6server10Md5OrIndexC1Ev(lVar9);
+      lStack_138 = lVar9;
+    }
+    puVar6 = *(ulong **)(lStack_138 + 0x18);
+    bVar5 = puVar6 == puRam00000000028d2a70;
+    *(uint *)(lStack_138 + 0x10) = *(uint *)(lStack_138 + 0x10) | 1;
+    if (bVar5) {
+      plt__ZN6google8protobuf8internal14ArenaStringPtr21CreateInstanceNoArenaEPKNSt6__ndk112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE
+                ((ulong *)(lStack_138 + 0x18),&uStack_180);
+    }
+    else if (puVar6 != &uStack_180) {
+      uVar10 = uStack_180 >> 1 & 0x7f;
+      uVar11 = (ulong)&uStack_180 | 1;
+      if ((uStack_180 & 1) != 0) {
+        uVar10 = uStack_178;
+        uVar11 = uStack_170;
+      }
+      func_0x0076c364(puVar6,uVar11,uVar10);
+    }
+  }
+  if (iVar1 != 0) {
+    uStack_158 = uStack_158 | 2;
+    if (lStack_138 == 0) {
+      lVar9 = plt__Znwm(0x28);
+      plt__ZN6mobile6server10Md5OrIndexC1Ev(lVar9);
+      lStack_138 = lVar9;
+    }
+    *(int *)(lStack_138 + 0x20) = iVar1;
+    *(uint *)(lStack_138 + 0x10) = *(uint *)(lStack_138 + 0x10) | 2;
+  }
+  uVar10 = uStack_1e0 >> 1 & 0x7f;
+  if ((uStack_1e0 & 1) != 0) {
+    uVar10 = uStack_1d8;
+  }
+  if (uVar10 != 0) {
+    uStack_158 = uStack_158 | 4;
+    if (puStack_148 == puRam00000000028d2a70) {
+      plt__ZN6google8protobuf8internal14ArenaStringPtr21CreateInstanceNoArenaEPKNSt6__ndk112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE
+                (&puStack_148,&uStack_1e0);
+    }
+    else if (puStack_148 != &uStack_1e0) {
+      uVar10 = (ulong)&uStack_1e0 | 1;
+      if ((uStack_1e0 & 1) != 0) {
+        uVar10 = uStack_1d0;
+      }
+      func_0x0076c364(puStack_148,uVar10);
+    }
+  }
+  uVar10 = uStack_210 >> 1 & 0x7f;
+  if ((uStack_210 & 1) != 0) {
+    uVar10 = uStack_208;
+  }
+  if (uVar10 != 0) {
+    uStack_158 = uStack_158 | 8;
+    if (puStack_140 == puRam00000000028d2a70) {
+      plt__ZN6google8protobuf8internal14ArenaStringPtr21CreateInstanceNoArenaEPKNSt6__ndk112basic_stringIcNS3_11char_traitsIcEENS3_9allocatorIcEEEE
+                (&puStack_140,&uStack_210);
+    }
+    else if (puStack_140 != &uStack_210) {
+      uVar10 = (ulong)&uStack_210 | 1;
+      if ((uStack_210 & 1) != 0) {
+        uVar10 = uStack_200;
+      }
+      func_0x0076c364(puStack_140,uVar10);
+    }
+  }
+  plt__ZN6mobile6server16IGateClient_Stub13create_entityEPN6google8protobuf13RpcControllerEPKNS0_10EntityInfoEPNS0_4VoidEPNS3_7ClosureE
+            (param_1 + 0x300,0,aplStack_168,0,0);
+  plt__ZN6mobile6server10EntityInfoD1Ev(aplStack_168);
+  if ((uStack_210 & 1) != 0) {
+    plt__ZdlPv(uStack_200);
+  }
+  if ((uStack_1e0 & 1) != 0) {
+    plt__ZdlPv(uStack_1d0);
+  }
+  if ((uStack_180 & 1) != 0) {
+    plt__ZdlPv(uStack_170);
+  }
+  if (*(long *)(lVar2 + 0x28) != lStack_68) {
+                    /* WARNING: Subroutine does not return */
+    plt___stack_chk_fail();
+  }
+  return;
+}
+
+013dd42c stp x28,x27,[sp, #-0x60]!
+013dd430 stp x26,x25,[sp, #0x10]
+013dd434 stp x24,x23,[sp, #0x20]
+013dd438 stp x22,x21,[sp, #0x30]
+013dd43c stp x20,x19,[sp, #0x40]
+013dd440 stp x29,x30,[sp, #0x50]
+013dd444 add x29,sp,#0x50
+013dd448 sub sp,sp,#0x1e0
+013dd44c mrs x26,tpidr_el0
+013dd450 ldr x8,[x26, #0x28]
+013dd454 mov x20,x1
+013dd458 add x25,sp,#0x90
+013dd45c mov x21,x0
+013dd460 str x8,[x25, #0x148]
+013dd464 add x8,sp,#0xb0
+013dd468 add x1,sp,#0x60
+013dd46c mov x0,x20
+013dd470 str wzr,[sp, #0x60]
+013dd474 add x19,sp,#0xb0
+013dd478 bl 0x006f9d80
+013dd47c add x1,x19,#0x8
+013dd480 add x8,sp,#0xd8
+013dd484 add x0,sp,#0xb0
+013dd488 bl 0x006efcf0
+013dd48c str x21,[sp, #0x8]
+013dd490 adrp x28,0x28cd000
+013dd494 ldr x0,[x25, #0x48]
+013dd498 ldr x28,[x28, #0x3d8]
+013dd49c str x0,[x25, #0x100]
+013dd4a0 ldr x1,[x28]
+013dd4a4 bl 0x006f7260
+013dd4a8 sub x8,x29,#0xa0
+013dd4ac add x27,x8,#0x20
+013dd4b0 cmp x0,x27
+013dd4b4 stp x0,x1,[x25, #0x110]
+013dd4b8 b.eq 0x013dd4cc
+013dd4bc ldr x0,[x25, #0x100]
+013dd4c0 ldr x2,[x28]
+013dd4c4 add x1,x8,#0x10
+013dd4c8 bl 0x00713930
+013dd4cc stp xzr,xzr,[x25, #0x38]
+013dd4d0 str xzr,[x25, #0x30]
+013dd4d4 ldrb w8,[x0]
+013dd4d8 tbnz w8,#0x0,0x013dd4f0
+013dd4dc ldr x8,[x0, #0x10]
+013dd4e0 str x8,[x25, #0x40]
+013dd4e4 ldr q0,[x0]
+013dd4e8 str q0,[x25, #0x30]
+013dd4ec b 0x013dd554
+013dd4f0 ldr x21,[x0, #0x8]
+013dd4f4 cmn x21,#0x10
+013dd4f8 b.cs 0x013ddbc8
+013dd4fc ldr x22,[x0, #0x10]
+013dd500 cmp x21,#0x17
+013dd504 b.cs 0x013dd520
+013dd508 add x9,sp,#0xc0
+013dd50c lsl x8,x21,#0x1
+013dd510 orr x23,x9,#0x1
+013dd514 strb w8,[sp, #0xc0]
+013dd518 cbnz x21,0x013dd540
+013dd51c b 0x013dd550
+013dd520 add x8,x21,#0x10
+013dd524 and x24,x8,#-0x10
+013dd528 mov x0,x24
+013dd52c bl 0x006f53c0
+013dd530 mov x23,x0
+013dd534 orr x8,x24,#0x1
+013dd538 stp x21,x23,[x25, #0x38]
+013dd53c str x8,[x25, #0x30]
+013dd540 mov x0,x23
+013dd544 mov x1,x22
+013dd548 mov x2,x21
+013dd54c bl 0x00710a20
+013dd550 strb wzr,[x23, x21]
+013dd554 ldr x8,[x25, #0x110]
+013dd558 cmp x8,x27
+013dd55c b.ne 0x013dd570
+013dd560 ldurb w8,[x29, #-0x80]
+013dd564 tbz w8,#0x0,0x013dd570
+013dd568 ldr x0,[x25, #0x130]
+013dd56c bl 0x006f5e90
+013dd570 ldr x0,[x25, #0x48]
+013dd574 ldr x8,[x0]
+013dd578 sub x8,x8,#0x1
+013dd57c str x8,[x0]
+013dd580 cbnz x8,0x013dd590
+013dd584 ldr x8,[x0, #0x8]
+013dd588 ldr x8,[x8, #0x30]
+013dd58c blr x8
+013dd590 ldr x0,[x25, #0x28]
+013dd594 ldr x8,[x0]
+013dd598 sub x8,x8,#0x1
+013dd59c str x8,[x0]
+013dd5a0 cbnz x8,0x013dd5b0
+013dd5a4 ldr x8,[x0, #0x8]
+013dd5a8 ldr x8,[x8, #0x30]
+013dd5ac blr x8
+013dd5b0 ldr x0,[x25, #0x20]
+013dd5b4 ldr x8,[x0]
+013dd5b8 sub x8,x8,#0x1
+013dd5bc str x8,[x0]
+013dd5c0 cbnz x8,0x013dd5d0
+013dd5c4 ldr x8,[x0, #0x8]
+013dd5c8 ldr x8,[x8, #0x30]
+013dd5cc blr x8
+013dd5d0 mov w8,#0x1
+013dd5d4 str w8,[sp, #0x60]
+013dd5d8 add x8,sp,#0x80
+013dd5dc add x1,sp,#0x60
+013dd5e0 mov x0,x20
+013dd5e4 add x19,sp,#0x80
+013dd5e8 bl 0x006f9d80
+013dd5ec add x1,x19,#0x8
+013dd5f0 add x8,sp,#0xd8
+013dd5f4 add x0,sp,#0x80
+013dd5f8 bl 0x006efcf0
+013dd5fc adrp x19,0x28d1000
+013dd600 ldr x0,[x25, #0x48]
+013dd604 ldr x19,[x19, #0xb40]
+013dd608 str x0,[sp, #0x90]
+013dd60c ldr x1,[x19]
+013dd610 bl 0x006f7260
+013dd614 add x8,sp,#0x90
+013dd618 add x9,x8,#0x18
+013dd61c cmp x0,x9
+013dd620 str x0,[sp, #0x98]
+013dd624 str x1,[x25, #0x10]
+013dd628 b.eq 0x013dd63c
+013dd62c ldr x0,[sp, #0x90]
+013dd630 ldr x2,[x19]
+013dd634 add x1,x8,#0x8
+013dd638 bl 0x00713930
+013dd63c ldr x8,[x25, #0x48]
+013dd640 ldr w27,[x0]
+013dd644 ldr x9,[x8]
+013dd648 sub x9,x9,#0x1
+013dd64c str x9,[x8]
+013dd650 cbnz x9,0x013dd664
+013dd654 ldr x9,[x8, #0x8]
+013dd658 ldr x9,[x9, #0x30]
+013dd65c mov x0,x8
+013dd660 blr x9
+013dd664 ldr x0,[sp, #0x88]
+013dd668 ldr x8,[x0]
+013dd66c sub x8,x8,#0x1
+013dd670 str x8,[x0]
+013dd674 cbnz x8,0x013dd684
+013dd678 ldr x8,[x0, #0x8]
+013dd67c ldr x8,[x8, #0x30]
+013dd680 blr x8
+013dd684 ldr x0,[sp, #0x80]
+013dd688 ldr x8,[x0]
+013dd68c sub x8,x8,#0x1
+013dd690 str x8,[x0]
+013dd694 cbnz x8,0x013dd6a4
+013dd698 ldr x8,[x0, #0x8]
+013dd69c ldr x8,[x8, #0x30]
+013dd6a0 blr x8
+013dd6a4 mov w8,#0x2
+013dd6a8 str w8,[sp, #0x30]
+013dd6ac add x8,sp,#0x50
+013dd6b0 add x1,sp,#0x30
+013dd6b4 mov x0,x20
+013dd6b8 add x19,sp,#0x50
+013dd6bc bl 0x006f9d80
+013dd6c0 add x1,x19,#0x8
+013dd6c4 add x8,sp,#0xd8
+013dd6c8 add x0,sp,#0x50
+013dd6cc bl 0x006efcf0
+013dd6d0 ldr x0,[x25, #0x48]
+013dd6d4 ldr x1,[x28]
+013dd6d8 str x0,[x25, #0xc0]
+013dd6dc bl 0x006f7260
+013dd6e0 sub x8,x29,#0xe0
+013dd6e4 add x19,x8,#0x20
+013dd6e8 cmp x0,x19
+013dd6ec stp x0,x1,[x25, #0xd0]
+013dd6f0 b.eq 0x013dd704
+013dd6f4 ldr x0,[x25, #0xc0]
+013dd6f8 ldr x2,[x28]
+013dd6fc add x1,x8,#0x10
+013dd700 bl 0x00713930
+013dd704 stp xzr,xzr,[sp, #0x68]
+013dd708 str xzr,[sp, #0x60]
+013dd70c ldrb w8,[x0]
+013dd710 tbnz w8,#0x0,0x013dd728
+013dd714 ldr x8,[x0, #0x10]
+013dd718 str x8,[sp, #0x70]
+013dd71c ldr q0,[x0]
+013dd720 str q0,[sp, #0x60]
+013dd724 b 0x013dd78c
+013dd728 ldr x21,[x0, #0x8]
+013dd72c cmn x21,#0x10
+013dd730 b.cs 0x013ddbd0
+013dd734 ldr x22,[x0, #0x10]
+013dd738 cmp x21,#0x17
+013dd73c b.cs 0x013dd758
+013dd740 add x9,sp,#0x60
+013dd744 lsl x8,x21,#0x1
+013dd748 orr x23,x9,#0x1
+013dd74c strb w8,[sp, #0x60]
+013dd750 cbnz x21,0x013dd778
+013dd754 b 0x013dd788
+013dd758 add x8,x21,#0x10
+013dd75c and x24,x8,#-0x10
+013dd760 mov x0,x24
+013dd764 bl 0x006f53c0
+013dd768 mov x23,x0
+013dd76c orr x8,x24,#0x1
+013dd770 stp x21,x23,[sp, #0x68]
+013dd774 str x8,[sp, #0x60]
+013dd778 mov x0,x23
+013dd77c mov x1,x22
+013dd780 mov x2,x21
+013dd784 bl 0x00710a20
+013dd788 strb wzr,[x23, x21]
+013dd78c ldr x8,[x25, #0xd0]
+013dd790 cmp x8,x19
+013dd794 b.ne 0x013dd7a8
+013dd798 ldurb w8,[x29, #-0xc0]
+013dd79c tbz w8,#0x0,0x013dd7a8
+013dd7a0 ldr x0,[x25, #0xf0]
+013dd7a4 bl 0x006f5e90
+013dd7a8 ldr x0,[x25, #0x48]
+013dd7ac ldr x8,[x0]
+013dd7b0 sub x8,x8,#0x1
+013dd7b4 str x8,[x0]
+013dd7b8 cbnz x8,0x013dd7c8
+013dd7bc ldr x8,[x0, #0x8]
+013dd7c0 ldr x8,[x8, #0x30]
+013dd7c4 blr x8
+013dd7c8 ldr x0,[sp, #0x58]
+013dd7cc ldr x8,[x0]
+013dd7d0 sub x8,x8,#0x1
+013dd7d4 str x8,[x0]
+013dd7d8 cbnz x8,0x013dd7e8
+013dd7dc ldr x8,[x0, #0x8]
+013dd7e0 ldr x8,[x8, #0x30]
+013dd7e4 blr x8
+013dd7e8 ldr x0,[sp, #0x50]
+013dd7ec ldr x8,[x0]
+013dd7f0 sub x8,x8,#0x1
+013dd7f4 str x8,[x0]
+013dd7f8 cbnz x8,0x013dd808
+013dd7fc ldr x8,[x0, #0x8]
+013dd800 ldr x8,[x8, #0x30]
+013dd804 blr x8
+013dd808 orr w8,wzr,#0x3
+013dd80c str w8,[sp, #0x1c]
+013dd810 add x8,sp,#0x20
+013dd814 add x1,sp,#0x1c
+013dd818 mov x0,x20
+013dd81c add x19,sp,#0x20
+013dd820 bl 0x006f9d80
+013dd824 add x1,x19,#0x8
+013dd828 add x8,sp,#0xd8
+013dd82c add x0,sp,#0x20
+013dd830 bl 0x006efcf0
+013dd834 ldr x0,[x25, #0x48]
+013dd838 ldr x1,[x28]
+013dd83c str x0,[x25, #0x80]
+013dd840 bl 0x006f7260
+013dd844 add x8,sp,#0x110
+013dd848 add x19,x8,#0x20
+013dd84c cmp x0,x19
+013dd850 stp x0,x1,[x25, #0x90]
+013dd854 b.eq 0x013dd868
+013dd858 ldr x0,[x25, #0x80]
+013dd85c ldr x2,[x28]
+013dd860 add x1,x8,#0x10
+013dd864 bl 0x00713930
+013dd868 stp xzr,xzr,[sp, #0x38]
+013dd86c str xzr,[sp, #0x30]
+013dd870 ldrb w8,[x0]
+013dd874 tbnz w8,#0x0,0x013dd88c
+013dd878 ldr x8,[x0, #0x10]
+013dd87c str x8,[sp, #0x40]
+013dd880 ldr q0,[x0]
+013dd884 str q0,[sp, #0x30]
+013dd888 b 0x013dd8f0
+013dd88c ldr x20,[x0, #0x8]
+013dd890 cmn x20,#0x10
+013dd894 b.cs 0x013ddbd8
+013dd898 ldr x21,[x0, #0x10]
+013dd89c cmp x20,#0x17
+013dd8a0 b.cs 0x013dd8bc
+013dd8a4 add x9,sp,#0x30
+013dd8a8 lsl x8,x20,#0x1
+013dd8ac orr x22,x9,#0x1
+013dd8b0 strb w8,[sp, #0x30]
+013dd8b4 cbnz x20,0x013dd8dc
+013dd8b8 b 0x013dd8ec
+013dd8bc add x8,x20,#0x10
+013dd8c0 and x23,x8,#-0x10
+013dd8c4 mov x0,x23
+013dd8c8 bl 0x006f53c0
+013dd8cc mov x22,x0
+013dd8d0 orr x8,x23,#0x1
+013dd8d4 stp x20,x22,[sp, #0x38]
+013dd8d8 str x8,[sp, #0x30]
+013dd8dc mov x0,x22
+013dd8e0 mov x1,x21
+013dd8e4 mov x2,x20
+013dd8e8 bl 0x00710a20
+013dd8ec strb wzr,[x22, x20]
+013dd8f0 ldr x8,[x25, #0x90]
+013dd8f4 cmp x8,x19
+013dd8f8 b.ne 0x013dd90c
+013dd8fc ldrb w8,[sp, #0x130]
+013dd900 tbz w8,#0x0,0x013dd90c
+013dd904 ldr x0,[x25, #0xb0]
+013dd908 bl 0x006f5e90
+013dd90c ldr x0,[x25, #0x48]
+013dd910 ldr x8,[x0]
+013dd914 sub x8,x8,#0x1
+013dd918 str x8,[x0]
+013dd91c cbnz x8,0x013dd92c
+013dd920 ldr x8,[x0, #0x8]
+013dd924 ldr x8,[x8, #0x30]
+013dd928 blr x8
+013dd92c ldr x0,[sp, #0x28]
+013dd930 ldr x8,[x0]
+013dd934 sub x8,x8,#0x1
+013dd938 str x8,[x0]
+013dd93c cbnz x8,0x013dd94c
+013dd940 ldr x8,[x0, #0x8]
+013dd944 ldr x8,[x8, #0x30]
+013dd948 blr x8
+013dd94c ldr x0,[sp, #0x20]
+013dd950 ldr x8,[x0]
+013dd954 sub x8,x8,#0x1
+013dd958 str x8,[x0]
+013dd95c cbnz x8,0x013dd96c
+013dd960 ldr x8,[x0, #0x8]
+013dd964 ldr x8,[x8, #0x30]
+013dd968 blr x8
+013dd96c add x0,sp,#0xd8
+013dd970 bl 0x006f8ba0
+013dd974 ldrb w8,[sp, #0xc0]
+013dd978 ldr x9,[x25, #0x38]
+013dd97c lsr x10,x8,#0x1
+013dd980 tst w8,#0x1
+013dd984 csel x8,x10,x9,eq
+013dd988 cbz x8,0x013dda04
+013dd98c ldr w8,[sp, #0xe8]
+013dd990 orr w8,w8,#0x2
+013dd994 str w8,[sp, #0xe8]
+013dd998 ldr x20,[x25, #0x78]
+013dd99c cbnz x20,0x013dd9b8
+013dd9a0 mov w0,#0x28
+013dd9a4 bl 0x006f53c0
+013dd9a8 mov x20,x0
+013dd9ac mov x0,x20
+013dd9b0 bl 0x006fd120
+013dd9b4 str x20,[x25, #0x78]
+013dd9b8 ldr x0,[x20, #0x18]!
+013dd9bc adrp x9,0x28d2000
+013dd9c0 ldur w8,[x20, #-0x8]
+013dd9c4 ldr x9,[x9, #0xa70]
+013dd9c8 orr w8,w8,#0x1
+013dd9cc cmp x0,x9
+013dd9d0 stur w8,[x20, #-0x8]
+013dd9d4 b.eq 0x013ddaa0
+013dd9d8 add x8,sp,#0xc0
+013dd9dc cmp x0,x8
+013dd9e0 b.eq 0x013dda04
+013dd9e4 ldrb w9,[sp, #0xc0]
+013dd9e8 ldp x10,x11,[x25, #0x38]
+013dd9ec orr x8,x8,#0x1
+013dd9f0 tst w9,#0x1
+013dd9f4 lsr x9,x9,#0x1
+013dd9f8 csel x1,x8,x11,eq
+013dd9fc csel x2,x9,x10,eq
+013dda00 bl 0x0076c364
+013dda04 cbz w27,0x013dda44
+013dda08 ldr w8,[sp, #0xe8]
+013dda0c orr w8,w8,#0x2
+013dda10 str w8,[sp, #0xe8]
+013dda14 ldr x20,[x25, #0x78]
+013dda18 cbnz x20,0x013dda34
+013dda1c mov w0,#0x28
+013dda20 bl 0x006f53c0
+013dda24 mov x20,x0
+013dda28 mov x0,x20
+013dda2c bl 0x006fd120
+013dda30 str x20,[x25, #0x78]
+013dda34 ldr w8,[x20, #0x10]
+013dda38 str w27,[x20, #0x20]
+013dda3c orr w8,w8,#0x2
+013dda40 str w8,[x20, #0x10]
+013dda44 ldrb w8,[sp, #0x60]
+013dda48 ldr x9,[sp, #0x68]
+013dda4c lsr x10,x8,#0x1
+013dda50 tst w8,#0x1
+013dda54 csel x2,x10,x9,eq
+013dda58 cbz x2,0x013ddac0
+013dda5c ldr w9,[sp, #0xe8]
+013dda60 orr w9,w9,#0x4
+013dda64 str w9,[sp, #0xe8]
+013dda68 adrp x9,0x28d2000
+013dda6c ldr x0,[x25, #0x68]
+013dda70 ldr x9,[x9, #0xa70]
+013dda74 cmp x0,x9
+013dda78 b.eq 0x013ddab0
+013dda7c add x9,sp,#0x60
+013dda80 cmp x0,x9
+013dda84 b.eq 0x013ddac0
+013dda88 ldr x10,[sp, #0x70]
+013dda8c orr x9,x9,#0x1
+013dda90 tst w8,#0x1
+013dda94 csel x1,x9,x10,eq
+013dda98 bl 0x0076c364
+013dda9c b 0x013ddac0
+013ddaa0 add x1,sp,#0xc0
+013ddaa4 mov x0,x20
+013ddaa8 bl 0x00708ec0
+013ddaac b 0x013dda04
+013ddab0 add x8,sp,#0xd8
+013ddab4 add x0,x8,#0x20
+013ddab8 add x1,sp,#0x60
+013ddabc bl 0x00708ec0
+013ddac0 ldrb w8,[sp, #0x30]
+013ddac4 ldr x9,[sp, #0x38]
+013ddac8 lsr x10,x8,#0x1
+013ddacc tst w8,#0x1
+013ddad0 csel x2,x10,x9,eq
+013ddad4 cbz x2,0x013ddb2c
+013ddad8 ldr w9,[sp, #0xe8]
+013ddadc orr w9,w9,#0x8
+013ddae0 str w9,[sp, #0xe8]
+013ddae4 adrp x9,0x28d2000
+013ddae8 ldr x0,[x25, #0x70]
+013ddaec ldr x9,[x9, #0xa70]
+013ddaf0 cmp x0,x9
+013ddaf4 b.eq 0x013ddb1c
+013ddaf8 add x9,sp,#0x30
+013ddafc cmp x0,x9
+013ddb00 b.eq 0x013ddb2c
+013ddb04 ldr x10,[sp, #0x40]
+013ddb08 orr x9,x9,#0x1
+013ddb0c tst w8,#0x1
+013ddb10 csel x1,x9,x10,eq
+013ddb14 bl 0x0076c364
+013ddb18 b 0x013ddb2c
+013ddb1c add x8,sp,#0xd8
+013ddb20 add x0,x8,#0x28
+013ddb24 add x1,sp,#0x30
+013ddb28 bl 0x00708ec0
+013ddb2c ldr x8,[sp, #0x8]
+013ddb30 add x0,x8,#0x300
+013ddb34 add x2,sp,#0xd8
+013ddb38 mov x1,xzr
+013ddb3c mov x3,xzr
+013ddb40 mov x4,xzr
+013ddb44 bl 0x00706900
+013ddb48 add x0,sp,#0xd8
+013ddb4c bl 0x0070d700
+013ddb50 ldrb w8,[sp, #0x30]
+013ddb54 tbnz w8,#0x0,0x013ddba0
+013ddb58 ldrb w8,[sp, #0x60]
+013ddb5c tbnz w8,#0x0,0x013ddbb0
+013ddb60 ldrb w8,[sp, #0xc0]
+013ddb64 tbz w8,#0x0,0x013ddb70
+013ddb68 ldr x0,[x25, #0x40]
+013ddb6c bl 0x006f5e90
+013ddb70 ldr x8,[x26, #0x28]
+013ddb74 ldr x9,[x25, #0x148]
+013ddb78 cmp x8,x9
+013ddb7c b.ne 0x013ddbc4
+013ddb80 add sp,sp,#0x1e0
+013ddb84 ldp x29,x30,[sp, #0x50]
+013ddb88 ldp x20,x19,[sp, #0x40]
+013ddb8c ldp x22,x21,[sp, #0x30]
+013ddb90 ldp x24,x23,[sp, #0x20]
+013ddb94 ldp x26,x25,[sp, #0x10]
+013ddb98 ldp x28,x27,[sp], #0x60
+013ddb9c ret
+013ddba0 ldr x0,[sp, #0x40]
+013ddba4 bl 0x006f5e90
+013ddba8 ldrb w8,[sp, #0x60]
+013ddbac tbz w8,#0x0,0x013ddb60
+013ddbb0 ldr x0,[sp, #0x70]
+013ddbb4 bl 0x006f5e90
+013ddbb8 ldrb w8,[sp, #0xc0]
+013ddbbc tbnz w8,#0x0,0x013ddb68
+013ddbc0 b 0x013ddb70
+013ddbc4 bl 0x006ef630
+013ddbc8 add x0,sp,#0xc0
+013ddbcc bl 0x0076676c
+013ddbd0 add x0,sp,#0x60
+013ddbd4 bl 0x0076676c
+013ddbd8 add x0,sp,#0x30
+013ddbdc bl 0x0076676c
+013ddbe0 b 0x013ddbe4
+013ddbe4 mov x19,x0
+013ddbe8 mov x0,x20
+013ddbec bl 0x006f5e90
+013ddbf0 b 0x013ddebc
+013ddebc add x0,sp,#0xd8
+013ddec0 bl 0x0070d700
+013ddec4 ldrb w8,[sp, #0x30]
+013ddec8 tbz w8,#0x0,0x013dded4
+013ddecc ldr x0,[sp, #0x40]
+013dded0 bl 0x006f5e90
+013dded4 ldrb w8,[sp, #0x60]
+013dded8 tbz w8,#0x0,0x013ddee4
+013ddedc ldr x0,[sp, #0x70]
+013ddee0 bl 0x006f5e90
+013ddee4 ldrb w8,[sp, #0xc0]
+013ddee8 tbz w8,#0x0,0x013ddef4
+013ddeec ldr x0,[x25, #0x40]
+013ddef0 bl 0x006f5e90
+013ddef4 mov x0,x19
+013ddef8 bl 0x0070e530

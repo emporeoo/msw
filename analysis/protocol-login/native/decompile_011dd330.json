@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::service_manager::set_login_path",
+    "address": "011dd330"
+  },
+  "code": "\r\n/* async::service_manager::set_login_path(std::__ndk1::basic_string<char,\r\n   std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> > const&) */\r\n\r\nvoid __thiscall async::service_manager::set_login_path(service_manager *this,basic_string *param_1)\r\n\r\n{\r\n  uint uVar1;\r\n  basic_string *pbVar2;\r\n  \r\n  if (this + 4 != (service_manager *)param_1) {\r\n    uVar1 = *(uint *)(param_1 + 4);\r\n    pbVar2 = *(basic_string **)(param_1 + 8);\r\n    if ((*param_1 & 1) == 0) {\r\n      pbVar2 = param_1 + 1;\r\n      uVar1 = (uint)((byte)*param_1 >> 1);\r\n    }\r\n    FUN_004cddf4(this + 4,pbVar2,uVar1);\r\n    return;\r\n  }\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

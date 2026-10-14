@@ -1,0 +1,449 @@
+{
+  "scope": "original login only",
+  "transport_default": "KCP; TCP fallback exists",
+  "steps": [
+    {
+      "step": 1,
+      "direction": "client -> server",
+      "message": "KCP sync_1",
+      "id": 1,
+      "fields": "01 followed by 21 zero bytes",
+      "framing": "22-byte UDP datagram",
+      "expected_response": "21-byte sync_2 beginning 02",
+      "state_change": "native connection pending",
+      "confidence": "CONFIRMED native initial bytes"
+    },
+    {
+      "step": 2,
+      "direction": "server -> client",
+      "message": "KCP sync_2",
+      "id": 2,
+      "fields": [
+        {
+          "offset": 0,
+          "size": 1,
+          "meaning": "02"
+        },
+        {
+          "offset": 1,
+          "size": 8,
+          "meaning": "native server clock value; unit/cookie acceptance requires confirmation"
+        },
+        {
+          "offset": 9,
+          "size": 4,
+          "meaning": "native server source address/port cookie"
+        },
+        {
+          "offset": 13,
+          "size": 4,
+          "meaning": "native server sets zero"
+        },
+        {
+          "offset": 17,
+          "size": 4,
+          "meaning": "native server random integer"
+        }
+      ],
+      "framing": "21-byte UDP datagram",
+      "expected_response": "same packet with opcode 03 and final LE32 increased by 1",
+      "state_change": "native handshake stage 3",
+      "confidence": "CONFIRMED layout/copy; cookie validation not fully reconstructed"
+    },
+    {
+      "step": 3,
+      "direction": "client -> server",
+      "message": "KCP sync_3",
+      "id": 3,
+      "fields": "echo of sync_2 with byte 0=03 and LE32 at offset 17 incremented",
+      "framing": "21-byte UDP datagram",
+      "expected_response": "sync_4",
+      "state_change": "waiting for native completion",
+      "confidence": "CONFIRMED native handler"
+    },
+    {
+      "step": 4,
+      "direction": "server -> client",
+      "message": "KCP sync_4",
+      "id": 4,
+      "fields": "client accepts 1 or 20 bytes beginning 04; also has >=24-byte path feeding KCP",
+      "framing": "native server sends 20-byte 04 buffer then a 1-byte marker",
+      "expected_response": "native handle_connected, then gate RPC",
+      "state_change": "transport ready",
+      "confidence": "CONFIRMED acceptance branches; full KCP packet multiplexing remains unresolved"
+    },
+    {
+      "step": 5,
+      "direction": "client -> server",
+      "message": "IGateService.seed_request",
+      "id": 0,
+      "fields": [],
+      "framing": "LE32 N | LE16 0 | Void; inside established transport",
+      "expected_response": "IGateClient.seed_reply",
+      "state_change": "wait for seed; only enforce_encryption branch",
+      "confidence": "CONFIRMED conditional call, active config UNKNOWN"
+    },
+    {
+      "step": 6,
+      "direction": "server -> client",
+      "message": "IGateClient.seed_reply",
+      "id": 0,
+      "fields": [
+        {
+          "name": "seed",
+          "number": 1,
+          "label": 2,
+          "type": 3,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "framing": "gate frame plus protobuf",
+      "expected_response": "IGateService.session_key",
+      "state_change": "Python attempts key generation",
+      "confidence": "CONFIRMED schema; seed integer versus seed.seed incompatibility unresolved"
+    },
+    {
+      "step": 7,
+      "direction": "client -> server",
+      "message": "IGateService.session_key",
+      "id": 1,
+      "fields": [
+        {
+          "name": "encryptstr",
+          "number": 1,
+          "label": 2,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "inner": {
+        "name": "SessionKey",
+        "fields": [
+          {
+            "name": "random_padding_header",
+            "number": 1,
+            "label": 2,
+            "type": 12,
+            "type_name": null,
+            "default": null
+          },
+          {
+            "name": "session_key",
+            "number": 2,
+            "label": 2,
+            "type": 12,
+            "type_name": null,
+            "default": null
+          },
+          {
+            "name": "seed",
+            "number": 3,
+            "label": 2,
+            "type": 3,
+            "type_name": null,
+            "default": null
+          },
+          {
+            "name": "random_padding_tail",
+            "number": 4,
+            "label": 2,
+            "type": 12,
+            "type_name": null,
+            "default": null
+          }
+        ],
+        "enums": []
+      },
+      "framing": "gate frame plus protobuf EncryptString",
+      "expected_response": "IGateClient.session_key_ok",
+      "state_change": "enables ARC4 with generated key",
+      "confidence": "CONFIRMED source sends serialized SessionKey bytes; native server RSA expectation differs"
+    },
+    {
+      "step": 8,
+      "direction": "server -> client",
+      "message": "IGateClient.session_key_ok",
+      "id": 1,
+      "fields": [],
+      "framing": "gate frame, ARC4 if that branch is enabled",
+      "expected_response": "connect_server",
+      "state_change": "_on_rcp_channel_establised",
+      "confidence": "CONFIRMED conditional source call; runtime compatibility UNKNOWN"
+    },
+    {
+      "step": 9,
+      "direction": "client -> server",
+      "message": "IGateService.connect_server",
+      "id": 2,
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "type",
+          "number": 2,
+          "label": 2,
+          "type": 14,
+          "type_name": ".mobile.server.ConnectServerRequest.RequestType",
+          "default": null
+        },
+        {
+          "name": "deviceid",
+          "number": 3,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "entityid",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "authmsg",
+          "number": 5,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "dstn",
+          "number": 6,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "values": {
+        "type": 0,
+        "deviceid": "str(new ObjectId())",
+        "entityid": "",
+        "authmsg": "",
+        "dstn": "genv.login_gs_name or empty bytes",
+        "routes": "not set by native send_connect_server"
+      },
+      "framing": "gate frame plus protobuf; ARC4 if enabled; sent before enable_compressor",
+      "expected_response": "connect_reply and subsequent entity events",
+      "state_change": "con_type=BUSY; enables zlib afterward if zipped_channel truthy",
+      "confidence": "CONFIRMED calls/schema/native field setters"
+    },
+    {
+      "step": 10,
+      "direction": "server -> client",
+      "message": "IGateClient.connect_reply",
+      "id": 2,
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "type",
+          "number": 2,
+          "label": 2,
+          "type": 14,
+          "type_name": ".mobile.server.ConnectServerReply.ReplyType",
+          "default": "BUSY"
+        },
+        {
+          "name": "entityid",
+          "number": 3,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "extramsg",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "framing": "gate frame plus protobuf, enabled transforms apply",
+      "expected_response": "none directly",
+      "state_change": "stores con_type; removes connection callbacks; does not create AccountAvatar",
+      "confidence": "CONFIRMED Python receive callback"
+    },
+    {
+      "step": 11,
+      "direction": "server -> client",
+      "message": "IGateClient.create_entity",
+      "id": 3,
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "type",
+          "number": 2,
+          "label": 1,
+          "type": 11,
+          "type_name": ".mobile.server.Md5OrIndex",
+          "default": null
+        },
+        {
+          "name": "id",
+          "number": 3,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "info",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "values": {
+        "type": "Md5OrIndex(index=AccountAvatar salt-derived index) or raw AccountAvatar with default index=-1",
+        "id": "12-byte ObjectId",
+        "info": "MessagePack map; empty {} is the bounded static candidate"
+      },
+      "framing": "gate frame / protobuf EntityInfo / MessagePack info",
+      "expected_response": "no explicit creation acknowledgement observed",
+      "state_change": "registers entity and attaches AsioServerProxy; increments received_seq",
+      "confidence": "CONFIRMED path; empty-map sufficiency INFERRED statically"
+    },
+    {
+      "step": 12,
+      "direction": "server -> client",
+      "message": "IGateClient.entity_message:become_player",
+      "id": 5,
+      "entity_rpc_index_salt_0": 1487976255,
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "id",
+          "number": 2,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": ""
+        },
+        {
+          "name": "method",
+          "number": 3,
+          "label": 2,
+          "type": 11,
+          "type_name": ".mobile.server.Md5OrIndex",
+          "default": null
+        },
+        {
+          "name": "parameters",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "reliable",
+          "number": 5,
+          "label": 1,
+          "type": 8,
+          "type_name": null,
+          "default": "true"
+        }
+      ],
+      "values": {
+        "id": "same account ObjectId",
+        "method": "become_player index or raw name",
+        "parameters": "{} MessagePack or empty bytes",
+        "reliable": true
+      },
+      "framing": "gate frame / protobuf / MessagePack parameters",
+      "expected_response": "TryLoginGame; raw-name dispatch additionally sends set_send_rpc_salt",
+      "state_change": "genv.account=self, disconnect listener, login()",
+      "confidence": "CONFIRMED source/native boundary"
+    },
+    {
+      "step": 13,
+      "direction": "client -> server",
+      "message": "IGateService.entity_message:TryLoginGame",
+      "id": 3,
+      "entity_rpc_index_salt_0": 1900374146,
+      "fields": [
+        "auth",
+        "entry",
+        "pid",
+        "is_new",
+        "sauth",
+        "debug_key",
+        "is_audit",
+        "region",
+        "hotfix_version",
+        "intranet_login"
+      ],
+      "values": {
+        "entry": "new_login_entry only for login_is_new AND new_login_entry; otherwise 0",
+        "pid": "",
+        "is_new": "True in that new-entry branch; otherwise False"
+      },
+      "framing": "gate frame / protobuf EntityMessage / MessagePack map; reliable=True",
+      "expected_response": "failure/redirect/account callbacks or initialized PlayerAvatar creation/promotion",
+      "state_change": "is_doing_login=True",
+      "confidence": "CONFIRMED client request contract; auth values and successful player state are runtime dependent"
+    },
+    {
+      "step": 14,
+      "direction": "server -> client",
+      "message": "TryLoginGameResult / RefreshLoginEntry / PlayerAvatar boundary",
+      "id": 5,
+      "fields": {
+        "TryLoginGameResult": [
+          "code",
+          "kwargs"
+        ],
+        "RefreshLoginEntry": [
+          "entry",
+          "gs",
+          "cid",
+          "pid",
+          "is_new"
+        ],
+        "PlayerAvatar": "profile info not minimized in this phase"
+      },
+      "framing": "IGateClient.entity_message or create_entity; protobuf with MessagePack",
+      "expected_response": "failure cleanup, retry, or player transition",
+      "state_change": "actual login-success boundary is PlayerAvatar promotion -> ONLINE FSM -> EventOnPlayerLogin -> OnLoginSucc/hall Start",
+      "confidence": "CONFIRMED source boundary; full successful profile contract intentionally UNKNOWN"
+    }
+  ],
+  "not_a_capture": true
+}

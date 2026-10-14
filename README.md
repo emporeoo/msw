@@ -4,13 +4,25 @@ A fan-led preservation and revival project for Marvel Super War (MSW), the disco
 
 The work includes client and protocol research, script and asset analysis, server implementation, and eventually connecting a compatible client to the replacement service. The project should distinguish observed behavior from guesses and keep original game files unchanged.
 
-## Current state
+## Current Status
 
-- The APK and OBB are extracted in the workspace.
-- The script archive was unpacked with denpk2 into hash-named blobs.
-- The Python 2.7 script bootstrap, redirect.nxs, is not decrypted yet. See HANDOFF.md for findings and next steps.
-- A redirect probe helper exists at tools/probe_redirect.py. It requires a suitable Python 2.7 environment and a compatible rotor module; it has not yet been run in that environment.
-- The server directory is currently empty. No replacement server is implemented yet.
+The client research and script-recovery pipeline are now functional.
+
+Completed so far:
+
+- Identified the client as NetEase NeoX with embedded Python 2.7.3.
+- Added support for extracting MSW's EXPK-based `script.npk`.
+- Reverse-engineered the EXPK entry transformation and bootstrap-loading process.
+- Recovered and reconstructed `redirect.py`.
+- Recovered the `.nxs` script decoding pipeline: EXPK transform, rotor, zlib, XOR/reverse, and Python marshal loading.
+- Reverse-engineered NeoX's customized Python opcode dispatch sufficiently to normalize recovered bytecode.
+- Built a reusable Python 3 MSW script decoder.
+- Successfully recovered 35/35 validation scripts into readable, grammar-checked Python.
+- Completed controlled full recovery and the seven-gap follow-up: 11,484/11,485 original sources and 988/988 revival sources, with validated normalized bytecode for every input.
+
+One source reconstruction gap remains in original lib/py_compile.py, with its unusual value-stack control flow documented. Revival login_main.py and choose_friend.py are recovered. Phase 5 original login and Phase 6A stable minimal HallUI are live-proven. Phase 6B now persists one project-owned guest/account/player in PostgreSQL and reloads the same IDs, region and minimal profile after client/backend/database restarts, with no duplicate rows. All 84 tests pass. Guest association uses a narrow local ADB development bridge; official SDK identity and full game services remain absent. See [Phase 6B report](analysis/phase6b-persistence/REPORT.md), [database setup](server/persistence/README.md), [gateway workflow](server/dev_gateway/README.md), and HANDOFF.md. Phase 6C has not started.
+
+This repository contains research notes, original tooling, and replacement-server work. Proprietary game binaries, assets, and bulk recovered game source are not distributed here.
 
 ## Project notes
 
@@ -33,6 +45,7 @@ The work includes client and protocol research, script and asset analysis, serve
 - extracted-apk and extracted-obb: extracted game contents
 - tools: unpacking and analysis utilities
 - dump and unpacked: working outputs
-- server: planned replacement server implementation
+- recovered-client: local recovered sources, normalized bytecode, manifests, and recovery report
+- server: bounded replacement login/hall gateway and project PostgreSQL persistence
 
 Update these notes as the project changes. Do not treat the proposed architecture as confirmed protocol behavior.

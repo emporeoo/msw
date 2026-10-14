@@ -1,0 +1,3021 @@
+{
+  "records": [
+    {
+      "callbacks": {
+        "GetHallActivityCb": 121271383,
+        "HallPong": 24376704,
+        "UpdateServerTime": 755078075
+      },
+      "event": "observer_installed",
+      "recv_salt": "0",
+      "tick": 1791974486532,
+      "device_time": "18:41:26.532"
+    },
+    {
+      "callbacks": {
+        "GetHallActivityCb": 121271383,
+        "HallPong": 24376704,
+        "UpdateServerTime": 755078075
+      },
+      "event": "observer_installed",
+      "recv_salt": "0",
+      "tick": 1791974491701,
+      "device_time": "18:41:31.701"
+    },
+    {
+      "event": "request",
+      "index": 1900374146,
+      "method": "TryLoginGame",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ClientEntity.py\", line 72, in become_player\n",
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 277, in become\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\account_avatar_class.py\", line 34, in on_become_player\n",
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 299, in login\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\account_login_logic.py\", line 89, in login\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974492791,
+      "device_time": "18:41:32.791"
+    },
+    {
+      "event": "request",
+      "index": 457666973,
+      "method": "ngpush_RegisterService",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 54, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\channel_util.py\", line 1445, in RegisterPushService\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ngpush_logic.py\", line 12, in RegisterNgPushService\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974495011,
+      "device_time": "18:41:33.083"
+    },
+    {
+      "event": "request",
+      "index": 327655399,
+      "method": "PullFriendData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 69, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_chat_logic.py\", line 116, in Chat_OnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1296_temp/script/patch/script\\mb\\components\\player_friend_logic.py\", line 235, in PullFriendData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496464,
+      "device_time": "18:41:34.536"
+    },
+    {
+      "event": "request",
+      "index": 933699899,
+      "method": "PullInviterData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 69, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_chat_logic.py\", line 117, in Chat_OnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_inviter_logic.py\", line 64, in PullInviterData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496466,
+      "device_time": "18:41:34.538"
+    },
+    {
+      "event": "request",
+      "index": 1663984978,
+      "method": "PushLocalSetupData",
+      "stack": [
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 504, in event_login\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 71, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 237, in PushLocalSettingToServer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496467,
+      "device_time": "18:41:34.539"
+    },
+    {
+      "event": "request",
+      "index": 43362611,
+      "method": "PushUpdateSetupData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 71, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 239, in PushLocalSettingToServer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_share\\setting_mgr.py\", line 205, in __setattr__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 83, in UpdateSetupData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496469,
+      "device_time": "18:41:34.541"
+    },
+    {
+      "event": "request",
+      "index": 2058677699,
+      "method": "PullData_Setup",
+      "stack": [
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 504, in event_login\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 73, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 87, in PullData_Setup\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496471,
+      "device_time": "18:41:34.543"
+    },
+    {
+      "event": "request",
+      "index": 757470619,
+      "method": "RequestTalentAllInfo",
+      "stack": [
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 504, in event_login\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 75, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_talent_logic.py\", line 84, in RequestTalentAllInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496472,
+      "device_time": "18:41:34.544"
+    },
+    {
+      "event": "request",
+      "index": 731391401,
+      "method": "task_ReqDailyMission",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\fsm.py\", line 31, in Call\n",
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 504, in event_login\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 77, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_task_logic.py\", line 46, in task_ReqDailyMission\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 111, in _caller\n"
+      ],
+      "tick": 1791974496473,
+      "device_time": "18:41:34.545"
+    },
+    {
+      "event": "request",
+      "index": 1237799655,
+      "method": "EventOnClientLoginHall",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\fsm.py\", line 86, in TransitionFinish\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\fsm.py\", line 31, in Call\n",
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 504, in event_login\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 79, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 111, in _caller\n"
+      ],
+      "tick": 1791974496474,
+      "device_time": "18:41:34.547"
+    },
+    {
+      "event": "request",
+      "index": 341164789,
+      "method": "Credit_OnPlayerLogin",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\fsm.py\", line 86, in TransitionFinish\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\fsm.py\", line 31, in Call\n",
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 504, in event_login\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 81, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 111, in _caller\n"
+      ],
+      "tick": 1791974496476,
+      "device_time": "18:41:34.548"
+    },
+    {
+      "event": "request",
+      "index": 771363833,
+      "method": "RpcCommonPlayer",
+      "stack": [
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 504, in event_login\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 89, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_friend_jiban_logic.py\", line 37, in PullDataJibanLogic\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496480,
+      "device_time": "18:41:34.552"
+    },
+    {
+      "event": "request",
+      "index": 1323041760,
+      "method": "AF_EventPublished",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 90, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_appsflyer_logic.py\", line 19, in AF_OnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\event_tracker.py\", line 41, in player_event_track\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_appsflyer_logic.py\", line 54, in AF_EventPublished\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 111, in _caller\n"
+      ],
+      "tick": 1791974496481,
+      "device_time": "18:41:34.553"
+    },
+    {
+      "event": "request",
+      "index": 1593832141,
+      "method": "GetPlayerCombatFriendInfo",
+      "stack": [
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 504, in event_login\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 23, in ret_f\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 92, in EventOnPlayerLogin\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_combat_logic.py\", line 573, in GetPlayerCombatFriendInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496484,
+      "device_time": "18:41:34.556"
+    },
+    {
+      "event": "request",
+      "index": 1897472793,
+      "method": "GetSvLimitedHeroList",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ClientEntity.py\", line 72, in become_player\n",
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 441, in become\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 38, in on_become_player\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_buff_logic.py\", line 232, in GetSvLimitedHeroList\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496489,
+      "device_time": "18:41:34.561"
+    },
+    {
+      "event": "request",
+      "index": 628947815,
+      "method": "GetAppChannel",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\common\\rpcdecorator.py\", line 76, in call\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ClientEntity.py\", line 72, in become_player\n",
+        "  File \"DEVELOPMENT_ONLY/login-success.py\", line 441, in become\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 40, in on_become_player\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496491,
+      "device_time": "18:41:34.564"
+    },
+    {
+      "event": "request",
+      "index": 947019775,
+      "method": "ReqSyncQuickPhrase_Ex",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\class_utils.py\", line 70, in _callComponents\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_base_logic.py\", line 217, in __player_component__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_base_logic.py\", line 252, in CheckCombatQuickMsg\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_base_logic.py\", line 462, in ReqSyncQuickPhrase_Ex\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496494,
+      "device_time": "18:41:34.566"
+    },
+    {
+      "event": "request",
+      "index": 1757299830,
+      "method": "badge_UploadData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 150, in RefreshNewBlessBadge\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\badge\\badge_mgr.py\", line 62, in PublishBadge\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\badge\\badge_mgr.py\", line 36, in UploadData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496531,
+      "device_time": "18:41:34.603"
+    },
+    {
+      "event": "request",
+      "index": 1757299830,
+      "method": "badge_UploadData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 154, in RefreshNewBlessBadge\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\badge\\badge_mgr.py\", line 62, in PublishBadge\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\badge\\badge_mgr.py\", line 36, in UploadData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496548,
+      "device_time": "18:41:34.620"
+    },
+    {
+      "event": "request",
+      "index": 53654146,
+      "method": "UpdateShowBlessExchangeInfo",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 61, in __badge_component__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 65, in RefreshBlessExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 87, in SetBlessShowExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 125, in UploadShowBlessExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496551,
+      "device_time": "18:41:34.623"
+    },
+    {
+      "event": "request",
+      "index": 193607860,
+      "method": "UpdateStoreBlessExchangeInfo",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 61, in __badge_component__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 66, in RefreshBlessExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 114, in SetBlessStoreExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 137, in UploadStoreBlessExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496554,
+      "device_time": "18:41:34.626"
+    },
+    {
+      "event": "request",
+      "index": 53654146,
+      "method": "UpdateShowBlessExchangeInfo",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 61, in __badge_component__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 65, in RefreshBlessExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 87, in SetBlessShowExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 125, in UploadShowBlessExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496555,
+      "device_time": "18:41:34.627"
+    },
+    {
+      "event": "request",
+      "index": 193607860,
+      "method": "UpdateStoreBlessExchangeInfo",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 61, in __badge_component__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 66, in RefreshBlessExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 114, in SetBlessStoreExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 137, in UploadStoreBlessExchangeInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496557,
+      "device_time": "18:41:34.629"
+    },
+    {
+      "event": "request",
+      "index": 1757299830,
+      "method": "badge_UploadData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_rank_logic.py\", line 57, in __badge_component__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\badge\\badge_mgr.py\", line 62, in PublishBadge\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\badge\\badge_mgr.py\", line 36, in UploadData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496560,
+      "device_time": "18:41:34.632"
+    },
+    {
+      "event": "request",
+      "index": 1757299830,
+      "method": "badge_UploadData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_battlepass_logic.py\", line 89, in __badge_component__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\badge\\badge_mgr.py\", line 62, in PublishBadge\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\badge\\badge_mgr.py\", line 36, in UploadData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496562,
+      "device_time": "18:41:34.636"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496566,
+      "device_time": "18:41:34.639"
+    },
+    {
+      "event": "request",
+      "index": 1110560292,
+      "method": "GetHallActs",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 277, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\timer_mgr.py\", line 221, in UpdateFrame_TimerMgr\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\timer_mgr.py\", line 21, in Callback\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 124, in RequestHallActivity\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974496603,
+      "device_time": "18:41:34.675"
+    },
+    {
+      "arguments": [
+        1791974496566
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974496605,
+      "device_time": "18:41:34.677"
+    },
+    {
+      "activities_count": 0,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974496605,
+      "device_time": "18:41:34.677"
+    },
+    {
+      "arguments": [
+        []
+      ],
+      "event": "callback_enter",
+      "method": "GetHallActivityCb",
+      "tick": 1791974496608,
+      "device_time": "18:41:34.680"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "GetHallActivityCb",
+      "tick": 1791974496608,
+      "device_time": "18:41:34.680"
+    },
+    {
+      "event": "request",
+      "index": 131483526,
+      "method": "GetMailList",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1308_temp/script/patch/script\\game_ui\\dialog\\hall\\hall_scene.py\", line 162, in init_panel\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\class_utils.py\", line 70, in _callComponents\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_ui\\dialog\\hall\\hs_components\\hall_scene_bottom_btn.py\", line 16, in __init_component__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_ui\\dialog\\hall\\hs_components\\hall_scene_bottom_btn.py\", line 75, in init_mail_btn\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_mail_logic.py\", line 44, in GetMailListData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 111, in _caller\n"
+      ],
+      "tick": 1791974498217,
+      "device_time": "18:41:36.290"
+    },
+    {
+      "event": "request",
+      "index": 1087848919,
+      "method": "RequestBattleAwardInfo",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\class_utils.py\", line 70, in _callComponents\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_ui\\dialog\\hall\\hs_components\\hall_scene_left_center.py\", line 17, in __init_component__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_ui\\dialog\\hall\\hs_components\\hall_scene_left_center.py\", line 64, in init_battlepass_btn\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_battlepass_logic.py\", line 168, in RequestBattlePassInfo\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974498219,
+      "device_time": "18:41:36.291"
+    },
+    {
+      "event": "request",
+      "index": 2145295009,
+      "method": "SyncCombatServerPingData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 333, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\mobilerpc\\UdpPinger.py\", line 28, in handle_complete\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ping_logic.py\", line 159, in OnPingerComplete\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974498603,
+      "device_time": "18:41:36.675"
+    },
+    {
+      "event": "request",
+      "index": 1479215879,
+      "method": "GmLog",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_share\\http_request_mgr.py\", line 836, in DoResponse\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_ui\\dialog\\store\\recharge_util.py\", line 106, in <lambda>\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_ui\\dialog\\store\\recharge_util.py\", line 125, in RequestOrderInfoCb\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_gm_logic.py\", line 42, in GmLog\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974498972,
+      "device_time": "18:41:37.044"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "idle",
+      "entering": true,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 39,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "tick": 1791974500009,
+      "device_time": "18:41:38.081"
+    },
+    {
+      "event": "request",
+      "index": 1209509630,
+      "method": "act_OnClientMessage",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\engine\\ui\\panel_mgr.py\", line 143, in open_panel_with_key_parent\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\engine\\ui\\basepanel.py\", line 274, in do_init_panel\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_ui\\dialog\\activity\\activity_chunjie_2024_youjian.py\", line 64, in init_panel\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 247, in UpdateActStatus\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 56, in caller\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 111, in _caller\n"
+      ],
+      "tick": 1791974501879,
+      "device_time": "18:41:39.952"
+    },
+    {
+      "event": "request",
+      "index": 1209509630,
+      "method": "act_OnClientMessage",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\engine\\ui\\panel_mgr.py\", line 143, in open_panel_with_key_parent\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\engine\\ui\\basepanel.py\", line 274, in do_init_panel\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_ui\\dialog\\activity\\activity_free_buy_fuli.py\", line 48, in init_panel\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 247, in UpdateActStatus\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 56, in caller\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 111, in _caller\n"
+      ],
+      "tick": 1791974501987,
+      "device_time": "18:41:40.059"
+    },
+    {
+      "event": "request",
+      "index": 1209509630,
+      "method": "act_OnClientMessage",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\engine\\ui\\panel_mgr.py\", line 143, in open_panel_with_key_parent\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\engine\\ui\\basepanel.py\", line 274, in do_init_panel\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_ui\\dialog\\activity\\activity_chunjie_2024_youjian.py\", line 64, in init_panel\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 247, in UpdateActStatus\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 56, in caller\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 111, in _caller\n"
+      ],
+      "tick": 1791974502057,
+      "device_time": "18:41:40.129"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 39,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974505023,
+      "device_time": "18:41:43.095"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974506592,
+      "device_time": "18:41:44.665"
+    },
+    {
+      "arguments": [
+        1791974506592
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974506625,
+      "device_time": "18:41:44.697"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974506625,
+      "device_time": "18:41:44.697"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 33,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974510045,
+      "device_time": "18:41:48.117"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 33,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974515056,
+      "device_time": "18:41:53.128"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974516614,
+      "device_time": "18:41:54.686"
+    },
+    {
+      "arguments": [
+        1791974516613
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974516650,
+      "device_time": "18:41:54.722"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974516650,
+      "device_time": "18:41:54.722"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 37,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974520068,
+      "device_time": "18:41:58.140"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 37,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974525098,
+      "device_time": "18:42:03.170"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974526642,
+      "device_time": "18:42:04.715"
+    },
+    {
+      "arguments": [
+        1791974526642
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974526677,
+      "device_time": "18:42:04.749"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974526677,
+      "device_time": "18:42:04.749"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 35,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974530106,
+      "device_time": "18:42:08.178"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 35,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974535133,
+      "device_time": "18:42:13.205"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974536657,
+      "device_time": "18:42:14.729"
+    },
+    {
+      "arguments": [
+        1791974536656
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974536690,
+      "device_time": "18:42:14.762"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974536690,
+      "device_time": "18:42:14.762"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 34,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974540143,
+      "device_time": "18:42:18.215"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 34,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974545159,
+      "device_time": "18:42:23.231"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974546666,
+      "device_time": "18:42:24.738"
+    },
+    {
+      "arguments": [
+        1791974546666
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974546700,
+      "device_time": "18:42:24.772"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974546700,
+      "device_time": "18:42:24.772"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 34,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974550173,
+      "device_time": "18:42:28.245"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 34,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974555174,
+      "device_time": "18:42:33.246"
+    },
+    {
+      "event": "request",
+      "index": 2145295009,
+      "method": "SyncCombatServerPingData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 333, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\mobilerpc\\UdpPinger.py\", line 28, in handle_complete\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ping_logic.py\", line 159, in OnPingerComplete\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974556012,
+      "device_time": "18:42:34.084"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974556667,
+      "device_time": "18:42:34.740"
+    },
+    {
+      "arguments": [
+        1791974556667
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974556701,
+      "device_time": "18:42:34.773"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974556701,
+      "device_time": "18:42:34.773"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 34,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974560199,
+      "device_time": "18:42:38.271"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 34,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974565226,
+      "device_time": "18:42:43.298"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974566676,
+      "device_time": "18:42:44.748"
+    },
+    {
+      "arguments": [
+        1791974566675
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974566709,
+      "device_time": "18:42:44.781"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974566709,
+      "device_time": "18:42:44.781"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 34,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974570253,
+      "device_time": "18:42:48.325"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 34,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974575277,
+      "device_time": "18:42:53.350"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974576711,
+      "device_time": "18:42:54.783"
+    },
+    {
+      "arguments": [
+        1791974576710
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974576745,
+      "device_time": "18:42:54.817"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974576745,
+      "device_time": "18:42:54.817"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 35,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974580297,
+      "device_time": "18:42:58.369"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 35,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974585325,
+      "device_time": "18:43:03.397"
+    },
+    {
+      "event": "request",
+      "index": 1808525747,
+      "method": "action_UploadAction2",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\engine\\cocos_ext\\cocomate.py\", line 411, in add_node_player_action\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_share\\player_action_mgr.py\", line 110, in AddAction\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_share\\player_action_mgr.py\", line 155, in UploadActions\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_action_logic.py\", line 43, in action_UploadAction\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974585939,
+      "device_time": "18:43:04.012"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974586712,
+      "device_time": "18:43:04.784"
+    },
+    {
+      "arguments": [
+        1791974586711
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974586747,
+      "device_time": "18:43:04.819"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974586747,
+      "device_time": "18:43:04.819"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 36,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974590355,
+      "device_time": "18:43:08.427"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 36,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974595356,
+      "device_time": "18:43:13.428"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974596738,
+      "device_time": "18:43:14.810"
+    },
+    {
+      "arguments": [
+        1791974596737
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974596776,
+      "device_time": "18:43:14.848"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974596776,
+      "device_time": "18:43:14.848"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 39,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974600383,
+      "device_time": "18:43:18.456"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 39,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974605388,
+      "device_time": "18:43:23.460"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974606753,
+      "device_time": "18:43:24.826"
+    },
+    {
+      "arguments": [
+        1791974606753
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974606788,
+      "device_time": "18:43:24.860"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974606788,
+      "device_time": "18:43:24.860"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 35,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974610390,
+      "device_time": "18:43:28.462"
+    },
+    {
+      "event": "request",
+      "index": 213694837,
+      "method": "RequestServerTime",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\yield_mgr.py\", line 270, in _YieldTimerCallback\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\yield_mgr.py\", line 173, in RunGenerator\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 181, in _YieldRequestServerTime\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 47, in RequestServerTime\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974615010,
+      "device_time": "18:43:33.082"
+    },
+    {
+      "event": "request",
+      "index": 2145295009,
+      "method": "SyncCombatServerPingData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 333, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\mobilerpc\\UdpPinger.py\", line 28, in handle_complete\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ping_logic.py\", line 159, in OnPingerComplete\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974615012,
+      "device_time": "18:43:33.084"
+    },
+    {
+      "arguments": [
+        1791974615966
+      ],
+      "event": "callback_enter",
+      "method": "UpdateServerTime",
+      "tick": 1791974615045,
+      "device_time": "18:43:33.117"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "UpdateServerTime",
+      "tick": 1791974615000,
+      "device_time": "18:43:33.117"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 35,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974615347,
+      "device_time": "18:43:33.464"
+    },
+    {
+      "event": "request",
+      "index": 771363833,
+      "method": "RpcCommonPlayer",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\timer_mgr.py\", line 221, in UpdateFrame_TimerMgr\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\both\\timer_mgr.py\", line 21, in Callback\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_util_logic.py\", line 40, in TickStatisLogSend\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_util_logic.py\", line 455, in SendServerStatisLog\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_util_logic.py\", line 500, in SendBtnClickStatisLog\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 111, in _caller\n"
+      ],
+      "tick": 1791974616579,
+      "device_time": "18:43:34.697"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974616780,
+      "device_time": "18:43:34.898"
+    },
+    {
+      "arguments": [
+        1791974616780
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974616813,
+      "device_time": "18:43:34.930"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974616813,
+      "device_time": "18:43:34.930"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 33,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974620348,
+      "device_time": "18:43:38.466"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 33,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974625347,
+      "device_time": "18:43:43.465"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974626801,
+      "device_time": "18:43:44.919"
+    },
+    {
+      "arguments": [
+        1791974626800
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974626837,
+      "device_time": "18:43:44.955"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974626837,
+      "device_time": "18:43:44.955"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 37,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974630361,
+      "device_time": "18:43:48.479"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 37,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974635394,
+      "device_time": "18:43:53.512"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974636825,
+      "device_time": "18:43:54.943"
+    },
+    {
+      "arguments": [
+        1791974636825
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974636861,
+      "device_time": "18:43:54.979"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974636862,
+      "device_time": "18:43:54.979"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 37,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974640394,
+      "device_time": "18:43:58.512"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": false,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_setting_02",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "settings.setting_basic",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 37,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974645422,
+      "device_time": "18:44:03.540"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974646829,
+      "device_time": "18:44:04.947"
+    },
+    {
+      "arguments": [
+        1791974646829
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974646863,
+      "device_time": "18:44:04.981"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974646864,
+      "device_time": "18:44:04.981"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 35,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974650452,
+      "device_time": "18:44:08.570"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 35,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974655471,
+      "device_time": "18:44:13.589"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974656844,
+      "device_time": "18:44:14.961"
+    },
+    {
+      "arguments": [
+        1791974656843
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974656878,
+      "device_time": "18:44:14.995"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974656878,
+      "device_time": "18:44:14.995"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 35,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974660499,
+      "device_time": "18:44:18.617"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 35,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974665528,
+      "device_time": "18:44:23.646"
+    },
+    {
+      "event": "request",
+      "index": 104647234,
+      "method": "HallPing",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 344, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 109, in TickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 100, in TcpTickPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974666854,
+      "device_time": "18:44:24.972"
+    },
+    {
+      "arguments": [
+        1791974666853
+      ],
+      "event": "callback_enter",
+      "method": "HallPong",
+      "tick": 1791974666889,
+      "device_time": "18:44:25.006"
+    },
+    {
+      "activities_count": 1,
+      "event": "callback_completed",
+      "hall_acts": [],
+      "is_pinging": false,
+      "method": "HallPong",
+      "tick": 1791974666889,
+      "device_time": "18:44:25.006"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 5,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 36,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        11,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974670558,
+      "device_time": "18:44:28.676"
+    },
+    {
+      "event": "request",
+      "index": 2145295009,
+      "method": "SyncCombatServerPingData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 280, in UpdateFrame\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\hall_main.py\", line 333, in _UpdateNetLayer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\mobilerpc\\UdpPinger.py\", line 28, in handle_complete\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ping_logic.py\", line 159, in OnPingerComplete\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974674003,
+      "device_time": "18:44:32.120"
+    },
+    {
+      "event": "request",
+      "index": 43362611,
+      "method": "PushUpdateSetupData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 114, in EventOnPlayerLoseServer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\ccmini_mgr.py\", line 477, in ClearAllSession\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_share\\setting_mgr.py\", line 205, in __setattr__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 83, in UpdateSetupData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974674618,
+      "device_time": "18:44:32.736"
+    },
+    {
+      "event": "request",
+      "index": 43362611,
+      "method": "PushUpdateSetupData",
+      "stack": [
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 114, in EventOnPlayerLoseServer\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_hall\\ccmini_mgr.py\", line 478, in ClearAllSession\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\game_share\\setting_mgr.py\", line 205, in __setattr__\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 83, in UpdateSetupData\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+        "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mbengine\\client\\ServerProxy.py\", line 126, in call_server_method\n"
+      ],
+      "tick": 1791974674620,
+      "device_time": "18:44:32.738"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 6,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 36,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        12,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974675576,
+      "device_time": "18:44:33.693"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 4,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": true,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 999999,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        12,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974680579,
+      "device_time": "18:44:38.696"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 3,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": true,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 999999,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        12,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974685600,
+      "device_time": "18:44:43.718"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 4,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": true,
+      "is_pinging": false,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 999999,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        12,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974690614,
+      "device_time": "18:44:48.732"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 3,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": true,
+      "is_pinging": true,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 999999,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        12,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974695628,
+      "device_time": "18:44:53.746"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 4,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": true,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "common.iknow_ui",
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 999999,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        12,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974700631,
+      "device_time": "18:44:58.748"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 4,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": true,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "common.iknow_ui",
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 999999,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        12,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974705633,
+      "device_time": "18:45:03.751"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 4,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": true,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "common.iknow_ui",
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 999999,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        12,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974710654,
+      "device_time": "18:45:08.771"
+    },
+    {
+      "activities_count": 1,
+      "con_type": 1,
+      "current_ui": "HallUI",
+      "enter_hall_status": "entered",
+      "entering": false,
+      "event": "sample",
+      "gate_status": 4,
+      "hall_acts": [],
+      "hall_scene_present": true,
+      "hall_scene_visible": true,
+      "hall_waiting": false,
+      "is_pinging": true,
+      "loaded": true,
+      "loading_visible": false,
+      "login_type": 2,
+      "panels": [
+        "common.iknow_ui",
+        "hall.hall_scene",
+        "hall.hall_touch_effect",
+        "loading.common_loading",
+        "store.store_supply_tips"
+      ],
+      "ping_time": 999999,
+      "player_id": "4d53574c4f47494e30303031",
+      "player_present": true,
+      "status": [
+        12,
+        1,
+        16,
+        5
+      ],
+      "tick": 1791974715683,
+      "device_time": "18:45:13.800"
+    }
+  ],
+  "phase5_success": [
+    {
+      "auth_uid_present": false,
+      "current_ui_class": "LoginUI",
+      "entity_id": null,
+      "event": "success_observer_installed",
+      "login_step": 3,
+      "login_ui_present": true,
+      "online": false,
+      "player_is_entity": false,
+      "player_present": false,
+      "received_seq": 0,
+      "registry": [],
+      "stage": 0,
+      "status": null,
+      "ui_type": 3
+    },
+    {
+      "auth_uid_present": false,
+      "current_ui_class": "LoginUI",
+      "entity_id": null,
+      "event": "success_observer_installed",
+      "login_step": 3,
+      "login_ui_present": true,
+      "online": false,
+      "player_is_entity": false,
+      "player_present": false,
+      "received_seq": 0,
+      "registry": [],
+      "stage": 0,
+      "status": null,
+      "ui_type": 3
+    },
+    {
+      "auth_uid_present": false,
+      "current_ui_class": "LoginUI",
+      "entity_id": "4d53574c4f47494e30303031",
+      "event": "event_player_login_enter",
+      "login_step": 3,
+      "login_ui_present": true,
+      "online": true,
+      "player_is_entity": false,
+      "player_present": false,
+      "received_seq": 4,
+      "registry": [
+        "4d5357354341434330303031",
+        "4d53574c4f47494e30303031"
+      ],
+      "stage": 0,
+      "status": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "ui_type": 3
+    },
+    {
+      "auth_uid_present": false,
+      "current_ui_class": "LoginUI",
+      "entity_id": "4d53574c4f47494e30303031",
+      "event": "on_login_succ_enter",
+      "login_step": 3,
+      "login_ui_present": true,
+      "online": true,
+      "player_is_entity": true,
+      "player_present": true,
+      "received_seq": 4,
+      "registry": [
+        "4d5357354341434330303031",
+        "4d53574c4f47494e30303031"
+      ],
+      "stage": 0,
+      "status": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "ui_type": 3
+    },
+    {
+      "auth_uid_present": false,
+      "current_ui_class": "LoginUI",
+      "entity_id": "4d53574c4f47494e30303031",
+      "event": "on_login_succ_completed",
+      "login_step": 3,
+      "login_ui_present": true,
+      "online": true,
+      "player_is_entity": true,
+      "player_present": true,
+      "received_seq": 4,
+      "registry": [
+        "4d5357354341434330303031",
+        "4d53574c4f47494e30303031"
+      ],
+      "stage": 0,
+      "status": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "ui_type": 3
+    },
+    {
+      "auth_uid_present": false,
+      "current_ui_class": "LoginUI",
+      "entity_id": "4d53574c4f47494e30303031",
+      "event": "hall_start_enter",
+      "login_step": 3,
+      "login_ui_present": true,
+      "online": true,
+      "player_is_entity": true,
+      "player_present": true,
+      "received_seq": 4,
+      "registry": [
+        "4d5357354341434330303031",
+        "4d53574c4f47494e30303031"
+      ],
+      "stage": 0,
+      "status": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "ui_type": 3
+    },
+    {
+      "auth_uid_present": false,
+      "current_ui_class": "LoginUI",
+      "entity_id": "4d53574c4f47494e30303031",
+      "event": "ui_transition_enter",
+      "login_step": 3,
+      "login_ui_present": true,
+      "online": true,
+      "player_is_entity": true,
+      "player_present": true,
+      "received_seq": 4,
+      "registry": [
+        "4d5357354341434330303031",
+        "4d53574c4f47494e30303031"
+      ],
+      "stage": 1,
+      "status": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "ui_type": 3
+    },
+    {
+      "auth_uid_present": false,
+      "current_ui_class": "HallUI",
+      "entity_id": "4d53574c4f47494e30303031",
+      "event": "ui_transition_completed",
+      "login_step": 3,
+      "login_ui_present": false,
+      "online": true,
+      "player_is_entity": true,
+      "player_present": true,
+      "received_seq": 4,
+      "registry": [
+        "4d5357354341434330303031",
+        "4d53574c4f47494e30303031"
+      ],
+      "stage": 1,
+      "status": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "ui_type": 2
+    },
+    {
+      "auth_uid_present": false,
+      "current_ui_class": "HallUI",
+      "entity_id": "4d53574c4f47494e30303031",
+      "event": "hall_start_completed",
+      "login_step": 3,
+      "login_ui_present": false,
+      "online": true,
+      "player_is_entity": true,
+      "player_present": true,
+      "received_seq": 4,
+      "registry": [
+        "4d5357354341434330303031",
+        "4d53574c4f47494e30303031"
+      ],
+      "stage": 1,
+      "status": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "ui_type": 2
+    },
+    {
+      "auth_uid_present": false,
+      "current_ui_class": "HallUI",
+      "entity_id": "4d53574c4f47494e30303031",
+      "event": "event_player_login_completed",
+      "login_step": 3,
+      "login_ui_present": false,
+      "online": true,
+      "player_is_entity": true,
+      "player_present": true,
+      "received_seq": 4,
+      "registry": [
+        "4d5357354341434330303031",
+        "4d53574c4f47494e30303031"
+      ],
+      "stage": 1,
+      "status": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "ui_type": 2
+    }
+  ]
+}

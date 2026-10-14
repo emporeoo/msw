@@ -1,0 +1,33 @@
+{
+  "phase6b_complete": true,
+  "same_fields": {
+    "account_id": true,
+    "player_id": true,
+    "account": true,
+    "aid": true,
+    "role_guid": true,
+    "region": true,
+    "profile": true,
+    "guest_hash_ref": true
+  },
+  "session1_path": "CREATE",
+  "session2_path": "LOAD",
+  "server_fresh_process": true,
+  "client_fresh_process": true,
+  "postgresql_restarted_with_data_retained": true,
+  "account_counts": [
+    1,
+    1
+  ],
+  "player_counts": [
+    1,
+    1
+  ],
+  "duplicate_rows_created": false,
+  "database_lifecycle_timestamps_unchanged": true,
+  "migration_records_unchanged": true,
+  "profile_source": "PostgreSQL JSONB and account/player rows",
+  "hall_proven_both_sessions": true,
+  "database_reset_between_sessions": false,
+  "phase6c_started": false
+}

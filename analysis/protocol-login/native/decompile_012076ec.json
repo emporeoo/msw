@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::login_key_encrypter::login_key_encrypter",
+    "address": "012076ec"
+  },
+  "code": "\r\n/* async::login_key_encrypter::login_key_encrypter(std::__ndk1::basic_string<char,\r\n   std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> > const&) */\r\n\r\nlogin_key_encrypter * __thiscall\r\nasync::login_key_encrypter::login_key_encrypter(login_key_encrypter *this,basic_string *param_1)\r\n\r\n{\r\n  algorithm_rsa *this_00;\r\n  \r\n  this_00 = operator_new(0xc);\r\n  algorithm_rsa::algorithm_rsa(this_00,param_1);\r\n  *(int *)this = *(int *)(DAT_01207728 + 0x120770c) + 8;\r\n  *(algorithm_rsa **)(this + 4) = this_00;\r\n  return this;\r\n}\r\n\r\n",
+  "truncated": false
+}

@@ -1,0 +1,41 @@
+{
+  "program": "arm64-mapped.bin",
+  "language": "AARCH64:LE:64:v8A",
+  "source_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "derived_image_sha256": "cc69ceb71f043935514b81f97e064cd523c7482c2cee3236326ea0051046f07c",
+  "read_only": true,
+  "broad_autoanalysis": false,
+  "code_ranges": [
+    {
+      "elf_va": "0x13eed80",
+      "size": 352,
+      "sha256": "7073ef49171cba605dfa0df2d60fd12d2a9ba12b12efc32563c7477aba599d73",
+      "mapped_code_equals_original_elf": true
+    },
+    {
+      "elf_va": "0x13ef7b4",
+      "size": 248,
+      "sha256": "58e3145eda89ba12c08109aa44b840109ba8ebccea3c346a71bc2ea056295dd1",
+      "mapped_code_equals_original_elf": true
+    },
+    {
+      "elf_va": "0x13be9e4",
+      "size": 336,
+      "sha256": "21ea43bd6770556a73ec64f77df16ada7f824d672080cb0c5f8919b2e9f0acab",
+      "mapped_code_equals_original_elf": true
+    },
+    {
+      "elf_va": "0x13faacc",
+      "size": 12,
+      "sha256": "c05193f56eeb2b7ec1079134afafe7eb421da08e937a1fe1d5fb4f773c716da9",
+      "mapped_code_equals_original_elf": true
+    },
+    {
+      "elf_va": "0x13f6094",
+      "size": 8,
+      "sha256": "340fb0796c5e04c3ebb714e5f047c9474b16e36d16e0657449801e4e3fb017bc",
+      "mapped_code_equals_original_elf": true
+    }
+  ],
+  "mapping_provenance": "../phase5b-connect-reply/native/mapping.json"
+}

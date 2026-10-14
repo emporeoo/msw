@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "FUN_0100176c",
+    "address": "0100176c"
+  },
+  "code": "\r\nvoid FUN_0100176c(byte *param_1,int param_2)\r\n\r\n{\r\n  byte bVar1;\r\n  uint uVar2;\r\n  byte bVar3;\r\n  uint uVar4;\r\n  byte abStack_128 [260];\r\n  int local_24;\r\n  \r\n  local_24 = **(int **)(DAT_0100181c + 0x1001798);\r\n  __aeabi_memcpy8(abStack_128,DAT_01001820 + 0x100179c,0x100);\r\n  if (param_2 != 0) {\r\n    uVar2 = 0;\r\n    bVar3 = 0;\r\n    do {\r\n      uVar2 = uVar2 + 1;\r\n      param_2 = param_2 + -1;\r\n      uVar4 = uVar2 & 0xff;\r\n      bVar1 = abStack_128[uVar4];\r\n      bVar3 = bVar1 + bVar3;\r\n      abStack_128[uVar4] = abStack_128[bVar3];\r\n      abStack_128[bVar3] = bVar1;\r\n      *param_1 = *param_1 ^ abStack_128[(byte)(abStack_128[uVar4] + bVar1)];\r\n      param_1 = param_1 + 1;\r\n    } while (param_2 != 0);\r\n  }\r\n  if (**(int **)(DAT_01001824 + 0x100180c) != local_24) {\r\n                    /* WARNING: Subroutine does not return */\r\n    __stack_chk_fail();\r\n  }\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

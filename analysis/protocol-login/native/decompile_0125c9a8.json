@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "mobile::server::IGateService_Stub::connect_server",
+    "address": "0125c9a8"
+  },
+  "code": "\r\n/* mobile::server::IGateService_Stub::connect_server(google::protobuf::RpcController*,\r\n   mobile::server::ConnectServerRequest const*, mobile::server::Void*, google::protobuf::Closure*)\r\n    */\r\n\r\nvoid __thiscall\r\nmobile::server::IGateService_Stub::connect_server\r\n          (IGateService_Stub *this,RpcController *param_1,ConnectServerRequest *param_2,\r\n          Void *param_3,Closure *param_4)\r\n\r\n{\r\n  int *piVar1;\r\n  code *pcVar2;\r\n  int iVar3;\r\n  int local_30;\r\n  undefined4 local_2c;\r\n  undefined1 local_28;\r\n  int local_24;\r\n  \r\n  local_24 = **(int **)(DAT_0125ca44 + 0x125c9be);\r\n  piVar1 = *(int **)(this + 4);\r\n  pcVar2 = *(code **)(*piVar1 + 8);\r\n  iVar3 = *(int *)(DAT_0125ca4c + 0x125c9c2);\r\n  (*(code *)**(undefined4 **)(DAT_0125ca48 + 0x125c9ce))();\r\n  if (iVar3 != 2) {\r\n    local_28 = 0;\r\n    local_2c = *(undefined4 *)(DAT_0125ca54 + 0x125c9ea);\r\n    local_30 = *(int *)(DAT_0125ca50 + 0x125c9e6) + 8;\r\n    google::protobuf::GoogleOnceInitImpl((int *)(DAT_0125ca58 + 0x125c9f2),(Closure *)&local_30);\r\n    google::protobuf::internal::FunctionClosure0::~FunctionClosure0((FunctionClosure0 *)&local_30);\r\n  }\r\n  (*pcVar2)(piVar1,*(int *)(*(int *)(DAT_0125ca5c + 0x125ca10) + 0x14) + 0x38,param_1,param_2,\r\n            param_3,param_4);\r\n  if (**(int **)(DAT_0125ca60 + 0x125ca24) != local_24) {\r\n                    /* WARNING: Subroutine does not return */\r\n    __stack_chk_fail();\r\n  }\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}

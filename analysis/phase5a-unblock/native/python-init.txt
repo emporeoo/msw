@@ -1,0 +1,49 @@
+SHA256: 63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f
+
+TARGET 00c54170
+
+TARGET 00c54300
+
+FUNCTION 00c54170 FUN_00c54170
+
+undefined8 FUN_00c54170(void)
+
+{
+  int iVar1;
+  long *plVar2;
+  undefined8 uVar3;
+  long *plVar4;
+  long lVar5;
+  
+  plVar2 = (long *)(**(code **)**(undefined8 **)(lRam00000000028cf1b8 + 0x20))
+                             (*(undefined8 **)(lRam00000000028cf1b8 + 0x20),0x1e7232e,0,0);
+  uVar3 = 0;
+  if (plVar2 != (long *)0x0) {
+    uVar3 = (**(code **)*plVar2)(plVar2);
+    iVar1 = (**(code **)(*plVar2 + 0x10))(plVar2);
+    plVar4 = (long *)func_0x0070a650(uVar3,(long)iVar1);
+    uVar3 = 0;
+    if (plVar4 != (long *)0x0) {
+      (**(code **)(*plVar2 + 0x40))(plVar2);
+      plVar2 = (long *)func_0x007125e0(0x1e7233b,plVar4);
+      lVar5 = *plVar4;
+      *plVar4 = lVar5 + -1;
+      if (lVar5 + -1 == 0) {
+        (**(code **)(plVar4[1] + 0x30))(plVar4);
+      }
+      if (plVar2 == (long *)0x0) {
+        uVar3 = 0;
+      }
+      else {
+        lVar5 = *plVar2;
+        *plVar2 = lVar5 + -1;
+        if (lVar5 + -1 == 0) {
+          (**(code **)(plVar2[1] + 0x30))(plVar2);
+        }
+        uVar3 = 1;
+      }
+    }
+  }
+  return uVar3;
+}
+

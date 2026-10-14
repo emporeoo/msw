@@ -1,0 +1,3201 @@
+[
+  {
+    "stem": "4e3a1e41",
+    "name": "become_player",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 3,
+        "opname": "LOAD_ATTR",
+        "argrepr": "on_become_player"
+      },
+      {
+        "offset": 6,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 9,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 10,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 13,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  },
+  {
+    "stem": "70d9efcf",
+    "name": "on_become_player",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 3,
+        "opname": "LOAD_ATTR",
+        "argrepr": "logger"
+      },
+      {
+        "offset": 6,
+        "opname": "LOAD_ATTR",
+        "argrepr": "info"
+      },
+      {
+        "offset": 9,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"on_become_player, id:%s\""
+      },
+      {
+        "offset": 12,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 15,
+        "opname": "LOAD_ATTR",
+        "argrepr": "id"
+      },
+      {
+        "offset": 18,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 21,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 22,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 25,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 28,
+        "opname": "STORE_ATTR",
+        "argrepr": "account"
+      },
+      {
+        "offset": 31,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 34,
+        "opname": "LOAD_ATTR",
+        "argrepr": "StartListenHallDisconnect"
+      },
+      {
+        "offset": 37,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 40,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 41,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 44,
+        "opname": "LOAD_ATTR",
+        "argrepr": "login"
+      },
+      {
+        "offset": 47,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 50,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 51,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 54,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  },
+  {
+    "stem": "d25f6b0e",
+    "name": "login",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "game_hall"
+      },
+      {
+        "offset": 3,
+        "opname": "LOAD_ATTR",
+        "argrepr": "device_util"
+      },
+      {
+        "offset": 6,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetDeviceInfo"
+      },
+      {
+        "offset": 9,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 12,
+        "opname": "STORE_FAST",
+        "argrepr": "device_info"
+      },
+      {
+        "offset": 15,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 18,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account_info"
+      },
+      {
+        "offset": 21,
+        "opname": "STORE_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 24,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 27,
+        "opname": "LOAD_ATTR",
+        "argrepr": "client_version"
+      },
+      {
+        "offset": 30,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 33,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"c_v\""
+      },
+      {
+        "offset": 36,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 37,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "game3d"
+      },
+      {
+        "offset": 40,
+        "opname": "LOAD_ATTR",
+        "argrepr": "get_engine_version"
+      },
+      {
+        "offset": 43,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 46,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 49,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"e_v\""
+      },
+      {
+        "offset": 52,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 53,
+        "opname": "LOAD_FAST",
+        "argrepr": "device_info"
+      },
+      {
+        "offset": 56,
+        "opname": "LOAD_ATTR",
+        "argrepr": "Pack"
+      },
+      {
+        "offset": 59,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 62,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 65,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"d_i\""
+      },
+      {
+        "offset": 68,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 69,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "game_hall"
+      },
+      {
+        "offset": 72,
+        "opname": "LOAD_ATTR",
+        "argrepr": "login_stage"
+      },
+      {
+        "offset": 75,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetBuildVersion"
+      },
+      {
+        "offset": 78,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 81,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 84,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"b_v\""
+      },
+      {
+        "offset": 87,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 88,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "both"
+      },
+      {
+        "offset": 91,
+        "opname": "LOAD_ATTR",
+        "argrepr": "versions"
+      },
+      {
+        "offset": 94,
+        "opname": "LOAD_ATTR",
+        "argrepr": "match_version"
+      },
+      {
+        "offset": 97,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 100,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"m_v\""
+      },
+      {
+        "offset": 103,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 104,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 107,
+        "opname": "LOAD_ATTR",
+        "argrepr": "is_resign"
+      },
+      {
+        "offset": 110,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 113,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"r_s\""
+      },
+      {
+        "offset": 116,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 117,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 120,
+        "opname": "LOAD_ATTR",
+        "argrepr": "bundle_id"
+      },
+      {
+        "offset": 123,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 126,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"b_i\""
+      },
+      {
+        "offset": 129,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 130,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "game_hall"
+      },
+      {
+        "offset": 133,
+        "opname": "LOAD_ATTR",
+        "argrepr": "channel_util"
+      },
+      {
+        "offset": 136,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetLoginChannelName"
+      },
+      {
+        "offset": 139,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 142,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 145,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"l_c\""
+      },
+      {
+        "offset": 148,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 149,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "switches"
+      },
+      {
+        "offset": 152,
+        "opname": "LOAD_ATTR",
+        "argrepr": "LANG"
+      },
+      {
+        "offset": 155,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 158,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"lang\""
+      },
+      {
+        "offset": 161,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 162,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "both"
+      },
+      {
+        "offset": 165,
+        "opname": "LOAD_ATTR",
+        "argrepr": "oversea"
+      },
+      {
+        "offset": 168,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetTimeZone"
+      },
+      {
+        "offset": 171,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 174,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 177,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"time_zone\""
+      },
+      {
+        "offset": 180,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 181,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "gtime"
+      },
+      {
+        "offset": 184,
+        "opname": "LOAD_ATTR",
+        "argrepr": "utczone_offset"
+      },
+      {
+        "offset": 187,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 190,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"time_zone_offset\""
+      },
+      {
+        "offset": 193,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 194,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "both"
+      },
+      {
+        "offset": 197,
+        "opname": "LOAD_ATTR",
+        "argrepr": "oversea"
+      },
+      {
+        "offset": 200,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetCountryCode"
+      },
+      {
+        "offset": 203,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 206,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 209,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"country_code\""
+      },
+      {
+        "offset": 212,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 213,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "getattr"
+      },
+      {
+        "offset": 216,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 219,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"super_account_login\""
+      },
+      {
+        "offset": 222,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "False"
+      },
+      {
+        "offset": 225,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "3 positional, 0 named"
+      },
+      {
+        "offset": 228,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 231,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"super_account_login\""
+      },
+      {
+        "offset": 234,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 235,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "game3d"
+      },
+      {
+        "offset": 238,
+        "opname": "LOAD_ATTR",
+        "argrepr": "get_oversea_package"
+      },
+      {
+        "offset": 241,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 244,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 247,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"login_package\""
+      },
+      {
+        "offset": 250,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 251,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "game_hall"
+      },
+      {
+        "offset": 254,
+        "opname": "LOAD_ATTR",
+        "argrepr": "channel_util"
+      },
+      {
+        "offset": 257,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetSauthJson"
+      },
+      {
+        "offset": 260,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 263,
+        "opname": "STORE_FAST",
+        "argrepr": "sauth_json"
+      },
+      {
+        "offset": 266,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "logger"
+      },
+      {
+        "offset": 269,
+        "opname": "LOAD_ATTR",
+        "argrepr": "info"
+      },
+      {
+        "offset": 272,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"Login Game login entry: %s, is new: %s, account: %s, sauth_json: %s,, account_info=%s\""
+      },
+      {
+        "offset": 275,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 278,
+        "opname": "LOAD_ATTR",
+        "argrepr": "login_entry"
+      },
+      {
+        "offset": 281,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "False"
+      },
+      {
+        "offset": 284,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 287,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account_info"
+      },
+      {
+        "offset": 290,
+        "opname": "LOAD_ATTR",
+        "argrepr": "get"
+      },
+      {
+        "offset": 293,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"u\""
+      },
+      {
+        "offset": 296,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"\""
+      },
+      {
+        "offset": 299,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 302,
+        "opname": "LOAD_FAST",
+        "argrepr": "sauth_json"
+      },
+      {
+        "offset": 305,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 308,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "6 positional, 0 named"
+      },
+      {
+        "offset": 311,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 312,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 315,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetDebugKey"
+      },
+      {
+        "offset": 318,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 321,
+        "opname": "STORE_FAST",
+        "argrepr": "debug_key"
+      },
+      {
+        "offset": 324,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "both"
+      },
+      {
+        "offset": 327,
+        "opname": "LOAD_ATTR",
+        "argrepr": "oversea_consts"
+      },
+      {
+        "offset": 330,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetLocationCodeByUid"
+      },
+      {
+        "offset": 333,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 336,
+        "opname": "STORE_FAST",
+        "argrepr": "region"
+      },
+      {
+        "offset": 339,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "getattr"
+      },
+      {
+        "offset": 342,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 345,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"intranet_login\""
+      },
+      {
+        "offset": 348,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "False"
+      },
+      {
+        "offset": 351,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "3 positional, 0 named"
+      },
+      {
+        "offset": 354,
+        "opname": "STORE_FAST",
+        "argrepr": "intranet_login"
+      },
+      {
+        "offset": 357,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "switches"
+      },
+      {
+        "offset": 360,
+        "opname": "LOAD_ATTR",
+        "argrepr": "OVERSEA"
+      },
+      {
+        "offset": 363,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 409"
+      },
+      {
+        "offset": 366,
+        "opname": "LOAD_FAST",
+        "argrepr": "region"
+      },
+      {
+        "offset": 369,
+        "opname": "UNARY_NOT",
+        "argrepr": ""
+      },
+      {
+        "offset": 370,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 409"
+      },
+      {
+        "offset": 373,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "logger"
+      },
+      {
+        "offset": 376,
+        "opname": "LOAD_ATTR",
+        "argrepr": "error"
+      },
+      {
+        "offset": 379,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"[Region] no region to login account_info=%s, device_infos=%s\""
+      },
+      {
+        "offset": 382,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 385,
+        "opname": "LOAD_FAST",
+        "argrepr": "device_info"
+      },
+      {
+        "offset": 388,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "3 positional, 0 named"
+      },
+      {
+        "offset": 391,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 392,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "game_hall"
+      },
+      {
+        "offset": 395,
+        "opname": "LOAD_ATTR",
+        "argrepr": "login_stage"
+      },
+      {
+        "offset": 398,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GotoLoginStage"
+      },
+      {
+        "offset": 401,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 404,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 405,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 408,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      },
+      {
+        "offset": 409,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "game_share"
+      },
+      {
+        "offset": 412,
+        "opname": "LOAD_ATTR",
+        "argrepr": "local_config"
+      },
+      {
+        "offset": 415,
+        "opname": "LOAD_ATTR",
+        "argrepr": "LocalData"
+      },
+      {
+        "offset": 418,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"before_login\""
+      },
+      {
+        "offset": 421,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 424,
+        "opname": "LOAD_ATTR",
+        "argrepr": "set_data"
+      },
+      {
+        "offset": 427,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"country_code\""
+      },
+      {
+        "offset": 430,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "both"
+      },
+      {
+        "offset": 433,
+        "opname": "LOAD_ATTR",
+        "argrepr": "oversea"
+      },
+      {
+        "offset": 436,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetCountryCode"
+      },
+      {
+        "offset": 439,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 442,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 445,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 446,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "both"
+      },
+      {
+        "offset": 449,
+        "opname": "LOAD_ATTR",
+        "argrepr": "oversea"
+      },
+      {
+        "offset": 452,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetCountryCode"
+      },
+      {
+        "offset": 455,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 458,
+        "opname": "STORE_FAST",
+        "argrepr": "contry_code"
+      },
+      {
+        "offset": 461,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "game3d"
+      },
+      {
+        "offset": 464,
+        "opname": "LOAD_ATTR",
+        "argrepr": "get_oversea_package"
+      },
+      {
+        "offset": 467,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 470,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"global\""
+      },
+      {
+        "offset": 473,
+        "opname": "COMPARE_OP",
+        "argrepr": "=="
+      },
+      {
+        "offset": 476,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 550"
+      },
+      {
+        "offset": 479,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "AIDAO_BEGIN_TIME"
+      },
+      {
+        "offset": 482,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "gtime"
+      },
+      {
+        "offset": 485,
+        "opname": "LOAD_ATTR",
+        "argrepr": "Sec"
+      },
+      {
+        "offset": 488,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 491,
+        "opname": "DUP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 492,
+        "opname": "ROT_THREE",
+        "argrepr": "TOS, TOS1, TOS2 = TOS1, TOS2, TOS"
+      },
+      {
+        "offset": 493,
+        "opname": "COMPARE_OP",
+        "argrepr": "<"
+      },
+      {
+        "offset": 496,
+        "opname": "JUMP_IF_FALSE_OR_POP",
+        "argrepr": "to 508"
+      },
+      {
+        "offset": 499,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "AIDAO_END_TIME"
+      },
+      {
+        "offset": 502,
+        "opname": "COMPARE_OP",
+        "argrepr": "<"
+      },
+      {
+        "offset": 505,
+        "opname": "JUMP_FORWARD",
+        "argrepr": "to 510"
+      },
+      {
+        "offset": 508,
+        "opname": "ROT_TWO",
+        "argrepr": "TOS, TOS1 = TOS1, TOS"
+      },
+      {
+        "offset": 509,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 510,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 550"
+      },
+      {
+        "offset": 513,
+        "opname": "LOAD_FAST",
+        "argrepr": "contry_code"
+      },
+      {
+        "offset": 516,
+        "opname": "LOAD_CONST",
+        "argrepr": "('CN', 'HK', 'MO')"
+      },
+      {
+        "offset": 519,
+        "opname": "COMPARE_OP",
+        "argrepr": "in"
+      },
+      {
+        "offset": 522,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 550"
+      },
+      {
+        "offset": 525,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "gui"
+      },
+      {
+        "offset": 528,
+        "opname": "LOAD_ATTR",
+        "argrepr": "login_ui"
+      },
+      {
+        "offset": 531,
+        "opname": "JUMP_IF_FALSE_OR_POP",
+        "argrepr": "to 546"
+      },
+      {
+        "offset": 534,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "gui"
+      },
+      {
+        "offset": 537,
+        "opname": "LOAD_ATTR",
+        "argrepr": "login_ui"
+      },
+      {
+        "offset": 540,
+        "opname": "LOAD_ATTR",
+        "argrepr": "InitBackground"
+      },
+      {
+        "offset": 543,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 546,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 547,
+        "opname": "JUMP_FORWARD",
+        "argrepr": "to 550"
+      },
+      {
+        "offset": 550,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 553,
+        "opname": "LOAD_ATTR",
+        "argrepr": "login_is_new"
+      },
+      {
+        "offset": 556,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 669"
+      },
+      {
+        "offset": 559,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 562,
+        "opname": "LOAD_ATTR",
+        "argrepr": "new_login_entry"
+      },
+      {
+        "offset": 565,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 669"
+      },
+      {
+        "offset": 568,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 571,
+        "opname": "LOAD_ATTR",
+        "argrepr": "server"
+      },
+      {
+        "offset": 574,
+        "opname": "LOAD_ATTR",
+        "argrepr": "call_server_method"
+      },
+      {
+        "offset": 577,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"TryLoginGame\""
+      },
+      {
+        "offset": 580,
+        "opname": "BUILD_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 583,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 586,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"auth\""
+      },
+      {
+        "offset": 589,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 590,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 593,
+        "opname": "LOAD_ATTR",
+        "argrepr": "new_login_entry"
+      },
+      {
+        "offset": 596,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"entry\""
+      },
+      {
+        "offset": 599,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 600,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"\""
+      },
+      {
+        "offset": 603,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"pid\""
+      },
+      {
+        "offset": 606,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 607,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "True"
+      },
+      {
+        "offset": 610,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"is_new\""
+      },
+      {
+        "offset": 613,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 614,
+        "opname": "LOAD_FAST",
+        "argrepr": "sauth_json"
+      },
+      {
+        "offset": 617,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"sauth\""
+      },
+      {
+        "offset": 620,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 621,
+        "opname": "LOAD_FAST",
+        "argrepr": "debug_key"
+      },
+      {
+        "offset": 624,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"debug_key\""
+      },
+      {
+        "offset": 627,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 628,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 631,
+        "opname": "LOAD_ATTR",
+        "argrepr": "is_audit"
+      },
+      {
+        "offset": 634,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"is_audit\""
+      },
+      {
+        "offset": 637,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 638,
+        "opname": "LOAD_FAST",
+        "argrepr": "region"
+      },
+      {
+        "offset": 641,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"region\""
+      },
+      {
+        "offset": 644,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 645,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 648,
+        "opname": "LOAD_ATTR",
+        "argrepr": "hotfix_version"
+      },
+      {
+        "offset": 651,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"hotfix_version\""
+      },
+      {
+        "offset": 654,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 655,
+        "opname": "LOAD_FAST",
+        "argrepr": "intranet_login"
+      },
+      {
+        "offset": 658,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"intranet_login\""
+      },
+      {
+        "offset": 661,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 662,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 665,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 666,
+        "opname": "JUMP_FORWARD",
+        "argrepr": "to 764"
+      },
+      {
+        "offset": 669,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 672,
+        "opname": "LOAD_ATTR",
+        "argrepr": "server"
+      },
+      {
+        "offset": 675,
+        "opname": "LOAD_ATTR",
+        "argrepr": "call_server_method"
+      },
+      {
+        "offset": 678,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"TryLoginGame\""
+      },
+      {
+        "offset": 681,
+        "opname": "BUILD_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 684,
+        "opname": "LOAD_FAST",
+        "argrepr": "parameters"
+      },
+      {
+        "offset": 687,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"auth\""
+      },
+      {
+        "offset": 690,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 691,
+        "opname": "LOAD_CONST",
+        "argrepr": "0"
+      },
+      {
+        "offset": 694,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"entry\""
+      },
+      {
+        "offset": 697,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 698,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"\""
+      },
+      {
+        "offset": 701,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"pid\""
+      },
+      {
+        "offset": 704,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 705,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "False"
+      },
+      {
+        "offset": 708,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"is_new\""
+      },
+      {
+        "offset": 711,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 712,
+        "opname": "LOAD_FAST",
+        "argrepr": "sauth_json"
+      },
+      {
+        "offset": 715,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"sauth\""
+      },
+      {
+        "offset": 718,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 719,
+        "opname": "LOAD_FAST",
+        "argrepr": "debug_key"
+      },
+      {
+        "offset": 722,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"debug_key\""
+      },
+      {
+        "offset": 725,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 726,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 729,
+        "opname": "LOAD_ATTR",
+        "argrepr": "is_audit"
+      },
+      {
+        "offset": 732,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"is_audit\""
+      },
+      {
+        "offset": 735,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 736,
+        "opname": "LOAD_FAST",
+        "argrepr": "region"
+      },
+      {
+        "offset": 739,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"region\""
+      },
+      {
+        "offset": 742,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 743,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 746,
+        "opname": "LOAD_ATTR",
+        "argrepr": "hotfix_version"
+      },
+      {
+        "offset": 749,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"hotfix_version\""
+      },
+      {
+        "offset": 752,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 753,
+        "opname": "LOAD_FAST",
+        "argrepr": "intranet_login"
+      },
+      {
+        "offset": 756,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"intranet_login\""
+      },
+      {
+        "offset": 759,
+        "opname": "STORE_MAP",
+        "argrepr": ""
+      },
+      {
+        "offset": 760,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 763,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 764,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "True"
+      },
+      {
+        "offset": 767,
+        "opname": "LOAD_FAST",
+        "argrepr": "self"
+      },
+      {
+        "offset": 770,
+        "opname": "STORE_ATTR",
+        "argrepr": "is_doing_login"
+      },
+      {
+        "offset": 773,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 776,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  },
+  {
+    "stem": "59cc801d",
+    "name": "GetLocationCodeByUid",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_CONST",
+        "argrepr": "-1"
+      },
+      {
+        "offset": 3,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 6,
+        "opname": "IMPORT_NAME",
+        "argrepr": "__builtin__"
+      },
+      {
+        "offset": 9,
+        "opname": "STORE_FAST",
+        "argrepr": "__builtin__"
+      },
+      {
+        "offset": 12,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "hasattr"
+      },
+      {
+        "offset": 15,
+        "opname": "LOAD_FAST",
+        "argrepr": "__builtin__"
+      },
+      {
+        "offset": 18,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"genv\""
+      },
+      {
+        "offset": 21,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 24,
+        "opname": "POP_JUMP_IF_TRUE",
+        "argrepr": "to 34"
+      },
+      {
+        "offset": 27,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "GetDefaultLocationCode"
+      },
+      {
+        "offset": 30,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 33,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      },
+      {
+        "offset": 34,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 37,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account_login_region"
+      },
+      {
+        "offset": 40,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 50"
+      },
+      {
+        "offset": 43,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 46,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account_login_region"
+      },
+      {
+        "offset": 49,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      },
+      {
+        "offset": 50,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 53,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account_info"
+      },
+      {
+        "offset": 56,
+        "opname": "LOAD_ATTR",
+        "argrepr": "get"
+      },
+      {
+        "offset": 59,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"u\""
+      },
+      {
+        "offset": 62,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 65,
+        "opname": "STORE_FAST",
+        "argrepr": "uid"
+      },
+      {
+        "offset": 68,
+        "opname": "LOAD_FAST",
+        "argrepr": "uid"
+      },
+      {
+        "offset": 71,
+        "opname": "POP_JUMP_IF_TRUE",
+        "argrepr": "to 94"
+      },
+      {
+        "offset": 74,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "logger"
+      },
+      {
+        "offset": 77,
+        "opname": "LOAD_ATTR",
+        "argrepr": "info"
+      },
+      {
+        "offset": 80,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"[GetLocaltionCodeByUid] can not get uid\""
+      },
+      {
+        "offset": 83,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 86,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 87,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "GetDefaultLocationCode"
+      },
+      {
+        "offset": 90,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 93,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      },
+      {
+        "offset": 94,
+        "opname": "LOAD_FAST",
+        "argrepr": "uid"
+      },
+      {
+        "offset": 97,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 100,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account_region_dict"
+      },
+      {
+        "offset": 103,
+        "opname": "COMPARE_OP",
+        "argrepr": "in"
+      },
+      {
+        "offset": 106,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 120"
+      },
+      {
+        "offset": 109,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 112,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account_region_dict"
+      },
+      {
+        "offset": 115,
+        "opname": "LOAD_FAST",
+        "argrepr": "uid"
+      },
+      {
+        "offset": 118,
+        "opname": "BINARY_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 119,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      },
+      {
+        "offset": 120,
+        "opname": "LOAD_CONST",
+        "argrepr": "-1"
+      },
+      {
+        "offset": 123,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 126,
+        "opname": "IMPORT_NAME",
+        "argrepr": "game_share.local_config"
+      },
+      {
+        "offset": 129,
+        "opname": "STORE_FAST",
+        "argrepr": "game_share"
+      },
+      {
+        "offset": 132,
+        "opname": "LOAD_FAST",
+        "argrepr": "game_share"
+      },
+      {
+        "offset": 135,
+        "opname": "LOAD_ATTR",
+        "argrepr": "local_config"
+      },
+      {
+        "offset": 138,
+        "opname": "LOAD_ATTR",
+        "argrepr": "CommonData"
+      },
+      {
+        "offset": 141,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"region\""
+      },
+      {
+        "offset": 144,
+        "opname": "LOAD_FAST",
+        "argrepr": "uid"
+      },
+      {
+        "offset": 147,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 150,
+        "opname": "STORE_FAST",
+        "argrepr": "region_data"
+      },
+      {
+        "offset": 153,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "int"
+      },
+      {
+        "offset": 156,
+        "opname": "LOAD_FAST",
+        "argrepr": "region_data"
+      },
+      {
+        "offset": 159,
+        "opname": "LOAD_ATTR",
+        "argrepr": "get_data"
+      },
+      {
+        "offset": 162,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"region_code\""
+      },
+      {
+        "offset": 165,
+        "opname": "LOAD_CONST",
+        "argrepr": "0"
+      },
+      {
+        "offset": 168,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 171,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 174,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  },
+  {
+    "stem": "59cc801d",
+    "name": "GetDefaultLocationCode",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_CONST",
+        "argrepr": "-1"
+      },
+      {
+        "offset": 3,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 6,
+        "opname": "IMPORT_NAME",
+        "argrepr": "both.file_deque"
+      },
+      {
+        "offset": 9,
+        "opname": "STORE_FAST",
+        "argrepr": "both"
+      },
+      {
+        "offset": 12,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"location_info_default\""
+      },
+      {
+        "offset": 15,
+        "opname": "STORE_FAST",
+        "argrepr": "location_file_path"
+      },
+      {
+        "offset": 18,
+        "opname": "LOAD_FAST",
+        "argrepr": "both"
+      },
+      {
+        "offset": 21,
+        "opname": "LOAD_ATTR",
+        "argrepr": "file_deque"
+      },
+      {
+        "offset": 24,
+        "opname": "LOAD_ATTR",
+        "argrepr": "DataQueue"
+      },
+      {
+        "offset": 27,
+        "opname": "LOAD_FAST",
+        "argrepr": "location_file_path"
+      },
+      {
+        "offset": 30,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 33,
+        "opname": "STORE_FAST",
+        "argrepr": "location_file"
+      },
+      {
+        "offset": 36,
+        "opname": "SETUP_EXCEPT",
+        "argrepr": "to 59"
+      },
+      {
+        "offset": 39,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "int"
+      },
+      {
+        "offset": 42,
+        "opname": "LOAD_FAST",
+        "argrepr": "location_file"
+      },
+      {
+        "offset": 45,
+        "opname": "LOAD_ATTR",
+        "argrepr": "read"
+      },
+      {
+        "offset": 48,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 51,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 54,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      },
+      {
+        "offset": 55,
+        "opname": "POP_BLOCK",
+        "argrepr": ""
+      },
+      {
+        "offset": 56,
+        "opname": "JUMP_FORWARD",
+        "argrepr": "to 67"
+      },
+      {
+        "offset": 59,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 60,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 61,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 62,
+        "opname": "LOAD_CONST",
+        "argrepr": "0"
+      },
+      {
+        "offset": 65,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      },
+      {
+        "offset": 66,
+        "opname": "END_FINALLY",
+        "argrepr": ""
+      },
+      {
+        "offset": 67,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 70,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  },
+  {
+    "stem": "7167455b",
+    "name": "GetSauthJson",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "HasChannel"
+      },
+      {
+        "offset": 3,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 6,
+        "opname": "POP_JUMP_IF_TRUE",
+        "argrepr": "to 13"
+      },
+      {
+        "offset": 9,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"\""
+      },
+      {
+        "offset": 12,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      },
+      {
+        "offset": 13,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "social"
+      },
+      {
+        "offset": 16,
+        "opname": "LOAD_ATTR",
+        "argrepr": "get_channel"
+      },
+      {
+        "offset": 19,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 22,
+        "opname": "STORE_FAST",
+        "argrepr": "channel"
+      },
+      {
+        "offset": 25,
+        "opname": "LOAD_FAST",
+        "argrepr": "channel"
+      },
+      {
+        "offset": 28,
+        "opname": "LOAD_ATTR",
+        "argrepr": "get_prop_str"
+      },
+      {
+        "offset": 31,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"SAUTH_JSON\""
+      },
+      {
+        "offset": 34,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 37,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  },
+  {
+    "stem": "76eb299e",
+    "name": "GotoLoginStage",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_CONST",
+        "argrepr": "-1"
+      },
+      {
+        "offset": 3,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 6,
+        "opname": "IMPORT_NAME",
+        "argrepr": "game_ui.define"
+      },
+      {
+        "offset": 9,
+        "opname": "STORE_FAST",
+        "argrepr": "game_ui"
+      },
+      {
+        "offset": 12,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "logger"
+      },
+      {
+        "offset": 15,
+        "opname": "LOAD_ATTR",
+        "argrepr": "info"
+      },
+      {
+        "offset": 18,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"start login stage\""
+      },
+      {
+        "offset": 21,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 24,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 25,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "InitLoginStage"
+      },
+      {
+        "offset": 28,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 31,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 32,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"game_hall.login_stage\""
+      },
+      {
+        "offset": 35,
+        "opname": "STORE_FAST",
+        "argrepr": "stage_module_name"
+      },
+      {
+        "offset": 38,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 41,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GetModuleByName"
+      },
+      {
+        "offset": 44,
+        "opname": "LOAD_FAST",
+        "argrepr": "stage_module_name"
+      },
+      {
+        "offset": 47,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 50,
+        "opname": "STORE_FAST",
+        "argrepr": "cur_module"
+      },
+      {
+        "offset": 53,
+        "opname": "LOAD_FAST",
+        "argrepr": "cur_module"
+      },
+      {
+        "offset": 56,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 59,
+        "opname": "COMPARE_OP",
+        "argrepr": "is"
+      },
+      {
+        "offset": 62,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 86"
+      },
+      {
+        "offset": 65,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "logger"
+      },
+      {
+        "offset": 68,
+        "opname": "LOAD_ATTR",
+        "argrepr": "error"
+      },
+      {
+        "offset": 71,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"no such module %s\""
+      },
+      {
+        "offset": 74,
+        "opname": "LOAD_FAST",
+        "argrepr": "stage_module_name"
+      },
+      {
+        "offset": 77,
+        "opname": "BINARY_MODULO",
+        "argrepr": ""
+      },
+      {
+        "offset": 78,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 81,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 82,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 85,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      },
+      {
+        "offset": 86,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 89,
+        "opname": "LOAD_ATTR",
+        "argrepr": "active_stage_module"
+      },
+      {
+        "offset": 92,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 95,
+        "opname": "COMPARE_OP",
+        "argrepr": "is-not"
+      },
+      {
+        "offset": 98,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 135"
+      },
+      {
+        "offset": 101,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "hasattr"
+      },
+      {
+        "offset": 104,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 107,
+        "opname": "LOAD_ATTR",
+        "argrepr": "active_stage_module"
+      },
+      {
+        "offset": 110,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"Destroy\""
+      },
+      {
+        "offset": 113,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "2 positional, 0 named"
+      },
+      {
+        "offset": 116,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 135"
+      },
+      {
+        "offset": 119,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 122,
+        "opname": "LOAD_ATTR",
+        "argrepr": "active_stage_module"
+      },
+      {
+        "offset": 125,
+        "opname": "LOAD_ATTR",
+        "argrepr": "Destroy"
+      },
+      {
+        "offset": 128,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 131,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 132,
+        "opname": "JUMP_FORWARD",
+        "argrepr": "to 135"
+      },
+      {
+        "offset": 135,
+        "opname": "LOAD_FAST",
+        "argrepr": "cur_module"
+      },
+      {
+        "offset": 138,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 141,
+        "opname": "STORE_ATTR",
+        "argrepr": "active_stage_module"
+      },
+      {
+        "offset": 144,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "hall_env"
+      },
+      {
+        "offset": 147,
+        "opname": "LOAD_ATTR",
+        "argrepr": "hintred_mgr"
+      },
+      {
+        "offset": 150,
+        "opname": "LOAD_ATTR",
+        "argrepr": "reset"
+      },
+      {
+        "offset": 153,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 156,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 157,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "gui"
+      },
+      {
+        "offset": 160,
+        "opname": "LOAD_ATTR",
+        "argrepr": "ClosePanels"
+      },
+      {
+        "offset": 163,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 166,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 167,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "gui"
+      },
+      {
+        "offset": 170,
+        "opname": "LOAD_ATTR",
+        "argrepr": "GotoUi"
+      },
+      {
+        "offset": 173,
+        "opname": "LOAD_FAST",
+        "argrepr": "game_ui"
+      },
+      {
+        "offset": 176,
+        "opname": "LOAD_ATTR",
+        "argrepr": "define"
+      },
+      {
+        "offset": 179,
+        "opname": "LOAD_ATTR",
+        "argrepr": "UI_TYPE_LOGIN_UI"
+      },
+      {
+        "offset": 182,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"is_force\""
+      },
+      {
+        "offset": 185,
+        "opname": "LOAD_FAST",
+        "argrepr": "from_switch_lang"
+      },
+      {
+        "offset": 188,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 1 named"
+      },
+      {
+        "offset": 191,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 192,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "gui"
+      },
+      {
+        "offset": 195,
+        "opname": "LOAD_ATTR",
+        "argrepr": "StartLoadUI"
+      },
+      {
+        "offset": 198,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "False"
+      },
+      {
+        "offset": 201,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 204,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 205,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "CheckChooseLocationByUid"
+      },
+      {
+        "offset": 208,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 211,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 234"
+      },
+      {
+        "offset": 214,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "_InitLangForDefaultEN"
+      },
+      {
+        "offset": 217,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 220,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 221,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "GotoLoginStage2"
+      },
+      {
+        "offset": 224,
+        "opname": "LOAD_FAST",
+        "argrepr": "from_tutorial"
+      },
+      {
+        "offset": 227,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "1 positional, 0 named"
+      },
+      {
+        "offset": 230,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 231,
+        "opname": "JUMP_FORWARD",
+        "argrepr": "to 234"
+      },
+      {
+        "offset": 234,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 237,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  },
+  {
+    "stem": "76eb299e",
+    "name": "InitLoginStage",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "ClearLoginConnection"
+      },
+      {
+        "offset": 3,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 6,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 7,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "both"
+      },
+      {
+        "offset": 10,
+        "opname": "LOAD_ATTR",
+        "argrepr": "consts"
+      },
+      {
+        "offset": 13,
+        "opname": "LOAD_ATTR",
+        "argrepr": "EStageState"
+      },
+      {
+        "offset": 16,
+        "opname": "LOAD_ATTR",
+        "argrepr": "LOGIN"
+      },
+      {
+        "offset": 19,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 22,
+        "opname": "STORE_ATTR",
+        "argrepr": "stage_state"
+      },
+      {
+        "offset": 25,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 28,
+        "opname": "LOAD_ATTR",
+        "argrepr": "login_server_dict"
+      },
+      {
+        "offset": 31,
+        "opname": "LOAD_ATTR",
+        "argrepr": "clear"
+      },
+      {
+        "offset": 34,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 37,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 38,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 41,
+        "opname": "LOAD_ATTR",
+        "argrepr": "super_account_dict"
+      },
+      {
+        "offset": 44,
+        "opname": "LOAD_ATTR",
+        "argrepr": "clear"
+      },
+      {
+        "offset": 47,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 50,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 51,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "False"
+      },
+      {
+        "offset": 54,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 57,
+        "opname": "STORE_ATTR",
+        "argrepr": "is_get_login_entries"
+      },
+      {
+        "offset": 60,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "False"
+      },
+      {
+        "offset": 63,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 66,
+        "opname": "STORE_ATTR",
+        "argrepr": "login_is_new"
+      },
+      {
+        "offset": 69,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "False"
+      },
+      {
+        "offset": 72,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 75,
+        "opname": "STORE_ATTR",
+        "argrepr": "is_offline_mode"
+      },
+      {
+        "offset": 78,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"u\""
+      },
+      {
+        "offset": 81,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 84,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account_info"
+      },
+      {
+        "offset": 87,
+        "opname": "COMPARE_OP",
+        "argrepr": "not-in"
+      },
+      {
+        "offset": 90,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 127"
+      },
+      {
+        "offset": 93,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 96,
+        "opname": "LOAD_ATTR",
+        "argrepr": "local_config"
+      },
+      {
+        "offset": 99,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account"
+      },
+      {
+        "offset": 102,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 127"
+      },
+      {
+        "offset": 105,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 108,
+        "opname": "LOAD_ATTR",
+        "argrepr": "local_config"
+      },
+      {
+        "offset": 111,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account"
+      },
+      {
+        "offset": 114,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 117,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account_info"
+      },
+      {
+        "offset": 120,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"u\""
+      },
+      {
+        "offset": 123,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 124,
+        "opname": "JUMP_FORWARD",
+        "argrepr": "to 127"
+      },
+      {
+        "offset": 127,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"True\""
+      },
+      {
+        "offset": 130,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "os"
+      },
+      {
+        "offset": 133,
+        "opname": "LOAD_ATTR",
+        "argrepr": "environ"
+      },
+      {
+        "offset": 136,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"USE_KCP\""
+      },
+      {
+        "offset": 139,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 140,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"False\""
+      },
+      {
+        "offset": 143,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "os"
+      },
+      {
+        "offset": 146,
+        "opname": "LOAD_ATTR",
+        "argrepr": "environ"
+      },
+      {
+        "offset": 149,
+        "opname": "LOAD_CONST",
+        "argrepr": "\"TRY_KCP\""
+      },
+      {
+        "offset": 152,
+        "opname": "STORE_SUBSCR",
+        "argrepr": ""
+      },
+      {
+        "offset": 153,
+        "opname": "LOAD_CONST",
+        "argrepr": "-1"
+      },
+      {
+        "offset": 156,
+        "opname": "LOAD_CONST",
+        "argrepr": "('mobilecommon',)"
+      },
+      {
+        "offset": 159,
+        "opname": "IMPORT_NAME",
+        "argrepr": "mbengine.common"
+      },
+      {
+        "offset": 162,
+        "opname": "IMPORT_FROM",
+        "argrepr": "mobilecommon"
+      },
+      {
+        "offset": 165,
+        "opname": "STORE_FAST",
+        "argrepr": "mobilecommon"
+      },
+      {
+        "offset": 168,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 169,
+        "opname": "LOAD_FAST",
+        "argrepr": "mobilecommon"
+      },
+      {
+        "offset": 172,
+        "opname": "LOAD_ATTR",
+        "argrepr": "recalculate_use_kcp"
+      },
+      {
+        "offset": 175,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 178,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 179,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 182,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  },
+  {
+    "stem": "76eb299e",
+    "name": "ClearLoginConnection",
+    "instructions": [
+      {
+        "offset": 0,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 3,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account"
+      },
+      {
+        "offset": 6,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 9,
+        "opname": "COMPARE_OP",
+        "argrepr": "is-not"
+      },
+      {
+        "offset": 12,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 31"
+      },
+      {
+        "offset": 15,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 18,
+        "opname": "LOAD_ATTR",
+        "argrepr": "account"
+      },
+      {
+        "offset": 21,
+        "opname": "LOAD_ATTR",
+        "argrepr": "destroy"
+      },
+      {
+        "offset": 24,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 27,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 28,
+        "opname": "JUMP_FORWARD",
+        "argrepr": "to 31"
+      },
+      {
+        "offset": 31,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 34,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 37,
+        "opname": "STORE_ATTR",
+        "argrepr": "account"
+      },
+      {
+        "offset": 40,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 43,
+        "opname": "LOAD_ATTR",
+        "argrepr": "player"
+      },
+      {
+        "offset": 46,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 49,
+        "opname": "COMPARE_OP",
+        "argrepr": "is-not"
+      },
+      {
+        "offset": 52,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 71"
+      },
+      {
+        "offset": 55,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 58,
+        "opname": "LOAD_ATTR",
+        "argrepr": "player"
+      },
+      {
+        "offset": 61,
+        "opname": "LOAD_ATTR",
+        "argrepr": "destroy"
+      },
+      {
+        "offset": 64,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 67,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 68,
+        "opname": "JUMP_FORWARD",
+        "argrepr": "to 71"
+      },
+      {
+        "offset": 71,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 74,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 77,
+        "opname": "STORE_ATTR",
+        "argrepr": "player"
+      },
+      {
+        "offset": 80,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 83,
+        "opname": "LOAD_ATTR",
+        "argrepr": "gate_client"
+      },
+      {
+        "offset": 86,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 89,
+        "opname": "COMPARE_OP",
+        "argrepr": "is-not"
+      },
+      {
+        "offset": 92,
+        "opname": "POP_JUMP_IF_FALSE",
+        "argrepr": "to 111"
+      },
+      {
+        "offset": 95,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 98,
+        "opname": "LOAD_ATTR",
+        "argrepr": "gate_client"
+      },
+      {
+        "offset": 101,
+        "opname": "LOAD_ATTR",
+        "argrepr": "disconnect"
+      },
+      {
+        "offset": 104,
+        "opname": "CALL_FUNCTION",
+        "argrepr": "0 positional, 0 named"
+      },
+      {
+        "offset": 107,
+        "opname": "POP_TOP",
+        "argrepr": ""
+      },
+      {
+        "offset": 108,
+        "opname": "JUMP_FORWARD",
+        "argrepr": "to 111"
+      },
+      {
+        "offset": 111,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 114,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 117,
+        "opname": "STORE_ATTR",
+        "argrepr": "gate_client"
+      },
+      {
+        "offset": 120,
+        "opname": "LOAD_CONST",
+        "argrepr": "0"
+      },
+      {
+        "offset": 123,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 126,
+        "opname": "STORE_ATTR",
+        "argrepr": "gate_connect_times"
+      },
+      {
+        "offset": 129,
+        "opname": "BUILD_LIST",
+        "argrepr": ""
+      },
+      {
+        "offset": 132,
+        "opname": "LOAD_GLOBAL",
+        "argrepr": "genv"
+      },
+      {
+        "offset": 135,
+        "opname": "STORE_ATTR",
+        "argrepr": "used_gate_list"
+      },
+      {
+        "offset": 138,
+        "opname": "LOAD_CONST",
+        "argrepr": "None"
+      },
+      {
+        "offset": 141,
+        "opname": "RETURN_VALUE",
+        "argrepr": ""
+      }
+    ]
+  }
+]

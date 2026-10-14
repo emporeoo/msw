@@ -1,0 +1,30 @@
+{
+  "traffic_origin": "synthetic-expected",
+  "binary_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "frame_hex": "0400000002001001",
+  "frame_length": 8,
+  "body_length": 4,
+  "method_index": 2,
+  "protobuf_hex": "1001",
+  "protobuf_length": 2,
+  "decoded": {
+    "type": 1
+  },
+  "omitted_fields": [
+    "routes",
+    "entityid",
+    "extramsg"
+  ],
+  "reason": "CONNECTED fresh branch forwards optional empty strings without avatar lookup",
+  "wire_hex": "4889626160606062106004000000ffff",
+  "wire_length": 16,
+  "transport": {
+    "compression": "stateful zlib",
+    "level": -1,
+    "window_bits": 12,
+    "memory_level": 5,
+    "strategy": 0,
+    "flush": 2,
+    "encryption": false
+  }
+}

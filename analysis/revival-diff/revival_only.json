@@ -1,0 +1,524 @@
+{
+  "method": "Every revival-only source was inspected as text. New means absent from this original archive, not proven written by the revival author.",
+  "files": [
+    {
+      "virtual_filename": "gcore/spells/eqp_yaolan.py",
+      "revival_blob": "068924c3.bin",
+      "confirmed_source_behavior": "Healing/shield event hooks, charge cooldown acceleration, targeted temporary HP and speed buffs.",
+      "likely_purpose": "Gameplay equipment support.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\068924c3.py",
+        "blob": "068924c3.bin",
+        "source_sha256": "92c098aafb31c4b8f9237f62605f928e6450b4d4865094173760361f34bf66a9",
+        "functions": [
+          {
+            "function": "SpellLearn",
+            "line": 17
+          },
+          {
+            "function": "_OnShieldOrCure",
+            "line": 40
+          },
+          {
+            "function": "SpellStart",
+            "line": 104
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/eqp_liangzi.py",
+      "revival_blob": "0a9b2efa.bin",
+      "confirmed_source_behavior": "Recurring shield/CD buffs; hero damage resets the cooldown buff duration.",
+      "likely_purpose": "Gameplay equipment support.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\0a9b2efa.py",
+        "blob": "0a9b2efa.bin",
+        "source_sha256": "d475b3b2cae4c34f66a87f8ecf5beda0eeb7994363bcbf85f6e4e1f3ab9d70ed",
+        "functions": [
+          {
+            "function": "SpellStart",
+            "line": 11
+          },
+          {
+            "function": "_OnCDBuffDel",
+            "line": 35
+          },
+          {
+            "function": "_OnTakeDamage",
+            "line": 70
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/eqp_hp_guanghuan.py",
+      "revival_blob": "34dcb258.bin",
+      "confirmed_source_behavior": "Area triggers and timers select buffs using current health ratio; death/rebirth manages the trigger.",
+      "likely_purpose": "Gameplay equipment aura support.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\34dcb258.py",
+        "blob": "34dcb258.bin",
+        "source_sha256": "33d6c6ec41fe3c2b22fa91da5fa6137425ebca5c6b2bdc7f7e00eeea4ea9e6ce",
+        "functions": [
+          {
+            "function": "StartTrigger",
+            "line": 40
+          },
+          {
+            "function": "OnTrigger",
+            "line": 63
+          },
+          {
+            "function": "TranslateCurBuff",
+            "line": 90
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "game_ui/dialog/prepare/personal_custom/tianmu.py",
+      "revival_blob": "537f7166.bin",
+      "confirmed_source_behavior": "Reads cosmetic ownership/buffs, displays effects and frames, and invokes player activation methods.",
+      "likely_purpose": "Tianmu cosmetic customization UI, not local account creation.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\537f7166.py",
+        "blob": "537f7166.bin",
+        "source_sha256": "faffbd7207bb4bc641016eb9586e7d9dca61a0099494311ff31740e01deefd5c",
+        "functions": [
+          {
+            "function": "CalcTianmuData",
+            "line": 83
+          },
+          {
+            "function": "ItemBtnClick",
+            "line": 128
+          },
+          {
+            "function": "SetMultiUse",
+            "line": 349
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/eqp_huoshen.py",
+      "revival_blob": "666dc97c.bin",
+      "confirmed_source_behavior": "Spell-cast and attack callbacks apply extra damage, cooldown buffs and periodic area damage.",
+      "likely_purpose": "Gameplay equipment support.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\666dc97c.py",
+        "blob": "666dc97c.bin",
+        "source_sha256": "22dc2ee1e4a093ac98317eb27142ab26644a7c980e658737b98c609e810102d1",
+        "functions": [
+          {
+            "function": "_OnCastSpell",
+            "line": 45
+          },
+          {
+            "function": "_OnAtk",
+            "line": 56
+          },
+          {
+            "function": "_DamageTimer",
+            "line": 117
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/pilihuo_spl3_defend.py",
+      "revival_blob": "6ea7d36f.bin",
+      "confirmed_source_behavior": "Tracks achievement casts and sets up movement, position and visual-effect state for a multi-step ability.",
+      "likely_purpose": "A separate combat ability variant; exact mode assignment is untraced.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\6ea7d36f.py",
+        "blob": "6ea7d36f.bin",
+        "source_sha256": "e043a2ee7190f4cc271f19574e0bc24bc0668234bdb955ddff17f8385eabbd99",
+        "functions": [
+          {
+            "function": "SpellLearn",
+            "line": 11
+          },
+          {
+            "function": "SpellStart",
+            "line": 40
+          },
+          {
+            "function": "_ArriveCb",
+            "line": 74
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "game_ui/dialog/prepare/personal_custom/prepare_tianmu_head.py",
+      "revival_blob": "75f2278f.bin",
+      "confirmed_source_behavior": "Initializes a loading card using the current player and updates the displayed hero/skin.",
+      "likely_purpose": "Hero-card UI for cosmetic preview.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\75f2278f.py",
+        "blob": "75f2278f.bin",
+        "source_sha256": "5758a8c5d698ee3cadfa2aabd53bd6a8e7ea2cff17634b03df115c2b7d2324de",
+        "functions": [
+          {
+            "function": "InitFixed",
+            "line": 18
+          },
+          {
+            "function": "set_hero_id",
+            "line": 22
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/eqp_lianzhu.py",
+      "revival_blob": "82bac339.bin",
+      "confirmed_source_behavior": "Attack-effect damage accumulates a trigger ratio, then applies slow and caster healing by attack type.",
+      "likely_purpose": "Gameplay equipment support.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\82bac339.py",
+        "blob": "82bac339.bin",
+        "source_sha256": "6041645f8548b41c0038810b36062a4ea19cb7794ac8a03615a72999f02fc9dd",
+        "functions": [
+          {
+            "function": "_ATKDamage",
+            "line": 26
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/eqp_dev_buff.py",
+      "revival_blob": "90ebc04c.bin",
+      "confirmed_source_behavior": "Monster/boss deaths add a stacking buff, with attacker/faction/distance conditions.",
+      "likely_purpose": "Gameplay equipment support; dev in this name does not prove debugging.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\90ebc04c.py",
+        "blob": "90ebc04c.bin",
+        "source_sha256": "0307f6da4b1fda1ba6e952c8be194e91ab294b2bf328f9d2a2b90129efad2eef",
+        "functions": [
+          {
+            "function": "_OnKillUnit",
+            "line": 26
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/pilihuo_passive_defend.py",
+      "revival_blob": "933e0bf3.bin",
+      "confirmed_source_behavior": "Damage and buff hooks manage marked victims and special speed-buff detection.",
+      "likely_purpose": "A separate combat ability variant; exact mode assignment is untraced.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\933e0bf3.py",
+        "blob": "933e0bf3.bin",
+        "source_sha256": "22dac0f9ede6327b3bc4f89c0fa752da2788e52d49580559d4db74459435af9f",
+        "functions": [
+          {
+            "function": "SpellStart",
+            "line": 7
+          },
+          {
+            "function": "OnAddedBuff",
+            "line": 46
+          },
+          {
+            "function": "CheckSpecialSpeedUpBuff",
+            "line": 78
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/pilihuo_spl3_1_defend.py",
+      "revival_blob": "936c4729.bin",
+      "confirmed_source_behavior": "Completes a triangle movement sequence, selects triangle targets, damages them and adjusts cooldown.",
+      "likely_purpose": "A separate combat ability variant; exact mode assignment is untraced.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\936c4729.py",
+        "blob": "936c4729.bin",
+        "source_sha256": "81d92aed25aff5ab529dd65b08eb97d615b8ca1374dcf9adeb49df42133ad586",
+        "functions": [
+          {
+            "function": "SpellStart",
+            "line": 9
+          },
+          {
+            "function": "_ArriveCb",
+            "line": 21
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/pilihuo_spl1_defend.py",
+      "revival_blob": "9d388228.bin",
+      "confirmed_source_behavior": "Crash projectile hit deals damage to the first target and surrounding targets, then adds buffs.",
+      "likely_purpose": "A separate combat ability variant; exact mode assignment is untraced.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\9d388228.py",
+        "blob": "9d388228.bin",
+        "source_sha256": "e5d1ebbc3e10299b26ef136298da3348b5d7487880bee4713e9d77544499d874",
+        "functions": [
+          {
+            "function": "SpellLaunchMissile",
+            "line": 12
+          },
+          {
+            "function": "_MissileHitCallBack",
+            "line": 19
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gvisual/spells/xingjue_atk.py",
+      "revival_blob": "a3f7c5e4.bin",
+      "confirmed_source_behavior": "Creates a muzzle effect at a model socket after resolving replacement effects.",
+      "likely_purpose": "Visual support for the changed attack module.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\a3f7c5e4.py",
+        "blob": "a3f7c5e4.bin",
+        "source_sha256": "a4bb679dee8524ba9d4198162eb85f81140fdd7b4c8ef366463aed0bc7bd14d9",
+        "functions": [
+          {
+            "function": "ShowQiangkouSfx",
+            "line": 7
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "game_ui/dialog/vs/tianmu_ctrl.py",
+      "revival_blob": "b808aa71.bin",
+      "confirmed_source_behavior": "Collects member cosmetic IDs, creates resources and displays faction effects/frames with a cooldown.",
+      "likely_purpose": "Cosmetic control during battle loading; excludes replay/watch/reconnect.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\b808aa71.py",
+        "blob": "b808aa71.bin",
+        "source_sha256": "52b4b06989266deed2955db8775a31e0a8d54a5581cb86bdc6e280189b8808d8",
+        "functions": [
+          {
+            "function": "IsTianmuActive",
+            "line": 37
+          },
+          {
+            "function": "SetupTianmu",
+            "line": 56
+          },
+          {
+            "function": "ShowTianmu",
+            "line": 107
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "game_ui/dialog/prepare/personal_custom/prepare_fake_loading.py",
+      "revival_blob": "b9f838e5.bin",
+      "confirmed_source_behavior": "Builds ten preview cards using fixed hero/skin choices, renders the selected cosmetic and saves a guide flag.",
+      "likely_purpose": "A cosmetic loading-screen preview; no battle creation, fake account or matchmaking result.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\b9f838e5.py",
+        "blob": "b9f838e5.bin",
+        "source_sha256": "d495f97de7fa1c3ee1f5281f89536bcc57f79aa94d3d5bf1791d66ead902c478",
+        "functions": [
+          {
+            "function": "InitUI",
+            "line": 69
+          },
+          {
+            "function": "show_tianmu",
+            "line": 116
+          },
+          {
+            "function": "_show_tianmu_guide",
+            "line": 161
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gvisual/spells/pilihuo_spl4.py",
+      "revival_blob": "ba2a88c0.bin",
+      "confirmed_source_behavior": "Visual-side auto-selection sorts by health and prioritizes targets carrying a configured buff.",
+      "likely_purpose": "Visual targeting support for the combat ability.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\ba2a88c0.py",
+        "blob": "ba2a88c0.bin",
+        "source_sha256": "33e471b32f1c64b5ae5a807ee1cdc4990751690c767784e54da6f33ce66e2965",
+        "functions": [
+          {
+            "function": "SpellAutoSelect",
+            "line": 7
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "game_ui/components/tianmu_ui.py",
+      "revival_blob": "bcdae32b.bin",
+      "confirmed_source_behavior": "Sends NotifyLaunchTianmu through the existing notification manager and displays show/stop callbacks.",
+      "likely_purpose": "Cosmetic notification/UI bridge; transport depends on sync mode.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\bcdae32b.py",
+        "blob": "bcdae32b.bin",
+        "source_sha256": "97a16b08f432d0493836bfde4222695cbf0589d26fa8ef22d7451b86b84f74f3",
+        "functions": [
+          {
+            "function": "LaunchTianmu",
+            "line": 12
+          },
+          {
+            "function": "NotifyShowTianmu",
+            "line": 16
+          },
+          {
+            "function": "NotifyStopTianmu",
+            "line": 29
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/eqp_lengjing.py",
+      "revival_blob": "c7668cf2.bin",
+      "confirmed_source_behavior": "Selects a low-health ally, applies shields, then redirects a portion of later damage to the caster.",
+      "likely_purpose": "Gameplay equipment support.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\c7668cf2.py",
+        "blob": "c7668cf2.bin",
+        "source_sha256": "7544bf13b57d88599756703196c9906cb57ad47bf3ca17d8bc2b3ec3d666a85c",
+        "functions": [
+          {
+            "function": "SpellStart",
+            "line": 14
+          },
+          {
+            "function": "_OnTakeDamage",
+            "line": 65
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "both/utils/tianmu_util.py",
+      "revival_blob": "ce2751a8.bin",
+      "confirmed_source_behavior": "Collects member cosmetic IDs, preloads effects and excludes tutorial/shiwan/tower-defense/autocard modes.",
+      "likely_purpose": "Shared cosmetic preparation helper.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\ce2751a8.py",
+        "blob": "ce2751a8.bin",
+        "source_sha256": "9e8277765d4ded7014f29c98f36350acf6627467b7ec7474aaf9e4e8f9b88f7c",
+        "functions": [
+          {
+            "function": "GetTianmuDict",
+            "line": 7
+          },
+          {
+            "function": "PrepareTianmu",
+            "line": 36
+          },
+          {
+            "function": "IsNoTianmuMode",
+            "line": 60
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/eqp_xueqing.py",
+      "revival_blob": "cf17b0b1.bin",
+      "confirmed_source_behavior": "Debuff events mark an enemy; allied damage consumes the mark, and an allied kill grants speed/healing.",
+      "likely_purpose": "Gameplay equipment support.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\cf17b0b1.py",
+        "blob": "cf17b0b1.bin",
+        "source_sha256": "51e6f4a4e3cb6c1ab1f31721896ca730030d8bb063f1006d92da9b4e29b5ab51",
+        "functions": [
+          {
+            "function": "_OnAddDebuff",
+            "line": 45
+          },
+          {
+            "function": "_OnTakeDamage",
+            "line": 88
+          },
+          {
+            "function": "_OnTargetDead",
+            "line": 106
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    },
+    {
+      "virtual_filename": "gcore/spells/pilihuo_spl4_defend.py",
+      "revival_blob": "f45c4891.bin",
+      "confirmed_source_behavior": "Checks marked victims, selects a target, moves toward it and triggers area damage/buffs on animation hit.",
+      "likely_purpose": "A separate combat ability variant; exact mode assignment is untraced.",
+      "original_absence": "No entry has this confirmed virtual filename in the complete original manifest.",
+      "evidence": {
+        "source_path": "D:\\projects\\superwar\\recovered-client\\revival\\py\\f45c4891.py",
+        "blob": "f45c4891.bin",
+        "source_sha256": "6b3f5a32806eedcb98c6da2c444b88ad985fe62420e161e2e074cbee12ec00d9",
+        "functions": [
+          {
+            "function": "SpellCheck",
+            "line": 8
+          },
+          {
+            "function": "StartSpellForceMove",
+            "line": 45
+          },
+          {
+            "function": "_AnimationHit",
+            "line": 83
+          }
+        ]
+      },
+      "confidence": "high for module role; author intent and build provenance unverified"
+    }
+  ]
+}

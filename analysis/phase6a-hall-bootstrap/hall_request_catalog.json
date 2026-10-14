@@ -1,0 +1,3135 @@
+{
+  "classification": "CONFIRMED captured frames and runtime names",
+  "coverage": "All post-login TCP RPCs in 60s passive and 181s responsive runs; no claim about unvisited feature panels",
+  "sdk_token_redacted": true,
+  "unique_methods": [
+    {
+      "method_name": "ngpush_RegisterService",
+      "method_index": 457666973,
+      "first_orders": {
+        "2": 1,
+        "3": 1
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "SDK/TELEMETRY"
+    },
+    {
+      "method_name": "PullFriendData",
+      "method_index": 327655399,
+      "first_orders": {
+        "2": 2,
+        "3": 2
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "PullInviterData",
+      "method_index": 933699899,
+      "first_orders": {
+        "2": 3,
+        "3": 3
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "PushLocalSetupData",
+      "method_index": 1663984978,
+      "first_orders": {
+        "2": 4,
+        "3": 4
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "PushUpdateSetupData",
+      "method_index": 43362611,
+      "first_orders": {
+        "2": 5,
+        "3": 5
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "PullData_Setup",
+      "method_index": 2058677699,
+      "first_orders": {
+        "2": 6,
+        "3": 6
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "RequestTalentAllInfo",
+      "method_index": 757470619,
+      "first_orders": {
+        "2": 7,
+        "3": 7
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "FUTURE SUBSYSTEM"
+    },
+    {
+      "method_name": "task_ReqDailyMission",
+      "method_index": 731391401,
+      "first_orders": {
+        "2": 8,
+        "3": 8
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "FUTURE SUBSYSTEM"
+    },
+    {
+      "method_name": "EventOnClientLoginHall",
+      "method_index": 1237799655,
+      "first_orders": {
+        "2": 9,
+        "3": 9
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "Credit_OnPlayerLogin",
+      "method_index": 341164789,
+      "first_orders": {
+        "2": 10,
+        "3": 10
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "RpcCommonPlayer",
+      "method_index": 771363833,
+      "first_orders": {
+        "2": 11,
+        "3": 11
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 2
+      },
+      "retry_frequency": "repeated upload/probe, see timestamps and source; not evidence of a missing required callback",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "AF_EventPublished",
+      "method_index": 1323041760,
+      "first_orders": {
+        "2": 12,
+        "3": 12
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "SDK/TELEMETRY"
+    },
+    {
+      "method_name": "GetPlayerCombatFriendInfo",
+      "method_index": 1593832141,
+      "first_orders": {
+        "2": 13,
+        "3": 13
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "race_RequestRaceDict",
+      "method_index": 371989816,
+      "first_orders": {
+        "2": 14,
+        "3": 14
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "FUTURE SUBSYSTEM"
+    },
+    {
+      "method_name": "GetSvLimitedHeroList",
+      "method_index": 1897472793,
+      "first_orders": {
+        "2": 15,
+        "3": 15
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "FUTURE SUBSYSTEM"
+    },
+    {
+      "method_name": "GetAppChannel",
+      "method_index": 628947815,
+      "first_orders": {
+        "2": 16,
+        "3": 16
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "ReqSyncQuickPhrase_Ex",
+      "method_index": 947019775,
+      "first_orders": {
+        "2": 17,
+        "3": 17
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "GetHotStoreData",
+      "method_index": 1633764390,
+      "first_orders": {
+        "2": 18,
+        "3": 18
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "FUTURE SUBSYSTEM"
+    },
+    {
+      "method_name": "badge_UploadData",
+      "method_index": 1757299830,
+      "first_orders": {
+        "2": 19,
+        "3": 19
+      },
+      "counts_by_iteration": {
+        "2": 4,
+        "3": 4
+      },
+      "retry_frequency": "repeated upload/probe, see timestamps and source; not evidence of a missing required callback",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "UpdateShowBlessExchangeInfo",
+      "method_index": 53654146,
+      "first_orders": {
+        "2": 21,
+        "3": 21
+      },
+      "counts_by_iteration": {
+        "2": 2,
+        "3": 2
+      },
+      "retry_frequency": "repeated upload/probe, see timestamps and source; not evidence of a missing required callback",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "UpdateStoreBlessExchangeInfo",
+      "method_index": 193607860,
+      "first_orders": {
+        "2": 22,
+        "3": 22
+      },
+      "counts_by_iteration": {
+        "2": 2,
+        "3": 2
+      },
+      "retry_frequency": "repeated upload/probe, see timestamps and source; not evidence of a missing required callback",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "first_orders": {
+        "2": 27,
+        "3": 27
+      },
+      "counts_by_iteration": {
+        "2": 6,
+        "3": 18
+      },
+      "retry_frequency": "periodic every >10s, each pong completed in live-3; not a data retry",
+      "category": "REQUIRED FOR HALL"
+    },
+    {
+      "method_name": "GetHallActs",
+      "method_index": 1110560292,
+      "first_orders": {
+        "2": 28,
+        "3": 28
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "100ms only until proxy available; one wire request each session",
+      "category": "REQUIRED FOR HALL"
+    },
+    {
+      "method_name": "GetMailList",
+      "method_index": 131483526,
+      "first_orders": {
+        "2": 29,
+        "3": 29
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "RequestBattleAwardInfo",
+      "method_index": 1087848919,
+      "first_orders": {
+        "2": 30,
+        "3": 30
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "FUTURE SUBSYSTEM"
+    },
+    {
+      "method_name": "SyncCombatServerPingData",
+      "method_index": 2145295009,
+      "first_orders": {
+        "2": 31,
+        "3": 31
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 4
+      },
+      "retry_frequency": "repeated upload/probe, see timestamps and source; not evidence of a missing required callback",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "GmLog",
+      "method_index": 1479215879,
+      "first_orders": {
+        "2": 32,
+        "3": 32
+      },
+      "counts_by_iteration": {
+        "2": 1,
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "SDK/TELEMETRY"
+    },
+    {
+      "method_name": "act_OnClientMessage",
+      "method_index": 1209509630,
+      "first_orders": {
+        "3": 33
+      },
+      "counts_by_iteration": {
+        "3": 3
+      },
+      "retry_frequency": "repeated upload/probe, see timestamps and source; not evidence of a missing required callback",
+      "category": "OPTIONAL/BACKGROUND"
+    },
+    {
+      "method_name": "action_UploadAction2",
+      "method_index": 1808525747,
+      "first_orders": {
+        "3": 45
+      },
+      "counts_by_iteration": {
+        "3": 1
+      },
+      "retry_frequency": "one observed request per session; no hall retry observed",
+      "category": "SDK/TELEMETRY"
+    },
+    {
+      "method_name": "RequestServerTime",
+      "method_index": 213694837,
+      "first_orders": {
+        "3": 49
+      },
+      "counts_by_iteration": {
+        "3": 1
+      },
+      "retry_frequency": "120s source timer; one request/callback live-3",
+      "category": "REQUIRED FOR HALL"
+    }
+  ],
+  "ordered_requests": [
+    {
+      "iteration": 2,
+      "order": 1,
+      "timestamp_utc": "2026-10-14T10:31:26.713888+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "ngpush_RegisterService",
+      "method_index": 457666973,
+      "wrapper_index": null,
+      "parameters": {
+        "device_token": "<redacted original SDK token>",
+        "platform": "niepush"
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ngpush_logic.py\", line 12, in RegisterNgPushService\n",
+      "category": "SDK/TELEMETRY",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "5304dc3065e0046e3b0a66ae143b0c33bc13d625f5b7e43436df3425374b51cf"
+    },
+    {
+      "iteration": 2,
+      "order": 2,
+      "timestamp_utc": "2026-10-14T10:31:28.159101+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "PullFriendData",
+      "method_index": 327655399,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1296_temp/script/patch/script\\mb\\components\\player_friend_logic.py\", line 235, in PullFriendData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "PushFriendDataLogic",
+        "parameters": "friend list; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "17f7cbd75e8263931820d65d962e32f250dc127eb0c7cf80c20030f090c7f8c5"
+    },
+    {
+      "iteration": 2,
+      "order": 3,
+      "timestamp_utc": "2026-10-14T10:31:28.159992+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "PullInviterData",
+      "method_index": 933699899,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_inviter_logic.py\", line 64, in PullInviterData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "RpcUpdataInviteeList",
+        "parameters": "invitee/inviter collections; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "0ce187839e2e1ca060d70b50d2b8002d1214771339ce55a5a610639d2578d39a"
+    },
+    {
+      "iteration": 2,
+      "order": 4,
+      "timestamp_utc": "2026-10-14T10:31:28.162317+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "PushLocalSetupData",
+      "method_index": 1663984978,
+      "wrapper_index": null,
+      "parameters": {
+        "data": {
+          "disable_combat_chat": false,
+          "high_resolution": 1,
+          "others_sfx_level": 1,
+          "vw_vo_area": 1,
+          "camera_height_level": 0,
+          "model_show_level": 2,
+          "high_performance": true,
+          "scene_level": 2,
+          "ur_vo_area": 1,
+          "appoint_level": 2,
+          "model_show_switch": true,
+          "sys_vo_area": 1,
+          "group_invitation": false,
+          "voice_trans": "en",
+          "login_cg_version": 1,
+          "sfx_opt_switch": false,
+          "high_frame": false,
+          "outline": false,
+          "mine_sfx_level": 1,
+          "render_level": 3,
+          "fast_setting": 0,
+          "hdr_bloom": false,
+          "model_level": 1,
+          "anti_aliasing": 0
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 237, in PushLocalSettingToServer\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "a6a3eee50967f9eb9eb7704704021bb04d2ecec1e746c06b32edbe158ece56be"
+    },
+    {
+      "iteration": 2,
+      "order": 5,
+      "timestamp_utc": "2026-10-14T10:31:28.163522+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "PushUpdateSetupData",
+      "method_index": 43362611,
+      "wrapper_index": null,
+      "parameters": {
+        "data": {
+          "setup_data_synced": true
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 83, in UpdateSetupData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "c2f7543f45176d0aee857d334ee5df6f78c62e24568023d107ebdee52318faf2"
+    },
+    {
+      "iteration": 2,
+      "order": 6,
+      "timestamp_utc": "2026-10-14T10:31:28.165246+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "PullData_Setup",
+      "method_index": 2058677699,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 87, in PullData_Setup\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "PushData_Setup",
+        "parameters": "settings message; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "d3159c761d8595048ac6cb3fa6f272b38b31579e4594397e738630d72f04d7d8"
+    },
+    {
+      "iteration": 2,
+      "order": 7,
+      "timestamp_utc": "2026-10-14T10:31:28.166272+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "RequestTalentAllInfo",
+      "method_index": 757470619,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_talent_logic.py\", line 84, in RequestTalentAllInfo\n",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "ResponseTalentAllInfo",
+        "parameters": "six typed arguments; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "0a2234c165375160c0506c40a7a92a119fb1c2d3f212c9feac7dcdf4b3a33359"
+    },
+    {
+      "iteration": 2,
+      "order": 8,
+      "timestamp_utc": "2026-10-14T10:31:28.167224+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "task_ReqDailyMission",
+      "method_index": 731391401,
+      "wrapper_index": null,
+      "parameters": {
+        "_": []
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_task_logic.py\", line 46, in task_ReqDailyMission\n",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "task_UpdateDailyMission",
+        "parameters": "dayno and mission data; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "abe8a43eb66ff7288c5d236b0d5a0f8f9c568730d5f91026b8e974de7a27307d"
+    },
+    {
+      "iteration": 2,
+      "order": 9,
+      "timestamp_utc": "2026-10-14T10:31:28.168117+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "EventOnClientLoginHall",
+      "method_index": 1237799655,
+      "wrapper_index": null,
+      "parameters": {
+        "_": []
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 79, in EventOnPlayerLogin\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "c5c5097fb72a825e775d89f1de98965ac52901559cf7e2b9d90610d04b7d7553"
+    },
+    {
+      "iteration": 2,
+      "order": 10,
+      "timestamp_utc": "2026-10-14T10:31:28.169015+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "Credit_OnPlayerLogin",
+      "method_index": 341164789,
+      "wrapper_index": null,
+      "parameters": {
+        "_": []
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 81, in EventOnPlayerLogin\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "63cb4dc3cf745c50ac1a6b31f78daa48cc917afb0e9182758a4245f16b4d0c23"
+    },
+    {
+      "iteration": 2,
+      "order": 11,
+      "timestamp_utc": "2026-10-14T10:31:28.172450+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "RpcCommonPlayer",
+      "method_index": 771363833,
+      "wrapper_index": null,
+      "parameters": {
+        "rpc_id": 34,
+        "kwargs": {}
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_friend_jiban_logic.py\", line 37, in PullDataJibanLogic\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "59143f10d631b5f2af908156c5e88819fbc5f0fbbe31fcf4e4b499b52a8f0f35"
+    },
+    {
+      "iteration": 2,
+      "order": 12,
+      "timestamp_utc": "2026-10-14T10:31:28.173814+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "AF_EventPublished",
+      "method_index": 1323041760,
+      "wrapper_index": null,
+      "parameters": {
+        "_": [
+          "login"
+        ]
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_appsflyer_logic.py\", line 54, in AF_EventPublished\n",
+      "category": "SDK/TELEMETRY",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "AF_EventPublishedCB",
+        "parameters": "event/value telemetry state; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "4340bd2ec2f757b83883b7c668234caa430580b72444561ccc4a498980d86632"
+    },
+    {
+      "iteration": 2,
+      "order": 13,
+      "timestamp_utc": "2026-10-14T10:31:28.178694+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GetPlayerCombatFriendInfo",
+      "method_index": 1593832141,
+      "wrapper_index": null,
+      "parameters": {
+        "player_guid": "4d53574c4f47494e30303031"
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_combat_logic.py\", line 573, in GetPlayerCombatFriendInfo\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "b53bcce27937f6e3850041a7874a5b41dbc0ed2d4dd918d47f1984cb25dcb217"
+    },
+    {
+      "iteration": 2,
+      "order": 14,
+      "timestamp_utc": "2026-10-14T10:31:28.179734+00:00",
+      "gate_index": 4,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": "FriendService",
+      "method_name": "race_RequestRaceDict",
+      "method_index": 371989816,
+      "wrapper_index": null,
+      "parameters": {
+        "region": 4,
+        "race_type": "region"
+      },
+      "source_module": "player_race_logic.race_OnPlayerLogin",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "dae6bd754dd9c9ecfedb7d492947dcf7dad50cdd753cf9794e267369ed67b1a8"
+    },
+    {
+      "iteration": 2,
+      "order": 15,
+      "timestamp_utc": "2026-10-14T10:31:28.183176+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GetSvLimitedHeroList",
+      "method_index": 1897472793,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_buff_logic.py\", line 232, in GetSvLimitedHeroList\n",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "4f8cb2c593fe99db806f21ee27b17488c2c9bbd7817dda9cae45f5e24085d896"
+    },
+    {
+      "iteration": 2,
+      "order": 16,
+      "timestamp_utc": "2026-10-14T10:31:28.184168+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GetAppChannel",
+      "method_index": 628947815,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "OnGetAppChannel",
+        "parameters": "channel string; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "0f7709347be9eefe1a21b86b4aa23aa589d435c3680f3c40b7ef8c3b52364cbf"
+    },
+    {
+      "iteration": 2,
+      "order": 17,
+      "timestamp_utc": "2026-10-14T10:31:28.184858+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "ReqSyncQuickPhrase_Ex",
+      "method_index": 947019775,
+      "wrapper_index": null,
+      "parameters": {
+        "bm": {
+          "version": 1
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_base_logic.py\", line 462, in ReqSyncQuickPhrase_Ex\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "cb5364d465405b687371878589eca646ffcd76d4754b2f361aa91e0b670f63c5"
+    },
+    {
+      "iteration": 2,
+      "order": 18,
+      "timestamp_utc": "2026-10-14T10:31:28.198113+00:00",
+      "gate_index": 4,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": "FriendService",
+      "method_name": "GetHotStoreData",
+      "method_index": 1633764390,
+      "wrapper_index": 1171620599,
+      "parameters": {
+        "ia": [
+          1633764390,
+          ""
+        ],
+        "p": {
+          "guid": "4d53574c4f47494e30303031"
+        },
+        "ri": 1
+      },
+      "source_module": "player_store_logic.UpdateHotStoreData / both.coroutine.client_call_service_method_async",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "call_method_async_back",
+        "parameters": "request_id, (hot_store_data, dayno); not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "d76437b4b51e79a22b500ea50cb65067dcfc054f34b21cb680a3255482c20bd5"
+    },
+    {
+      "iteration": 2,
+      "order": 19,
+      "timestamp_utc": "2026-10-14T10:31:28.214091+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "badge_UploadData",
+      "method_index": 1757299830,
+      "wrapper_index": null,
+      "parameters": {
+        "badge_id": "store_newbless_hero",
+        "badge_data": {
+          "new_id": 714,
+          "ptype": 2,
+          "old_id": null
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "f7dae892b79103ed75ffe293437c165f270ca3605add5e727004beaf6ee37438"
+    },
+    {
+      "iteration": 2,
+      "order": 20,
+      "timestamp_utc": "2026-10-14T10:31:28.228991+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "badge_UploadData",
+      "method_index": 1757299830,
+      "wrapper_index": null,
+      "parameters": {
+        "badge_id": "store_newbless_skin",
+        "badge_data": {
+          "new_id": 570,
+          "ptype": 2,
+          "old_id": null
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "bb332182e2fc36e70a16b64b5b9df05dbc6aca94bafd11f0a0a89f65a75374f4"
+    },
+    {
+      "iteration": 2,
+      "order": 21,
+      "timestamp_utc": "2026-10-14T10:31:28.231677+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "UpdateShowBlessExchangeInfo",
+      "method_index": 53654146,
+      "wrapper_index": null,
+      "parameters": {
+        "bless_type": 1,
+        "data": {
+          "sh_time": 1628697600,
+          "sh_new": true,
+          "sh_id": 900005
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 125, in UploadShowBlessExchangeInfo\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "febde4c3486eeb5bcd052ede2e96c2f70bc7b47b71e8563b64073632c2e7c0a4"
+    },
+    {
+      "iteration": 2,
+      "order": 22,
+      "timestamp_utc": "2026-10-14T10:31:28.232985+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "UpdateStoreBlessExchangeInfo",
+      "method_index": 193607860,
+      "wrapper_index": null,
+      "parameters": {
+        "bless_type": 1,
+        "data": {
+          "st_new": true,
+          "st_id": 900014,
+          "st_time": 1685548800
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 137, in UploadStoreBlessExchangeInfo\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "864301f1531c1a3b6cd1d6a837800f73c298f2d9c15b746de78feee67218f9b0"
+    },
+    {
+      "iteration": 2,
+      "order": 23,
+      "timestamp_utc": "2026-10-14T10:31:28.234423+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "UpdateShowBlessExchangeInfo",
+      "method_index": 53654146,
+      "wrapper_index": null,
+      "parameters": {
+        "bless_type": 2,
+        "data": {
+          "sh_time": 1687968000,
+          "sh_new": true,
+          "sh_id": 900015
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 125, in UploadShowBlessExchangeInfo\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "cfa116aae62769bb01b7a1d96c9846b8cae8a400be980529dc434294f7056c12"
+    },
+    {
+      "iteration": 2,
+      "order": 24,
+      "timestamp_utc": "2026-10-14T10:31:28.235751+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "UpdateStoreBlessExchangeInfo",
+      "method_index": 193607860,
+      "wrapper_index": null,
+      "parameters": {
+        "bless_type": 2,
+        "data": {
+          "st_new": true,
+          "st_id": 900015,
+          "st_time": 1687968000
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 137, in UploadStoreBlessExchangeInfo\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "54e352ad36708d98c0ac27d9137800090114e3b4d202053849189bf9fa08dbba"
+    },
+    {
+      "iteration": 2,
+      "order": 25,
+      "timestamp_utc": "2026-10-14T10:31:28.238547+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "badge_UploadData",
+      "method_index": 1757299830,
+      "wrapper_index": null,
+      "parameters": {
+        "badge_id": "rank_memoir",
+        "badge_data": {
+          "new_id": 17,
+          "ptype": 2,
+          "old_id": null
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "55729af9289f2182d85bd846e8a7748564a245cc620cb7974afefabde3aa47ba"
+    },
+    {
+      "iteration": 2,
+      "order": 26,
+      "timestamp_utc": "2026-10-14T10:31:28.239897+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "badge_UploadData",
+      "method_index": 1757299830,
+      "wrapper_index": null,
+      "parameters": {
+        "badge_id": "hall_battlepass_store",
+        "badge_data": {
+          "new_id": 31,
+          "ptype": 2,
+          "old_id": null
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "406e78b4733e508b20dc2494d62703b0489962cdb3fc9907a75a9ee4b3ad74ff"
+    },
+    {
+      "iteration": 2,
+      "order": 27,
+      "timestamp_utc": "2026-10-14T10:31:28.241800+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791973887537
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "9e9a1f69ab0ec33d8319dde370ea520b73226dbf54ae09ddc45a688b9d1a63b0"
+    },
+    {
+      "iteration": 2,
+      "order": 28,
+      "timestamp_utc": "2026-10-14T10:31:28.278264+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GetHallActs",
+      "method_index": 1110560292,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 124, in RequestHallActivity\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "GetHallActivityCb",
+        "parameters": {
+          "_": [
+            []
+          ]
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "c7565dfd65f44c6dad1dca392bf9e4b6a630427c06f293eff83c5a1f36094421"
+    },
+    {
+      "iteration": 2,
+      "order": 29,
+      "timestamp_utc": "2026-10-14T10:31:30.035594+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GetMailList",
+      "method_index": 131483526,
+      "wrapper_index": null,
+      "parameters": {
+        "_": []
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_mail_logic.py\", line 44, in GetMailListData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "RecMailList",
+        "parameters": "mail map; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "5ce46f89682033e5cef2e8f85e80f798ee9abf2d1b52a1d1fa3ea42480fe86a6"
+    },
+    {
+      "iteration": 2,
+      "order": 30,
+      "timestamp_utc": "2026-10-14T10:31:30.036610+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "RequestBattleAwardInfo",
+      "method_index": 1087848919,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_battlepass_logic.py\", line 168, in RequestBattlePassInfo\n",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "95f09fb80fdf3f165227268f022341fea8a3006815c4763fec40b1107720fa35"
+    },
+    {
+      "iteration": 2,
+      "order": 31,
+      "timestamp_utc": "2026-10-14T10:31:30.262161+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "SyncCombatServerPingData",
+      "method_index": 2145295009,
+      "wrapper_index": null,
+      "parameters": {
+        "ping_data": {
+          "81": 9999000,
+          "21": 9999000,
+          "31": 9999000
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ping_logic.py\", line 159, in OnPingerComplete\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "c0f9e1d5447599be46741a2c3562227dc3d23a1fb5b14af24a53c821a8f4ca06"
+    },
+    {
+      "iteration": 2,
+      "order": 32,
+      "timestamp_utc": "2026-10-14T10:31:30.808002+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GmLog",
+      "method_index": 1479215879,
+      "wrapper_index": null,
+      "parameters": {
+        "log": "query product failed: Not Found, code: 404 "
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_gm_logic.py\", line 42, in GmLog\n",
+      "category": "SDK/TELEMETRY",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "5283b1980c24c57710463e31034e7a384ebc84b4fc8850313acb9863dd068df0"
+    },
+    {
+      "iteration": 2,
+      "order": 33,
+      "timestamp_utc": "2026-10-14T10:31:38.270480+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791973897565
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "af20b6431edc4b1b02c97dfaa9b7fec2d08ac12f388ebcf32b7b4a80d750bd97"
+    },
+    {
+      "iteration": 2,
+      "order": 34,
+      "timestamp_utc": "2026-10-14T10:31:48.301428+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791973907596
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "405559102e1ed1097087de36c68270828f08b14b886aa4b3f6d55470f4737de3"
+    },
+    {
+      "iteration": 2,
+      "order": 35,
+      "timestamp_utc": "2026-10-14T10:31:58.322107+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791973917617
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "9631a12ac37f1aca1f863b0c8a890184a95e9cd5995363646bed78ff05298d11"
+    },
+    {
+      "iteration": 2,
+      "order": 36,
+      "timestamp_utc": "2026-10-14T10:32:08.339240+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791973927633
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "fd0cd61a9f3d6fb0cbafb69761bd94191267ac634b3916d6376f8872eeaa18ee"
+    },
+    {
+      "iteration": 2,
+      "order": 37,
+      "timestamp_utc": "2026-10-14T10:32:18.347514+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791973937642
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "4f3530bc2cb0961d673ca58f3a22a19837815acd0a38c03837a4e4dd85d4d6f3"
+    },
+    {
+      "iteration": 3,
+      "order": 1,
+      "timestamp_utc": "2026-10-14T10:41:35.965712+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "ngpush_RegisterService",
+      "method_index": 457666973,
+      "wrapper_index": null,
+      "parameters": {
+        "device_token": "<redacted original SDK token>",
+        "platform": "niepush"
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ngpush_logic.py\", line 12, in RegisterNgPushService\n",
+      "category": "SDK/TELEMETRY",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "5304dc3065e0046e3b0a66ae143b0c33bc13d625f5b7e43436df3425374b51cf"
+    },
+    {
+      "iteration": 3,
+      "order": 2,
+      "timestamp_utc": "2026-10-14T10:41:37.419265+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "PullFriendData",
+      "method_index": 327655399,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1296_temp/script/patch/script\\mb\\components\\player_friend_logic.py\", line 235, in PullFriendData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "PushFriendDataLogic",
+        "parameters": "friend list; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "17f7cbd75e8263931820d65d962e32f250dc127eb0c7cf80c20030f090c7f8c5"
+    },
+    {
+      "iteration": 3,
+      "order": 3,
+      "timestamp_utc": "2026-10-14T10:41:37.420258+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "PullInviterData",
+      "method_index": 933699899,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_inviter_logic.py\", line 64, in PullInviterData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "RpcUpdataInviteeList",
+        "parameters": "invitee/inviter collections; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "0ce187839e2e1ca060d70b50d2b8002d1214771339ce55a5a610639d2578d39a"
+    },
+    {
+      "iteration": 3,
+      "order": 4,
+      "timestamp_utc": "2026-10-14T10:41:37.422379+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "PushLocalSetupData",
+      "method_index": 1663984978,
+      "wrapper_index": null,
+      "parameters": {
+        "data": {
+          "disable_combat_chat": false,
+          "high_resolution": 1,
+          "others_sfx_level": 1,
+          "vw_vo_area": 1,
+          "camera_height_level": 0,
+          "model_show_level": 2,
+          "high_performance": true,
+          "scene_level": 2,
+          "ur_vo_area": 1,
+          "appoint_level": 2,
+          "model_show_switch": true,
+          "sys_vo_area": 1,
+          "group_invitation": false,
+          "voice_trans": "en",
+          "login_cg_version": 1,
+          "sfx_opt_switch": false,
+          "high_frame": false,
+          "outline": false,
+          "mine_sfx_level": 1,
+          "render_level": 3,
+          "fast_setting": 0,
+          "hdr_bloom": false,
+          "model_level": 1,
+          "anti_aliasing": 0
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 237, in PushLocalSettingToServer\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "a6a3eee50967f9eb9eb7704704021bb04d2ecec1e746c06b32edbe158ece56be"
+    },
+    {
+      "iteration": 3,
+      "order": 5,
+      "timestamp_utc": "2026-10-14T10:41:37.423880+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "PushUpdateSetupData",
+      "method_index": 43362611,
+      "wrapper_index": null,
+      "parameters": {
+        "data": {
+          "setup_data_synced": true
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 83, in UpdateSetupData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "c2f7543f45176d0aee857d334ee5df6f78c62e24568023d107ebdee52318faf2"
+    },
+    {
+      "iteration": 3,
+      "order": 6,
+      "timestamp_utc": "2026-10-14T10:41:37.425692+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "PullData_Setup",
+      "method_index": 2058677699,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_setup_logic.py\", line 87, in PullData_Setup\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "PushData_Setup",
+        "parameters": "settings message; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "d3159c761d8595048ac6cb3fa6f272b38b31579e4594397e738630d72f04d7d8"
+    },
+    {
+      "iteration": 3,
+      "order": 7,
+      "timestamp_utc": "2026-10-14T10:41:37.426634+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "RequestTalentAllInfo",
+      "method_index": 757470619,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_talent_logic.py\", line 84, in RequestTalentAllInfo\n",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "ResponseTalentAllInfo",
+        "parameters": "six typed arguments; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "0a2234c165375160c0506c40a7a92a119fb1c2d3f212c9feac7dcdf4b3a33359"
+    },
+    {
+      "iteration": 3,
+      "order": 8,
+      "timestamp_utc": "2026-10-14T10:41:37.427807+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "task_ReqDailyMission",
+      "method_index": 731391401,
+      "wrapper_index": null,
+      "parameters": {
+        "_": []
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_task_logic.py\", line 46, in task_ReqDailyMission\n",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "task_UpdateDailyMission",
+        "parameters": "dayno and mission data; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "abe8a43eb66ff7288c5d236b0d5a0f8f9c568730d5f91026b8e974de7a27307d"
+    },
+    {
+      "iteration": 3,
+      "order": 9,
+      "timestamp_utc": "2026-10-14T10:41:37.428900+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "EventOnClientLoginHall",
+      "method_index": 1237799655,
+      "wrapper_index": null,
+      "parameters": {
+        "_": []
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 79, in EventOnPlayerLogin\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "c5c5097fb72a825e775d89f1de98965ac52901559cf7e2b9d90610d04b7d7553"
+    },
+    {
+      "iteration": 3,
+      "order": 10,
+      "timestamp_utc": "2026-10-14T10:41:37.430214+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "Credit_OnPlayerLogin",
+      "method_index": 341164789,
+      "wrapper_index": null,
+      "parameters": {
+        "_": []
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_event_logic.py\", line 81, in EventOnPlayerLogin\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "63cb4dc3cf745c50ac1a6b31f78daa48cc917afb0e9182758a4245f16b4d0c23"
+    },
+    {
+      "iteration": 3,
+      "order": 11,
+      "timestamp_utc": "2026-10-14T10:41:37.434416+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "RpcCommonPlayer",
+      "method_index": 771363833,
+      "wrapper_index": null,
+      "parameters": {
+        "rpc_id": 34,
+        "kwargs": {}
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_util_logic.py\", line 500, in SendBtnClickStatisLog\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "59143f10d631b5f2af908156c5e88819fbc5f0fbbe31fcf4e4b499b52a8f0f35"
+    },
+    {
+      "iteration": 3,
+      "order": 12,
+      "timestamp_utc": "2026-10-14T10:41:37.435551+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "AF_EventPublished",
+      "method_index": 1323041760,
+      "wrapper_index": null,
+      "parameters": {
+        "_": [
+          "login"
+        ]
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_appsflyer_logic.py\", line 54, in AF_EventPublished\n",
+      "category": "SDK/TELEMETRY",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "AF_EventPublishedCB",
+        "parameters": "event/value telemetry state; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "4340bd2ec2f757b83883b7c668234caa430580b72444561ccc4a498980d86632"
+    },
+    {
+      "iteration": 3,
+      "order": 13,
+      "timestamp_utc": "2026-10-14T10:41:37.440572+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GetPlayerCombatFriendInfo",
+      "method_index": 1593832141,
+      "wrapper_index": null,
+      "parameters": {
+        "player_guid": "4d53574c4f47494e30303031"
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_combat_logic.py\", line 573, in GetPlayerCombatFriendInfo\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "b53bcce27937f6e3850041a7874a5b41dbc0ed2d4dd918d47f1984cb25dcb217"
+    },
+    {
+      "iteration": 3,
+      "order": 14,
+      "timestamp_utc": "2026-10-14T10:41:37.441317+00:00",
+      "gate_index": 4,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": "FriendService",
+      "method_name": "race_RequestRaceDict",
+      "method_index": 371989816,
+      "wrapper_index": null,
+      "parameters": {
+        "region": 4,
+        "race_type": "region"
+      },
+      "source_module": "player_race_logic.race_OnPlayerLogin",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "dae6bd754dd9c9ecfedb7d492947dcf7dad50cdd753cf9794e267369ed67b1a8"
+    },
+    {
+      "iteration": 3,
+      "order": 15,
+      "timestamp_utc": "2026-10-14T10:41:37.448117+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GetSvLimitedHeroList",
+      "method_index": 1897472793,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_buff_logic.py\", line 232, in GetSvLimitedHeroList\n",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "4f8cb2c593fe99db806f21ee27b17488c2c9bbd7817dda9cae45f5e24085d896"
+    },
+    {
+      "iteration": 3,
+      "order": 16,
+      "timestamp_utc": "2026-10-14T10:41:37.449433+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GetAppChannel",
+      "method_index": 628947815,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\entities\\player_avatar_class.py\", line 191, in CallServerMethod\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "OnGetAppChannel",
+        "parameters": "channel string; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "0f7709347be9eefe1a21b86b4aa23aa589d435c3680f3c40b7ef8c3b52364cbf"
+    },
+    {
+      "iteration": 3,
+      "order": 17,
+      "timestamp_utc": "2026-10-14T10:41:37.450320+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "ReqSyncQuickPhrase_Ex",
+      "method_index": 947019775,
+      "wrapper_index": null,
+      "parameters": {
+        "bm": {
+          "version": 1
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_base_logic.py\", line 462, in ReqSyncQuickPhrase_Ex\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "cb5364d465405b687371878589eca646ffcd76d4754b2f361aa91e0b670f63c5"
+    },
+    {
+      "iteration": 3,
+      "order": 18,
+      "timestamp_utc": "2026-10-14T10:41:37.468059+00:00",
+      "gate_index": 4,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": "FriendService",
+      "method_name": "GetHotStoreData",
+      "method_index": 1633764390,
+      "wrapper_index": 1171620599,
+      "parameters": {
+        "ia": [
+          1633764390,
+          ""
+        ],
+        "p": {
+          "guid": "4d53574c4f47494e30303031"
+        },
+        "ri": 1
+      },
+      "source_module": "player_store_logic.UpdateHotStoreData / both.coroutine.client_call_service_method_async",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "call_method_async_back",
+        "parameters": "request_id, (hot_store_data, dayno); not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "d76437b4b51e79a22b500ea50cb65067dcfc054f34b21cb680a3255482c20bd5"
+    },
+    {
+      "iteration": 3,
+      "order": 19,
+      "timestamp_utc": "2026-10-14T10:41:37.486323+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "badge_UploadData",
+      "method_index": 1757299830,
+      "wrapper_index": null,
+      "parameters": {
+        "badge_id": "store_newbless_hero",
+        "badge_data": {
+          "new_id": 714,
+          "ptype": 2,
+          "old_id": null
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "f7dae892b79103ed75ffe293437c165f270ca3605add5e727004beaf6ee37438"
+    },
+    {
+      "iteration": 3,
+      "order": 20,
+      "timestamp_utc": "2026-10-14T10:41:37.503721+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "badge_UploadData",
+      "method_index": 1757299830,
+      "wrapper_index": null,
+      "parameters": {
+        "badge_id": "store_newbless_skin",
+        "badge_data": {
+          "new_id": 570,
+          "ptype": 2,
+          "old_id": null
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "bb332182e2fc36e70a16b64b5b9df05dbc6aca94bafd11f0a0a89f65a75374f4"
+    },
+    {
+      "iteration": 3,
+      "order": 21,
+      "timestamp_utc": "2026-10-14T10:41:37.506384+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "UpdateShowBlessExchangeInfo",
+      "method_index": 53654146,
+      "wrapper_index": null,
+      "parameters": {
+        "bless_type": 1,
+        "data": {
+          "sh_time": 1628697600,
+          "sh_new": true,
+          "sh_id": 900005
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 125, in UploadShowBlessExchangeInfo\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "febde4c3486eeb5bcd052ede2e96c2f70bc7b47b71e8563b64073632c2e7c0a4"
+    },
+    {
+      "iteration": 3,
+      "order": 22,
+      "timestamp_utc": "2026-10-14T10:41:37.508568+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "UpdateStoreBlessExchangeInfo",
+      "method_index": 193607860,
+      "wrapper_index": null,
+      "parameters": {
+        "bless_type": 1,
+        "data": {
+          "st_new": true,
+          "st_id": 900014,
+          "st_time": 1685548800
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 137, in UploadStoreBlessExchangeInfo\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "864301f1531c1a3b6cd1d6a837800f73c298f2d9c15b746de78feee67218f9b0"
+    },
+    {
+      "iteration": 3,
+      "order": 23,
+      "timestamp_utc": "2026-10-14T10:41:37.509784+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "UpdateShowBlessExchangeInfo",
+      "method_index": 53654146,
+      "wrapper_index": null,
+      "parameters": {
+        "bless_type": 2,
+        "data": {
+          "sh_time": 1687968000,
+          "sh_new": true,
+          "sh_id": 900015
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 125, in UploadShowBlessExchangeInfo\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "cfa116aae62769bb01b7a1d96c9846b8cae8a400be980529dc434294f7056c12"
+    },
+    {
+      "iteration": 3,
+      "order": 24,
+      "timestamp_utc": "2026-10-14T10:41:37.511558+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "UpdateStoreBlessExchangeInfo",
+      "method_index": 193607860,
+      "wrapper_index": null,
+      "parameters": {
+        "bless_type": 2,
+        "data": {
+          "st_new": true,
+          "st_id": 900015,
+          "st_time": 1687968000
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_store_logic.py\", line 137, in UploadStoreBlessExchangeInfo\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "54e352ad36708d98c0ac27d9137800090114e3b4d202053849189bf9fa08dbba"
+    },
+    {
+      "iteration": 3,
+      "order": 25,
+      "timestamp_utc": "2026-10-14T10:41:37.514579+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "badge_UploadData",
+      "method_index": 1757299830,
+      "wrapper_index": null,
+      "parameters": {
+        "badge_id": "rank_memoir",
+        "badge_data": {
+          "new_id": 17,
+          "ptype": 2,
+          "old_id": null
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "55729af9289f2182d85bd846e8a7748564a245cc620cb7974afefabde3aa47ba"
+    },
+    {
+      "iteration": 3,
+      "order": 26,
+      "timestamp_utc": "2026-10-14T10:41:37.518879+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "badge_UploadData",
+      "method_index": 1757299830,
+      "wrapper_index": null,
+      "parameters": {
+        "badge_id": "hall_battlepass_store",
+        "badge_data": {
+          "new_id": 31,
+          "ptype": 2,
+          "old_id": null
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_redhint_logic.py\", line 80, in badge_UploadData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "406e78b4733e508b20dc2494d62703b0489962cdb3fc9907a75a9ee4b3ad74ff"
+    },
+    {
+      "iteration": 3,
+      "order": 27,
+      "timestamp_utc": "2026-10-14T10:41:37.521211+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974496566
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "1a2a7742a58fdc894ac141818bb3ab81484b763446ee07098a595c665180c58b"
+    },
+    {
+      "iteration": 3,
+      "order": 28,
+      "timestamp_utc": "2026-10-14T10:41:37.558005+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GetHallActs",
+      "method_index": 1110560292,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 124, in RequestHallActivity\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "GetHallActivityCb",
+        "parameters": {
+          "_": [
+            []
+          ]
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "c7565dfd65f44c6dad1dca392bf9e4b6a630427c06f293eff83c5a1f36094421"
+    },
+    {
+      "iteration": 3,
+      "order": 29,
+      "timestamp_utc": "2026-10-14T10:41:39.172253+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GetMailList",
+      "method_index": 131483526,
+      "wrapper_index": null,
+      "parameters": {
+        "_": []
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_mail_logic.py\", line 44, in GetMailListData\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "INFERRED",
+        "callback": "RecMailList",
+        "parameters": "mail map; not sent"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "5ce46f89682033e5cef2e8f85e80f798ee9abf2d1b52a1d1fa3ea42480fe86a6"
+    },
+    {
+      "iteration": 3,
+      "order": 30,
+      "timestamp_utc": "2026-10-14T10:41:39.173277+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "RequestBattleAwardInfo",
+      "method_index": 1087848919,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_battlepass_logic.py\", line 168, in RequestBattlePassInfo\n",
+      "category": "FUTURE SUBSYSTEM",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "95f09fb80fdf3f165227268f022341fea8a3006815c4763fec40b1107720fa35"
+    },
+    {
+      "iteration": 3,
+      "order": 31,
+      "timestamp_utc": "2026-10-14T10:41:39.557423+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "SyncCombatServerPingData",
+      "method_index": 2145295009,
+      "wrapper_index": null,
+      "parameters": {
+        "ping_data": {
+          "81": 9999000,
+          "21": 9999000,
+          "31": 9999000
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ping_logic.py\", line 159, in OnPingerComplete\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "c0f9e1d5447599be46741a2c3562227dc3d23a1fb5b14af24a53c821a8f4ca06"
+    },
+    {
+      "iteration": 3,
+      "order": 32,
+      "timestamp_utc": "2026-10-14T10:41:39.926458+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "GmLog",
+      "method_index": 1479215879,
+      "wrapper_index": null,
+      "parameters": {
+        "log": "query product failed: Not Found, code: 404 "
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_gm_logic.py\", line 42, in GmLog\n",
+      "category": "SDK/TELEMETRY",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "5283b1980c24c57710463e31034e7a384ebc84b4fc8850313acb9863dd068df0"
+    },
+    {
+      "iteration": 3,
+      "order": 33,
+      "timestamp_utc": "2026-10-14T10:41:42.834351+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "act_OnClientMessage",
+      "method_index": 1209509630,
+      "wrapper_index": null,
+      "parameters": {
+        "_": [
+          "activity_chunjie_2024_youjian",
+          "c_UpdateStatus",
+          []
+        ]
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 56, in caller\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "23a0fa1ce74bb162bc4ad92f640ccc3030e38fb0f8d628f3c096c4be4200e29c"
+    },
+    {
+      "iteration": 3,
+      "order": 34,
+      "timestamp_utc": "2026-10-14T10:41:42.941834+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "act_OnClientMessage",
+      "method_index": 1209509630,
+      "wrapper_index": null,
+      "parameters": {
+        "_": [
+          "activity_fuligou",
+          "c_UpdateStatus",
+          []
+        ]
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 56, in caller\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "e0e4280c831231e02efc425d1623a1cb726b419103435ce168954e3f52cd6116"
+    },
+    {
+      "iteration": 3,
+      "order": 35,
+      "timestamp_utc": "2026-10-14T10:41:43.011533+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "act_OnClientMessage",
+      "method_index": 1209509630,
+      "wrapper_index": null,
+      "parameters": {
+        "_": [
+          "activity_chunjie_2024_fuli",
+          "c_UpdateStatus",
+          []
+        ]
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_activity_logic.py\", line 56, in caller\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "2559126a8f6f601cbd4a1899f62a22e7d66097ce7d5439a88ba2f37ad64a17e9"
+    },
+    {
+      "iteration": 3,
+      "order": 36,
+      "timestamp_utc": "2026-10-14T10:41:47.547160+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974506592
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "7a6415ed4e9b027c98c56a6420eb0c478c46a4fac7266fbaa17955425bff2d34"
+    },
+    {
+      "iteration": 3,
+      "order": 37,
+      "timestamp_utc": "2026-10-14T10:41:57.568785+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974516613
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "9b612dc0ebe839d3701538c6b8a018760c80441305f24f8d2e895f1af230551b"
+    },
+    {
+      "iteration": 3,
+      "order": 38,
+      "timestamp_utc": "2026-10-14T10:42:07.597606+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974526642
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "5c747b7a89f753580d45a01180f09ae417a62eae3d23cbeea205cb6207e789a3"
+    },
+    {
+      "iteration": 3,
+      "order": 39,
+      "timestamp_utc": "2026-10-14T10:42:17.611420+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974536656
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "5e141cfdf39b6c07cec0dbeb387bc31fe82dd631c6b1a95ad5284e455a19a149"
+    },
+    {
+      "iteration": 3,
+      "order": 40,
+      "timestamp_utc": "2026-10-14T10:42:27.620805+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974546666
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "be54f833c1e60945fc7773c8c6b52ad9ab944a1f8483a452f147f2c3f1a034dd"
+    },
+    {
+      "iteration": 3,
+      "order": 41,
+      "timestamp_utc": "2026-10-14T10:42:36.967053+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "SyncCombatServerPingData",
+      "method_index": 2145295009,
+      "wrapper_index": null,
+      "parameters": {
+        "ping_data": {
+          "81": 9999000,
+          "21": 9999000,
+          "31": 9999000
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ping_logic.py\", line 159, in OnPingerComplete\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "c0f9e1d5447599be46741a2c3562227dc3d23a1fb5b14af24a53c821a8f4ca06"
+    },
+    {
+      "iteration": 3,
+      "order": 42,
+      "timestamp_utc": "2026-10-14T10:42:37.622257+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974556667
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "788e69503cd4443091e57b76887eea5c45830174bb3bf424da625895f03f53dc"
+    },
+    {
+      "iteration": 3,
+      "order": 43,
+      "timestamp_utc": "2026-10-14T10:42:47.631115+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974566675
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "366dae2ed3c4e705651ea48345b58e56d412fa3b13dcb603be56779e3e04d4e2"
+    },
+    {
+      "iteration": 3,
+      "order": 44,
+      "timestamp_utc": "2026-10-14T10:42:57.665529+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974576710
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "24c54432fa48fb0203c477e4bb6c24e500f07497b871575a5ea8d0a4dddac1c6"
+    },
+    {
+      "iteration": 3,
+      "order": 45,
+      "timestamp_utc": "2026-10-14T10:43:06.894946+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "action_UploadAction2",
+      "method_index": 1808525747,
+      "wrapper_index": null,
+      "parameters": {
+        "upload_time": 1791974585,
+        "hash_dict": {
+          "551366785": "activity.activity_free_buy_fuli",
+          "884444893": "activity.activity_chunjie_2024_youjian",
+          "2002073113": "login.login_main",
+          "1694640674": "common.empty_panel_activity",
+          "2030672765": "activity_framework.activity_show.activity_show_generalize_2",
+          "1366285458": "store.store_supply_tips",
+          "1402511734": "activity_framework.activity_show.activity_huiliu_letter",
+          "755902937": "activity_framework.activity_show.activity_show_welfare_1",
+          "2013262776": "hall.hall_scene",
+          "711743417": "login.login_agreement",
+          "1427932221": "loading.common_loading"
+        },
+        "upload_no": 0,
+        "action_list": [
+          {
+            "type": 100,
+            "key": 1427932221,
+            "time": 1791974307
+          },
+          {
+            "type": 103,
+            "key": 1427932221,
+            "time": 1791974307
+          },
+          {
+            "type": 100,
+            "key": 2002073113,
+            "time": 1791974307
+          },
+          {
+            "type": 100,
+            "key": 711743417,
+            "time": 1791974458
+          },
+          {
+            "type": 200,
+            "key": "login.login_agreement:_._.btn_choose",
+            "time": 1791974486
+          },
+          {
+            "type": 101,
+            "key": 711743417,
+            "time": 1791974486
+          },
+          {
+            "type": 101,
+            "key": 2002073113,
+            "time": 1791974495
+          },
+          {
+            "type": 100,
+            "key": "hall.hall_touch_effect",
+            "time": 1791974496
+          },
+          {
+            "type": 102,
+            "key": 1427932221,
+            "time": 1791974496
+          },
+          {
+            "type": 103,
+            "key": 1427932221,
+            "time": 1791974497
+          },
+          {
+            "type": 102,
+            "key": 1427932221,
+            "time": 1791974497
+          },
+          {
+            "type": 100,
+            "key": 2013262776,
+            "time": 1791974498
+          },
+          {
+            "type": 100,
+            "key": 1366285458,
+            "time": 1791974498
+          },
+          {
+            "type": 103,
+            "key": 1366285458,
+            "time": 1791974498
+          },
+          {
+            "type": 103,
+            "key": 2013262776,
+            "time": 1791974498
+          },
+          {
+            "type": 102,
+            "key": 2013262776,
+            "time": 1791974499
+          },
+          {
+            "type": 103,
+            "key": 1427932221,
+            "time": 1791974499
+          },
+          {
+            "type": 100,
+            "key": 1694640674,
+            "time": 1791974500
+          },
+          {
+            "type": 100,
+            "key": 755902937,
+            "time": 1791974501
+          },
+          {
+            "type": 103,
+            "key": 755902937,
+            "time": 1791974501
+          },
+          {
+            "type": 101,
+            "key": 755902937,
+            "time": 1791974501
+          },
+          {
+            "type": 100,
+            "key": 2030672765,
+            "time": 1791974501
+          },
+          {
+            "type": 103,
+            "key": 2030672765,
+            "time": 1791974501
+          },
+          {
+            "type": 101,
+            "key": 2030672765,
+            "time": 1791974501
+          },
+          {
+            "type": 100,
+            "key": 1402511734,
+            "time": 1791974501
+          },
+          {
+            "type": 103,
+            "key": 1402511734,
+            "time": 1791974501
+          },
+          {
+            "type": 101,
+            "key": 1402511734,
+            "time": 1791974501
+          },
+          {
+            "type": 100,
+            "key": 884444893,
+            "time": 1791974501
+          },
+          {
+            "type": 103,
+            "key": 884444893,
+            "time": 1791974501
+          },
+          {
+            "type": 101,
+            "key": 884444893,
+            "time": 1791974501
+          },
+          {
+            "type": 100,
+            "key": 551366785,
+            "time": 1791974501
+          },
+          {
+            "type": 103,
+            "key": 551366785,
+            "time": 1791974501
+          },
+          {
+            "type": 101,
+            "key": 551366785,
+            "time": 1791974501
+          },
+          {
+            "type": 100,
+            "key": 884444893,
+            "time": 1791974502
+          },
+          {
+            "type": 103,
+            "key": 884444893,
+            "time": 1791974502
+          },
+          {
+            "type": 101,
+            "key": 884444893,
+            "time": 1791974502
+          },
+          {
+            "type": 101,
+            "key": 1694640674,
+            "time": 1791974502
+          },
+          {
+            "type": 200,
+            "key": "hall.hall_scene:layer_root.lyt_nod_all_mask.nod_move._.nod_bottom_right.btn_setting",
+            "time": 1791974585
+          }
+        ]
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_action_logic.py\", line 43, in action_UploadAction\n",
+      "category": "SDK/TELEMETRY",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "32a9a34027c76971310cc84972d88b6247e7490921b39e56091c8dc2487da03f"
+    },
+    {
+      "iteration": 3,
+      "order": 46,
+      "timestamp_utc": "2026-10-14T10:43:07.666232+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974586711
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "56f460c53607fff394e6252d7baeab28a92e8d495a9e232909ab5f959a6ba055"
+    },
+    {
+      "iteration": 3,
+      "order": 47,
+      "timestamp_utc": "2026-10-14T10:43:17.692885+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974596737
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "ce630d3a198c611226a3e7ef50bd2d1335a5f7577a7ba848b44642b065b280d9"
+    },
+    {
+      "iteration": 3,
+      "order": 48,
+      "timestamp_utc": "2026-10-14T10:43:27.708410+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974606753
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "e2af621071fb578d12efc61c32dccfe1f0a9b498f870c069c9358db3b79ea11c"
+    },
+    {
+      "iteration": 3,
+      "order": 49,
+      "timestamp_utc": "2026-10-14T10:43:35.965653+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "RequestServerTime",
+      "method_index": 213694837,
+      "wrapper_index": null,
+      "parameters": {},
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 47, in RequestServerTime\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "UpdateServerTime",
+        "parameters": {
+          "t": "server epoch milliseconds"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "63f88cd2033fa3ce949c06f0e2814b6ad3c98d6b3794f06d11e4ca26b3348460"
+    },
+    {
+      "iteration": 3,
+      "order": 50,
+      "timestamp_utc": "2026-10-14T10:43:35.967800+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "SyncCombatServerPingData",
+      "method_index": 2145295009,
+      "wrapper_index": null,
+      "parameters": {
+        "ping_data": {
+          "81": 9999000,
+          "21": 9999000,
+          "31": 9999000
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ping_logic.py\", line 159, in OnPingerComplete\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "c0f9e1d5447599be46741a2c3562227dc3d23a1fb5b14af24a53c821a8f4ca06"
+    },
+    {
+      "iteration": 3,
+      "order": 51,
+      "timestamp_utc": "2026-10-14T10:43:37.579571+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "RpcCommonPlayer",
+      "method_index": 771363833,
+      "wrapper_index": null,
+      "parameters": {
+        "_": [
+          7,
+          {
+            "setting": {
+              "first_elapsed_time": 4,
+              "clicks": 1
+            }
+          }
+        ]
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_util_logic.py\", line 500, in SendBtnClickStatisLog\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "Optional response contract not audited; no implementation or guessed schema"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "3ced0ed921aec3ce4e4e8254bc8d89c771c95986d89644ce28988b7aca80dec0"
+    },
+    {
+      "iteration": 3,
+      "order": 52,
+      "timestamp_utc": "2026-10-14T10:43:37.780923+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974616780
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "ee27b084e081baea8e471cdcfbe301b3037f8234ec7c3bb1b792626f5ac2a310"
+    },
+    {
+      "iteration": 3,
+      "order": 53,
+      "timestamp_utc": "2026-10-14T10:43:47.801402+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974626800
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "a737fa13ae4239387ba61c2d535715fea9a3b35ce3b290e37a0a33ba16210af7"
+    },
+    {
+      "iteration": 3,
+      "order": 54,
+      "timestamp_utc": "2026-10-14T10:43:57.825426+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974636825
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "91ec5d097421c569123ad82ee57efcc43f19c47cb65da2dddaad7f4e8a219769"
+    },
+    {
+      "iteration": 3,
+      "order": 55,
+      "timestamp_utc": "2026-10-14T10:44:07.829649+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974646829
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "d385750aab0b03a42eda66f76b545440ff93429a3305112169b89dccbd3be27c"
+    },
+    {
+      "iteration": 3,
+      "order": 56,
+      "timestamp_utc": "2026-10-14T10:44:17.843694+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974656843
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "154185646fffb3fff7265a2e0c5f4dc077e809ab6464779dcf2a900fa988d825"
+    },
+    {
+      "iteration": 3,
+      "order": 57,
+      "timestamp_utc": "2026-10-14T10:44:27.854145+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "HallPing",
+      "method_index": 104647234,
+      "wrapper_index": null,
+      "parameters": {
+        "time": 1791974666853
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_time_logic.py\", line 113, in HallPing\n",
+      "category": "REQUIRED FOR HALL",
+      "blocks_minimal_hall": true,
+      "expected_response": {
+        "classification": "CONFIRMED",
+        "callback": "HallPong",
+        "parameters": {
+          "time": "exact incoming integer time"
+        }
+      },
+      "implementation_status": "live validated",
+      "frame_sha256": "5da0eaad1f8f9d13217eb1fc0888aa0af8f75e4d488ef9a4add142ab01dbc166"
+    },
+    {
+      "iteration": 3,
+      "order": 58,
+      "timestamp_utc": "2026-10-14T10:44:35.002786+00:00",
+      "gate_index": 3,
+      "target_entity": "4d53574c4f47494e30303031",
+      "service": null,
+      "method_name": "SyncCombatServerPingData",
+      "method_index": 2145295009,
+      "wrapper_index": null,
+      "parameters": {
+        "ping_data": {
+          "81": 9999000,
+          "21": 9999000,
+          "31": 9999000
+        }
+      },
+      "source_module": "  File \"F:/new_pack_g104gb_formal/build_target/gbform_android_gbform/package/3.23.1293_temp/script/full/script\\mb\\components\\player_ping_logic.py\", line 159, in OnPingerComplete\n",
+      "category": "OPTIONAL/BACKGROUND",
+      "blocks_minimal_hall": false,
+      "expected_response": {
+        "classification": "UNKNOWN",
+        "callback": null,
+        "notes": "No direct result awaited by this traced upload/notification"
+      },
+      "implementation_status": "deliberately unanswered",
+      "frame_sha256": "c0f9e1d5447599be46741a2c3562227dc3d23a1fb5b14af24a53c821a8f4ca06"
+    }
+  ]
+}

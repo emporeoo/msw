@@ -1,0 +1,107 @@
+{
+  "clock": "host UTC",
+  "tcp_fallback_ms": 5155.480500000005,
+  "events": [
+    {
+      "event": "tcp_accept",
+      "timestamp_utc": "2026-10-14T07:13:52.249555+00:00",
+      "elapsed_ms": 195373.0241,
+      "source": [
+        "192.168.1.42",
+        50715
+      ]
+    },
+    {
+      "event": "connect_reply_sent",
+      "timestamp_utc": "2026-10-14T07:13:52.286350+00:00",
+      "elapsed_ms": 195409.8024,
+      "hex": "4889626160606062106004000000ffff",
+      "length": 16,
+      "plain_frame_hex": "0400000002001001",
+      "plain_frame_length": 8,
+      "transport": "zlib-stream-sync-flush",
+      "method_index": 2,
+      "protobuf_hex": "1001",
+      "body_length": 4,
+      "decoded": {
+        "type": 1
+      }
+    },
+    {
+      "event": "gateway_state",
+      "timestamp_utc": "2026-10-14T07:13:52.286863+00:00",
+      "elapsed_ms": 195410.3116,
+      "state": "CONNECTED"
+    },
+    {
+      "event": "create_entity_sent",
+      "timestamp_utc": "2026-10-14T07:14:07.310246+00:00",
+      "elapsed_ms": 210433.6986,
+      "entity_id_hex": "4d5357354341434330303031",
+      "entity_id_objectid": "4d5357354341434330303031",
+      "class_name": "AccountAvatar",
+      "class_index": 1222445948,
+      "init_dict": {},
+      "msgpack_hex": "80",
+      "plain_frame_hex": "1b0000000300120610f8ade88d091a0c4d5357354341434330303031220180",
+      "protobuf_hex": "120610f8ade88d091a0c4d5357354341434330303031220180",
+      "hex": "9206d2cc0c426c023fd6bee8e594e2f10d0e37757674763630303054626c00000000ffff",
+      "length": 36,
+      "method_index": 3,
+      "transport": "same-zlib-stream-sync-flush",
+      "traffic_origin": "live-client"
+    },
+    {
+      "event": "gateway_state",
+      "timestamp_utc": "2026-10-14T07:14:07.311047+00:00",
+      "elapsed_ms": 210434.496,
+      "state": "ACCOUNT_CREATE_SENT"
+    },
+    {
+      "event": "gateway_state",
+      "timestamp_utc": "2026-10-14T07:14:07.568588+00:00",
+      "elapsed_ms": 210692.0398,
+      "state": "ACCOUNT_CREATED"
+    },
+    {
+      "event": "become_player_sent",
+      "timestamp_utc": "2026-10-14T07:14:07.568871+00:00",
+      "elapsed_ms": 210692.3193,
+      "entity_id_hex": "4d5357354341434330303031",
+      "method_index": 5,
+      "entity_method_index": 1487976255,
+      "protobuf_hex": "120c4d53573543414343303030311a0610fedc858b0b",
+      "plain_frame_hex": "180000000500120c4d53573543414343303030311a0610fedc858b0b",
+      "hex": "92004ab33208a1084bb109fcbbd3dacd0d000000ffff",
+      "length": 22,
+      "parameters_omitted": true,
+      "reliable_default": true,
+      "transport": "same-zlib-stream-sync-flush",
+      "traffic_origin": "live-client"
+    },
+    {
+      "event": "gateway_state",
+      "timestamp_utc": "2026-10-14T07:14:07.569474+00:00",
+      "elapsed_ms": 210692.9219,
+      "state": "PROMOTION_SENT"
+    },
+    {
+      "event": "client_closed",
+      "timestamp_utc": "2026-10-14T07:14:07.598476+00:00",
+      "elapsed_ms": 210721.9325
+    },
+    {
+      "event": "gateway_state",
+      "timestamp_utc": "2026-10-14T07:14:08.106849+00:00",
+      "elapsed_ms": 211230.3063,
+      "state": "ACCOUNT_PROMOTED"
+    },
+    {
+      "event": "stopped",
+      "timestamp_utc": "2026-10-14T07:14:08.106955+00:00",
+      "elapsed_ms": 211230.4016,
+      "reason": "client_closed"
+    }
+  ],
+  "runtime_clock": "device local, preserved separately in live_evidence.txt"
+}

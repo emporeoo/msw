@@ -12,7 +12,7 @@ def fingerprint():
     digest = hashlib.sha256()
     directory = Path(__file__).parent
     for name in ('msw_script_decoder.py', 'msw_batch.py', 'msw_normalize.py', 'msw_opcode_map.json',
-                 'msw_marshal27.py', 'msw_rotor.py'):
+                 'msw_marshal27.py', 'msw_rotor.py', 'msw_decompiler.py'):
         digest.update(name.encode())
         digest.update((directory / name).read_bytes())
     for package in ('xdis', 'uncompyle6', 'fissix'):
@@ -48,6 +48,9 @@ def cached_success(path, output, stage, decoder_fingerprint, keep=False):
         if Path(row['input']).resolve() != path.resolve() or source.parent != folder.resolve(): return None
         if row['sha256'] != hashlib.sha256(path.read_bytes()).hexdigest(): return None
         if row['source_sha256'] != hashlib.sha256(source.read_bytes()).hexdigest(): return None
+        bytecode = Path(row['pyc']).resolve()
+        if bytecode != (folder / 'normalized.pyc').resolve(): return None
+        if row['pyc_sha256'] != hashlib.sha256(bytecode.read_bytes()).hexdigest(): return None
         if keep and any(not (folder / name).is_file() for name in
                         ('decrypted.marshal', 'normalized.marshal', 'normalized.pyc')): return None
         return dict(row, skipped=True)
@@ -108,6 +111,8 @@ def run_jobs(paths, output, stage='auto', keep=False, resume=False, isolated=Fal
         status = 'skipped' if row['skipped'] else 'source' if row.get('fully_recovered') else row.get('failure_stage', 'failed')
         print('%d/%d %s: %s%s' % (index, len(paths), path.name, status,
               ('; ' + row['error'].splitlines()[0][:180]) if row.get('error') else ''), flush=True)
-        write_json(output / 'report.json', rows)
-        if isolated: write_json(output / 'commands.json', commands)
+        # Per-file checkpoints retain progress between aggregate report writes.
+        if index % 25 == 0 or index == len(paths):
+            write_json(output / 'report.json', rows)
+            if isolated: write_json(output / 'commands.json', commands)
     return rows

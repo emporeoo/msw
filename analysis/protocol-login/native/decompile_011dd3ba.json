@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "async::service_manager::get_login_crypter",
+    "address": "011dd3ba"
+  },
+  "code": "\r\n/* async::service_manager::get_login_crypter() */\r\n\r\nundefined4 * __thiscall async::service_manager::get_login_crypter(service_manager *this)\r\n\r\n{\r\n  bool bVar1;\r\n  service_manager *psVar2;\r\n  login_key_encrypter *this_00;\r\n  undefined4 *puVar3;\r\n  \r\n  puVar3 = *(undefined4 **)(this + 0x10);\r\n  if (puVar3 != (undefined4 *)0x0) {\r\n    psVar2 = this + 0x10;\r\n    ExclusiveAccess(psVar2);\r\n    if (*(undefined4 **)psVar2 != puVar3) goto LAB_011dd3e2;\r\n    DataMemoryBarrier(0x1b);\r\n    bVar1 = (bool)hasExclusiveAccess(psVar2);\r\n    if (bVar1) {\r\n      *(undefined4 *)psVar2 = puVar3[1];\r\n      return puVar3;\r\n    }\r\n    do {\r\n      while( true ) {\r\n        puVar3 = *(undefined4 **)psVar2;\r\n        ExclusiveAccess(psVar2);\r\n        if (*(undefined4 **)psVar2 == puVar3) break;\r\nLAB_011dd3e2:\r\n        ClearExclusiveLocal();\r\n      }\r\n      DataMemoryBarrier(0x1b);\r\n      bVar1 = (bool)hasExclusiveAccess(psVar2);\r\n    } while (!bVar1);\r\n    *(undefined4 *)psVar2 = puVar3[1];\r\n    if (puVar3 != (undefined4 *)0x0) {\r\n      return puVar3;\r\n    }\r\n  }\r\n  puVar3 = operator_new(8);\r\n  this_00 = operator_new(8);\r\n  login_key_encrypter::login_key_encrypter(this_00,this + 4);\r\n  *puVar3 = this_00;\r\n  puVar3[1] = 0;\r\n  return puVar3;\r\n}\r\n\r\n",
+  "truncated": false
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "step": "baseline verification",
+    "result": "Restricted sandbox blocked sockets/temp file cleanup; unchanged suite rerun with authorized local access",
+    "tests": 60,
+    "passed": true,
+    "protocol_change": false
+  },
+  {
+    "step": "isolated PostgreSQL initialization",
+    "result": "Cluster started successfully but inherited Windows control-process pipes prevented initial setup command completion",
+    "fix": "Redirect pg_ctl handles to ignored control.log, no inherited terminal pipes; finish automatic provisioning",
+    "database_version": "18.1",
+    "data_reset": false,
+    "system_service_changed": false
+  },
+  {
+    "step": "pre-live persistence tests",
+    "tests": 84,
+    "passed": true,
+    "real_postgresql": true,
+    "application_rows_before_live": {"accounts": 0, "players": 0}
+  },
+  {
+    "step": "Session 1 proof watcher",
+    "result": "Initial 55-second read-only watcher expired at SDK UI before any connection/account response",
+    "fix": "Restart watcher with a 120-second observation window",
+    "additional_login_or_packet_attempt": false
+  },
+  {
+    "step": "Session 1 live login",
+    "result": "CREATE account2/player2, original ONLINE and stable HallUI",
+    "connection_seconds": 180.76778259999992,
+    "account_player_counts": [1, 1],
+    "phase6c_started": false
+  },
+  {
+    "step": "PostgreSQL restart",
+    "result": "Stop/start independent cluster; rows, profiles and migration records unchanged",
+    "data_reset": false
+  },
+  {
+    "step": "Session 2 live login",
+    "result": "LOAD identical account2/player2, original ONLINE and stable HallUI from fresh client/backend processes",
+    "connection_seconds": 161.34680590000062,
+    "account_player_counts": [1, 1],
+    "duplicate_rows_created": false,
+    "phase6c_started": false
+  },
+  {
+    "step": "cleanup verification",
+    "result": "Restoration completed; first package-report comparison rejected identical hashes due Windows newline normalization",
+    "fix": "Compare before/after report bytes; rerun cleanup idempotently and verify hashes",
+    "original_package_or_document_bytes_changed": false,
+    "raw_project_secret_matches_in_publishable_files": 0
+  }
+]

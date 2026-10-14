@@ -1,0 +1,50 @@
+{
+  "responses": [
+    {
+      "request": "GetHallActs",
+      "request_index": 1110560292,
+      "callback": "GetHallActivityCb",
+      "callback_index": 121271383,
+      "gate_index": 5,
+      "target_entity": "4d53574c4f47494e30303031",
+      "parameters": {
+        "_": [
+          []
+        ]
+      },
+      "reliable": "omitted/default true",
+      "classification": "CONFIRMED source and live callback"
+    },
+    {
+      "request": "HallPing",
+      "request_index": 104647234,
+      "callback": "HallPong",
+      "callback_index": 24376704,
+      "gate_index": 5,
+      "target_entity": "4d53574c4f47494e30303031",
+      "parameters": {
+        "time": "exact incoming integer time"
+      },
+      "reliable": "omitted/default true",
+      "classification": "CONFIRMED source and live callback"
+    },
+    {
+      "request": "RequestServerTime",
+      "request_index": 213694837,
+      "callback": "UpdateServerTime",
+      "callback_index": 755078075,
+      "gate_index": 5,
+      "target_entity": "4d53574c4f47494e30303031",
+      "parameters": {
+        "t": "server epoch milliseconds"
+      },
+      "reliable": "omitted/default true",
+      "classification": "CONFIRMED source and live callback"
+    }
+  ],
+  "profile_metadata": {
+    "login_type": 2,
+    "enum": "EPlayerLoginType.LOAD_PLAYER",
+    "scope": "existing ephemeral compatibility player, no durable account claim"
+  }
+}

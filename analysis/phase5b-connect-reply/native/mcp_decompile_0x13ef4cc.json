@@ -1,0 +1,20 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"function\": {\n    \"name\": \"_ZN6mobile6server16IGateClient_Stub13connect_replyEPN6google8protobuf13RpcControllerEPKNS0_18ConnectServerReplyEPNS0_4VoidEPNS3_7ClosureE\",\n    \"address\": \"013ef4cc\"\n  },\n  \"code\": \"\\r\\nvoid _ZN6mobile6server16IGateClient_Stub13connect_replyEPN6google8protobuf13RpcControllerEPKNS0_18ConnectServerReplyEPNS0_4VoidEPNS3_7ClosureE\\r\\n               (long param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4,\\r\\n               undefined8 param_5)\\r\\n\\r\\n{\\r\\n  long lVar1;\\r\\n  long *plVar2;\\r\\n  code *pcVar3;\\r\\n  long lStack_70;\\r\\n  undefined8 uStack_68;\\r\\n  undefined1 uStack_60;\\r\\n  long lStack_58;\\r\\n  \\r\\n  lVar1 = tpidr_el0;\\r\\n  lStack_58 = *(long *)(lVar1 + 0x28);\\r\\n  plVar2 = *(long **)(param_1 + 8);\\r\\n  pcVar3 = *(code **)(*plVar2 + 0x10);\\r\\n  if (lRam0000000003716260 != 2) {\\r\\n    uStack_60 = 0;\\r\\n    lStack_70 = lRam00000000028c8e70 + 0x10;\\r\\n    uStack_68 = uRam00000000028d0ff8;\\r\\n    plt__ZN6google8protobuf18GoogleOnceInitImplEPlPNS0_7ClosureE(0x3716260,&lStack_70);\\r\\n    plt__ZN6google8protobuf8internal16FunctionClosure0D1Ev(&lStack_70);\\r\\n  }\\r\\n  (*pcVar3)(plVar2,*(long *)(lRam0000000003716150 + 0x28) + 0x70,param_2,param_3,param_4,param_5);\\r\\n  if (*(long *)(lVar1 + 0x28) == lStack_58) {\\r\\n    return;\\r\\n  }\\r\\n                    /* WARNING: Subroutine does not return */\\r\\n  plt___stack_chk_fail();\\r\\n}\\r\\n\\r\\n\",\n  \"truncated\": false\n}",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "function": {
+      "name": "_ZN6mobile6server16IGateClient_Stub13connect_replyEPN6google8protobuf13RpcControllerEPKNS0_18ConnectServerReplyEPNS0_4VoidEPNS3_7ClosureE",
+      "address": "013ef4cc"
+    },
+    "code": "\r\nvoid _ZN6mobile6server16IGateClient_Stub13connect_replyEPN6google8protobuf13RpcControllerEPKNS0_18ConnectServerReplyEPNS0_4VoidEPNS3_7ClosureE\r\n               (long param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4,\r\n               undefined8 param_5)\r\n\r\n{\r\n  long lVar1;\r\n  long *plVar2;\r\n  code *pcVar3;\r\n  long lStack_70;\r\n  undefined8 uStack_68;\r\n  undefined1 uStack_60;\r\n  long lStack_58;\r\n  \r\n  lVar1 = tpidr_el0;\r\n  lStack_58 = *(long *)(lVar1 + 0x28);\r\n  plVar2 = *(long **)(param_1 + 8);\r\n  pcVar3 = *(code **)(*plVar2 + 0x10);\r\n  if (lRam0000000003716260 != 2) {\r\n    uStack_60 = 0;\r\n    lStack_70 = lRam00000000028c8e70 + 0x10;\r\n    uStack_68 = uRam00000000028d0ff8;\r\n    plt__ZN6google8protobuf18GoogleOnceInitImplEPlPNS0_7ClosureE(0x3716260,&lStack_70);\r\n    plt__ZN6google8protobuf8internal16FunctionClosure0D1Ev(&lStack_70);\r\n  }\r\n  (*pcVar3)(plVar2,*(long *)(lRam0000000003716150 + 0x28) + 0x70,param_2,param_3,param_4,param_5);\r\n  if (*(long *)(lVar1 + 0x28) == lStack_58) {\r\n    return;\r\n  }\r\n                    /* WARNING: Subroutine does not return */\r\n  plt___stack_chk_fail();\r\n}\r\n\r\n",
+    "truncated": false
+  },
+  "isError": false
+}

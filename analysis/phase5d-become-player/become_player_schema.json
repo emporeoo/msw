@@ -1,0 +1,107 @@
+{
+  "binary_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "syntax": "proto2",
+  "direction": "server-to-client",
+  "service": "IGateClient",
+  "gate_method": {
+    "index": 5,
+    "name": "entity_message",
+    "input": ".mobile.server.EntityMessage",
+    "output": ".mobile.server.Void"
+  },
+  "entity_method": "become_player",
+  "entity_method_index": 1487976255,
+  "salt": "0",
+  "messages": {
+    "EntityMessage": {
+      "name": "EntityMessage",
+      "fields": [
+        {
+          "name": "routes",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "id",
+          "number": 2,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": ""
+        },
+        {
+          "name": "method",
+          "number": 3,
+          "label": 2,
+          "type": 11,
+          "type_name": ".mobile.server.Md5OrIndex",
+          "default": null
+        },
+        {
+          "name": "parameters",
+          "number": 4,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "reliable",
+          "number": 5,
+          "label": 1,
+          "type": 8,
+          "type_name": null,
+          "default": "true"
+        }
+      ],
+      "enums": []
+    },
+    "Md5OrIndex": {
+      "name": "Md5OrIndex",
+      "fields": [
+        {
+          "name": "md5",
+          "number": 1,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "index",
+          "number": 2,
+          "label": 1,
+          "type": 17,
+          "type_name": null,
+          "default": "-1"
+        }
+      ],
+      "enums": []
+    }
+  },
+  "equal_active_python_messages": true,
+  "descriptors": [
+    {
+      "name": "client_gate.proto",
+      "offset": "0x1f8ae38",
+      "sha256": "c1f0a38845d6237939adecee4377840353b8e86600c353a965c75bfb6dd82c6c"
+    },
+    {
+      "name": "common.proto",
+      "offset": "0x1f8baa8",
+      "sha256": "036f40213d9f9a919ca67a766649353584a59e0ec50e3aef474c50d2c5686c54"
+    }
+  ],
+  "required_protobuf_fields": [
+    "method"
+  ],
+  "entity_rpc_arguments": [],
+  "target_id_hex": "4d5357354341434330303031",
+  "parameters": "omitted -> empty bytes -> {}",
+  "reliable": "omitted -> proto2 default true",
+  "sequence": "no wire sequence; received_seq 1 -> 2",
+  "native_evidence": "native/entity-message.txt"
+}

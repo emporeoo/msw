@@ -1,0 +1,8 @@
+{
+  "function": {
+    "name": "mobile::server::protobuf_AddDesc_client_5fgate_2eproto_impl",
+    "address": "01258a68"
+  },
+  "code": "\r\n/* mobile::server::protobuf_AddDesc_client_5fgate_2eproto_impl() */\r\n\r\nvoid mobile::server::protobuf_AddDesc_client_5fgate_2eproto_impl(void)\r\n\r\n{\r\n  int iVar1;\r\n  int local_20;\r\n  undefined4 local_1c;\r\n  undefined1 local_18;\r\n  int local_14;\r\n  \r\n  local_14 = **(int **)(DAT_01258b14 + 0x1258a76);\r\n  google::protobuf::internal::VerifyVersion(0x2dcaa8,0x2dcaa8,(char *)(DAT_01258b18 + 0x1258a78));\r\n  iVar1 = **(int **)(DAT_01258b1c + 0x1258a92);\r\n  (*(code *)**(undefined4 **)(DAT_01258b20 + 0x1258a94))();\r\n  if (iVar1 != 2) {\r\n    local_18 = 0;\r\n    local_20 = *(int *)(DAT_01258b28 + 0x1258aaa) + 8;\r\n    local_1c = *(undefined4 *)(DAT_01258b2c + 0x1258ab6);\r\n    google::protobuf::GoogleOnceInitImpl(*(int **)(DAT_01258b24 + 0x1258aae),(Closure *)&local_20);\r\n    google::protobuf::internal::FunctionClosure0::~FunctionClosure0((FunctionClosure0 *)&local_20);\r\n  }\r\n  google::protobuf::DescriptorPool::InternalAddGeneratedFile\r\n            ((void *)(DAT_01258b30 + 0x1258ad4),0x65f);\r\n  google::protobuf::MessageFactory::InternalRegisterGeneratedFile\r\n            ((char *)(DAT_01258b34 + 0x1258ade),\r\n             (_func_void_basic_string_ptr *)(DAT_01258b38 + 0x1258ae0));\r\n  protobuf_AddDesc_common_2eproto();\r\n  google::protobuf::internal::OnShutdown(*(_func_void **)(DAT_01258b3c + 0x1258aec));\r\n  if (**(int **)(DAT_01258b40 + 0x1258af8) != local_14) {\r\n                    /* WARNING: Subroutine does not return */\r\n    __stack_chk_fail();\r\n  }\r\n  return;\r\n}\r\n\r\n",
+  "truncated": false
+}
