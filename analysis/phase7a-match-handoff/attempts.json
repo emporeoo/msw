@@ -1,0 +1,35 @@
+{
+  "total_live_attempts": 3,
+  "attempts": [
+    {
+      "run": "passive-01",
+      "starting_state": "fresh backup; match-observe staged; same persisted guest LOAD; 120 tests pass",
+      "observed_blocker": "team_CreateTeam unanswered; GROUP FSM left mid-edge [16,15]; re-entry blocked by prompt; no automatic retry",
+      "hypothesis": "team_EnterTeamResult(ret=0, group_data) is the first blocking callback",
+      "change": "none (passive)",
+      "expected_result": "capture first match request only",
+      "actual_result": "team_CreateTeam {mode_id:121, invite_list:[]} order 40",
+      "next_conclusion": "implement full source-traced hall chain (each callback CONFIRMED by source)"
+    },
+    {
+      "run": "handoff-02",
+      "starting_state": "same guest; responses enabled through CombatGameStart",
+      "observed_blocker": "client SIGABRT 3 ms after combat TcpClient2.async_connect: Scudo misaligned free 0xfffffffe",
+      "hypothesis": "gate_ip delivered as unicode (client unpack encoding=utf-8 of msgpack str) breaks native asiocore connect; client framework packs Python 2 str as bin",
+      "change": "none in this run; team/request/confirm callbacks all accepted by original UI",
+      "expected_result": "combat connect_server",
+      "actual_result": "team UI, FIND MATCH confirm panel, ConfirmMatchResult, CombatGameStart accepted; YieldConnectCombat -> TryConnectServer -> crash; hall socket closed by process exit",
+      "next_conclusion": "encode only combat_info.gate_ip as msgpack bin (one variable)"
+    },
+    {
+      "run": "handoff-03",
+      "starting_state": "same guest; only gate_ip encoding changed; 120 tests pass",
+      "observed_blocker": "none before boundary",
+      "hypothesis": "str gate_ip lets native connect proceed",
+      "change": "CombatGameStart combat_info.gate_ip msgpack bin",
+      "expected_result": "new combat gate connection and connect_server",
+      "actual_result": "client log shows gate_ip str; TCP accept 192.168.1.42:22105 1.06 s after CombatGameStart; 74-byte plain connect_server captured; no reply sent; hall stayed connected",
+      "next_conclusion": "Phase 7A boundary reached; stop"
+    }
+  ]
+}

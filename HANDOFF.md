@@ -1,8 +1,42 @@
 # MSW revival analysis handoff
 
-Updated: 2026-10-14. Workspace: D:\projects\superwar.
+Updated: 2026-10-15. Workspace: D:\projects\superwar.
 
-## Current: Phase 6C original Hero Training complete
+## Current: Phase 7A online match allocation and combat handoff complete
+
+See analysis/phase7a-match-handoff/REPORT.md and five checkpoints. Persisted guest
+aid2/role_guid2/MAS4 -> HallUI -> MATCH -> PvE Clash -> Easy (UI 121, match 6 COM5V0,
+MatchProto type 3, computer enemy) -> team UI -> Match -> FIND MATCH -> Accept. All visible
+online modes need a server team first; no hidden mode, revival path or local practice used.
+
+Chain (C->S gate3 EntityMessage on PlayerAvatar; S->C gate5 typed CLIENT_STUB, named msgpack):
+team_CreateTeam 1200695837 {mode_id:121, invite_list:[]} -> team_EnterTeamResult 1576973610
+(ret0, group_data leader=self 1x5 slot0) -> RequestMatch 336729417 {match_id:6, match_args:
+{version'1', combat_setting, match_setting}} -> RequestMatchResult 1228862504 (ret0,
+need_match/need_confirm True, estimated_time0, params{}) -> MatchSuccess 1680144567 (map_guid,
+start_tick0, confirm_info [[PackConfirm(self)], []]) -> ConfirmMatch 254487820 {map} ->
+ConfirmMatchResult 185209989 -> CombatGameStart 2032088632 {combat_info:{subid1,
+gate_ip(msgpack BIN),gate_port22105}}. After 1000ms the client builds a NEW
+AsioUdpGateClient(is_combat=True).start_game(10,'game_1',player.id,udid): TCP (USE_KCP already
+False), first plain frame connect_server: NEW_CONNECTION, fresh deviceid, entityid raw
+MSWLOGIN0001, authmsg = 16-byte udid (private), dstn game_1; no encryption, zipped_enable=1.
+Captured unanswered; hall stays connected. No token in handoff; verify code comes later in
+ConnectCombatSuccCb (Phase 7B).
+
+Three live attempts: passive-01 (team_CreateTeam unanswered, GROUP edge pending), handoff-02
+(whole chain accepted, then native SIGABRT: gate_ip as msgpack str arrived as unicode; client
+packs str as bin and unpacks encoding=utf-8), handoff-03 (only gate_ip -> bin; packet captured).
+New in-memory modules server/dev_gateway room.py, matchmaking.py, allocation.py,
+match_experiment.py, combat_capture.py (passive, never replies); --match-stage/--combat-port.
+120/120 tests (102 historical unchanged + 18). DB identical to 6C. Cleanup verified 113 doc and
+package hashes, PostgreSQL stopped with data/guest retained, ports free, MuMu running. Residual:
+original crash-handler minidump from handoff-02 in app-private storage.
+
+STOP: Phase 7A complete. Next Phase 7B: separate combat gateway — connect_reply on combat
+stream, audit ConnectCombatSuccCb, stop at first CombatService.PlayerLoginCombat. See
+analysis/phase7a-match-handoff/phase7b_readiness.md. Startup: server/dev_gateway/README.md.
+
+## Historical: Phase 6C original Hero Training complete
 
 See analysis/phase6c-practice/REPORT.md and five checkpoints. Real persisted guest
 aid2/role_guid2/MAS4 LOAD -> stable HallUI -> Match -> Training -> Hero Training

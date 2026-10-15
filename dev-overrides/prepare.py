@@ -11,10 +11,10 @@ ORIGINAL_CONFIG_SHA256 = '7ce50444f78aed3fb351bc47928bff51f668208dab18554e4e28a2
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument('mode', choices=('marker', 'unblock', 'observe', 'account-observe', 'promotion-observe', 'login-observe', 'login-success', 'hall-observe', 'persistent-hall', 'practice-observe'))
+    parser.add_argument('mode', choices=('marker', 'unblock', 'observe', 'account-observe', 'promotion-observe', 'login-observe', 'login-success', 'hall-observe', 'persistent-hall', 'practice-observe', 'match-observe'))
     args = parser.parse_args()
     build_mode = args.mode
-    if args.mode in ('hall-observe', 'persistent-hall', 'practice-observe'):
+    if args.mode in ('hall-observe', 'persistent-hall', 'practice-observe', 'match-observe'):
         args.mode = 'login-success'
     original = (ROOT / 'backups/neox.xml').read_bytes()
     if hashlib.sha256(original).hexdigest() != ORIGINAL_CONFIG_SHA256:
@@ -48,18 +48,22 @@ def main():
         source_bytes = source_bytes.replace(b'_login_observe(__builtin__.genv.gate_client)',
             b'_login_observe(__builtin__.genv.gate_client)\n            _success_observe(__builtin__.genv.gate_client)')
         source_bytes += b'\n' + (ROOT / 'src/success_observe.py').read_bytes()
-    if build_mode in ('hall-observe', 'persistent-hall', 'practice-observe'):
+    if build_mode in ('hall-observe', 'persistent-hall', 'practice-observe', 'match-observe'):
         source_bytes = source_bytes.replace(b'_success_observe(__builtin__.genv.gate_client)',
             b'_success_observe(__builtin__.genv.gate_client)\n            _hall_observe(__builtin__.genv.gate_client)')
         source_bytes += b'\n' + (ROOT / 'src/hall_observe.py').read_bytes()
-    if build_mode in ('persistent-hall', 'practice-observe'):
+    if build_mode in ('persistent-hall', 'practice-observe', 'match-observe'):
         source_bytes = source_bytes.replace(b'_hall_observe(__builtin__.genv.gate_client)',
             b'_hall_observe(__builtin__.genv.gate_client)\n            _guest_observe(__builtin__.genv.gate_client)')
         source_bytes += b'\n' + (ROOT / 'src/guest_observe.py').read_bytes()
-    if build_mode == 'practice-observe':
+    if build_mode in ('practice-observe', 'match-observe'):
         source_bytes = source_bytes.replace(b'_guest_observe(__builtin__.genv.gate_client)',
             b'_guest_observe(__builtin__.genv.gate_client)\n            _practice_observe(__builtin__.genv.gate_client)')
         source_bytes += b'\n' + (ROOT / 'src/practice_observe.py').read_bytes()
+    if build_mode == 'match-observe':
+        source_bytes = source_bytes.replace(b'_practice_observe(__builtin__.genv.gate_client)',
+            b'_practice_observe(__builtin__.genv.gate_client)\n            _match_observe(__builtin__.genv.gate_client)')
+        source_bytes += b'\n' + (ROOT / 'src/match_observe.py').read_bytes()
     nxs = build(source_bytes, 'DEVELOPMENT_ONLY/' + args.mode + '.py')
     generated = ROOT / 'generated'
     target = generated / 'script/game_hall/__init__.nxs'

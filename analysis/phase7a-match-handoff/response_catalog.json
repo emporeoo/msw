@@ -1,0 +1,131 @@
+{
+  "run": "handoff-03",
+  "transport": "S->C IGateClient.entity_message gate index 5, EntityMessage id=PlayerAvatar, method Md5OrIndex.index, MessagePack parameters; same persistent zlib stream",
+  "encoding_rule": "msgpack str for every proven callback; CombatGameStart.combat_info.gate_ip only as msgpack bin (client unpack encoding=utf-8 maps bin->Python2 str); see attempts handoff-02/03",
+  "responses": [
+    {
+      "response": "team_EnterTeamResult",
+      "request_order": 37,
+      "timestamp_utc": "2026-10-15T01:11:56.479675+00:00",
+      "gate_index": 5,
+      "target": "PlayerAvatar 4d53574c4f47494e30303031",
+      "entity_method_index": 1576973610,
+      "parameters": {
+        "ret": 0,
+        "err_msg": "",
+        "group_data": {
+          "group_guid": "4d5357475250303030303031",
+          "leader_guid": "4d53574c4f47494e30303031",
+          "mode_id": 121,
+          "match_id": 6,
+          "faction_count": 1,
+          "faction_size": 5,
+          "audience_count": 0,
+          "is_room": false,
+          "group_num": -1,
+          "group_extra_info": {},
+          "member_list": [
+            {
+              "guid": "4d53574c4f47494e30303031",
+              "slot": 0,
+              "is_robot": false,
+              "ready_status": 2,
+              "role_guid": 2,
+              "name": "",
+              "level": 1,
+              "hall_stub": 0,
+              "region": 4,
+              "group_guid": "4d5357475250303030303031",
+              "leader_guid": "4d53574c4f47494e30303031"
+            }
+          ],
+          "invited_friend_dict": {}
+        }
+      },
+      "plain_frame_hex": "b80100000500120c4d53574c4f47494e303030311a0610d4d4f5df0b229d0383a372657400a76572725f6d7367a0aa67726f75705f646174618caa67726f75705f67756964b8346435333537343735323530333033303330333033303331ab6c65616465725f67756964b8346435333537346334663437343934653330333033303331a76d6f64655f696479a86d617463685f696406ad66616374696f6e5f636f756e7401ac66616374696f6e5f73697a6505ae61756469656e63655f636f756e7400a769735f726f6f6dc2a967726f75705f6e756dffb067726f75705f65787472615f696e666f80ab6d656d6265725f6c697374918ba467756964b8346435333537346334663437343934653330333033303331a4736c6f7400a869735f726f626f74c2ac72656164795f73746174757302a9726f6c655f6775696402a46e616d65a0a56c6576656c01a968616c6c5f7374756200a6726567696f6e04aa67726f75705f67756964b8346435333537343735323530333033303330333033303331ab6c65616465725f67756964b8346435333537346334663437343934653330333033303331b3696e76697465645f667269656e645f6469637480",
+      "wire_length": 242
+    },
+    {
+      "response": "RequestMatchResult",
+      "request_order": 52,
+      "timestamp_utc": "2026-10-15T01:12:23.496566+00:00",
+      "gate_index": 5,
+      "target": "PlayerAvatar 4d53574c4f47494e30303031",
+      "entity_method_index": 1228862504,
+      "parameters": {
+        "ret": 0,
+        "match_id": 6,
+        "leader_guid": "4d53574c4f47494e30303031",
+        "err_msg": "",
+        "estimated_time": 0,
+        "need_match": true,
+        "need_confirm": true,
+        "params": {}
+      },
+      "plain_frame_hex": "8a0000000500120c4d53574c4f47494e303030311a0610d0d0f79309227088a372657400a86d617463685f696406ab6c65616465725f67756964b8346435333537346334663437343934653330333033303331a76572725f6d7367a0ae657374696d617465645f74696d6500aa6e6565645f6d61746368c3ac6e6565645f636f6e6669726dc3a6706172616d7380",
+      "wire_length": 68
+    },
+    {
+      "response": "MatchSuccess",
+      "request_order": 52,
+      "timestamp_utc": "2026-10-15T01:12:23.497114+00:00",
+      "gate_index": 5,
+      "target": "PlayerAvatar 4d53574c4f47494e30303031",
+      "entity_method_index": 1680144567,
+      "parameters": {
+        "map_guid": "4d53574d4150303030303031",
+        "start_tick": 0,
+        "confirm_info": [
+          [
+            {
+              "guid": "4d53574c4f47494e30303031",
+              "group_guid": "4d5357475250303030303031",
+              "icon": 0,
+              "frame": 0,
+              "is_robot": false,
+              "confirmed": false,
+              "confirm_delay": 0
+            }
+          ],
+          []
+        ]
+      },
+      "plain_frame_hex": "ce0000000500120c4d53574c4f47494e303030311a0610eee2a7c20c22b30183a86d61705f67756964b8346435333537346434313530333033303330333033303331aa73746172745f7469636b00ac636f6e6669726d5f696e666f929187a467756964b8346435333537346334663437343934653330333033303331aa67726f75705f67756964b8346435333537343735323530333033303330333033303331a469636f6e00a56672616d6500a869735f726f626f74c2a9636f6e6669726d6564c2ad636f6e6669726d5f64656c61790090",
+      "wire_length": 84
+    },
+    {
+      "response": "ConfirmMatchResult",
+      "request_order": 54,
+      "timestamp_utc": "2026-10-15T01:12:27.568397+00:00",
+      "gate_index": 5,
+      "target": "PlayerAvatar 4d53574c4f47494e30303031",
+      "entity_method_index": 185209989,
+      "parameters": {
+        "ret": 0,
+        "confirm_player": "4d53574c4f47494e30303031",
+        "map_guid": "4d53574d4150303030303031"
+      },
+      "plain_frame_hex": "6a0000000500120c4d53574c4f47494e303030311a06108ad2d0b001225083a372657400ae636f6e6669726d5f706c61796572b8346435333537346334663437343934653330333033303331a86d61705f67756964b8346435333537346434313530333033303330333033303331",
+      "wire_length": 32
+    },
+    {
+      "response": "CombatGameStart",
+      "request_order": 54,
+      "timestamp_utc": "2026-10-15T01:12:27.568939+00:00",
+      "gate_index": 5,
+      "target": "PlayerAvatar 4d53574c4f47494e30303031",
+      "entity_method_index": 2032088632,
+      "parameters": {
+        "combat_info": {
+          "subid": 1,
+          "gate_ip": {
+            "msgpack_bin_ascii": "192.168.1.42"
+          },
+          "gate_port": 22105
+        }
+      },
+      "plain_frame_hex": "520000000500120c4d53574c4f47494e303030311a0610f0d8f9910f223881ab636f6d6261745f696e666f83a5737562696401a7676174655f6970c40c3139322e3136382e312e3432a9676174655f706f7274cd5659",
+      "wire_length": 63
+    }
+  ]
+}

@@ -1,5 +1,31 @@
 # Bounded development gateway
 
+Phase 7A is complete for the original online **vs-computer match handoff** (HallUI -> MATCH ->
+PvE Clash -> Easy -> Match -> Accept). `--match-stage` builds on `--practice` and answers, in
+memory only, team_CreateTeam, RequestMatch, ConfirmMatch (plus CancelMatch/team_LeaveTeam)
+with the source-traced callbacks up to CombatGameStart. `--combat-port` (default 22105) opens a
+passive UDP/TCP capture listener that never replies; the gateway stops 20 s after the first
+combat frame. Modules: `room.py`, `matchmaking.py`, `allocation.py`, `match_experiment.py`,
+`combat_capture.py`. See [Phase 7A report](../../analysis/phase7a-match-handoff/REPORT.md).
+
+Stages: `passive` (record only), `team`, `request`, `confirm`, `handoff` (full chain).
+CombatGameStart sends `gate_ip` as msgpack **bin** (client Python 2 `str`); msgpack str becomes
+`unicode` and aborted the native client.
+
+```powershell
+.\.venv\Scripts\python.exe -m server.persistence.dev_db start
+.\.venv\Scripts\python.exe dev-overrides/prepare.py match-observe
+.\.venv\Scripts\python.exe analysis/phase7a-match-handoff/device_session.py stage
+.\.venv\Scripts\python.exe -m server.dev_gateway.server --match-stage handoff --project-guest-device 127.0.0.1:16384 --bind 192.168.1.42 --out analysis/phase7a-match-handoff/private/RUN-NEW --duration 3600 --observation 900
+```
+
+Launch with `device_session.py launch`, use the usual guest/notice/Enter Game steps and run
+`analysis/phase7a-match-handoff/release_promotion.py RUN-NEW player`. Restore with
+`device_session.py cleanup` and stop PostgreSQL. Regression: `python
+analysis/phase7a-match-handoff/run_tests.py` (database running), **120 tests**.
+
+## Phase 6C
+
 Phase 6C is complete for the visible original **Match -> Training -> Hero
 Training** path. `--practice` adds the installed public hero catalogue to the
 SQL-backed bootstrap and records local start/leave notifications in memory.

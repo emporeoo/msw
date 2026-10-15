@@ -1,0 +1,25 @@
+{
+  "storage": "in-memory only (server/dev_gateway room.py, matchmaking.py, allocation.py); cleared on connection close; nothing written to PostgreSQL",
+  "team": {
+    "module": "room.Teams",
+    "fields": ["group_guid", "leader_guid", "mode_id", "match_id", "faction_count", "faction_size", "audience_count", "is_room", "members"],
+    "accepted_modes": {"121": 6, "122": 13, "123": 15},
+    "members": "exactly one human: persisted guest guid 4d53574c4f47494e30303031, slot 0, role_guid from SQL row, name/level/hall_stub from SQL profile",
+    "observed_group_guid": "4d5357475250303030303031 (project routing handle 'MSWGRP000001')",
+    "invitations": "rejected (would require other humans)"
+  },
+  "match_request": {
+    "module": "matchmaking.MatchRequests",
+    "states": ["MATCHING", "MATCHED", "CANCELLED"],
+    "rules": ["requester must lead the current team", "match_id must equal team match_id", "duplicate RequestMatch is idempotent (same request, duplicate RequestMatchResult)", "CancelMatch only from MATCHING"]
+  },
+  "allocation": {
+    "module": "allocation.Allocations",
+    "states": ["CONFIRMING", "ALLOCATED", "HANDED_OFF"],
+    "observed_map_guid": "4d53574d4150303030303031 (project routing handle 'MSWMAP000001')",
+    "humans": ["4d53574c4f47494e30303031"],
+    "ai": "none represented in the hall; vs-computer opponents are implied by match type 3 and rendered by the client confirm panel; combat-side AI is Phase 7B",
+    "combat_endpoint": {"subid": 1, "gate_ip": "192.168.1.42", "gate_port": 22105, "combat_name": "game_1"}
+  },
+  "persistence_regression": "after-db.json identical to Phase 6C final account/player/profile/timestamps/migrations"
+}

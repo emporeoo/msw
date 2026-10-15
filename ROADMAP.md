@@ -52,6 +52,7 @@ Phase 4 exit criteria remain partly open: packaged client config uses unsupporte
 - [x] Resolve region through the original default API and capture real TryLoginGame.
 - [x] Validate minimal PlayerAvatar creation and capture early GetHallActs boundary.
 - [x] Validate PlayerAvatar promotion, ONLINE and EventOnPlayerLogin.
+- [x] Validate the online vs-computer hall match chain up to the first combat gate packet (Phase 7A).
 
 **Exit:** the chosen slice works in a local environment and its limitations are documented.
 
@@ -260,11 +261,25 @@ Original visible entry shares the local combat initializer with the historical
 revival clue; no hidden-entry bypass or internal flag was forced. No continuous
 combat networking appeared. No room allocator/game_server service was needed.
 
-## Phase 7 online combat allocation/handoff: not started
+## Phase 7A online match allocation/combat handoff: complete
 
-Next bounded milestone: audit one source-supported one-human online AI path
-from original RequestMatch through assignment/confirmation to the first combat
-connection packet. Capture endpoint/session/framing before implementing the
-handshake. Local Hero Training cannot establish online synchronization semantics.
-No generalized matching, public rooms, multiple-human or authoritative combat
-implementation has begun. See analysis/phase6c-practice/phase7_readiness.md.
+- [x] Select one visible one-human server-allocated path: HallUI -> MATCH -> PvE Clash -> Easy
+  (UI 121, match 6 COM5V0, MatchProto type 3; computer enemy by mode definition).
+- [x] Capture/answer the original chain: team_CreateTeam -> team_EnterTeamResult -> RequestMatch
+  -> RequestMatchResult -> MatchSuccess -> ConfirmMatch -> ConfirmMatchResult -> CombatGameStart.
+- [x] Client opens a new combat gate TCP connection to the allocated endpoint; first plain
+  connect_server (NEW_CONNECTION, entityid MSWLOGIN0001, authmsg udid, dstn game_1) captured
+  unanswered; hall stays connected.
+- [x] Fix proven by one live variable: combat gate_ip must be msgpack bin (Python 2 str); a
+  msgpack str (unicode) aborted the native client.
+- [x] In-memory team/request/allocation state only; 120/120 tests; DB unchanged.
+
+See analysis/phase7a-match-handoff/REPORT.md. Three live attempts. No combat server, combat
+reply, roster/AI, hero select or synchronization implemented.
+
+## Phase 7B combat gate session: not started
+
+Next bounded milestone: separate combat gateway answering connect_reply on the combat stream,
+audit ConnectCombatSuccCb (stub/verify code/time, sender connection), stop at the first
+CombatService.PlayerLoginCombat. See analysis/phase7a-match-handoff/phase7b_readiness.md.
+No generalized matching, multiple humans or authoritative combat has begun.

@@ -71,3 +71,8 @@ tests: `python analysis/phase6c-practice/run_tests.py` (**102 tests**). Practice
 adds no database tables or saved profile fields. Its public availability is
 outgoing bootstrap metadata; local session lifecycle stays in memory. The same
 account/player2 and minimal JSONB profile remain unchanged after live practice.
+
+Phase7A's current full suite is `python analysis/phase7a-match-handoff/run_tests.py`
+(**120 tests**: 102 historical unchanged + 18 match/handoff). Team, match request and
+allocation state are in memory only; no tables or profile fields were added, and the
+database after live matching is identical to Phase 6C.

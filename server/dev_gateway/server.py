@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 EXPECTED_PROBE = b'\x01' + bytes(21)
 
 
-def run(bind, port, out, duration, observation, traffic_origin, account_avatar=False, become_player=False, login_bootstrap=False, login_success=False, hall_bootstrap=False, hall_passive=False, persistent=None, practice=False):
+def run(bind, port, out, duration, observation, traffic_origin, account_avatar=False, become_player=False, login_bootstrap=False, login_success=False, hall_bootstrap=False, hall_passive=False, persistent=None, practice=False, match=None, combat_tail=20):
     out.mkdir(parents=True, exist_ok=False)
     start = time.monotonic_ns()
     events = (out / 'events.jsonl').open('w', encoding='utf8', buffering=1)
@@ -77,7 +77,17 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
         if practice:
             from .practice import PracticeExperiment
             experiment_class = PracticeExperiment
+        if match:
+            from .match_experiment import MatchExperiment
+            from .allocation import CombatEndpoint
+            stage, combat_port = match
+            experiment_class = type('ConfiguredMatchExperiment', (MatchExperiment,),
+                                    dict(stage=stage, endpoint=CombatEndpoint(1, bind, combat_port)))
         experiment = experiment_class(out, emit, save, send, send_pair, repository, bridge.credential)
+    combat = None
+    if match:
+        from .combat_capture import CombatCapture
+        combat = CombatCapture(bind, match[1], emit, save)
 
     try:
         udp = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
@@ -93,6 +103,8 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
             selector.register(sock, selectors.EVENT_READ, kind)
         emit('listeners_bound', bind=bind, port=port, traffic_origin=traffic_origin,
              binary_sha256=BINARY_SHA256)
+        if combat:
+            combat.open(selector)
         done = False
         while not done and time.monotonic() < stop_at:
             proof_path = out / 'connected.json'
@@ -150,6 +162,12 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
                 stop_at = promotion_sent_at + observation
             for key, _ in selector.select(min(.25, max(0, stop_at - time.monotonic()))):
                 sock, kind = key.fileobj, key.data
+                if kind.startswith('combat'):
+                    if combat.handle(selector, sock, kind):
+                        # Phase 7A boundary: first combat frame; observe retries briefly, never reply.
+                        stop_at = min(stop_at, time.monotonic() + combat_tail)
+                        reason = 'first_combat_packet_captured'
+                    continue
                 if kind == 'udp':
                     data, peer = sock.recvfrom(65535)
                     udp_packets.append(emit('udp_packet', source=list(peer), hex=data.hex(),
@@ -229,6 +247,8 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
                     break
         if hall_bootstrap and reply_sent_at is not None and not done and time.monotonic() >= stop_at:
             reason = 'hall_observation_complete'
+        if combat and combat.first_frame and not done:
+            reason = 'first_combat_packet_captured'
         if reply_sent_at is not None and reason == 'duration_expired':
             reason = ('post_promotion_observation_complete' if promotion_response else
                       'created_proof_timeout' if become_player and entity_response else
@@ -245,6 +265,8 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
     finally:
         if practice and experiment:
             experiment.close()
+        if combat:
+            combat.close()
         emit('stopped', reason=reason)
         save('post_reply_capture.json', {'traffic_origin': traffic_origin, 'stop_reason': reason,
              'frames': post, 'chunks_after_reply': [c for c in chunks if c['after_reply']],
@@ -276,7 +298,7 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
         selector.close()
         events.close()
     success = response is not None and (not account_avatar or entity_response is not None) and (not become_player or promotion_response is not None)
-    return 0 if success and (reason in ('hall_observation_complete', 'next_rpc_captured', 'post_login_boundary_captured', 'lobby_boundary_observed', 'post_reply_observation_complete', 'post_create_observation_complete', 'post_promotion_observation_complete') or become_player and reason == 'client_closed' and order.state == 'ACCOUNT_PROMOTED') else 1
+    return 0 if success and (reason in ('first_combat_packet_captured', 'hall_observation_complete', 'next_rpc_captured', 'post_login_boundary_captured', 'lobby_boundary_observed', 'post_reply_observation_complete', 'post_create_observation_complete', 'post_promotion_observation_complete') or become_player and reason == 'client_closed' and order.state == 'ACCOUNT_PROMOTED') else 1
 
 
 def main():
@@ -295,8 +317,15 @@ def main():
     cli.add_argument('--hall-passive', action='store_true', help='capture hall traffic without hall responses')
     cli.add_argument('--project-guest-device', help='persistent hall through trusted local ADB association')
     cli.add_argument('--practice', action='store_true', help='original local Hero Training catalogue and ephemeral bookkeeping')
+    cli.add_argument('--match-stage', choices=('passive', 'team', 'request', 'confirm', 'handoff'),
+                     help='Phase 7A vs-computer hall match flow; responses enabled up to this stage')
+    cli.add_argument('--combat-port', type=int, default=22105, help='passive combat endpoint capture port')
     args = cli.parse_args()
     persistent = None
+    if args.match_stage:
+        args.practice = True
+        if args.combat_port == args.port or not 1 <= args.combat_port <= 65535:
+            cli.error('--combat-port must be a separate valid port')
     if args.practice and not args.project_guest_device:
         cli.error('--practice requires the persisted project guest')
     if args.project_guest_device:
@@ -328,17 +357,20 @@ def main():
     hall_root = ROOT / 'analysis/phase6a-hall-bootstrap'
     persistent_root = ROOT / 'analysis/phase6b-persistence'
     practice_root = ROOT / 'analysis/phase6c-practice/private'
+    match_root = ROOT / 'analysis/phase7a-match-handoff/private'
     if not ((out.is_relative_to(capture_root) and out != capture_root) or
             (out.is_relative_to(login_root) and out != login_root) or
             (out.is_relative_to(success_root) and out != success_root) or
             (out.is_relative_to(hall_root) and out != hall_root) or
             (out.is_relative_to(persistent_root / 'private') and out != persistent_root / 'private') or
-            (out.is_relative_to(practice_root) and out != practice_root)):
+            (out.is_relative_to(practice_root) and out != practice_root and not args.match_stage) or
+            (out.is_relative_to(match_root) and out != match_root and args.match_stage)):
         cli.error('out must be a new directory under ' + str(capture_root))
     return run(str(addr), args.port, out, args.duration, args.observation, args.traffic_origin,
                args.account_avatar or args.become_player or args.login_bootstrap or args.login_success or args.hall_bootstrap,
                args.become_player or args.login_bootstrap or args.login_success or args.hall_bootstrap, args.login_bootstrap,
-               args.login_success, args.hall_bootstrap, args.hall_passive, persistent, args.practice)
+               args.login_success, args.hall_bootstrap, args.hall_passive, persistent, args.practice,
+               match=(args.match_stage, args.combat_port) if args.match_stage else None)
 
 
 if __name__ == '__main__':

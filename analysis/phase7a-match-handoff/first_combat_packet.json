@@ -1,0 +1,52 @@
+{
+  "run": "handoff-03",
+  "classification": "CONFIRMED",
+  "transport": "TCP (new socket, ChannelClient2/TcpClient2); no UDP/KCP probe; USE_KCP=False inherited from hall fallback",
+  "destination": "192.168.1.42:22105 (project combat endpoint)",
+  "source": [
+    "192.168.1.42",
+    57633
+  ],
+  "timing": {
+    "combat_game_start_sent_utc": "2026-10-15T01:12:27.568939+00:00",
+    "tcp_accept_utc": "2026-10-15T01:12:28.623038+00:00",
+    "first_bytes_utc": "2026-10-15T01:12:28.655586+00:00",
+    "client_yield_ms": 1000
+  },
+  "packet_boundaries": "one 74-byte TCP chunk == one complete plain frame; no further bytes in 20 s observation",
+  "framing": {
+    "length_le32": 70,
+    "method_index_le16": 2,
+    "method": "IGateService.connect_server",
+    "message": "mobile.server.ConnectServerRequest",
+    "compression": "none for this frame; zipped_enable=1 so the client enables persistent zlib immediately after sending it (as on the hall gate)",
+    "encryption": "none (enforce_encryption=False, no seed_request)"
+  },
+  "plain_frame_hex_redacted": "46000000020010001a18366164303238376334323161613933323866663331653638220c4d53574c4f47494e303030312a10<authmsg:16 bytes redacted>320667616d655f31",
+  "decoded": {
+    "type": {
+      "value": 0,
+      "name": "NEW_CONNECTION"
+    },
+    "deviceid": {
+      "ascii": "6ad0287c421aa9328ff31e68",
+      "note": "fresh IdManager.genid() per gate client; differs from hall deviceid"
+    },
+    "entityid": {
+      "hex": "4d53574c4f47494e30303031",
+      "raw_ascii": "MSWLOGIN0001",
+      "meaning": "genv.player.id (PlayerAvatar)"
+    },
+    "authmsg": {
+      "length": 16,
+      "sha256": "668ed93880e8e04507f1b240fa794bf2f201d9d61643f21b7bd9c1e5bc2d0db3",
+      "meaning": "GetDeviceInfo().udid passed by ConnectGate start_game(10, name, player.id, udid); raw value private"
+    },
+    "dstn": {
+      "ascii": "game_1",
+      "meaning": "'game_%s' % combat_info['subid']"
+    }
+  },
+  "server_replies_sent": 0,
+  "hall_connection": "remained connected; hall RPCs (SyncCombatServerPingData, HallPing) continued"
+}

@@ -1,0 +1,23 @@
+{
+  "callback": "CombatGameStart",
+  "index": 2032088632,
+  "combat_info": {
+    "subid": 1,
+    "gate_ip": {
+      "msgpack_bin_ascii": "192.168.1.42"
+    },
+    "gate_port": 22105
+  },
+  "fields": {
+    "subid": "CONFIRMED read by YieldConnectCombat -> dstn game_<subid>; value 1 is a project routing handle (INFERRED semantics: combat service subid)",
+    "gate_ip": "CONFIRMED native connect host; must be Python 2 str (msgpack bin)",
+    "gate_port": "CONFIRMED native connect port (int)",
+    "is_room": "optional, omitted -> False -> 1000 ms yield before connect (CONFIRMED by timing)"
+  },
+  "absent_by_source": [
+    "no token, session key or verify code in CombatGameStart; verify code arrives later in ConnectCombatSuccCb(map, stub, code, time)"
+  ],
+  "later_fields_unknown": [
+    "ConnectCombatSuccCb.stub/code/time semantics and sender (Phase 7B)"
+  ]
+}
