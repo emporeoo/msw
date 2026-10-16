@@ -1,0 +1,67 @@
+{
+  "status": "CONFIRMED",
+  "package": "com.netease.g104na.gb",
+  "version_name": "3.23.0",
+  "version_code": 164,
+  "abi": "arm64-v8a",
+  "elf_class": 64,
+  "elf_machine": 183,
+  "source_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "extracted_library": "extracted-apk/lib/arm64-v8a/libclient.so",
+  "installed_hash_verification": "fresh adb sha256sum; matches extracted ARM64 ELF",
+  "analysis_program": "analysis/phase5b-connect-reply/native/project/arm64-final:/arm64-mapped.bin",
+  "analysis_language": "AARCH64:LE:64:v8A",
+  "analysis_image_sha256": "cc69ceb71f043935514b81f97e064cd523c7482c2cee3236326ea0051046f07c",
+  "image_base": "0x0",
+  "load_segments": [
+    [
+      1,
+      5,
+      0,
+      0,
+      0,
+      41102992,
+      41102992,
+      65536
+    ],
+    [
+      1,
+      6,
+      41104440,
+      41169976,
+      41169976,
+      7362560,
+      17578224,
+      65536
+    ]
+  ],
+  "relocations": {
+    "1027": 137301,
+    "257": 13461,
+    "1025": 3904,
+    "1026": 10038
+  },
+  "ghidra_project_opened_read_only": true,
+  "arm32_excluded": true,
+  "binding_table": "0x28fd5c0..0x28feec0",
+  "mapper_vtable": "0x276bd10",
+  "functions": {
+    "move_binding": "0xa170d0",
+    "move_implementation": "0xa28560",
+    "unit_step": "0xa6bf50",
+    "steering_step": "0xa6c04c",
+    "grid_classifier": "0xa54cd4",
+    "steering_search": "0xa57a80",
+    "astar": "0xa82984",
+    "steering_goal": "0xa62414",
+    "smoothing": "0xa513dc",
+    "parent_tile": "0xa30214",
+    "reparent": "0xa6bb88",
+    "nearest_walkable": "0xa57ec4",
+    "map_header": "0xa52ad0"
+  },
+  "limitations": [
+    "Client native in RUN_ENV_SERVER, not an original dedicated server binary",
+    "Raw-image decompiler guesses require ARM64 instruction verification"
+  ]
+}

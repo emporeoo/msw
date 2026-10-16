@@ -70,7 +70,7 @@ class StaticWorld:
                           x=round(float(x), 2), z=round(float(z), 2), yaw=round(-math.radians(angle), 2))
             records.append(record)
             frames.append(('NotifyCreateUnit', unit_frame(record)))
-            if not actor.is_computer:
+            if not actor.is_computer and actor.member_guid == session.member_guid:
                 frames.append(('NotifySetMainUnit', notify_frame(msgpack.ExtType(43, str(record['guid']).encode()), 246)))
         self.heroes = records
         return frames

@@ -2,7 +2,26 @@
 
 This roadmap describes work in stages. A stage is complete when its exit criteria are met and the result is recorded. Order may change as evidence arrives.
 
-## Bounded Phase 7C-8 complete: healthy online movement and synchronization
+## Bounded Phase 7C-9 complete: collision and two-client replication
+
+- [x] Verify the exact installed ARM64 build and matching read-only Ghidra program.
+- [x] Trace mapper stepping, collision,32-node rocker search, layers and correction.
+- [x] Match47 native cases/2670 positions exactly with42 real static buildings.
+- [x] Live-prove free motion, terrain-edge deflection and a held map-boundary stop.
+- [x] Reconstruct intro layers and live-prove fountain exit/reentry and movement speed.
+- [x] Implement bytecode-correct idle12 and bounded catch-up; test two real worker stalls.
+- [x] Create an independent backend guest/player and prove both original clients in one match.
+- [x] Verify own units, bidirectional movement fanout and isolated peer disconnect.
+- [x] Audit transport/sight; retain TCP with explicit UDP/KCP and fog/AOI re-gates.
+- [x] Pass314 tests, preserve252 historical cases/22 files, restore device originals and retain DB/guests.
+
+Review: [REPORT](analysis/phase7c9-collision-replication/REPORT.md),
+[REVIEW_PACKAGE](analysis/phase7c9-collision-replication/REVIEW_PACKAGE.md).
+Next work must follow [these gates](analysis/phase7c9-collision-replication/phase7d_readiness.md).
+Static collision and a healthy two-client PvE proof do not establish dynamic
+obstacles, dedicated-server, packet-loss transport or competitive visibility parity.
+
+## Historical Phase 7C-8 complete: healthy online movement and synchronization
 
 - [x] Exactly one228; VS exit and battlefield PLAYING, source-traced388/start order.
 - [x] Bounded15Hz frames, nonforce235 clock/gold,801/802 and owned human489/full12 movement.
@@ -17,16 +36,6 @@ This roadmap describes work in stages. A stage is complete when its exit criteri
 Review: [REPORT](analysis/phase7c8-sync/REPORT.md), [REVIEW_PACKAGE](analysis/phase7c8-sync/REVIEW_PACKAGE.md).
 No broad combat simulation was added. No closure live rerun was needed. Native
 collision/pathfinding, scheduler/UDP/visibility parity and multiple humans remain open.
-
-## Phase 7C-9 ready, not started
-
-Next separately authorized bounded task: matching ARM64 mapper/collision/pathfinding,
-fountain/intro mapper-layer effects, then movement replication fidelity (idle12
-need_send and catch-up/dropped-time policy included). Validate additional-client
-replication before broad combat systems. UDP/KCP and visibility/AOI remain explicit
-parity gates. [Exact scope and exit evidence](analysis/phase7c8-sync/phase7c9_readiness.md).
-SendGameLoaded does not block that work; re-gate before results/game-over, reconnect
-or hall match lifecycle.
 
 ## Historical Phase 7C-7: post-409 startup to the pre-228 boundary complete
 

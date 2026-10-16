@@ -19,10 +19,10 @@ class BattleBootstrap:
     @classmethod
     def create(cls, session, hall):
         allocation = session.allocation
-        guid = PLAYER_ENTITY_ID.hex()
+        guid = session.entity_id.hex()
         if (session.state != 'LOGIN_CAPTURED' or session.bootstrap is not None
                 or hall.allocations.current is not allocation or hall.player is not session.player
-                or allocation.state != 'HANDED_OFF' or allocation.humans != [guid]):
+                or allocation.state != 'HANDED_OFF' or allocation.humans != session.expected_humans(hall)):
             raise ValueError('bootstrap requires the current logged-in player allocation')
         team, request = hall.teams.current, hall.match_requests.current
         if (allocation.match_id != 6 or team is None or request is None
@@ -38,8 +38,10 @@ class BattleBootstrap:
         human = {0: guid.encode('ascii'), 1: base.get('name', '').encode('utf8'),
                  4: 1, 5: 0, 11: 1, 14: base['hall_stub'],
                  15: team.guid.encode('ascii'), 28: session.player.role_guid}
+        shared = getattr(hall,'shared_match',None)
+        humans = shared.human_roster() if shared is not None else [human]
         info = {b'guid': allocation.map_guid.encode('ascii'), b'type': 1, b'map': MAP_NAME,
-                b'stat': 1, b'slot': 5, b'match_id': 6, b'mem': [human]}
+                b'stat': 1, b'slot': 5, b'match_id': 6, b'mem': humans}
         battle = cls(info)
         session.bootstrap = battle
         return battle

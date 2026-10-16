@@ -21,12 +21,19 @@ def player_profile(server_time_ms, region):
             'hero_comp': {}, 'combat_comp': {}, 'rank_comp': {}, 'display_comp': {}}
 
 
-def player_create_frame(profile):
-    validate_entity_id(PLAYER_ENTITY_ID)
+def player_create_frame(profile, entity_id=PLAYER_ENTITY_ID):
+    validate_entity_id(entity_id)
     payload = msgpack.packb(profile, use_bin_type=False)
-    return Frame(3, serialize_entity_info(PLAYER_CLASS_INDEX, PLAYER_ENTITY_ID, payload))
+    return Frame(3, serialize_entity_info(PLAYER_CLASS_INDEX, entity_id, payload))
 
 
-def player_promote_frame():
+def player_promote_frame(entity_id=PLAYER_ENTITY_ID):
     identifier = b'\x10' + encode_varint(BECOME_PLAYER_INDEX << 1)
-    return Frame(5, bytes_field(2, PLAYER_ENTITY_ID) + bytes_field(3, identifier))
+    return Frame(5, bytes_field(2, entity_id) + bytes_field(3, identifier))
+
+
+def callback_target(frame, entity_id):
+    prefix = bytes_field(2, PLAYER_ENTITY_ID)
+    if frame.method_index == 5 and frame.payload.startswith(prefix):
+        return Frame(5, bytes_field(2, entity_id) + frame.payload[len(prefix):])
+    return frame

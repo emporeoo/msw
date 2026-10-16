@@ -142,7 +142,12 @@ def _combat_observe(gate):
                     move_rocker_o=unit.move_rocker_o, input_last_rocker_o=unit.input_last_rocker_o,
                     last_back_pong=visual.last_back_pong, last_send_ping=visual.last_send_ping,
                     snapshot_count=len(unit.snapshot), receive_new_packet=unit.receive_new_packet,
-                    force_ai=unit.force_ai, combat_fx_playing=gui.combat_fx_playing)
+                    force_ai=unit.force_ai, combat_fx_playing=gui.combat_fx_playing,
+                    human_units=[dict(guid=u.guid, actor_guid=u.actor.guid,
+                        x=u.position.x, z=u.position.z, speed=u.speed,
+                        orientation=u.orientation, snapshot_count=len(u.snapshot),
+                        model=bool(u.model)) for u in visual.unit_system.unit_mgr.hero_dict.values()
+                        if u.actor and not u.actor.is_computer])
         if load and getattr(visual, 'client_step', None) in (both.consts.EClientStep.LOADING, both.consts.EClientStep.WAITING):
             record('loading_sample', client_step=visual.client_step,
                 game_status=getattr(game, 'status', None),

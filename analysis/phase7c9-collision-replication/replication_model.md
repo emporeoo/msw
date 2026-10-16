@@ -1,0 +1,15 @@
+# Two-client replication and ownership
+
+paired-08 uses two independent emulator kernels and real backend guests. Existing account/player2 is retained. The new emulator was created fresh, installed from the exact original APK/OBB and public script/resource archives, then used its own GuestBridge credential. Original guest flow created account/player3 in second-readiness-06. Credentials, SDK state and player files were never cloned. Both installed native and active script/resource hashes match.
+
+Each hall connection owns a distinct PlayerAvatar entity MSWLOGIN0001/MSWLOGIN0002. Callback/create/promote/match/combat login/ping/selection/loading checks are parameterized by that identity while legacy defaults retain their original bytes. Backend aid and role GUIDs must both differ. Shared match6 maps both allocations to one map GUID after two real requests; both actual confirmation callbacks are required before handoff. Both original487 loading reports are required before startup. A late227 cannot downgrade a finished human.
+
+Canonical bootstrap contains two faction1 humans in positions1/2, roles2/3, eight source-rule AI, identical ephemeral AI GUIDs across clients and ten consistent actor/unit references. Human246 is sent only for the recipient's own unit: client0 actor1/unit11/Captain1001, client1 actor2/unit12/IronMan1002. No SQL stores actor, movement, roster or match state.
+
+Each connection validates its own unit's489 then advances only that unit. Selection1405/1406, loading227, positions12, speed261 and well408 fan out to the other connection through a capped256-record queue. Peer flush waits for the required local startup stage. Snapshot timestamps are monotonic per authoritative unit. Ping, clocks, own246 and startup chains stay local. Shared clocks do not turn the module into a complete common combat simulation.
+
+Live proof:171/107 real original joystick inputs. First receives84 unit11 and56 unit12 snapshots (including disconnect stop); second receives50 unit11 and55 unit12 snapshots. Read-only1Hz observer samples show both human models and changing positions on both clients. The second closes at tick135466; first remains through180133 with35 more position packets,402 pongs and45 clock packets over44.6355s, plus fresh own movement. No receiver tracebacks, no scheduler drops. Both active-interval pong p95 values135ms.
+
+Cross-unit and identity rejection, canonical roster separation, queue overflow, ordered stage waiting, late loading updates, disconnect stop and stable epochs have focused tests. The live proof does not inject a forged cross-unit packet. No leak into SQL or another map was observed. Runner supports exactly one pair; more matches, reconnect, simultaneous conflicting hero picks, spectator/party flows and adversarial backpressure need a new audit.
+
+On disconnect, only that gateway/queue closes, peer receives a final stopped full12 and continues. Hall/device shutdown also ends its original one-client runner. Timing and lifecycle stress beyond the recorded bounded run are unproven. This is real two-human movement replication, not whole-game multiplayer parity.

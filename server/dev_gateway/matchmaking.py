@@ -24,12 +24,12 @@ def plain(value):
     return text(value)
 
 
-def decode_match_request(frame):
+def decode_match_request(frame, entity_id=PLAYER_ENTITY_ID):
     """Return (name, parameters) for an audited match RPC on the player, else None."""
     if frame.method_index != 3:
         return None
     fields = decode(frame.payload, 'EntityMessage')
-    if fields.get('id') != PLAYER_ENTITY_ID:
+    if fields.get('id') != entity_id:
         return None
     name = METHODS.get(fields.get('method', {}).get('index'))
     if name is None:

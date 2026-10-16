@@ -1,0 +1,55 @@
+{
+  "map_name": "pvp_5v5_match_pre_com",
+  "mapper_name": "5v5_marvel",
+  "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "collision": "native IsObstacle2 with actual static startup buildings; radius2, SetNoObstacle=True",
+  "static_buildings_sha256": "e8fe5859089baa854692a67dba47150f1462b4ec55744d8f9bd4b49ecaf0a696",
+  "maps": [
+    {
+      "layer": 0,
+      "file": "5v5_marvel.map",
+      "sha256": "190000b02d3aa430010c21171dc2012355eca7ab6f0c7f589d94bd24073ae51e",
+      "size": 481975,
+      "raw_murmur3": 1636300110,
+      "source_archive": "extracted-obb/res.npk",
+      "packed_sha256": "6cf747fe0adb71dd6ee768de0d66c26b2ee1e1265fa5ad56fe065d541002dbe8"
+    },
+    {
+      "layer": 3,
+      "file": "5v5_marvel_inquanshui.map",
+      "sha256": "44c61aaa7e6b7fee226f6937417ee874c8a16e59de2b148b4154561cd811fdc9",
+      "size": 257066,
+      "raw_murmur3": 4072858988,
+      "source_archive": "extracted-obb/res.npk",
+      "packed_sha256": "f183cbff1da3568d4931f66a46ff06bbd71203cdc11e0bc0056577e69e04535b"
+    }
+  ],
+  "masks": [
+    {
+      "faction": 1,
+      "layer": 0,
+      "file": "mask-1-0.bin",
+      "sha256": "494dde1014a76e5c79a685f1175149b5f75527b901c7a6ffe0cf486498647861"
+    },
+    {
+      "faction": 1,
+      "layer": 3,
+      "file": "mask-1-3.bin",
+      "sha256": "0198c64cf793b908383fdfb54875d2ab3a015bb42ba3b9d525a5f83b45c2a1e6"
+    },
+    {
+      "faction": 2,
+      "layer": 0,
+      "file": "mask-2-0.bin",
+      "sha256": "aadca4b920c113d86f56b9da361781c83989b065304185dbbb7b6ddddc473cca"
+    },
+    {
+      "faction": 2,
+      "layer": 3,
+      "file": "mask-2-3.bin",
+      "sha256": "0198c64cf793b908383fdfb54875d2ab3a015bb42ba3b9d525a5f83b45c2a1e6"
+    }
+  ],
+  "dynamic_obstacles": false,
+  "dedicated_server_native_parity": "UNKNOWN"
+}

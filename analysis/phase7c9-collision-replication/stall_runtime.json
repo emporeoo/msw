@@ -1,0 +1,43 @@
+[
+  {
+    "attempt": "fountain-03",
+    "pause_start_utc": "2026-10-16T06:13:45.655461+00:00",
+    "actual_pause_ms": 1300.2917999983765,
+    "scope": "only this attempt gateway process",
+    "resumed": true,
+    "effective_gameplay_pause": false,
+    "reason": "virtualenv launcher, not worker"
+  },
+  {
+    "attempt": "fountain-03",
+    "pause_start_utc": "2026-10-16T06:15:00.890665+00:00",
+    "actual_pause_ms": 1300.4836000000068,
+    "scope": "only this attempt gateway process",
+    "resumed": true,
+    "pid": 1552,
+    "effective_gameplay_pause": false,
+    "reason": "after gameplay observation ended"
+  },
+  {
+    "attempt": "fidelity-04",
+    "pause_start_utc": "2026-10-16T06:20:35.120717+00:00",
+    "actual_pause_ms": 1300.1637999986997,
+    "scope": "only this attempt gateway process",
+    "resumed": true,
+    "pid": 3448,
+    "effective_gameplay_pause": true
+  },
+  {
+    "attempt": "fidelity-04",
+    "pause_start_utc": "2026-10-16T06:22:04.073446+00:00",
+    "scope": "only this attempt gateway process",
+    "resumed": true,
+    "pid": 3448,
+    "original_joystick_during_pause": true,
+    "effective_gameplay_pause": true,
+    "measured_total_including_gesture_wait_ms": 3567.6467000012053,
+    "actual_pause_ms": null,
+    "planned_pause_ms": 1300,
+    "measurement_limit": "timer included gesture completion; actual pause duration not independently recorded"
+  }
+]

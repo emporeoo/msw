@@ -46,11 +46,11 @@ class HeroSelection:
         if (session.state != 'BOOTSTRAP_SENT' or battle is None or battle.state != 'SENT'
                 or session.selection is not None or hall.allocations.current is not session.allocation
                 or hall.player is not session.player or session.allocation.state != 'HANDED_OFF'
-                or session.allocation.match_id != 6 or session.allocation.humans != [PLAYER_ENTITY_ID.hex()]
+                or session.allocation.match_id != 6 or session.allocation.humans != session.expected_humans(hall)
                 or battle.game_info[b'guid'] != session.allocation.map_guid.encode()
                 or battle.game_info[b'map'] != MAP_NAME or battle.game_info[b'match_id'] != 6):
             raise ValueError('selection requires the current initialized PvE player and map')
-        validate_roster(battle.game_info[b'mem'], battle.game_info[b'mem'][0])
+        validate_roster(battle.game_info[b'mem'], [m for m in battle.game_info[b'mem'] if m[4]==1])
         info = {b'select_id': b'aitrain', b'select_type': 1, b'select_period': 0,
                 b'can_cancel_confirm': False, b'can_exchange_hero': False,
                 b'can_hero_repeat_in_game': True, b'can_hero_repeat_in_faction': False,
@@ -73,7 +73,7 @@ class HeroSelection:
         if (session is not self.owner or session.selection is not self or session.bootstrap is None
                 or hall.player is not session.player or hall.allocations.current is not session.allocation
                 or session.allocation.state != 'HANDED_OFF'
-                or session.allocation.humans != [PLAYER_ENTITY_ID.hex()]
+                or session.allocation.humans != session.expected_humans(hall)
                 or session.bootstrap.game_info[b'guid'] != session.allocation.map_guid.encode()
                 or session.bootstrap.game_info[b'map'] != MAP_NAME
                 or session.bootstrap.game_info[b'match_id'] != session.allocation.match_id):
@@ -124,7 +124,7 @@ class HeroSelection:
                 or self.info[b'select_period'] != 3 or self.expired(now_ms)):
             raise ValueError('request outside the active selection period')
         if (len(values) != 4 or type(values[0]) is not bytes
-                or values[0] != PLAYER_ENTITY_ID.hex().encode()
+                or values[0] != session.member_guid
                 or type(values[1]) is not int or type(values[2]) is not bool):
             raise ValueError('invalid human selection parameters')
         guid, hero, flag, _ = values
@@ -290,7 +290,7 @@ class HeroSelection:
             session.state = 'SELECTION_CAPTURED'
             return request
         expected_count = 4 if opcode == 1452 else 3
-        if (len(values) != expected_count or values[0] != PLAYER_ENTITY_ID.hex().encode()
+        if (len(values) != expected_count or values[0] != session.member_guid
                 or type(values[1]) is not int or values[1] not in self.info[b'own_hero_dict']
                 or opcode == 1452 and values[2] is not False):
             raise ValueError('invalid first human hero-selection parameters')
@@ -304,7 +304,9 @@ class HeroSelection:
         return request
 
     def snapshot(self):
-        return dict(state=self.state, human_count=1, allied_ai=4, enemy_ai=5,
+        return dict(state=self.state, human_count=sum(m[4]==1 for m in self.members.values()),
+                    allied_ai=sum(m[4]==2 and m[11]==1 for m in self.members.values()),
+                    enemy_ai=sum(m[4]==2 and m[11]==2 for m in self.members.values()),
                     select_id='aitrain', select_type=1, select_period=self.info[b'select_period'],
                     pool_count=len(self.info[b'select_hero_pool']), available_count=len(self.info[b'own_hero_dict']),
                     first_request=self.first_request, confirmation=self.confirmation,

@@ -1,0 +1,132 @@
+{
+  "path": "paired-08",
+  "ordered_startup": [
+    {
+      "name": "NotifyInitCombatGame",
+      "opcode": 223,
+      "scope": "same canonical two-human/eight-AI roster"
+    },
+    {
+      "name": "NotifyStartHeroSelect",
+      "opcode": 1400,
+      "scope": "own connection"
+    },
+    {
+      "name": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "scope": "shared selection epoch"
+    },
+    {
+      "name": "NotifySelectHero/NotifyConfirmSelectHero",
+      "opcode": [
+        1405,
+        1406
+      ],
+      "scope": "fanout both"
+    },
+    {
+      "name": "NotifyStartLoading",
+      "opcode": 225,
+      "scope": "own connection"
+    },
+    {
+      "name": "NotifyLoadingPercent",
+      "opcode": 227,
+      "scope": "fanout actual per-human progress"
+    },
+    {
+      "name": "NotifyPlayerFinishLoading",
+      "opcode": 487,
+      "scope": "both genuine client reports required"
+    },
+    {
+      "name": "NotifyTickTimeSync",
+      "opcode": 235,
+      "scope": "initial force tick0"
+    },
+    {
+      "name": "NotifyCreateActor",
+      "opcode": 222,
+      "scope": "ten identical actor assignments"
+    },
+    {
+      "name": "NotifyCreateUnit/NotifySetMainUnit",
+      "opcode": [
+        245,
+        246
+      ],
+      "scope": "ten heroes; own main246 exactly once"
+    },
+    {
+      "name": "static buildings / grasses / delay",
+      "opcode": [
+        245,
+        325,
+        350
+      ],
+      "scope": "source startup"
+    },
+    {
+      "name": "NotifyInitMapVisual",
+      "opcode": 409,
+      "scope": "one per client"
+    },
+    {
+      "name": "pregame boss/helpers",
+      "opcode": [
+        591,
+        556,
+        245
+      ],
+      "scope": "source order retained"
+    },
+    {
+      "name": "NotifyStartGameGo",
+      "opcode": 228,
+      "scope": "one per client"
+    },
+    {
+      "name": "NotifyStartCombatVX",
+      "opcode": 388,
+      "scope": "one per client"
+    },
+    {
+      "name": "NotifySetParentTile",
+      "opcode": 4,
+      "scope": "ten heroes layer3 at1s; layer0 at7s"
+    },
+    {
+      "name": "NotifyQuanshuiStatus/NotifyCombineUnitMod",
+      "opcode": [
+        408,
+        261
+      ],
+      "scope": "actual per-owner well/speed state fanout"
+    },
+    {
+      "name": "NotifySetInputAction",
+      "opcode": 489,
+      "scope": "own unit intent from original joystick"
+    },
+    {
+      "name": "NotifyPosToAllList",
+      "opcode": 12,
+      "scope": "full authoritative snapshots fanout both"
+    },
+    {
+      "name": "NotifyTickTimeSync",
+      "opcode": 235,
+      "scope": "recurring milliseconds/gold each1000ms; bounded after stalls"
+    },
+    {
+      "name": "NotifyPing/NotifyPong",
+      "opcode": [
+        801,
+        802
+      ],
+      "scope": "own connection; no cross-client reply"
+    }
+  ],
+  "parallel_gameplay_notifications_interleave": true,
+  "external_SendGameLoaded_implemented": false
+}

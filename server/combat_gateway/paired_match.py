@@ -1,0 +1,210 @@
+"""One bounded PvE match shared by two independent hall/combat connections."""
+from collections import deque
+from copy import deepcopy
+from threading import RLock
+import time
+
+import msgpack
+
+from server.dev_gateway.match_experiment import match_success, confirm_match_result, combat_game_start
+from server.dev_gateway.protocol import decode
+from .hero_select import notify_frame
+from .roster import fill_roster
+
+
+class PairedMatch:
+    entity_ids = (b'MSWLOGIN0001', b'MSWLOGIN0002')
+    replicated = {'NotifySelectHero','NotifyConfirmSelectHero','NotifyLoadingPercent',
+                  'NotifyPosToAllList','NotifyCombineUnitMod','NotifyQuanshuiStatus'}
+
+    def __init__(self):
+        self.lock = RLock()
+        self.halls = {}
+        self.gateways = {}
+        self.pending = {}
+        self.failed = set()
+        self.requests = {}
+        self.confirmed = set()
+        self.finished_loading = set()
+        self.roster = None
+        self.select_ms = self.prepare_ms = self.gameplay_ms = self.wall_ms = None
+
+    @property
+    def member_guids(self):
+        return [entity.hex() for entity in self.entity_ids]
+
+    def register_hall(self, hall, post):
+        entity = hall.player_entity_id
+        with self.lock:
+            if entity not in self.entity_ids or entity in self.halls:
+                raise ValueError('paired hall identity is not unique')
+            hall.teams.generation = self.entity_ids.index(entity)
+            self.halls[entity] = (hall,post)
+
+    def register_gateway(self, gateway):
+        entity = gateway.hall.player_entity_id
+        with self.lock:
+            if entity not in self.halls or entity in self.gateways:
+                raise ValueError('paired combat gateway has no unique hall')
+            self.gateways[entity] = gateway
+            self.pending[entity] = deque()
+
+    def match_requested(self, hall, order):
+        with self.lock:
+            self.requests[hall.player_entity_id] = order
+            if set(self.requests) != set(self.entity_ids):
+                return
+            players = [self.halls[e][0].player for e in self.entity_ids]
+            if len({p.aid for p in players}) != 2 or len({p.role_guid for p in players}) != 2:
+                raise ValueError('paired match requires distinct backend accounts and players')
+            map_guid = self.halls[self.entity_ids[0]][0].allocations.current.map_guid
+            for entity in self.entity_ids:
+                peer,post = self.halls[entity]
+                allocation = peer.allocations.current
+                if allocation.match_id != 6 or allocation.state != 'CONFIRMING':
+                    raise ValueError('paired match requires two fresh PvE Easy allocations')
+                allocation.map_guid = map_guid
+                allocation.humans = self.member_guids
+                post(lambda peer=peer,allocation=allocation,order=self.requests[entity]:
+                    peer.reply('MatchSuccess',match_success(allocation),order,map_guid=allocation.map_guid))
+
+    def confirm(self, hall, map_guid, order):
+        with self.lock:
+            entity = hall.player_entity_id
+            if set(self.requests) != set(self.entity_ids) or entity in self.confirmed:
+                raise ValueError('paired confirmation is premature or duplicated')
+            for peer,_ in self.halls.values():
+                peer.allocations.current.confirm(entity.hex(),map_guid)
+            self.confirmed.add(entity)
+            for peer,post in self.halls.values():
+                post(lambda peer=peer: peer.reply('ConfirmMatchResult',
+                    confirm_match_result(entity.hex(),map_guid),order))
+            if self.confirmed == set(self.entity_ids):
+                for peer,post in self.halls.values():
+                    peer.allocations.handed_off()
+                    post(lambda peer=peer: peer.reply('CombatGameStart',
+                        combat_game_start(peer.allocations.current),order))
+
+    def human_roster(self):
+        with self.lock:
+            if self.confirmed != set(self.entity_ids):
+                raise ValueError('paired roster requires both real confirmations')
+            result = []
+            for position,entity in enumerate(self.entity_ids,1):
+                hall,_ = self.halls[entity]
+                base = hall.player.profile['base_comp']
+                result.append({0:entity.hex().encode(),1:base.get('name','').encode(),4:1,
+                    5:position,11:1,14:base['hall_stub'],15:hall.teams.current.guid.encode(),
+                    28:hall.player.role_guid})
+            return result
+
+    def fill_roster(self, battle):
+        with self.lock:
+            if self.roster is None:
+                fill_roster(battle)
+                self.roster = deepcopy(battle.game_info)
+            else:
+                battle.game_info[b'mem'] = deepcopy(self.roster[b'mem'])
+                battle.game_info[b'group_info'] = deepcopy(self.roster[b'group_info'])
+
+    def selection_time(self, now_ms):
+        with self.lock:
+            if self.select_ms is None:
+                if len(self.gateways) != 2 or any(g.sessions.current is None or
+                    g.sessions.current.selection is None or g.sessions.current.selection.state != 'WAITING'
+                    for g in self.gateways.values()):
+                    return None
+                self.select_ms = now_ms
+            return self.select_ms
+
+    def final_prepare_time(self, now_ms):
+        with self.lock:
+            if self.prepare_ms is None:
+                self.prepare_ms = now_ms
+            return self.prepare_ms
+
+    def gameplay_clock(self, now_ms):
+        with self.lock:
+            if self.gameplay_ms is None:
+                self.gameplay_ms = now_ms
+                self.wall_ms = time.time_ns()//1000000
+            return self.gameplay_ms,self.wall_ms
+
+    def is_leader(self, gateway):
+        return gateway.hall.player_entity_id == self.entity_ids[0]
+
+    def loaded(self, gateway):
+        with self.lock:
+            self.finished_loading.add(gateway.sessions.current.member_guid)
+
+    def sent(self, gateway, name, frame):
+        if name not in self.replicated:
+            return
+        entity = gateway.hall.player_entity_id
+        with self.lock:
+            for peer,queue in self.pending.items():
+                if peer != entity and peer in self.gateways:
+                    if peer in self.failed:
+                        continue
+                    if len(queue) >= 256:
+                        self.failed.add(peer)
+                        queue.clear()
+                        continue
+                    queue.append((name,frame))
+
+    def flush(self, gateway):
+        entity = gateway.hall.player_entity_id
+        session = gateway.sessions.current
+        if session is None:
+            return
+        with self.lock:
+            if entity in self.failed:
+                raise ValueError('paired recipient replication backlog exceeded bounded observation')
+            queue = self.pending.get(entity,())
+            while queue:
+                name,frame = queue[0]
+                values = msgpack.unpackb(decode(frame.payload,'NotifyMessage')['message'],
+                                         raw=False,strict_map_key=False)
+                if name in ('NotifySelectHero','NotifyConfirmSelectHero'):
+                    selection = session.selection
+                    if selection is None or selection.info[b'select_period'] != 3:
+                        break
+                    member = selection.members[values[0].data]
+                    member[7],member[6],member[12] = (values[1][b'select_hero'],
+                        values[1][b'select_status'],values[1][b'hero_info'])
+                elif name == 'NotifyLoadingPercent':
+                    if session.loading is None:
+                        break
+                    guid,percent = values[:2]
+                    if guid not in self.finished_loading:
+                        session.loading.progress[guid] = min(99,percent)
+                elif session.gameplay is None or session.gameplay.loop is None:
+                    break
+                queue.popleft()
+                gateway.send_local(name,frame)
+            loading = session.loading
+            if loading is not None and session.state == 'LOADING':
+                for guid in self.finished_loading:
+                    loading.progress[guid] = 100
+                if loading.completion is not None and loading.completion['acknowledged'] and loading.all_loaded(session,gateway.hall):
+                    gateway.stop_reason = 'startup_pending'
+
+    def disconnect_gateway(self, gateway, session):
+        entity = gateway.hall.player_entity_id
+        with self.lock:
+            if self.gateways.get(entity) is not gateway:
+                return
+            self.gateways.pop(entity)
+            self.pending.pop(entity,None)
+            self.failed.discard(entity)
+            if session is not None and session.gameplay is not None and session.gameplay.movement is not None:
+                movement = session.gameplay.movement
+                wall = self.wall_ms + time.monotonic_ns()//1000000-self.gameplay_ms
+                frame = notify_frame([[movement.unit_guid,None,
+                    [int(movement.x*10),int(movement.z*10),1],wall,0]],12)
+                for queue in self.pending.values():
+                    queue.append(('NotifyPosToAllList',frame))
+
+    def disconnect_hall(self, hall):
+        with self.lock:
+            self.halls.pop(hall.player_entity_id,None)

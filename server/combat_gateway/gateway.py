@@ -23,7 +23,7 @@ from .gameplay_start import GameplayStart
 
 
 class CombatGateway:
-    def __init__(self, bind, port, hall, emit, save, stage='connect'):
+    def __init__(self, bind, port, hall, emit, save, stage='connect', mapper_assets=None):
         self.bind, self.port, self.hall = bind, port, hall
         self.emit, self.save, self.stage = emit, save, stage
         self.sessions = Sessions(hall)
@@ -37,6 +37,10 @@ class CombatGateway:
         self.selector = None
         self.capture_at = None
         self.gameplay_snapshot_at = None
+        self.mapper_assets = mapper_assets
+        self.shared_match = getattr(hall,'shared_match',None)
+        if self.shared_match is not None:
+            self.shared_match.register_gateway(self)
 
     def event(self, name, **values):
         event = self.emit(name, **values)
@@ -66,6 +70,11 @@ class CombatGateway:
         self.event('combat_listener_bound', bind=self.bind, port=self.tcp.getsockname()[1], stage=self.stage)
 
     def send(self, name, frame):
+        self.send_local(name,frame)
+        if self.shared_match is not None:
+            self.shared_match.sent(self,name,frame)
+
+    def send_local(self, name, frame):
         wire = self.transport.encode(frame)
         self.client.settimeout(2)
         try:
@@ -130,7 +139,8 @@ class CombatGateway:
                     self.event('combat_boundary_packet_ignored', method_index=frame.method_index)
                     continue
                 if self.sessions.current is None:
-                    session = self.sessions.connect(connect_request(frame))
+                    entity_id = getattr(self.hall,'player_entity_id',None)
+                    session = self.sessions.connect(connect_request(frame,entity_id) if entity_id else connect_request(frame))
                     self.first_frame = self.event('combat_connect_validated', **session.snapshot())
                     self.save('combat_session.json', session.snapshot())
                     self.send('connect_reply', Frame(2, serialize_connect_reply()))
@@ -151,6 +161,8 @@ class CombatGateway:
                             if request is not None:
                                 self.event('loading_request', **request)
                                 if request['opcode'] == 487:
+                                    if self.shared_match is not None:
+                                        self.shared_match.loaded(self)
                                     self.save('loading_complete_request.json', request)
                                     ready = loading.all_loaded(self.sessions.current, self.hall)
                                     self.save('map_init_boundary.json', dict(all_required_loaded=ready,
@@ -160,9 +172,13 @@ class CombatGateway:
                                     self.stop_reason = ('startup_pending' if ready and self.stage in ('tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move')
                                                         else 'map_init_dependency_captured' if ready
                                                         else 'loading_completion_captured')
+                                    if self.shared_match is not None and not ready:
+                                        self.stop_reason = 'loading_active'
                                     self.event(self.stop_reason, all_required_loaded=ready,
                                                **loading.snapshot())
                                     self.stop_at = time.monotonic() + 8
+                                    if self.shared_match is not None and not ready:
+                                        self.stop_at = time.monotonic()+120
                                 self.save('loading.json', loading.snapshot())
                             else:
                                 self.event('combat_unanswered_rpc', method_index=frame.method_index)
@@ -217,7 +233,10 @@ class CombatGateway:
                         if self.stage in ('bootstrap', 'select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
                             battle = BattleBootstrap.create(self.sessions.current, self.hall)
                             if self.stage in ('select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
-                                fill_roster(battle)
+                                if self.shared_match is not None:
+                                    self.shared_match.fill_roster(battle)
+                                else:
+                                    fill_roster(battle)
                             self.send('NotifyInitCombatGame', battle.frame())
                             battle.sent(self.sessions.current)
                             self.save('battle_bootstrap.json', battle.snapshot())
@@ -249,6 +268,13 @@ class CombatGateway:
         return False
 
     def poll(self):
+        if self.shared_match is not None:
+            try:
+                self.shared_match.flush(self)
+            except (ValueError,OSError) as error:
+                self.event('combat_protocol_or_transport_error',error=str(error))
+                self.disconnect('protocol_or_transport_error')
+                return None
         session = self.sessions.current
         if session is not None and self.stop_reason == 'gameplay_active':
             # Timer-driven sends must fail like handle(): close combat only, never the hall loop.
@@ -304,13 +330,19 @@ class CombatGateway:
                     if self.stage in ('sync', 'move'):
                         self.send('NotifyStartCombatVX', session.gameplay.post_start(session, self.hall))
                         self.event('game_loaded_bookkeeping', **session.gameplay.loaded(session, self.hall))
-                        session.gameplay.start_loop(session, self.hall, time.monotonic_ns() // 1000000, movement=self.stage == 'move')
+                        session.gameplay.start_loop(session, self.hall, time.monotonic_ns() // 1000000,
+                            movement=self.stage == 'move', mapper_assets=self.mapper_assets)
                         self.stop_reason = 'gameplay_active'
             self.stop_at = time.monotonic() + (180 if self.stage in ('entry', 'sync', 'move') else 30 if self.stage == 'pregame' else 8)
         if session is not None and self.stop_reason == 'selection_waiting':
             selection = session.selection
+            select_ms = time.monotonic_ns() // 1000000
+            if self.shared_match is not None:
+                select_ms = self.shared_match.selection_time(select_ms)
+                if select_ms is None:
+                    return None
             self.send('NotifyUpdatePeriod', selection.start_select(session, self.hall,
-                      time.monotonic_ns() // 1000000))
+                      select_ms))
             self.save('hero_selection.json', selection.snapshot())
             self.event('selection_period_activated', **selection.snapshot())
             self.stop_reason = 'selection_period_active'
@@ -321,10 +353,14 @@ class CombatGateway:
             selection = session.selection
             now_ms = time.monotonic_ns() // 1000000
             if selection.info[b'select_period'] == 3:
-                for name, frame in selection.update_ai(session, self.hall, now_ms):
+                updates = (selection.update_ai(session,self.hall,now_ms)
+                           if self.shared_match is None or self.shared_match.is_leader(self) else [])
+                for name, frame in updates:
                     self.send(name, frame)
                     self.event('ai_selection_updated', **selection.snapshot())
                 if selection.all_confirmed():
+                    if self.shared_match is not None:
+                        now_ms = self.shared_match.final_prepare_time(now_ms)
                     self.send('NotifyUpdatePeriod', selection.finish_selection(session, self.hall, now_ms))
                     self.event('selection_completed', **selection.snapshot())
                     self.stop_at = selection.deadline_ms / 1000
@@ -388,6 +424,8 @@ class CombatGateway:
             if had_client:
                 self.event('combat_disconnected', reason=reason, state=session.state if session else None)
         finally:
+            if self.shared_match is not None:
+                self.shared_match.disconnect_gateway(self,session)
             self.sessions.close()
 
     def close(self):

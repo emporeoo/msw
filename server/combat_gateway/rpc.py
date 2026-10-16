@@ -4,6 +4,7 @@ import msgpack
 from server.dev_gateway.activities import player_callback, rpc_index
 from server.dev_gateway.framing import Frame
 from server.dev_gateway.player import PLAYER_ENTITY_ID
+from server.dev_gateway.player import callback_target
 from server.dev_gateway.protocol import bytes_field, decode
 from server.dev_gateway.matchmaking import plain
 
@@ -15,7 +16,7 @@ def session_callback(session, server_time):
     frame = player_callback('ConnectCombatSuccCb', {})
     parameters = msgpack.packb({'map': session.allocation.map_guid.encode('ascii'),
         'stub': session.allocation.endpoint.subid, 'code': session.verify_code, 'time': server_time}, use_bin_type=True)
-    return Frame(5, frame.payload[:-len(bytes_field(4, b'\x80'))] + bytes_field(4, parameters))
+    return callback_target(Frame(5, frame.payload[:-len(bytes_field(4, b'\x80'))] + bytes_field(4, parameters)),session.entity_id)
 
 
 def player_login(frame, session):
@@ -27,7 +28,7 @@ def player_login(frame, session):
         return None
     if session.state != 'SESSION_SENT':
         raise ValueError('PlayerLoginCombat before session callback or duplicate login')
-    if entity.get('id') != PLAYER_ENTITY_ID or entity.get('reliable', True) is not True:
+    if entity.get('id') != session.entity_id or entity.get('reliable', True) is not True:
         raise ValueError('invalid combat login entity or reliability')
     if service.get('service_id') != {'service_type': b'CombatService',
                                       'service_guid': session.allocation.endpoint.subid}:

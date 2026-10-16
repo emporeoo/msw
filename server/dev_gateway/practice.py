@@ -14,11 +14,11 @@ CATALOGUE = json.loads(Path(__file__).with_name('practice_catalogue.json').read_
 METHODS = {rpc_index(n): n for n in ('StartLocalGame', 'LeaveCombatGame')}
 
 
-def decode_practice_request(frame):
+def decode_practice_request(frame, entity_id=PLAYER_ENTITY_ID):
     if frame.method_index != 3:
         return None
     fields = decode(frame.payload, 'EntityMessage')
-    if fields.get('id') != PLAYER_ENTITY_ID:
+    if fields.get('id') != entity_id:
         return None
     name = METHODS.get(fields.get('method', {}).get('index'))
     if name is None:
@@ -81,7 +81,7 @@ class PracticeExperiment(PersistentHallExperiment):
     def request(self, frame):
         if self.flow.state != 'PLAYER_PROMOTION_SENT':
             return super().request(frame)
-        request = decode_practice_request(frame)
+        request = decode_practice_request(frame,self.player_entity_id)
         result = super().request(frame)
         if request:
             name, parameters = request

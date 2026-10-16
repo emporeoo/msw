@@ -1,0 +1,50 @@
+{
+  "online_attempt_count": 8,
+  "attempts": [
+    {
+      "name": "collision-01",
+      "outcome": "FAILED",
+      "reason": "selection helper acted after deadline; no movement proof"
+    },
+    {
+      "name": "collision-02",
+      "outcome": "PASSED",
+      "scope": "180s free space, terrain edge and held wall stop"
+    },
+    {
+      "name": "fountain-03",
+      "outcome": "PASSED",
+      "scope": "180s fountain exit/reentry, speed decay, idle12"
+    },
+    {
+      "name": "fidelity-04",
+      "outcome": "PASSED",
+      "scope": "180s with two actual 1.3s worker pauses and regular movement"
+    },
+    {
+      "name": "second-readiness-05",
+      "outcome": "FAILED",
+      "reason": "proof epoch helper excluded current build marker; connection only"
+    },
+    {
+      "name": "second-readiness-06",
+      "outcome": "PASSED",
+      "scope": "independent guest CREATE account3/player3; original HallUI"
+    },
+    {
+      "name": "paired-07",
+      "outcome": "FAILED",
+      "reason": "primary privacy overlay covered Accept; one real confirmation only"
+    },
+    {
+      "name": "paired-08",
+      "outcome": "PASSED",
+      "scope": "two original clients, owned movement, bidirectional fanout, isolated disconnect"
+    }
+  ],
+  "native_probe_launches": 8,
+  "native_final_comparison": "47 cases / 2670 positions / exact sampled equality",
+  "setup_boot_retries_counted_as_online_attempts": false,
+  "rejected_stall_records": "Two fountain-03 pauses were outside active worker gameplay and prove nothing",
+  "timing_limit": "Second fidelity-04 pause duration planned1300ms; recorded total included gesture wait; server dropped15 frames"
+}

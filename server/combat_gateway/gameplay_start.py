@@ -2,8 +2,12 @@
 from dataclasses import dataclass
 import time
 
+import msgpack
+
 from .frame_loop import FrameLoop
+from .fountain import Fountain
 from .hero_select import notify_frame
+from .mapper import IntroLayers
 from .movement import Movement
 from .pregame import start_game_go_frame
 from .sync import Sync
@@ -18,6 +22,9 @@ class GameplayStart:
     sync: object = None
     movement: object = None
     wall_start_ms: int | None = None
+    mapper_assets: object = None
+    intro_layers: object = None
+    fountain: object = None
 
     def check_owner(self, session, hall):
         session.startup.check_playing(session, hall)
@@ -51,29 +58,58 @@ class GameplayStart:
                                 external_callback_implemented=False, persisted=False)
         return dict(self.game_loaded)
 
-    def start_loop(self, session, hall, now_ms, movement=False):
+    def start_loop(self, session, hall, now_ms, movement=False, mapper_assets=None):
         self.check_owner(session, hall)
         if self.game_loaded is None or self.loop is not None:
             raise ValueError('frame loop must follow post-start bookkeeping exactly once')
-        self.loop = FrameLoop(now_ms)
         self.wall_start_ms = time.time_ns() // 1000000
+        shared = getattr(hall,'shared_match',None)
+        if shared is not None:
+            now_ms,self.wall_start_ms = shared.gameplay_clock(now_ms)
+        self.loop = FrameLoop(now_ms)
         self.sync = Sync.create(session)
         if movement:
-            self.movement = Movement.create(session)
+            self.movement = Movement.create(session, mapper_assets)
+            if mapper_assets is not None:
+                self.mapper_assets = mapper_assets
+                self.intro_layers = IntroLayers()
+                faction = session.startup.actors[self.movement.actor_guid].faction
+                self.fountain = Fountain(faction, self.movement.speed)
 
     def update(self, session, hall, now_ms):
         self.check_owner(session, hall)
         if self.loop is None:
             raise ValueError('frame loop has not started')
         frames = []
-        for delta_ms in self.loop.advance(now_ms):
+        deltas = self.loop.advance(now_ms)
+        skipped_ms = self.loop.total_tick - sum(deltas) - session.startup.total_tick
+        session.startup.current_tick += skipped_ms
+        session.startup.total_tick += skipped_ms
+        # Keep the clock aligned after a stall without replaying missed economy syncs.
+        self.sync.accumulator = min(1000, self.sync.accumulator + skipped_ms)
+        for delta_ms in deltas:
             startup = session.startup
             startup.current_tick += delta_ms
             startup.total_tick += delta_ms
+            if self.intro_layers is not None:
+                for layer in self.intro_layers.advance(startup.total_tick):
+                    movement = self.movement
+                    previous_position = movement.x, movement.z
+                    faction = startup.actors[movement.actor_guid].faction
+                    movement.mapper.set_grid(self.mapper_assets.grid(faction, layer))
+                    movement.x, movement.z = movement.mapper.x, movement.mapper.z
+                    for hero in startup.world.heroes:
+                        x, z = (previous_position if hero['guid'] == movement.unit_guid
+                                else (hero['x'], hero['z']))
+                        frames.append(('NotifySetParentTile', notify_frame(
+                            msgpack.ExtType(43,str(hero['guid']).encode()), layer, x, z, 4)))
             if self.movement is not None:
                 frame_ms = self.loop.start_ms + startup.total_tick
-                frames.append(('NotifyPosToAllList', self.movement.update(
-                    delta_ms, frame_ms, self.wall_start_ms + startup.total_tick)))
+                frame = self.movement.update(delta_ms, frame_ms, self.wall_start_ms + startup.total_tick)
+                if frame is not None:
+                    frames.append(('NotifyPosToAllList', frame))
+                if self.fountain is not None:
+                    frames.extend(self.fountain.update(self.movement, startup.total_tick))
             frame = self.sync.update(delta_ms, startup.total_tick, startup.multi_tick_times)
             if frame is not None:
                 frames.append(('NotifyTickTimeSync', frame))
@@ -91,6 +127,9 @@ class GameplayStart:
     def snapshot(self, session):
         return dict(sent=self.sent, post_start_sent=self.post_start_sent, game_loaded=self.game_loaded,
                     frame_index=self.loop.frame_index if self.loop else 0,
+                    dropped_frames=self.loop.dropped_frames if self.loop else 0,
+                    dropped_ms=self.loop.dropped_ms if self.loop else 0,
+                    in_well=self.fountain.in_well if self.fountain else None,
                     current_tick=session.startup.current_tick, total_tick=session.startup.total_tick,
                     sync=self.sync.snapshot() if self.sync else None,
                     movement=self.movement.snapshot() if self.movement else None, persisted=False)
@@ -103,3 +142,5 @@ class GameplayStart:
         self.movement = None
         self.wall_start_ms = None
         self.loop = self.sync = None
+        self.mapper_assets = self.intro_layers = None
+        self.fountain = None

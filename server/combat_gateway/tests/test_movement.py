@@ -47,7 +47,8 @@ class MovementTests(unittest.TestCase):
         with patch('server.combat_gateway.gateway.time.monotonic_ns', return_value=1000000000):
             gateway.handle(None, sock, 'combat_client')
         positions = [v[0][0][2] for name, v in sent if name == 'NotifyPosToAllList']
-        self.assertEqual(positions, [[-4950, -5190, 1]] * 15)
+        self.assertEqual(positions, [[-4950, -5190, 1]])
+        self.assertEqual(start.loop.dropped_frames, 10)
         self.assertEqual(start.movement.input_count, 1)
         self.assertEqual(start.movement.x, -495.0)
         start.update(session, hall, 1100)
@@ -215,8 +216,10 @@ class MovementTests(unittest.TestCase):
     def test_full_state_frames_progress_monotonically_and_do_not_simulate_other_units(self):
         start, startup, session, hall = moving_session()
         before = copy.deepcopy(startup.world.snapshot())
+        start.movement.receive(intent(data=[0, 0]), 0)
         with patch('psycopg.connect', side_effect=AssertionError('gameplay must not use SQL')):
-            frames = start.update(session, hall, 1000)
+            frames = [frame for n in range(1, 16)
+                      for frame in start.update(session, hall, n*1000//15)]
         movement = [unpack(f) for n, f in frames if n == 'NotifyPosToAllList']
         self.assertEqual(len(movement), 15)
         self.assertEqual([m[0][0][0] for m in movement], [11] * 15)

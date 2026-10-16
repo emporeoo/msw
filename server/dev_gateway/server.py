@@ -8,6 +8,7 @@ import selectors
 import socket
 import time
 import zlib
+from queue import SimpleQueue
 
 from .framing import Frame, FrameParser
 from .protocol import (BINARY_SHA256, METHOD_INDEX, SCHEMA, json_fields,
@@ -24,7 +25,7 @@ ROOT = Path(__file__).resolve().parents[2]
 EXPECTED_PROBE = b'\x01' + bytes(21)
 
 
-def run(bind, port, out, duration, observation, traffic_origin, account_avatar=False, become_player=False, login_bootstrap=False, login_success=False, hall_bootstrap=False, hall_passive=False, persistent=None, practice=False, match=None, combat_tail=20, combat_factory=None):
+def run(bind, port, out, duration, observation, traffic_origin, account_avatar=False, become_player=False, login_bootstrap=False, login_success=False, hall_bootstrap=False, hall_passive=False, persistent=None, practice=False, match=None, combat_tail=20, combat_factory=None, player_entity_id=None, shared_match=None):
     out.mkdir(parents=True, exist_ok=False)
     start = time.monotonic_ns()
     capture = None
@@ -44,6 +45,7 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
     promotion_sent_at = None
     order = PromotionOrder()
     client_ended = False
+    inbox = SimpleQueue()
 
     def emit(kind, **values):
         event = {'event': kind, 'timestamp_utc': datetime.now(timezone.utc).isoformat(),
@@ -92,6 +94,11 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
             experiment_class = type('ConfiguredMatchExperiment', (MatchExperiment,),
                                     dict(stage=stage, endpoint=CombatEndpoint(1, bind, combat_port)))
         experiment = experiment_class(out, emit, save, send, send_pair, repository, bridge.credential)
+        if player_entity_id is not None:
+            experiment.player_entity_id = player_entity_id
+        experiment.shared_match = shared_match
+        if shared_match is not None:
+            shared_match.register_hall(experiment,inbox.put)
     combat = None
     if combat_factory:
         combat = combat_factory(experiment, emit, save)
@@ -119,6 +126,8 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
             combat.open(selector)
         done = False
         while not done and time.monotonic() < stop_at:
+            while not inbox.empty():
+                inbox.get()()
             if combat_factory:
                 combat_reason = combat.poll()
                 if combat_reason:
@@ -282,6 +291,8 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
     finally:
         try:
             try:
+                if shared_match is not None:
+                    shared_match.disconnect_hall(experiment)
                 if practice and experiment:
                     experiment.close()
             finally:

@@ -1,0 +1,201 @@
+{
+  "name": "collision-02",
+  "transport": "ordered compressed TCP",
+  "real_humans": 1,
+  "capture_sha256": "5e79d530a8e65c4851528cdaaad63c02f32ad370dac339ecd4959554444c029c",
+  "runtime_sha256": "5f6dbd95a2f2c3ff640d564a34b11733572599f9037da4766bcfefbc693c693f",
+  "enabled_collision": true,
+  "total_tick": 180000,
+  "snapshots": 2700,
+  "movement_inputs": 375,
+  "sent": {
+    "connect_reply": 1,
+    "ConnectCombatSuccCb": 1,
+    "NotifyInitCombatGame": 1,
+    "NotifyStartHeroSelect": 1,
+    "NotifyUpdatePeriod": 4,
+    "NotifySelectHero": 10,
+    "NotifyConfirmSelectHero": 10,
+    "NotifyStartLoading": 1,
+    "NotifyLoadingPercent": 14,
+    "NotifyTickTimeSync": 181,
+    "NotifyCreateActor": 10,
+    "NotifyCreateUnit": 55,
+    "NotifySetMainUnit": 1,
+    "NotifyBuildingStartDelayShow": 1,
+    "NotifyCreateGrass": 100,
+    "NotifyInitMapVisual": 1,
+    "NotifyUpdateSpawnEventStatus": 3,
+    "NotifyAddBossUnbornHead": 3,
+    "NotifyStartGameGo": 1,
+    "NotifyStartCombatVX": 1,
+    "NotifyPosToAllList": 2700,
+    "NotifyPong": 1601,
+    "NotifySetParentTile": 20
+  },
+  "motion_segments": [
+    {
+      "moving": false,
+      "first": [
+        -4950,
+        -5190
+      ],
+      "last": [
+        -4950,
+        -5190
+      ],
+      "start_wall_ms": 1792130429771,
+      "end_wall_ms": 1792130464838,
+      "snapshots": 527
+    },
+    {
+      "moving": true,
+      "first": [
+        -4925,
+        -5190
+      ],
+      "last": [
+        -4780,
+        -5190
+      ],
+      "start_wall_ms": 1792130464905,
+      "end_wall_ms": 1792130465305,
+      "snapshots": 7
+    },
+    {
+      "moving": false,
+      "first": [
+        -4780,
+        -5190
+      ],
+      "last": [
+        -4780,
+        -5190
+      ],
+      "start_wall_ms": 1792130465371,
+      "end_wall_ms": 1792130488571,
+      "snapshots": 349
+    },
+    {
+      "moving": true,
+      "first": [
+        -4755,
+        -5190
+      ],
+      "last": [
+        -3784,
+        -4873
+      ],
+      "start_wall_ms": 1792130488638,
+      "end_wall_ms": 1792130491771,
+      "snapshots": 48
+    },
+    {
+      "moving": false,
+      "first": [
+        -3784,
+        -4873
+      ],
+      "last": [
+        -3784,
+        -4873
+      ],
+      "start_wall_ms": 1792130491838,
+      "end_wall_ms": 1792130524371,
+      "snapshots": 489
+    },
+    {
+      "moving": true,
+      "first": [
+        -3808,
+        -4878
+      ],
+      "last": [
+        -4790,
+        -5444
+      ],
+      "start_wall_ms": 1792130524438,
+      "end_wall_ms": 1792130527971,
+      "snapshots": 54
+    },
+    {
+      "moving": false,
+      "first": [
+        -4790,
+        -5444
+      ],
+      "last": [
+        -4790,
+        -5444
+      ],
+      "start_wall_ms": 1792130528038,
+      "end_wall_ms": 1792130550905,
+      "snapshots": 344
+    },
+    {
+      "moving": true,
+      "first": [
+        -4805,
+        -5462
+      ],
+      "last": [
+        -5100,
+        -5500
+      ],
+      "start_wall_ms": 1792130550971,
+      "end_wall_ms": 1792130554505,
+      "snapshots": 54
+    },
+    {
+      "moving": false,
+      "first": [
+        -5100,
+        -5500
+      ],
+      "last": [
+        -5100,
+        -5500
+      ],
+      "start_wall_ms": 1792130554571,
+      "end_wall_ms": 1792130609705,
+      "snapshots": 828
+    }
+  ],
+  "monotonic_snapshot_timestamps": true,
+  "timestamp_steps_ms": [
+    66,
+    67
+  ],
+  "longest_held_stationary_snapshots": 40,
+  "root_progress_points": 168,
+  "all_root_progress_points_walkable": true,
+  "server_final": [
+    -510.0,
+    -550.0
+  ],
+  "client_final": [
+    -510.0,
+    -550.0
+  ],
+  "final_reconciliation_error": 0.0,
+  "stopped": true,
+  "gameplay_samples": 354,
+  "client_speeds": [
+    36.0
+  ],
+  "runtime_tracebacks": 0,
+  "all_entered_receivers_completed": true,
+  "pong_age_ms": {
+    "median": 69.0,
+    "maximum": 171,
+    "p95": 136
+  },
+  "errors": [
+    {
+      "event": "combat_disconnected",
+      "reason": "boundary_close"
+    }
+  ],
+  "other_client_visibility": "UNTESTED",
+  "persisted": false
+}

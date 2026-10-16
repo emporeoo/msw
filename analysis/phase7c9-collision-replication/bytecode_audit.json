@@ -1,0 +1,390 @@
+{
+  "methods": [
+    {
+      "stem": "916b9d2b",
+      "method": ".<module>.CombatSystem.StartServerGame",
+      "arguments": [
+        "self",
+        "is_sync_mode"
+      ],
+      "source_sha256": "f37284d85f54ae90f3c714e790c6c0d809747031823a252986a26adc5e515cdf"
+    },
+    {
+      "stem": "61ccb70a",
+      "method": ".<module>.CoreGameUpdate",
+      "arguments": [
+        "delta_time",
+        "cur_tick",
+        "include_playing"
+      ],
+      "source_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+    },
+    {
+      "stem": "61ccb70a",
+      "method": ".<module>.CoreGameMovementUpdate_Interpolation",
+      "arguments": [
+        "delta_time",
+        "cur_tick"
+      ],
+      "source_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+    },
+    {
+      "stem": "61ccb70a",
+      "method": ".<module>.CoreGameMovementUpdateOne_Interpolation",
+      "arguments": [
+        "delta_time",
+        "cur_tick",
+        "hero"
+      ],
+      "source_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+    },
+    {
+      "stem": "61ccb70a",
+      "method": ".<module>.MapperMoveOneStep4Server",
+      "arguments": [
+        "unit",
+        "move_rocker_o",
+        "delta_time"
+      ],
+      "source_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+    },
+    {
+      "stem": "61ccb70a",
+      "method": ".<module>.CoreGameUpdateFrame",
+      "arguments": [
+        "delta_time"
+      ],
+      "source_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+    },
+    {
+      "stem": "b5abcd99",
+      "method": ".<module>.NotifyStartCombatVX.PreNotify",
+      "arguments": [
+        "player_guids"
+      ],
+      "source_sha256": "f86aa4356c8bd345d682995251d79f44c3e692e2792e63473eaaa0f85036a322"
+    },
+    {
+      "stem": "b5abcd99",
+      "method": ".<module>.NotifyStartCombatVX.RunNotify",
+      "arguments": [
+        "player_guids"
+      ],
+      "source_sha256": "f86aa4356c8bd345d682995251d79f44c3e692e2792e63473eaaa0f85036a322"
+    },
+    {
+      "stem": "b5abcd99",
+      "method": ".<module>.NotifyTickTimeSync.RunNotify",
+      "arguments": [
+        "server_tick_time",
+        "sync_list",
+        "is_force",
+        "multi_tick_times"
+      ],
+      "source_sha256": "f86aa4356c8bd345d682995251d79f44c3e692e2792e63473eaaa0f85036a322"
+    },
+    {
+      "stem": "6832c884",
+      "method": ".<module>.UnitSystem.SyncGoldPer5Sec",
+      "arguments": [
+        "self"
+      ],
+      "source_sha256": "d9f68c3b6a39869f464af156e45d0322a34438a38761413ed2beee92c2100a2c"
+    },
+    {
+      "stem": "aaaea201",
+      "method": ".<module>.VisualUpdateFrame",
+      "arguments": [
+        "delta_time",
+        "delta_time_logic"
+      ],
+      "source_sha256": "b74c2ff4618b55e23175d011d138044c47425c5e550eb2ec122c88c315a73572"
+    },
+    {
+      "stem": "f4e6c5de",
+      "method": ".<module>.InputVisual.SetInputAction",
+      "arguments": [
+        "self",
+        "atype",
+        "data",
+        "auto_cast",
+        "is_force",
+        "btn_info",
+        "private_dict_data"
+      ],
+      "source_sha256": "26d0f77ba0070d9be6b0e969ea05362fe24fefbeacc9170e5b1e733e20f53850"
+    },
+    {
+      "stem": "f4e6c5de",
+      "method": ".<module>.InputVisual.UpdateFrame_InputVisual",
+      "arguments": [
+        "self",
+        "is_force"
+      ],
+      "source_sha256": "26d0f77ba0070d9be6b0e969ea05362fe24fefbeacc9170e5b1e733e20f53850"
+    },
+    {
+      "stem": "85d433af",
+      "method": ".<module>.NotifySetInputAction.RunNotify",
+      "arguments": [
+        "unit",
+        "atype",
+        "data",
+        "auto_cast",
+        "custom",
+        "is_set_rocker_state",
+        "private_dict_data"
+      ],
+      "source_sha256": "a50f608f97d9ea05d442b59c3b047cdb30051273c077696124d5b031090299cf"
+    },
+    {
+      "stem": "85d433af",
+      "method": ".<module>.NotifyPing.RunNotify",
+      "arguments": [
+        "player_guid",
+        "ping_t",
+        "ping_data"
+      ],
+      "source_sha256": "a50f608f97d9ea05d442b59c3b047cdb30051273c077696124d5b031090299cf"
+    },
+    {
+      "stem": "ba7dd511",
+      "method": ".<module>.NotifyPosToAllList.RunNotify",
+      "arguments": [
+        "data_list"
+      ],
+      "source_sha256": "2fc88b0e9207b26e7c0834b13849cf383ea07ab700708b96e127cc378b1e24f2"
+    },
+    {
+      "stem": "ba7dd511",
+      "method": ".<module>.NotifyPosToAll.ResetUnitPos",
+      "arguments": [
+        "unit",
+        "x",
+        "z",
+        "is_rocker_up",
+        "wall_time",
+        "cl_time",
+        "move_o",
+        "move_id"
+      ],
+      "source_sha256": "2fc88b0e9207b26e7c0834b13849cf383ea07ab700708b96e127cc378b1e24f2"
+    },
+    {
+      "stem": "ba7dd511",
+      "method": ".<module>.NotifyPosToAll.RunNotify",
+      "arguments": [
+        "unit",
+        "move_o",
+        "move_data",
+        "wall_time",
+        "cl_time",
+        "move_id"
+      ],
+      "source_sha256": "2fc88b0e9207b26e7c0834b13849cf383ea07ab700708b96e127cc378b1e24f2"
+    },
+    {
+      "stem": "01913d0a",
+      "method": ".<module>.NotifyPong.RunNotify",
+      "arguments": [
+        "ping_t",
+        "ping_data"
+      ],
+      "source_sha256": "86ae3884d395cba001baa344d30dc5b3dea7eb18e8255e2a92f1d3b52f9a4f17"
+    },
+    {
+      "stem": "240048e3",
+      "method": ".<module>.Action_ReleaseLayerTile",
+      "arguments": [
+        "unit",
+        "layer",
+        "x",
+        "z",
+        "key"
+      ],
+      "source_sha256": "f496a71cb8fb8194c76034c653c7097b971fbedbac96de3efc180505789c5d18"
+    },
+    {
+      "stem": "240048e3",
+      "method": ".<module>.Action_SetParentTile",
+      "arguments": [
+        "unit",
+        "layer",
+        "x",
+        "z",
+        "key"
+      ],
+      "source_sha256": "f496a71cb8fb8194c76034c653c7097b971fbedbac96de3efc180505789c5d18"
+    },
+    {
+      "stem": "2a7b0d3f",
+      "method": ".<module>.TriggerSystem.InitMapQuanshuiTrigger",
+      "arguments": [
+        "self"
+      ],
+      "source_sha256": "360997361ccb063a6d7fc865fbe96094a20275e81167659b35382d28aa1d3730"
+    },
+    {
+      "stem": "2a7b0d3f",
+      "method": ".<module>.TriggerSystem._MapQuanshuiTriggerCb",
+      "arguments": [
+        "self",
+        "trigger_id",
+        "guid",
+        "is_enter"
+      ],
+      "source_sha256": "360997361ccb063a6d7fc865fbe96094a20275e81167659b35382d28aa1d3730"
+    },
+    {
+      "stem": "2a7b0d3f",
+      "method": ".<module>.TriggerSystem._AddQuanshuiCommonBuff",
+      "arguments": [
+        "self",
+        "unit",
+        "buff_id_list"
+      ],
+      "source_sha256": "360997361ccb063a6d7fc865fbe96094a20275e81167659b35382d28aa1d3730"
+    },
+    {
+      "stem": "3bf1b4b8",
+      "method": ".<module>.BuffSystem.YieldUpdateBuffAttrRatio",
+      "arguments": [
+        "self",
+        "buff",
+        "ratio_start",
+        "ratio_end",
+        "duration"
+      ],
+      "source_sha256": "17d0b76a47152eaca0e12d086a30b77b4c5ba00eceae1abbf1d80ed4d5151323"
+    },
+    {
+      "stem": "3bf1b4b8",
+      "method": ".<module>.BuffSystem.ModifyBuffAttr",
+      "arguments": [
+        "self",
+        "unit",
+        "buff",
+        "diff_amount",
+        "ratio",
+        "is_add",
+        "had_set_amount"
+      ],
+      "source_sha256": "17d0b76a47152eaca0e12d086a30b77b4c5ba00eceae1abbf1d80ed4d5151323"
+    },
+    {
+      "stem": "61300108",
+      "method": ".<module>.UnitComponent.unitInitForMapper",
+      "arguments": [
+        "self",
+        "pos_x",
+        "pos_z",
+        "rotate_y",
+        "is_computer"
+      ],
+      "source_sha256": "9a219a4ecbc68e43ef6af2752bcc3d236fdec71223c5e13385b1d83d4dba993e"
+    },
+    {
+      "stem": "835127e4",
+      "method": ".<module>.MoveComponent.moveSetRockerO",
+      "arguments": [
+        "self",
+        "rocker_o",
+        "hide_chase"
+      ],
+      "source_sha256": "3a9b12f5551a70d7eae9cd2e247eaa2a3d13a48e6153487c220054c3b58ea73e"
+    },
+    {
+      "stem": "7d81771c",
+      "method": ".<module>.MapperSystem.AddUnitSightByFaction",
+      "arguments": [
+        "self",
+        "unit_guid",
+        "faction"
+      ],
+      "source_sha256": "916ffe63f27de8792470ccdc2b6c4ffcef53b2e9177ff16517e71e55707bf0c9"
+    },
+    {
+      "stem": "7d81771c",
+      "method": ".<module>.MapperSystem.RemoveUnitSightByFaction",
+      "arguments": [
+        "self",
+        "unit_guid",
+        "faction",
+        "sight_guid"
+      ],
+      "source_sha256": "916ffe63f27de8792470ccdc2b6c4ffcef53b2e9177ff16517e71e55707bf0c9"
+    },
+    {
+      "stem": "7d81771c",
+      "method": ".<module>.MapperSystem.SetParentTile",
+      "arguments": [
+        "self",
+        "unit",
+        "tile_id",
+        "posx",
+        "posz",
+        "reset_height"
+      ],
+      "source_sha256": "916ffe63f27de8792470ccdc2b6c4ffcef53b2e9177ff16517e71e55707bf0c9"
+    },
+    {
+      "stem": "85a212ac",
+      "method": ".<module>.NotifyManager.NotifyPlayers",
+      "arguments": [
+        "self",
+        "notify_type",
+        "notify_args",
+        "notify_name"
+      ],
+      "source_sha256": "7d2f47beca3fad3637b4439caddb3290ac9b666467e9453ca7a3be8cdcde971b"
+    },
+    {
+      "stem": "85a212ac",
+      "method": ".<module>.NotifyManager.NotifyPlayersNotSendToWatch",
+      "arguments": [
+        "self",
+        "notify_type",
+        "notify_args",
+        "notify_name"
+      ],
+      "source_sha256": "7d2f47beca3fad3637b4439caddb3290ac9b666467e9453ca7a3be8cdcde971b"
+    },
+    {
+      "stem": "2a773c5f",
+      "method": ".<module>.AsioUdpGateClient.reset_client",
+      "arguments": [
+        "self",
+        "host",
+        "port"
+      ],
+      "source_sha256": "8d103b10e0652cad5d403b4dd99675f50ac60ae497dd7120770ff024ace1ef01"
+    },
+    {
+      "stem": "2a773c5f",
+      "method": ".<module>.AsioUdpGateClient.get_rdcnt",
+      "arguments": [
+        "self"
+      ],
+      "source_sha256": "8d103b10e0652cad5d403b4dd99675f50ac60ae497dd7120770ff024ace1ef01"
+    },
+    {
+      "stem": "947ac97c",
+      "method": ".<module>.ServerProxy.call_notify_method",
+      "arguments": [
+        "self",
+        "msg"
+      ],
+      "source_sha256": "9a37533d1bfcfea84f617b6ddfe9416af044e1da276f89ec8ffcf553749ee73e"
+    },
+    {
+      "stem": "947ac97c",
+      "method": ".<module>.AsioServerProxy.call_notify_method",
+      "arguments": [
+        "self",
+        "msg"
+      ],
+      "source_sha256": "9a37533d1bfcfea84f617b6ddfe9416af044e1da276f89ec8ffcf553749ee73e"
+    }
+  ],
+  "recovered_code_executed": false
+}

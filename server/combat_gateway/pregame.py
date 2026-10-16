@@ -91,9 +91,11 @@ class Pregame:
 
     def main_unit_guid(self, session):
         world = session.startup.world
-        human = [h for h in world.heroes if session.startup.actors[h['actor_guid']].is_computer is False]
+        human = [h for h in world.heroes
+                 if session.startup.actors[h['actor_guid']].member_guid == session.member_guid
+                 and not session.startup.actors[h['actor_guid']].is_computer]
         if len(human) != 1:
-            raise ValueError('pregame requires exactly one human main unit')
+            raise ValueError('pregame requires exactly one owned human main unit')
         return human[0]['guid']
 
     def helper(self, unit_id, faction, source):

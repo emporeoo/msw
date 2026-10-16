@@ -21,7 +21,7 @@ class PersistentHallExperiment(HallExperiment):
         self.player, path = self.repository.resolve(self.credential, self.flow.region)
         self.flow.compatibility_account = self.player.account
         self.flow.compatibility_aid = self.player.aid
-        evidence = dict(path=path, **self.player.evidence(), entity_id_hex=PLAYER_ENTITY_ID.hex())
+        evidence = dict(path=path, **self.player.evidence(), entity_id_hex=self.player_entity_id.hex())
         self.save('persistent_guest.json', evidence)
         self.emit('persistent_guest_resolved', **evidence)
         return False

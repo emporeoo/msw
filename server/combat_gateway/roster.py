@@ -1,10 +1,13 @@
-"""Bounded map-rule AI fill for the single-human PvE allocation."""
+"""Bounded map-rule AI fill around the allocated real human members."""
 import secrets
 
 from server.dev_gateway.player import PLAYER_ENTITY_ID
 
 
 def validate_roster(members, human):
+    humans = [human] if isinstance(human,dict) else human
+    if not isinstance(humans,list) or not 1 <= len(humans) <= 2:
+        raise ValueError('bounded PvE requires one or two allocated humans')
     if not isinstance(members, list) or len(members) != 10:
         raise ValueError('PvE fill requires two five-member factions')
     guids, positions = set(), set()
@@ -16,8 +19,8 @@ def validate_roster(members, human):
                 or type(position) is not int or not 1 <= position <= 10 or position in positions
                 or type(faction) is not int or faction != (1 if position <= 5 else 2)):
             raise ValueError('invalid or duplicate member GUID, position or faction')
-        if position == 1:
-            if member != human or guid != PLAYER_ENTITY_ID.hex().encode() or member.get(4) != 1:
+        if position <= len(humans):
+            if member != humans[position-1] or member.get(4) != 1:
                 raise ValueError('roster must preserve the allocated human')
         elif (member.get(4) != 2 or not guid.startswith(b'ai_fill_') or len(guid) != 32
               or any(c not in b'0123456789abcdef' for c in guid[8:])
@@ -28,16 +31,20 @@ def validate_roster(members, human):
 
 
 def fill_roster(battle):
-    if battle.state != 'PREPARED' or len(battle.game_info[b'mem']) != 1:
-        raise ValueError('roster fill requires an unsent single-human bootstrap')
-    human = dict(battle.game_info[b'mem'][0])
-    human[5] = 1
-    members = [human]
-    for position in range(2, 11):
+    if battle.state != 'PREPARED' or len(battle.game_info[b'mem']) not in (1,2):
+        raise ValueError('roster fill requires an unsent bounded human bootstrap')
+    humans = [dict(member) for member in battle.game_info[b'mem']]
+    for position,human in enumerate(humans,1):
+        human[5] = position
+    members = list(humans)
+    for position in range(len(humans)+1, 11):
         # Original fill IDs are ai_fill_ plus an opaque ObjectId string.
         guid = b'ai_fill_' + secrets.token_hex(12).encode('ascii')
         members.append({0: guid, 1: b'', 2: 41, 4: 2, 5: position, 11: 1 if position <= 5 else 2})
-    validate_roster(members, human)
+    validate_roster(members, humans)
     battle.game_info[b'mem'] = members
-    battle.game_info[b'group_info'] = {human[15]: [human[0]]}
-    return human
+    groups = {}
+    for human in humans:
+        groups.setdefault(human[15],[]).append(human[0])
+    battle.game_info[b'group_info'] = groups
+    return humans[0]

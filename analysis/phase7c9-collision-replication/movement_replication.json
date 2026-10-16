@@ -1,0 +1,18 @@
+{
+  "idle_policy": "first full; while moving always; stop once; stopped silence",
+  "world_hz": 15,
+  "native_fps": 30,
+  "native_substep_ms": 33,
+  "max_catchup_steps": 5,
+  "drop_policy": "oldest overdue frames; advance logical clock without replaying movement",
+  "one_stall_clock_sync_limit": 1,
+  "live_stalls": 2,
+  "live_dropped_frames": 30,
+  "live_dropped_ms": 2000,
+  "maximum_responses_in_rolling_50ms": {
+    "NotifyPosToAllList": 2,
+    "NotifyTickTimeSync": 1
+  },
+  "transport": "TCP",
+  "original_scheduler": "UNKNOWN"
+}

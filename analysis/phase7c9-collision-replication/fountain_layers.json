@@ -1,0 +1,33 @@
+{
+  "buff100044": {
+    "max_duration": 1000,
+    "notify_client": true,
+    "show_combat_text": false
+  },
+  "buff100045": {
+    "max_duration": 7000,
+    "notify_client": true,
+    "show_combat_text": false,
+    "forbid_icon": [
+      1,
+      2,
+      3,
+      4,
+      0,
+      5,
+      6
+    ]
+  },
+  "transitions": [
+    {
+      "elapsed_ms": 1000,
+      "layer": 3,
+      "key": "in_quanshui"
+    },
+    {
+      "elapsed_ms": 7000,
+      "layer": 0,
+      "key": "in_quanshui"
+    }
+  ]
+}

@@ -30,7 +30,7 @@ class Loading:
         session.loading = loading
         session.state = 'LOADING'
         session.bootstrap.game_info[b'stat'] = 3
-        human = selection.members[PLAYER_ENTITY_ID.hex().encode()]
+        human = selection.members[session.member_guid]
         return loading, notify_frame(MAP_NAME, False, human[11], 225)
 
     def capture(self, frame, session, hall):
@@ -60,7 +60,7 @@ class Loading:
                 or session.bootstrap.game_info[b'stat'] != 3):
             raise ValueError('loading request outside the active loading session')
         if (len(values) != (3 if opcode == 486 else 2) or type(values[0]) is not bytes
-                or values[0] != PLAYER_ENTITY_ID.hex().encode()):
+                or values[0] != session.member_guid):
             raise ValueError('invalid loading member')
         member = session.selection.members.get(values[0])
         if (member is None or member.get(4) != 1 or member.get(28) != session.player.role_guid

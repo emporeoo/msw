@@ -42,20 +42,23 @@ def create_actors(session, hall):
         raise ValueError('actor creation requires all ten confirmed members')
     actors = []
     positions = set()
+    humans = session.expected_humans(hall)
     for member_guid, member in members.items():
         position, faction, kind = member.get(5), member.get(11), member.get(4)
         if (member.get(0) != member_guid or not any(m is member for m in roster)
                 or type(position) is not int or not 1 <= position <= 10 or position in positions
                 or type(faction) is not int or faction != (1 if position <= 5 else 2)
-                or kind != (1 if position == 1 else 2)
+                or kind != (1 if member_guid.decode() in humans else 2)
                 or member.get(6) != 2 or type(member.get(7)) is not int
                 or member[7] not in CATALOGUE['select_hero_pool']
                 or str(member[7]) not in NAMES
                 or type(member.get(1)) is not bytes or type(member.get(30, False)) is not bool):
             raise ValueError('invalid actor member association')
-        if position == 1 and (member_guid != PLAYER_ENTITY_ID.hex().encode()
-                              or member.get(28) != session.player.role_guid):
-            raise ValueError('actor human differs from allocated player')
+        if kind == 1:
+            if position != humans.index(member_guid.decode())+1:
+                raise ValueError('human actor position differs from allocation')
+            if member_guid == session.member_guid and member.get(28) != session.player.role_guid:
+                raise ValueError('actor human differs from allocated player')
         positions.add(position)
         name = member[1] or NAMES[str(member[7])].encode()
         actors.append(Actor(position, member_guid, faction, name, kind == 2,

@@ -1,0 +1,11 @@
+# Transport choice and explicit re-gate
+
+CONFIRMED: active NotifyManager85a212ac.NotifyPlayers/NotifyPlayersNotSendToWatch sets use_udp when notify_name is NotifyPosToAllList, then calls core_env.SendNotifyToPlayer. NotifyPosToAllList is no_cache_flag=True. Gate2a773c5f selects its AsioUdpChannelClient/KCP or ChannelClient2 path through mobilecommon.use_kcp; get_rdcnt returns zero outside KCP. ServerProxy947ac97c.call_notify_method forwards send_notify_message. Source and normalized bytecode are recorded in source_evidence.json and bytecode_audit.json.
+
+Existing input redundancy repeats recent requests, including null-unit re-sends that the original ignores. The original UI network preference/visual startup can issue SetRedundancyCnt (source3695e340/ef2ad4c2); the adapter records its bounded preference without claiming native packet redundancy. Neither those settings nor use_udp can be reproduced by changing a boolean in a TCP serializer. Original native sequence/reliability/retransmission behavior remains unimplemented.
+
+Decision: retain ordered compressed TCP for this milestone. The existing local-only development continuation uses original ChannelClient2 and use_kcp=False. Two genuine clients now complete the same match and maintain low active-interval pong ages, monotonic full12 updates, bounded catch-up and isolated disconnect. This is sufficient for the requested bounded replication proof, not transport parity.
+
+TCP preserves delivery/order and may buffer stale data or cause head-of-line blocking when a packet is lost. The1.3s worker-pause experiments measure scheduler recovery, not network loss or UDP behavior. No loss/reorder/duplicate/WAN experiment has been performed. The per-peer256-record queue and socket timeout bound memory but do not establish production latency guarantees.
+
+Mandatory re-gate before production, packet-loss tolerance, competitive timing, higher client counts or general reliability claims: recover native UDP/KCP framing/sequence/redundancy/ack handling for this exact build, distinguish12 routing from reliable state/control, then test loss/reorder/duplicates and stale snapshots with both real clients. Preserve existing hall/combat stream isolation. No UDP/KCP packet format was invented here.

@@ -37,7 +37,7 @@ class Sync:
         values = client_values(frame)
         if values[-1] != 801:
             return None, None
-        human = session.startup.actors[1].member_guid
+        human = session.member_guid
         if (len(values) != 4 or values[0] != human or type(values[1]) is not int
                 or values[1] < 0 or type(values[2]) is not int):
             raise ValueError('invalid gameplay ping identity or shape')

@@ -1,11 +1,11 @@
-"""Single-human free-space movement and full opcode-12 snapshots."""
+"""Owned human steering intent and authoritative mapper movement."""
 from dataclasses import dataclass
 import math
 
 import msgpack
 
-from .hero_select import notify_frame
 from .pregame import client_values
+from .replication import PositionSender
 from .static_world import DATA
 
 
@@ -65,9 +65,11 @@ class Movement:
     last_input_ms: int | None = None
     input_count: int = 0
     snapshots_sent: int = 0
+    mapper: object = None
+    sender: object = None
 
     @classmethod
-    def create(cls, session):
+    def create(cls, session, assets=None):
         guid = session.startup.pregame.main_unit_guid(session)
         hero = next(h for h in session.startup.world.heroes if h['guid'] == guid)
         actor = session.startup.actors[hero['actor_guid']]
@@ -76,7 +78,12 @@ class Movement:
         speed = DATA['unit_templates'][str(hero['unit_id'])]['mods']['14']
         if isinstance(speed, list):
             speed = speed[1]
-        return cls(guid, hero['actor_guid'], hero['x'], hero['z'], speed / 1000.0)
+        movement = cls(guid, hero['actor_guid'], hero['x'], hero['z'], speed / 1000.0)
+        movement.sender = PositionSender()
+        if assets is not None:
+            from .collision import StaticMapper
+            movement.mapper = StaticMapper(assets.grid(actor.faction, 0), movement.x, movement.z, movement.speed)
+        return movement
 
     def receive(self, frame, now_ms):
         if frame.method_index != 7:
@@ -120,6 +127,8 @@ class Movement:
                         persisted=False)
         repeated = direction == self.direction
         self.direction, self.last_input_ms = direction, now_ms
+        if action == 1 and self.mapper is not None:
+            self.mapper.reset_trace()
         self.input_count += 1
         return dict(method='NotifySetInputAction', opcode=489, unit_guid=self.unit_guid,
                     actor_guid=self.actor_guid, action=action, direction=direction,
@@ -130,18 +139,27 @@ class Movement:
         if self.last_input_ms is not None and now_ms - self.last_input_ms > 2000:
             self.direction = None
         if self.direction is not None:
-            distance = self.speed * delta_ms / 1000.0
-            self.x += math.cos(self.direction) * distance
-            self.z += math.sin(self.direction) * distance
+            if self.mapper is not None:
+                self.x, self.z = self.mapper.step(self.direction, delta_ms)
+            else:
+                distance = self.speed * delta_ms / 1000.0
+                self.x += math.cos(self.direction) * distance
+                self.z += math.sin(self.direction) * distance
         angle = int(self.direction * 100) if self.direction is not None else None
-        self.snapshots_sent += 1
-        return notify_frame([[self.unit_guid, angle, [int(self.x * 10), int(self.z * 10), 1], wall_ms, 0]], 12)
+        if self.sender is None:
+            self.sender = PositionSender()
+        frame = self.sender.update(self.unit_guid, self.x, self.z, angle, wall_ms)
+        self.snapshots_sent = self.sender.sent
+        return frame
 
     def snapshot(self):
         return dict(unit_guid=self.unit_guid, actor_guid=self.actor_guid, x=self.x, z=self.z,
                     speed=self.speed, direction=self.direction, input_count=self.input_count,
-                    snapshots_sent=self.snapshots_sent, collision_implemented=False, persisted=False)
+                    snapshots_sent=self.snapshots_sent, collision_implemented=self.mapper is not None,
+                    layer=self.mapper.grid.layer if self.mapper is not None else None, persisted=False)
 
     def close(self):
         self.direction = self.last_input_ms = None
         self.x = self.z = self.speed = 0
+        self.mapper = None
+        self.sender = None

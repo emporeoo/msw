@@ -1,0 +1,17 @@
+# Movement fidelity
+
+CONFIRMED active CoreGameUpdate normalized bytecode (61ccb70a) resolves a misleading reconstructed else indentation. need_send is first full; moving+moving always full, even when blocked; transitions full; stopped+stopped silent even if position changed. PositionSender follows this policy. No guessed heartbeat or positional deadband was added. This will need explicit handling before teleports or non-rocker position changes are introduced.
+
+Opcode489 is owned quantized angle/release intent, without client position/tick/sequence. Opcode12 remains [[unit,heading,[int(x*10),int(z*10),1],wall_ms,move_id0]], opcode last. heading is int(radians*100); input radians=wire/10000. Full snapshots remain the only implemented format. Valid unsupported controls are captured/ignored; malformed data and wrong units fail closed. Lost release still stops after2s, a retained development policy.
+
+Native stepping uses33ms and float32, so speed36 advances36.3636 units per logical second at repeated33ms steps. The replacement host loop is15Hz with66/67ms logical frames; this combines original world/human scheduling that is unknown outside recovered Python. It drains due frames before new intent so old time never uses future input.
+
+At most five due frames execute per poll. Older due frames are dropped and recorded, logical time jumps over them, and movement is not retroactively replayed. Startup/layer/fountain age follows elapsed logical time; at most one overdue235 is emitted. Wall timestamps use the shared wall anchor plus logical elapsed time and remain strictly increasing per unit. In the pair, distinct units can interleave with equal timestamps.
+
+Fidelity-04: two real worker pauses planned1.3s each,30 frames/2000ms dropped total, end frame2700/tick180000,59 snapshots and180235 including initial. See movement_replication.json for measured rolling50ms maxima. No position/235 storm occurs. One pause has an imperfect duration measurement; the skipped-frame counters and event times are direct evidence. Two earlier pauses were ineffective and excluded.
+
+Fountain source: active map trigger2a7b0d3f uses radius70 and centers(-500,-500)/(500,500), buff100025. Entry/exit both refresh; while inside refresh500ms;6000ms buff damping1->0 and100ms ratio updates. Speed pct+0.7, soft cap52 then half excess; speed36 reaches56.6. Wire packing truncates float*1000 (56599 in the observed Python float case). Implementation is narrowly movement-only.
+
+The100044/100045 callbacks change layer0->3 at1s ->0 at7s through a priority key. Release ignores its nominal layer argument and deletes that key. Native four-angle cases cover these transitions exactly. Both clients accept20 layer packets. Live intro steering is unproven because the attempted intro touch emitted no489. Exact native trigger edge/body overlap and original host timer phases remain unknown; source center test with combined15Hz sampling is an explicit approximation.
+
+Final stopped reconciliation residuals: collision-02 exactly0 in the sample; fountain-03 0.3705; fidelity-04 0.0477; paired primary0.10775/secondary0.04366. The original client deliberately tolerates small speed-relative errors (MAX_DIST_SPEED_SQUARE_NEW144, force threshold6400); a subunit residual is not evidence of exact prediction parity. All accepted active-interval p95 pong ages are about134-135ms, except the deliberate stalls' maximum1235ms.

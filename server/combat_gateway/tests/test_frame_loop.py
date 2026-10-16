@@ -61,7 +61,7 @@ class FrameLoopTests(unittest.TestCase):
             self.assertTrue(all(b['total_tick'] - a['total_tick'] >= 1000 for a, b in zip(states, states[1:])))
             gateway.disconnect('test_cleanup')
             self.assertEqual(saves[-1][1]['total_tick'], 5000)
-            self.assertEqual(len(frames), 80)
+            self.assertEqual(len(frames), 6)
             outputs.append(frames)
         self.assertEqual(outputs[0], outputs[1])
 
@@ -108,7 +108,7 @@ class FrameLoopTests(unittest.TestCase):
                     writer.event(dict(index=i + 1))
                 with self.assertRaisesRegex(RuntimeError, 'backlog'):
                     writer.event(dict(index=4097))
-                self.assertEqual(FrameLoop(0).advance(1000), [66, 67, 67] * 5)
+                self.assertEqual(FrameLoop(0).advance(1000), [67, 67, 66, 67, 67])
             finally:
                 release.set()
                 writer.close()
@@ -155,11 +155,13 @@ class FrameLoopTests(unittest.TestCase):
         self.assertEqual(loop.advance(10065), [])
         self.assertEqual(loop.advance(10066), [66])
         self.assertEqual(loop.advance(10133), [67])
-        self.assertEqual(sum(loop.advance(11000)), 867)
+        self.assertEqual(sum(loop.advance(11000)), 334)
         self.assertEqual((loop.frame_index, loop.total_tick), (15, 1000))
+        self.assertEqual(loop.dropped_frames, 8)
         self.assertEqual(loop.advance(11000), [])
-        self.assertEqual(sum(loop.advance(70000)), 59000)
+        self.assertEqual(sum(loop.advance(70000)), 334)
         self.assertEqual((loop.frame_index, loop.total_tick), (900, 60000))
+        self.assertEqual(loop.dropped_frames, 888)
 
     def test_clock_regression_rejected(self):
         loop = FrameLoop(100)

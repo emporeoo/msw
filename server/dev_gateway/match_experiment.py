@@ -61,6 +61,7 @@ def combat_game_start(allocation):
 class MatchExperiment(PracticeExperiment):
     stage = 'passive'
     endpoint = None
+    shared_match = None
 
     def __init__(self, *args):
         super().__init__(*args)
@@ -85,45 +86,53 @@ class MatchExperiment(PracticeExperiment):
 
     def reply(self, name, frame, request_order, **values):
         self.transmit('match_response', frame, response=name, request_order=request_order,
-                      entity_id_hex=PLAYER_GUID, **values)
+                      entity_id_hex=self.player_entity_id.hex(), **values)
         self.match_log.append(dict(response=name, request_order=request_order))
 
     def request(self, frame):
         if self.flow.state != 'PLAYER_PROMOTION_SENT':
             return super().request(frame)
-        match = decode_match_request(frame)
+        match = decode_match_request(frame,self.player_entity_id)
         result = super().request(frame)
         if match is None:
             return result
         name, parameters = match
+        player_guid = self.player_entity_id.hex()
         order = len(self.requests)  # HallExperiment's ordered request catalogue
         self.emit('match_request', method=name, parameters=parameters, request_order=order,
                   response_stage=self.stage)
         self.match_log.append(dict(request=name, request_order=order, parameters=parameters))
         if name == 'team_CreateTeam' and self.enabled('team'):
-            team = self.teams.create(self.player, PLAYER_GUID, parameters['mode_id'], parameters['invite_list'])
+            team = self.teams.create(self.player, player_guid, parameters['mode_id'], parameters['invite_list'])
             self.reply('team_EnterTeamResult', team_enter_result(team), order, group_guid=team.guid)
         elif name == 'team_LeaveTeam' and self.enabled('team'):
-            team = self.teams.leave(PLAYER_GUID, parameters['group_guid'])
+            team = self.teams.leave(player_guid, parameters['group_guid'])
             self.match_requests.close()
             self.allocations.close()
             self.reply('team_LeaveTeamResult', team_leave_result(team.guid), order)
         elif name == 'RequestMatch' and self.enabled('request'):
-            request, new = self.match_requests.request(self.teams.current, PLAYER_GUID,
+            request, new = self.match_requests.request(self.teams.current, player_guid,
                                                  parameters['match_id'], parameters['match_args'])
             self.reply('RequestMatchResult', request_match_result(request), order, duplicate=not new)
             if new and self.enabled('confirm'):
                 allocation = self.allocations.allocate(self.match_requests.matched(), self.teams.current)
-                self.reply('MatchSuccess', match_success(allocation), order, map_guid=allocation.map_guid)
+                if self.shared_match is not None:
+                    self.shared_match.match_requested(self,order)
+                else:
+                    self.reply('MatchSuccess', match_success(allocation), order, map_guid=allocation.map_guid)
         elif name == 'CancelMatch' and self.enabled('request'):
-            self.match_requests.cancel(PLAYER_GUID)
+            self.match_requests.cancel(player_guid)
             self.reply('CancelMatchResult', cancel_match_result(), order)
         elif name == 'ConfirmMatch' and self.enabled('confirm'):
             allocation = self.allocations.current
             if allocation is None:
                 raise ValueError('ConfirmMatch without an allocation')
-            complete = allocation.confirm(PLAYER_GUID, parameters['map'])
-            self.reply('ConfirmMatchResult', confirm_match_result(PLAYER_GUID, allocation.map_guid), order)
+            if self.shared_match is not None:
+                self.shared_match.confirm(self,parameters['map'],order)
+                self.save('match_state.json',dict(self.snapshot(),log=self.match_log))
+                return result
+            complete = allocation.confirm(player_guid, parameters['map'])
+            self.reply('ConfirmMatchResult', confirm_match_result(player_guid, allocation.map_guid), order)
             if complete and self.enabled('handoff'):
                 self.allocations.handed_off()
                 self.reply('CombatGameStart', combat_game_start(allocation), order,

@@ -1,0 +1,158 @@
+{
+  "attempt": "paired-08",
+  "status": "PASSED",
+  "real_clients": 2,
+  "independent_backend_players": true,
+  "shared_map_guid": "4d53574d4150303030303031",
+  "human_actors": 2,
+  "ephemeral_ai": 8,
+  "transport": "ordered compressed TCP",
+  "clients": [
+    {
+      "client": 0,
+      "aid": 2,
+      "role_guid": 2,
+      "owned_unit": 11,
+      "owned_actor": 1,
+      "selected_hero": 1001,
+      "total_tick": 180133,
+      "dropped_frames": 0,
+      "genuine_owned_inputs": 171,
+      "server_final": [
+        -349.8419494628906,
+        -409.1992492675781
+      ],
+      "snapshots_received_by_unit": {
+        "11": 84,
+        "12": 56
+      },
+      "sent": {
+        "connect_reply": 1,
+        "ConnectCombatSuccCb": 1,
+        "NotifyInitCombatGame": 1,
+        "NotifyStartHeroSelect": 1,
+        "NotifyUpdatePeriod": 4,
+        "NotifySelectHero": 10,
+        "NotifyConfirmSelectHero": 10,
+        "NotifyStartLoading": 1,
+        "NotifyLoadingPercent": 29,
+        "NotifyTickTimeSync": 181,
+        "NotifyCreateActor": 10,
+        "NotifyCreateUnit": 55,
+        "NotifySetMainUnit": 1,
+        "NotifyBuildingStartDelayShow": 1,
+        "NotifyCreateGrass": 100,
+        "NotifyInitMapVisual": 1,
+        "NotifyUpdateSpawnEventStatus": 3,
+        "NotifyAddBossUnbornHead": 3,
+        "NotifyStartGameGo": 1,
+        "NotifyStartCombatVX": 1,
+        "NotifyPosToAllList": 140,
+        "NotifyQuanshuiStatus": 4,
+        "NotifyCombineUnitMod": 1304,
+        "NotifyPong": 1609,
+        "NotifySetParentTile": 20
+      },
+      "timestamp_order_strict_per_unit": true,
+      "root_progress_points": 139,
+      "all_root_progress_points_walkable": true,
+      "both_human_models_present": true,
+      "client_final_reconciliation_error": {
+        "11": 0.10774965130230668,
+        "12": 0.04365512617148789
+      },
+      "reconciliation_comparison_valid_for_units": [
+        11,
+        12
+      ],
+      "comparison_limit": null,
+      "gameplay_samples": 354,
+      "all_entered_receivers_completed": true,
+      "runtime_tracebacks": 0,
+      "pong_age_ms": {
+        "median": 70.0,
+        "p95": 135,
+        "maximum": 209
+      },
+      "event_sha256": "f0523d911afb821ba857ecfdeefa7fea7d032fb97f5669d7a54caaf5529cec3e",
+      "runtime_sha256": "02e1c385a18ea2755f44ac5fba976e50773074a841d1a572615b459c781de5c2"
+    },
+    {
+      "client": 1,
+      "aid": 3,
+      "role_guid": 3,
+      "owned_unit": 12,
+      "owned_actor": 2,
+      "selected_hero": 1002,
+      "total_tick": 135466,
+      "dropped_frames": 0,
+      "genuine_owned_inputs": 107,
+      "server_final": [
+        -491.20599365234375,
+        -334.14324951171875
+      ],
+      "snapshots_received_by_unit": {
+        "11": 50,
+        "12": 55
+      },
+      "sent": {
+        "connect_reply": 1,
+        "ConnectCombatSuccCb": 1,
+        "NotifyInitCombatGame": 1,
+        "NotifyStartHeroSelect": 1,
+        "NotifyUpdatePeriod": 4,
+        "NotifySelectHero": 10,
+        "NotifyConfirmSelectHero": 10,
+        "NotifyStartLoading": 1,
+        "NotifyLoadingPercent": 29,
+        "NotifyTickTimeSync": 136,
+        "NotifyCreateActor": 10,
+        "NotifyCreateUnit": 55,
+        "NotifySetMainUnit": 1,
+        "NotifyBuildingStartDelayShow": 1,
+        "NotifyCreateGrass": 100,
+        "NotifyInitMapVisual": 1,
+        "NotifyUpdateSpawnEventStatus": 3,
+        "NotifyAddBossUnbornHead": 3,
+        "NotifyStartGameGo": 1,
+        "NotifyStartCombatVX": 1,
+        "NotifyPosToAllList": 105,
+        "NotifyQuanshuiStatus": 4,
+        "NotifyCombineUnitMod": 1304,
+        "NotifyPong": 1117,
+        "NotifySetParentTile": 20
+      },
+      "timestamp_order_strict_per_unit": true,
+      "root_progress_points": 108,
+      "all_root_progress_points_walkable": true,
+      "both_human_models_present": true,
+      "client_final_reconciliation_error": {
+        "12": 0.04365512617148789
+      },
+      "reconciliation_comparison_valid_for_units": [
+        12
+      ],
+      "comparison_limit": "Second client was stopped before the survivor moved again",
+      "gameplay_samples": 268,
+      "all_entered_receivers_completed": true,
+      "runtime_tracebacks": 0,
+      "pong_age_ms": {
+        "median": 69.0,
+        "p95": 135,
+        "maximum": 139
+      },
+      "event_sha256": "500495ef04a48f5ab651aef51bf06ff1dca39615aefefd2fafc24e69be3408d5",
+      "runtime_sha256": "60842dbf79c61b12f2545f4ec80f24989ab9f5ba06ae043cc1db339a7744a819"
+    }
+  ],
+  "peer_disconnect_isolated": true,
+  "survivor_after_peer_disconnect_ms": 44635.514892578125,
+  "survivor_responded_after_disconnect": {
+    "NotifyPosToAllList": 35,
+    "NotifyPong": 402,
+    "NotifyTickTimeSync": 45
+  },
+  "cross_unit_rejection": "focused gateway/movement tests; no forged live packet",
+  "fog_or_competitive_aoi_parity": false,
+  "transient_sql_writes": false
+}

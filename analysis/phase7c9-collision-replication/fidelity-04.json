@@ -1,0 +1,162 @@
+{
+  "name": "fidelity-04",
+  "transport": "ordered compressed TCP",
+  "real_humans": 1,
+  "capture_sha256": "0d8c9a10003dabbc61b4972db2e99f52ff77cec408b7c27339f83ab24b2713d3",
+  "runtime_sha256": "4f00d0e7f7a8640a9ffc91d1fdf9cf7fb5433257b626f8d48ad6c5489255fb80",
+  "enabled_collision": true,
+  "total_tick": 180000,
+  "dropped_frames": 30,
+  "dropped_ms": 2000,
+  "snapshots": 59,
+  "movement_inputs": 161,
+  "sent": {
+    "connect_reply": 1,
+    "ConnectCombatSuccCb": 1,
+    "NotifyInitCombatGame": 1,
+    "NotifyStartHeroSelect": 1,
+    "NotifyUpdatePeriod": 4,
+    "NotifySelectHero": 10,
+    "NotifyConfirmSelectHero": 10,
+    "NotifyStartLoading": 1,
+    "NotifyLoadingPercent": 13,
+    "NotifyTickTimeSync": 180,
+    "NotifyCreateActor": 10,
+    "NotifyCreateUnit": 55,
+    "NotifySetMainUnit": 1,
+    "NotifyBuildingStartDelayShow": 1,
+    "NotifyCreateGrass": 100,
+    "NotifyInitMapVisual": 1,
+    "NotifyUpdateSpawnEventStatus": 3,
+    "NotifyAddBossUnbornHead": 3,
+    "NotifyStartGameGo": 1,
+    "NotifyStartCombatVX": 1,
+    "NotifyPosToAllList": 59,
+    "NotifyQuanshuiStatus": 2,
+    "NotifyCombineUnitMod": 373,
+    "NotifyPong": 1618,
+    "NotifySetParentTile": 20
+  },
+  "motion_segments": [
+    {
+      "moving": false,
+      "first": [
+        -4950,
+        -5190
+      ],
+      "last": [
+        -4950,
+        -5190
+      ],
+      "start_wall_ms": 1792131623136,
+      "end_wall_ms": 1792131623136,
+      "snapshots": 1
+    },
+    {
+      "moving": true,
+      "first": [
+        -4912,
+        -5190
+      ],
+      "last": [
+        -4285,
+        -4914
+      ],
+      "start_wall_ms": 1792131666536,
+      "end_wall_ms": 1792131667936,
+      "snapshots": 22
+    },
+    {
+      "moving": false,
+      "first": [
+        -4285,
+        -4914
+      ],
+      "last": [
+        -4285,
+        -4914
+      ],
+      "start_wall_ms": 1792131668003,
+      "end_wall_ms": 1792131668003,
+      "snapshots": 1
+    },
+    {
+      "moving": true,
+      "first": [
+        -4261,
+        -4914
+      ],
+      "last": [
+        -3472,
+        -4876
+      ],
+      "start_wall_ms": 1792131725403,
+      "end_wall_ms": 1792131727603,
+      "snapshots": 34
+    },
+    {
+      "moving": false,
+      "first": [
+        -3472,
+        -4876
+      ],
+      "last": [
+        -3472,
+        -4876
+      ],
+      "start_wall_ms": 1792131727670,
+      "end_wall_ms": 1792131727670,
+      "snapshots": 1
+    }
+  ],
+  "monotonic_snapshot_timestamps": true,
+  "timestamp_steps_ms": [
+    66,
+    67,
+    43400,
+    57400
+  ],
+  "longest_held_stationary_snapshots": 1,
+  "root_progress_points": 121,
+  "all_root_progress_points_walkable": true,
+  "server_final": [
+    -347.2173156738281,
+    -487.6444091796875
+  ],
+  "client_final": [
+    -347.20001220703125,
+    -487.6000061035156
+  ],
+  "final_reconciliation_error": 0.047655462821337584,
+  "stopped": true,
+  "gameplay_samples": 352,
+  "client_speeds": [
+    36.0,
+    40.477,
+    44.4,
+    48.877,
+    52.679,
+    54.638,
+    55.76,
+    56.039,
+    56.041,
+    56.318,
+    56.32,
+    56.599
+  ],
+  "runtime_tracebacks": 0,
+  "all_entered_receivers_completed": true,
+  "pong_age_ms": {
+    "median": 70.5,
+    "maximum": 1235,
+    "p95": 134
+  },
+  "errors": [
+    {
+      "event": "combat_disconnected",
+      "reason": "boundary_close"
+    }
+  ],
+  "other_client_visibility": "UNTESTED",
+  "persisted": false
+}

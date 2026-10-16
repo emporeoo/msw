@@ -2,7 +2,54 @@
 
 Updated: 2026-10-16. Workspace: D:\projects\superwar.
 
-## Current: bounded Phase 7C-8 complete
+## Current: bounded Phase 7C-9 complete
+
+Read [the report](analysis/phase7c9-collision-replication/REPORT.md),
+[review package](analysis/phase7c9-collision-replication/REVIEW_PACKAGE.md),
+[remaining boundaries](analysis/phase7c9-collision-replication/unresolved.md) and
+[next-task gates](analysis/phase7c9-collision-replication/phase7d_readiness.md).
+
+Exact installed ARM64 SHA256:
+63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f.
+Matching headless Ghidra analysis was read only; ARM32 was excluded. Original map
+bytes and native masks include42 static startup buildings. The reconstructed mapper
+matches47 native cases/2670 sampled positions exactly. No guessed terrain rectangles.
+
+Live evidence covers free motion, terrain-edge deflection, held wall stop,
+fountain exit/reentry/speed decay, intro layer packets, idle12 and two actual1.3s
+worker pauses. Catch-up is capped at five steps with dropped time recorded and
+at most one overdue235. Native layer3 steering is proven by probes; live intro
+touch produced no489 and is not claimed as steering evidence.
+
+paired-08 proves two independent real guests aid/role2 and3 in one PvE Easy map,
+actors1/2 and owned units11/12, Captain1001/IronMan1002, eight ephemeral AI.
+Both original clients receive and render both moving humans.171/107 real inputs,
+final residuals0.108/0.044, pong-age p95135ms each, zero receiver tracebacks.
+After peer closure at135466ms the primary continued44.6s through180133ms,
+including35 position packets,402 pongs,45 clock syncs and new own joystick input.
+Cross-unit rejection has focused tests; no forged live attack packet was used.
+
+314/314 tests pass:194 combat,101 dev and19 real PostgreSQL. All252 historical
+tests/22 files remain byte-identical; all288 accepted cases pass. Three7C-8 test
+files intentionally update idle/catch-up expectations;26 new focused tests.
+Eight online attempts and eight separate native probe launches are accounted for.
+
+Original account/player2, profile/timestamps/migrations are unchanged. Only proper
+backend-created account/player3 was added; DB now2/2, no transient match SQL/reset.
+Both guests retained. Primary113 and secondary20 original documents/configs/packages
+restored; secondary91 original updater assets retained. Fresh closure/cleanup and
+secret-audit machine records are under the phase folder. The accepted7C-8 backup
+is intact. The second emulator is retained for future independent-client testing.
+
+Limits: exact client native RUN_ENV_SERVER, not original dedicated-server parity;
+static radius2 collision only; inferred native fountain-edge geometry/timer phase;
+declared15Hz host schedule; TCP without UDP/KCP loss/reorder parity; all-visible
+startup without authoritative enemy fog/AOI. General concurrent selection, WAN
+backpressure, multiple matches/reconnect and dynamic obstacles require new gates.
+SendGameLoaded remains external_callback_implemented=False; re-gate dependent
+results/game-over/reconnect/hall lifecycle. No broad combat simulation was added.
+
+## Historical: bounded Phase 7C-8 complete
 
 Read [the report](analysis/phase7c8-sync/REPORT.md),
 [final review package](analysis/phase7c8-sync/REVIEW_PACKAGE.md) and
@@ -43,11 +90,8 @@ Client/gateways/watchers/project DB stopped, five ports free, raw evidence ignor
 Tests, inventory, secret audit and closure integrity are refreshed in the phase folder.
 The user's pre-existing .gitignore change is preserved.
 
-Next bounded task: [7C-9 readiness](analysis/phase7c8-sync/phase7c9_readiness.md).
-Start with matching ARM64 mapper/collision/pathfinding and fountain/intro mapper-layer
-effects, then movement replication fidelity and additional-client replication before
-broad combat systems. Include idle12 need_send and catch-up/dropped-time policy there.
-Phase7C-9 has not started. Use a fresh backup for any new live cycle.
+This historical checkpoint's deferred collision and second-client work is now
+covered by the bounded7C-9 evidence above. Original7C-8 artifacts remain unchanged.
 
 ## Historical: Phase 7C-7 post-409 startup to the pre-228 boundary complete
 

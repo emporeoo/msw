@@ -1,66 +1,84 @@
-# Bounded combat startup and minimum online movement
+# Bounded collision-aware movement and two-client replication
 
-Bounded Phase7C-8 is complete: healthy one-human online free-space movement and
-synchronization are proven. The absent original SendGameLoaded downstream callback
-is an explicit compatibility gap, not a blocker for 7C-9 collision/movement work. Read the [report](../../analysis/phase7c8-sync/REPORT.md) and
-[review package](../../analysis/phase7c8-sync/REVIEW_PACKAGE.md) before extending it.
+Bounded Phase7C-9 is complete. Read the [report](../../analysis/phase7c9-collision-replication/REPORT.md),
+[review package](../../analysis/phase7c9-collision-replication/REVIEW_PACKAGE.md) and
+[remaining gates](../../analysis/phase7c9-collision-replication/unresolved.md).
 
-| Stage | New behavior after the historical pregame chain | Observation |
+The exact installed ARM64 client mapper was traced using matching read-only Ghidra
+analysis. The port matches47 cases/2670 native positions exactly with42 source
+static buildings. Original map bytes and native query masks remain private and are
+hash-pinned by mapper_data.json. No terrain rectangles are guessed. Static radius2
+movement is implemented; dynamic buildings, flight and arbitrary radii need new work.
+
+| Stage | Current behavior | Bounded gameplay observation |
 |---|---|---|
-| entry | exactly one228; capture all new gameplay requests without replies |180s|
-| sync |228,388,internal loaded boundary,15Hz clock,235 every1000ms,801->802 |180s|
-| move |same plus validated human489 direction/release and15Hz full12 snapshots |180s|
+|entry|One228 after the existing source startup chain|180s|
+|sync|Entry,388,loaded bookkeeping,15Hz clock,235 and801/802|180s|
+|move|Owned489, native-derived collision, intro layers, fountain speed, full12 idle policy|180s|
+|paired runner|Exactly two independent real guests, same map, owned11/12 and bidirectional fanout|180s primary; deliberate peer closure at135.5s in accepted proof|
 
-The original SendGameLoaded(map_guid) call follows388 and precedes the start flag;
-no client RPC/reply is invented. Its external implementation is absent. The adapter
-records external_callback_implemented=False. Re-gate before results/game-over,
-reconnect or hall match lifecycle. Original intro buffs remain deferred; their
-fountain/mapper-layer effects belong with the next collision work.
-Gold sync stays300/300; no salary, AI, minions, towers, skills, damage or respawn runs.
+Opcode489 is direction/release intent; the server owns position. Opcode12 sends
+first full, all moving frames including held walls, one stop, then silence while
+stopped. Catch-up executes at most five recent frames, drops older movement time,
+advances the logical clock and emits at most one overdue235. The15Hz combined
+world/human schedule is a declared development choice; original host cadence is unknown.
+Elapsed frames drain before new input. Lost-release timeout remains2s.
 
-gameplay_start.py owns one-shots/session orchestration, frame_loop.py the declared
-15Hz scheduler, sync.py clock/gold/ping, and movement.py the one human's state.
-No gameplay state is persisted. Wrong/stale sessions and nonowned units fail before
-movement. Captured zero turn-delta DOWN and null UP retain strict validation. Valid
-unsupported actions3..9, nonzero turn deltas and null-unit re-sends are logged with
-applied=False and ignored without disconnect or movement-state changes. Malformed
-payloads, impossible actions/values and dangerous metadata still disconnect combat.
-Native collision/pathfinding is not implemented. This stage must not be presented
-as whole-map or multi-client movement parity. Snapshots use the established TCP
-combat stream; the original use_udp flag is documented but not reproduced.
-Automatic804 sight reports are captured without reply; historical all-visible
-constructor masks mean faction sight/AOI parity also remains unproven.
+Intro100044/100045 changes layers0->3 at1s ->0 at7s. Actual PvE fountain buff100025
+controls the narrow movement speed implementation. Exact native trigger-edge/body
+geometry and host timer phase remain inferred. No full buff/combat engine was added.
 
-Accepted live run:2700 snapshots/180000ms,180 recurring235,1610 pongs,14 genuine
-inputs,16.896 units visible movement and release, green10ms display, no tracebacks.
-Complete private events append to events.jsonl through an ordered worker, moving
-serialization, console and disk writes off the selector thread. combat_capture.json
-retains256 recent events plus a total count/JSONL reference, at most every10s and on
-error/disconnect/close. gameplay.json and progress summaries are1Hz plus final state;
-shutdown drains queued evidence and closes listeners even on capture failure. The
-4096-record queue reports overflow/write failure explicitly. Do not treat the tail
-as a complete transcript or claim production crash durability. Elapsed frames still
-drain before new input to prevent catch-up from using future intent.
-The hall selector polls at most10ms only during active gameplay; streams stay separate.
+paired_match.py coordinates two real requests/confirmations and both actual487
+loading completions, one canonical two-human/eight-AI roster, shared epochs and
+capped256-record recipient queues. Each connection simulates only its owned unit.
+Main246,235 clocks and802 pongs stay local. Queue/send failures close the affected
+combat connection. General multi-match/party/reconnect and conflicting concurrent
+hero picks are outside this bounded coordinator's proof.
 
-288/288 tests pass (168 combat,101 dev gateway,19 persistence), all252 historical
-tests/22 files unchanged. No closure live rerun was needed; supported movement,
-scheduler and wire encoding are unchanged and tested. No broad combat simulation
-was added. Run the phase's run_tests.py with the
-retained project database started before any new live behavior. This evidence cycle
-is cleaned up. Use a fresh phase backup/wrapper for another cycle, never overwrite
-the saved original backup. After fresh reversible staging, an explicit command is:
+Snapshots still use ordered compressed TCP. Original NotifyManager sets use_udp
+for12, and original KCP/redundancy needs a separate packet-loss/reorder gate before
+production or timing parity. Startup245 remains all visible; automatic804 reports
+are captured without authoritative enemy fog/AOI. Both proven humans are allies.
+
+SendGameLoaded remains external_callback_implemented=False. Its call order is
+recorded; external host effects are unknown. Re-gate results/game-over/reconnect or
+hall lifecycle. No skills, damage, AI movement, minions, tower combat, salary or respawn.
+
+Complete events use the existing ordered private JSONL worker,4096-record queue,
+256-event tail/10s and1Hz gameplay summaries. The tail is not the full transcript.
+A read-only1Hz observer records both human models and positions. All live489 inputs
+came from original joystick controls.
+
+314 tests pass:194 combat,101 dev,19 real PostgreSQL. Historical252 cases/22 files
+are unchanged; all288 prior cases pass with explicit7C-8 idle/catch-up expectations
+updated. The accepted pair had171/107 inputs, low pong ages, zero receiver tracebacks,
+and44.6s healthy primary continuation after the second original client closed.
+
+Use fresh reversible device backups and observers for new runs. Preserve the
+accepted7C-8 backup. Start the retained project PostgreSQL, then run:
 
 ```powershell
-.\.venv\Scripts\python.exe -m server.combat_gateway.server --bind 192.168.1.42 --project-guest-device 127.0.0.1:16384 --stage move --out analysis/phase7c8-sync/private/NEW-RUN
+.\.venv\Scripts\python.exe analysis/phase7c9-collision-replication/run_tests.py
 ```
 
-Next: [7C-9 readiness](../../analysis/phase7c8-sync/phase7c9_readiness.md), matching
-ARM64 mapper/collision/pathfinding, fountain/intro mapper-layer effects and movement
-fidelity, then additional-client replication before broad combat. Phase7C-9 has not
-started. Idle12 need_send, catch-up policy, UDP/KCP and visibility/AOI remain deferred.
+The verified maps/masks must exist in the ignored private assets directory. A single
+client command after staging is:
 
-The historical pregame stage below retains its exact pre228 stop behavior.
+```powershell
+.\.venv\Scripts\python.exe -m server.combat_gateway.server --bind 192.168.1.42 --project-guest-device 127.0.0.1:16384 --stage move --mapper-assets analysis/phase7c9-collision-replication/private/maps --out analysis/phase7c9-collision-replication/private/NEW-RUN
+```
+
+For exactly two independently provisioned/staged clients, the paired runner uses
+hall/combat22104/22105 and22114/22115. Never copy the primary guest credential:
+
+```powershell
+.\.venv\Scripts\python.exe -m server.combat_gateway.paired_server --bind 192.168.1.42 --devices 127.0.0.1:16384 127.0.0.1:16416 --mapper-assets analysis/phase7c9-collision-replication/private/maps --out analysis/phase7c9-collision-replication/private/NEW-PAIR
+```
+
+The phase helper handles the retained local promotion proof epochs. Both original
+UI flows still need guest continuation, privacy confirmation, PvE Easy, Accept,
+distinct hero picks and Lock. Observe current screens before acting; an overlay
+covered Accept in a rejected attempt. New attempts require the full suite first.
 
 ## Historical Phase7C-7 pre-228 startup
 

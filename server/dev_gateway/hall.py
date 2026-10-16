@@ -59,7 +59,7 @@ class HallExperiment(LoginSuccessExperiment):
             response_enabled=not self.passive, frame_hex=frame.encode().hex())
         self.requests.append(record)
         self.save('hall_requests.json', self.requests)
-        if self.passive or fields.get('id') != PLAYER_ENTITY_ID or name not in ('GetHallActs', 'HallPing', 'RequestServerTime'):
+        if self.passive or fields.get('id') != self.player_entity_id or name not in ('GetHallActs', 'HallPing', 'RequestServerTime'):
             return False
         if type(parameters) is not dict:
             raise ValueError('hall parameters must be a map')
@@ -73,5 +73,5 @@ class HallExperiment(LoginSuccessExperiment):
                 raise ValueError('HallPing requires the original integer time')
             response = player_callback('HallPong', {'time': parameters['time']})
         self.transmit('hall_response', response, request_order=record['order'],
-                      request_name=name, entity_id_hex=PLAYER_ENTITY_ID.hex())
+                      request_name=name, entity_id_hex=self.player_entity_id.hex())
         return False
