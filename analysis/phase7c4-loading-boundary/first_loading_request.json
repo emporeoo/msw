@@ -1,0 +1,26 @@
+{
+  "direction": "C->S",
+  "gate_index": 7,
+  "opcode": 486,
+  "route": "IGateSvr.notify_message",
+  "automatic": true,
+  "per_player": true,
+  "method": "NotifyPlayerLoadingPercent",
+  "parameters": [
+    "4d53574c4f47494e30303031",
+    0
+  ],
+  "acknowledged": false,
+  "timestamp_utc": "2026-10-15T06:26:24.632045+00:00",
+  "wire_parameters": [
+    "4d53574c4f47494e30303031",
+    0
+  ],
+  "wire_types": [
+    "BIN",
+    "INT 0",
+    "INT 486"
+  ],
+  "expected_response": "one-way NotifyLoadingPercent227 broadcast, not implemented",
+  "exact_stop": "before replying to486, before409/228/entities/synchronization"
+}

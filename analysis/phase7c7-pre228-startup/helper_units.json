@@ -1,0 +1,161 @@
+{
+  "classification": "CONFIRMED source; live accepted",
+  "units": [
+    {
+      "source": "MapBuildingBoom.LearnBoomSpell",
+      "unit_id": 4086,
+      "faction": 1,
+      "x": 999,
+      "z": 999,
+      "rotate_y": 1,
+      "sub_type": 67,
+      "unit_type": 6,
+      "default_immune_effect": 102,
+      "atk1": null,
+      "guid": 63,
+      "guid_policy": "isolated deterministic after buildings21..62 (INFERRED)",
+      "wire_x": 999.0,
+      "wire_z": 999.0,
+      "wire_yaw": 1.0,
+      "template": {
+        "base": {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 67,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        "mods": {
+          "15": 0
+        },
+        "summoner_spells": []
+      }
+    },
+    {
+      "source": "MapBuildingBoom.LearnBoomSpell",
+      "unit_id": 4099,
+      "faction": 2,
+      "x": 999,
+      "z": 999,
+      "rotate_y": 1,
+      "sub_type": 67,
+      "unit_type": 6,
+      "default_immune_effect": 102,
+      "atk1": null,
+      "guid": 64,
+      "guid_policy": "isolated deterministic after buildings21..62 (INFERRED)",
+      "wire_x": 999.0,
+      "wire_z": 999.0,
+      "wire_yaw": 1.0,
+      "template": {
+        "base": {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 67,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        "mods": {
+          "15": 0
+        },
+        "summoner_spells": []
+      }
+    },
+    {
+      "source": "RuleSystem.InitGameStart God_Id",
+      "unit_id": 2085,
+      "faction": 0,
+      "x": 999,
+      "z": 999,
+      "rotate_y": 1,
+      "sub_type": 67,
+      "unit_type": 6,
+      "default_immune_effect": 102,
+      "atk1": 205100,
+      "guid": 65,
+      "guid_policy": "isolated deterministic after buildings21..62 (INFERRED)",
+      "wire_x": 999.0,
+      "wire_z": 999.0,
+      "wire_yaw": 1.0,
+      "template": {
+        "base": {
+          "2": 9999900,
+          "7": 2,
+          "10": 6,
+          "8": 67,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        "mods": {
+          "6": 99999000,
+          "1": 0,
+          "8": 99999000,
+          "15": 0
+        },
+        "summoner_spells": []
+      }
+    }
+  ],
+  "spell_208001": {
+    "learned_by": "4086 and 4099 slot spl1",
+    "module": "gcore/spells/boom_tower.py",
+    "has_SpellLearn": false,
+    "client_packet": null,
+    "cast_only_on": "OnUnitBeforeDies boom threshold (gameplay)"
+  },
+  "deferred": [
+    "NotifyAddImmune102 per unit",
+    "boom kill subscription",
+    "God atk1 205100 learn",
+    "periodic behavior: none started"
+  ],
+  "live_runtime": [
+    {
+      "faction": 1,
+      "guid": 63,
+      "health": 0.0,
+      "model": true,
+      "sub_type": 67,
+      "unit_id": 4086,
+      "x": 999.0,
+      "z": 999.0
+    },
+    {
+      "faction": 2,
+      "guid": 64,
+      "health": 0.0,
+      "model": true,
+      "sub_type": 67,
+      "unit_id": 4099,
+      "x": 999.0,
+      "z": 999.0
+    },
+    {
+      "faction": 0,
+      "guid": 65,
+      "health": 99999.0,
+      "model": true,
+      "sub_type": 67,
+      "unit_id": 2085,
+      "x": 999.0,
+      "z": 999.0
+    }
+  ]
+}

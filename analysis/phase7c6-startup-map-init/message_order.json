@@ -1,0 +1,9012 @@
+{
+  "tick-01": [
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyInitCombatGame",
+      "opcode": 223,
+      "parameters": [
+        {
+          "guid": "4d53574d4150303030303031",
+          "type": 1,
+          "map": "pvp_5v5_match_pre_com",
+          "stat": 1,
+          "slot": 5,
+          "match_id": 6,
+          "mem": [
+            {
+              "0": "4d53574c4f47494e30303031",
+              "1": "",
+              "4": 1,
+              "5": 1,
+              "11": 1,
+              "14": 0,
+              "15": "4d5357475250303030303031",
+              "28": 2
+            },
+            {
+              "0": "ai_fill_7f642806e54340eaa70e69c1",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 2,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_cbaba75b933cf636dc4345e4",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 3,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_1f39d8688ec4079b358e00dd",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 4,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_30e07ef52b29e33398c9b2fa",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 5,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_d282c18e1db71dbc1e3c3fb5",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 6,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_4676aca25d486b1e9a5e0e3b",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 7,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_2c73084f4713ae46d2076355",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 8,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_2fcd99dfb9e3fc5948c90c07",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 9,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_86b495f6c2212e56c989c8e3",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 10,
+              "11": 2
+            }
+          ],
+          "group_info": {
+            "4d5357475250303030303031": [
+              "4d53574c4f47494e30303031"
+            ]
+          }
+        },
+        1,
+        [
+          1,
+          2
+        ]
+      ],
+      "timestamp_utc": "2026-10-15T09:09:02.861601+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyStartHeroSelect",
+      "opcode": 1400,
+      "parameters": [
+        {
+          "select_id": "aitrain",
+          "select_type": 1,
+          "select_period": 0,
+          "can_cancel_confirm": false,
+          "can_exchange_hero": false,
+          "can_hero_repeat_in_game": true,
+          "can_hero_repeat_in_faction": false,
+          "ban_hero_pool": [],
+          "select_hero_pool": [
+            1001,
+            1002,
+            1003,
+            1004,
+            1005,
+            1006,
+            1007,
+            1008,
+            1009,
+            1010,
+            1011,
+            1012,
+            1013,
+            1014,
+            1015,
+            1016,
+            1017,
+            1018,
+            1019,
+            1020,
+            1021,
+            1022,
+            1023,
+            1024,
+            1025,
+            1026,
+            1027,
+            1028,
+            1029,
+            1030,
+            1031,
+            1032,
+            1033,
+            1034,
+            1035,
+            1036,
+            1037,
+            1038,
+            1039,
+            1040,
+            1041,
+            1042,
+            1043,
+            1044,
+            1045,
+            1046,
+            1047,
+            1048,
+            1049,
+            1051,
+            1052,
+            1053,
+            1054,
+            1055,
+            1056,
+            1057,
+            1058,
+            1059,
+            1060,
+            1061,
+            1062,
+            1063,
+            1064,
+            1065,
+            1066,
+            1067,
+            1069,
+            1070,
+            1071,
+            1072,
+            1073,
+            1074,
+            1075,
+            1077,
+            1082,
+            1084,
+            1086,
+            1087,
+            1089,
+            1090,
+            1092,
+            1093,
+            1094,
+            1097,
+            1098,
+            1100,
+            1106,
+            1114,
+            1118,
+            1121,
+            1122
+          ],
+          "own_hero_dict": {
+            "1001": 0,
+            "1002": 0,
+            "1003": 0,
+            "1004": 0,
+            "1005": 0,
+            "1006": 0,
+            "1007": 0,
+            "1008": 0,
+            "1009": 0,
+            "1010": 0,
+            "1011": 0,
+            "1012": 0,
+            "1013": 0,
+            "1014": 0,
+            "1015": 0,
+            "1016": 0,
+            "1017": 0,
+            "1018": 0,
+            "1019": 0,
+            "1020": 0,
+            "1021": 0,
+            "1022": 0,
+            "1023": 0,
+            "1024": 0,
+            "1025": 0,
+            "1026": 0,
+            "1027": 0,
+            "1028": 0,
+            "1029": 0,
+            "1030": 0,
+            "1031": 0,
+            "1032": 0,
+            "1033": 0,
+            "1034": 0,
+            "1035": 0,
+            "1036": 0,
+            "1037": 0,
+            "1038": 0,
+            "1039": 0,
+            "1040": 0,
+            "1041": 0,
+            "1042": 0,
+            "1043": 0,
+            "1044": 0,
+            "1045": 0,
+            "1046": 0,
+            "1047": 0,
+            "1048": 0,
+            "1049": 0,
+            "1051": 0,
+            "1052": 0,
+            "1053": 0,
+            "1055": 0,
+            "1056": 0,
+            "1058": 0,
+            "1059": 0,
+            "1060": 0,
+            "1061": 0,
+            "1062": 0,
+            "1063": 0,
+            "1064": 0,
+            "1065": 0,
+            "1066": 0,
+            "1067": 0,
+            "1069": 0,
+            "1070": 0,
+            "1071": 0,
+            "1072": 0,
+            "1073": 0,
+            "1074": 0,
+            "1075": 0,
+            "1077": 0,
+            "1082": 0,
+            "1084": 0,
+            "1086": 0,
+            "1087": 0,
+            "1089": 0,
+            "1090": 0,
+            "1092": 0,
+            "1093": 0,
+            "1094": 0,
+            "1097": 0,
+            "1098": 0,
+            "1100": 0,
+            "1106": 0,
+            "1114": 0,
+            "1118": 0
+          }
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:02.863781+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        1,
+        {
+          "left_duration": 0
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:02.865773+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        3,
+        {
+          "left_duration": 45000,
+          "active_player_list": [
+            "4d53574c4f47494e30303031",
+            "ai_fill_7f642806e54340eaa70e69c1",
+            "ai_fill_cbaba75b933cf636dc4345e4",
+            "ai_fill_1f39d8688ec4079b358e00dd",
+            "ai_fill_30e07ef52b29e33398c9b2fa",
+            "ai_fill_d282c18e1db71dbc1e3c3fb5",
+            "ai_fill_4676aca25d486b1e9a5e0e3b",
+            "ai_fill_2c73084f4713ae46d2076355",
+            "ai_fill_2fcd99dfb9e3fc5948c90c07",
+            "ai_fill_86b495f6c2212e56c989c8e3"
+          ]
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:02.866443+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1800,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        0,
+        0
+      ],
+      "timestamp_utc": "2026-10-15T09:09:02.953347+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_7f642806e54340eaa70e69c1"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:04.963067+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_cbaba75b933cf636dc4345e4"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:05.216028+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_1f39d8688ec4079b358e00dd"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:05.468578+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_30e07ef52b29e33398c9b2fa"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:05.721049+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_d282c18e1db71dbc1e3c3fb5"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:05.973375+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_4676aca25d486b1e9a5e0e3b"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:06.225879+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_2c73084f4713ae46d2076355"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:06.478212+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_2fcd99dfb9e3fc5948c90c07"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:06.730927+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1452,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        false
+      ],
+      "timestamp_utc": "2026-10-15T09:09:06.875540+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "4d53574c4f47494e30303031"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:06.876579+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_86b495f6c2212e56c989c8e3"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:06.879249+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_7f642806e54340eaa70e69c1"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:07.131347+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1455,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        6,
+        0
+      ],
+      "timestamp_utc": "2026-10-15T09:09:07.253334+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_cbaba75b933cf636dc4345e4"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:07.255453+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_1f39d8688ec4079b358e00dd"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:07.515988+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_30e07ef52b29e33398c9b2fa"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:07.769124+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_d282c18e1db71dbc1e3c3fb5"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:08.021897+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_4676aca25d486b1e9a5e0e3b"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:08.274248+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_2c73084f4713ae46d2076355"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:08.528233+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_2fcd99dfb9e3fc5948c90c07"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:08.781772+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_86b495f6c2212e56c989c8e3"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:09.034428+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1453,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T09:09:09.260310+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "4d53574c4f47494e30303031"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:09.261726+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        4,
+        {
+          "left_duration": 20000,
+          "exchange_hero_list": [],
+          "vote_left_duration": 10000
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:09.265300+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1455,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        6,
+        0
+      ],
+      "timestamp_utc": "2026-10-15T09:09:09.292291+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyStartLoading",
+      "opcode": 225,
+      "parameters": [
+        "pvp_5v5_match_pre_com",
+        false,
+        1
+      ],
+      "timestamp_utc": "2026-10-15T09:09:29.317767+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        5,
+        {
+          "left_duration": 0
+        }
+      ],
+      "timestamp_utc": "2026-10-15T09:09:29.319066+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        0
+      ],
+      "timestamp_utc": "2026-10-15T09:09:29.359737+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        0
+      ],
+      "timestamp_utc": "2026-10-15T09:09:29.361239+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 574,
+      "parameters": [
+        null,
+        false
+      ],
+      "timestamp_utc": "2026-10-15T09:09:31.460216+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T09:09:32.332399+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T09:09:32.333994+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T09:09:33.030342+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T09:09:33.031909+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        5
+      ],
+      "timestamp_utc": "2026-10-15T09:09:34.084957+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        5
+      ],
+      "timestamp_utc": "2026-10-15T09:09:34.086394+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        5
+      ],
+      "timestamp_utc": "2026-10-15T09:09:35.095053+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        5
+      ],
+      "timestamp_utc": "2026-10-15T09:09:35.096515+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        10
+      ],
+      "timestamp_utc": "2026-10-15T09:09:36.121380+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        10
+      ],
+      "timestamp_utc": "2026-10-15T09:09:36.122532+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T09:09:37.126345+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T09:09:37.127829+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 574,
+      "parameters": [
+        null,
+        false
+      ],
+      "timestamp_utc": "2026-10-15T09:09:37.533811+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T09:09:38.176119+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T09:09:38.177668+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        30
+      ],
+      "timestamp_utc": "2026-10-15T09:09:39.174489+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        30
+      ],
+      "timestamp_utc": "2026-10-15T09:09:39.176550+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T09:09:40.178925+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T09:09:40.180596+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T09:09:41.179433+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T09:09:41.181177+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        73
+      ],
+      "timestamp_utc": "2026-10-15T09:09:42.281657+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        73
+      ],
+      "timestamp_utc": "2026-10-15T09:09:42.283412+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        79
+      ],
+      "timestamp_utc": "2026-10-15T09:09:43.264129+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        79
+      ],
+      "timestamp_utc": "2026-10-15T09:09:43.266006+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        87
+      ],
+      "timestamp_utc": "2026-10-15T09:09:44.324555+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        87
+      ],
+      "timestamp_utc": "2026-10-15T09:09:44.326411+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        100
+      ],
+      "timestamp_utc": "2026-10-15T09:09:45.273331+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        100
+      ],
+      "timestamp_utc": "2026-10-15T09:09:45.274946+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 487,
+      "parameters": [
+        "4d53574c4f47494e30303031"
+      ],
+      "timestamp_utc": "2026-10-15T09:09:45.278113+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyTickTimeSync",
+      "opcode": 235,
+      "parameters": [
+        0,
+        [],
+        true,
+        1
+      ],
+      "timestamp_utc": "2026-10-15T09:09:45.284107+00:00"
+    }
+  ],
+  "actors-04": [
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyInitCombatGame",
+      "opcode": 223,
+      "parameters": [
+        {
+          "guid": "4d53574d4150303030303031",
+          "type": 1,
+          "map": "pvp_5v5_match_pre_com",
+          "stat": 1,
+          "slot": 5,
+          "match_id": 6,
+          "mem": [
+            {
+              "0": "4d53574c4f47494e30303031",
+              "1": "",
+              "4": 1,
+              "5": 1,
+              "11": 1,
+              "14": 0,
+              "15": "4d5357475250303030303031",
+              "28": 2
+            },
+            {
+              "0": "ai_fill_05dc3638b0fe48fa7d28825b",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 2,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_c0950e6051c379d6d4514200",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 3,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_ffeb835983c90130ee9cb55f",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 4,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_28a360b8f0bb5b3669e1071f",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 5,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_23293f3a4081d66b295ee7ca",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 6,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_eb3e54273491d8068a02df0b",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 7,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_7dea9e723e74f395f3ff0f11",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 8,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_a0318f70a663af178e961f27",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 9,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_267b4711914576e82ea51fe9",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 10,
+              "11": 2
+            }
+          ],
+          "group_info": {
+            "4d5357475250303030303031": [
+              "4d53574c4f47494e30303031"
+            ]
+          }
+        },
+        1,
+        [
+          1,
+          2
+        ]
+      ],
+      "timestamp_utc": "2026-10-15T11:48:55.288089+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyStartHeroSelect",
+      "opcode": 1400,
+      "parameters": [
+        {
+          "select_id": "aitrain",
+          "select_type": 1,
+          "select_period": 0,
+          "can_cancel_confirm": false,
+          "can_exchange_hero": false,
+          "can_hero_repeat_in_game": true,
+          "can_hero_repeat_in_faction": false,
+          "ban_hero_pool": [],
+          "select_hero_pool": [
+            1001,
+            1002,
+            1003,
+            1004,
+            1005,
+            1006,
+            1007,
+            1008,
+            1009,
+            1010,
+            1011,
+            1012,
+            1013,
+            1014,
+            1015,
+            1016,
+            1017,
+            1018,
+            1019,
+            1020,
+            1021,
+            1022,
+            1023,
+            1024,
+            1025,
+            1026,
+            1027,
+            1028,
+            1029,
+            1030,
+            1031,
+            1032,
+            1033,
+            1034,
+            1035,
+            1036,
+            1037,
+            1038,
+            1039,
+            1040,
+            1041,
+            1042,
+            1043,
+            1044,
+            1045,
+            1046,
+            1047,
+            1048,
+            1049,
+            1051,
+            1052,
+            1053,
+            1054,
+            1055,
+            1056,
+            1057,
+            1058,
+            1059,
+            1060,
+            1061,
+            1062,
+            1063,
+            1064,
+            1065,
+            1066,
+            1067,
+            1069,
+            1070,
+            1071,
+            1072,
+            1073,
+            1074,
+            1075,
+            1077,
+            1082,
+            1084,
+            1086,
+            1087,
+            1089,
+            1090,
+            1092,
+            1093,
+            1094,
+            1097,
+            1098,
+            1100,
+            1106,
+            1114,
+            1118,
+            1121,
+            1122
+          ],
+          "own_hero_dict": {
+            "1001": 0,
+            "1002": 0,
+            "1003": 0,
+            "1004": 0,
+            "1005": 0,
+            "1006": 0,
+            "1007": 0,
+            "1008": 0,
+            "1009": 0,
+            "1010": 0,
+            "1011": 0,
+            "1012": 0,
+            "1013": 0,
+            "1014": 0,
+            "1015": 0,
+            "1016": 0,
+            "1017": 0,
+            "1018": 0,
+            "1019": 0,
+            "1020": 0,
+            "1021": 0,
+            "1022": 0,
+            "1023": 0,
+            "1024": 0,
+            "1025": 0,
+            "1026": 0,
+            "1027": 0,
+            "1028": 0,
+            "1029": 0,
+            "1030": 0,
+            "1031": 0,
+            "1032": 0,
+            "1033": 0,
+            "1034": 0,
+            "1035": 0,
+            "1036": 0,
+            "1037": 0,
+            "1038": 0,
+            "1039": 0,
+            "1040": 0,
+            "1041": 0,
+            "1042": 0,
+            "1043": 0,
+            "1044": 0,
+            "1045": 0,
+            "1046": 0,
+            "1047": 0,
+            "1048": 0,
+            "1049": 0,
+            "1051": 0,
+            "1052": 0,
+            "1053": 0,
+            "1055": 0,
+            "1056": 0,
+            "1058": 0,
+            "1059": 0,
+            "1060": 0,
+            "1061": 0,
+            "1062": 0,
+            "1063": 0,
+            "1064": 0,
+            "1065": 0,
+            "1066": 0,
+            "1067": 0,
+            "1069": 0,
+            "1070": 0,
+            "1071": 0,
+            "1072": 0,
+            "1073": 0,
+            "1074": 0,
+            "1075": 0,
+            "1077": 0,
+            "1082": 0,
+            "1084": 0,
+            "1086": 0,
+            "1087": 0,
+            "1089": 0,
+            "1090": 0,
+            "1092": 0,
+            "1093": 0,
+            "1094": 0,
+            "1097": 0,
+            "1098": 0,
+            "1100": 0,
+            "1106": 0,
+            "1114": 0,
+            "1118": 0
+          }
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:55.290921+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        1,
+        {
+          "left_duration": 0
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:55.292942+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        3,
+        {
+          "left_duration": 45000,
+          "active_player_list": [
+            "4d53574c4f47494e30303031",
+            "ai_fill_05dc3638b0fe48fa7d28825b",
+            "ai_fill_c0950e6051c379d6d4514200",
+            "ai_fill_ffeb835983c90130ee9cb55f",
+            "ai_fill_28a360b8f0bb5b3669e1071f",
+            "ai_fill_23293f3a4081d66b295ee7ca",
+            "ai_fill_eb3e54273491d8068a02df0b",
+            "ai_fill_7dea9e723e74f395f3ff0f11",
+            "ai_fill_a0318f70a663af178e961f27",
+            "ai_fill_267b4711914576e82ea51fe9"
+          ]
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:55.293655+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1800,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        0,
+        0
+      ],
+      "timestamp_utc": "2026-10-15T11:48:55.367293+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_05dc3638b0fe48fa7d28825b"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:57.374788+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_c0950e6051c379d6d4514200"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:57.627442+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_ffeb835983c90130ee9cb55f"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:57.880572+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_28a360b8f0bb5b3669e1071f"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:58.133306+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_23293f3a4081d66b295ee7ca"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:58.385881+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_eb3e54273491d8068a02df0b"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:58.638950+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_7dea9e723e74f395f3ff0f11"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:58.892219+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_a0318f70a663af178e961f27"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:59.145636+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1452,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        false
+      ],
+      "timestamp_utc": "2026-10-15T11:48:59.292124+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "4d53574c4f47494e30303031"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:59.293149+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_267b4711914576e82ea51fe9"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:59.295785+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_05dc3638b0fe48fa7d28825b"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:59.547321+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1455,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        6,
+        0
+      ],
+      "timestamp_utc": "2026-10-15T11:48:59.650281+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_c0950e6051c379d6d4514200"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:59.653091+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_ffeb835983c90130ee9cb55f"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:48:59.912014+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_28a360b8f0bb5b3669e1071f"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:49:00.301632+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_23293f3a4081d66b295ee7ca"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:49:00.555646+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_eb3e54273491d8068a02df0b"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:49:00.808959+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_7dea9e723e74f395f3ff0f11"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:49:01.062703+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_a0318f70a663af178e961f27"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:49:01.317894+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_267b4711914576e82ea51fe9"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:49:01.320897+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1453,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T11:49:01.640373+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "4d53574c4f47494e30303031"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:49:01.642336+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        4,
+        {
+          "left_duration": 20000,
+          "exchange_hero_list": [],
+          "vote_left_duration": 10000
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:49:01.647430+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1455,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        6,
+        0
+      ],
+      "timestamp_utc": "2026-10-15T11:49:01.672971+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyStartLoading",
+      "opcode": 225,
+      "parameters": [
+        "pvp_5v5_match_pre_com",
+        false,
+        1
+      ],
+      "timestamp_utc": "2026-10-15T11:49:21.739230+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        5,
+        {
+          "left_duration": 0
+        }
+      ],
+      "timestamp_utc": "2026-10-15T11:49:21.740279+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        0
+      ],
+      "timestamp_utc": "2026-10-15T11:49:21.773132+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        0
+      ],
+      "timestamp_utc": "2026-10-15T11:49:21.775016+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 574,
+      "parameters": [
+        null,
+        false
+      ],
+      "timestamp_utc": "2026-10-15T11:49:23.963654+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T11:49:24.758601+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T11:49:24.760724+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T11:49:25.462032+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T11:49:25.464118+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        4
+      ],
+      "timestamp_utc": "2026-10-15T11:49:26.510259+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        4
+      ],
+      "timestamp_utc": "2026-10-15T11:49:26.512458+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        4
+      ],
+      "timestamp_utc": "2026-10-15T11:49:27.526356+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        4
+      ],
+      "timestamp_utc": "2026-10-15T11:49:27.528410+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        10
+      ],
+      "timestamp_utc": "2026-10-15T11:49:28.535147+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        10
+      ],
+      "timestamp_utc": "2026-10-15T11:49:28.537319+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T11:49:29.590517+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T11:49:29.592639+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 574,
+      "parameters": [
+        null,
+        false
+      ],
+      "timestamp_utc": "2026-10-15T11:49:30.053364+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T11:49:30.606937+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T11:49:30.609091+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        20
+      ],
+      "timestamp_utc": "2026-10-15T11:49:31.633675+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        20
+      ],
+      "timestamp_utc": "2026-10-15T11:49:31.636214+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T11:49:32.651628+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T11:49:32.653970+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T11:49:33.683283+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T11:49:33.685420+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T11:49:34.685952+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T11:49:34.688437+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        73
+      ],
+      "timestamp_utc": "2026-10-15T11:49:35.771538+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        73
+      ],
+      "timestamp_utc": "2026-10-15T11:49:35.773934+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        76
+      ],
+      "timestamp_utc": "2026-10-15T11:49:36.760259+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        76
+      ],
+      "timestamp_utc": "2026-10-15T11:49:36.762622+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        80
+      ],
+      "timestamp_utc": "2026-10-15T11:49:37.789573+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        80
+      ],
+      "timestamp_utc": "2026-10-15T11:49:37.791991+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        86
+      ],
+      "timestamp_utc": "2026-10-15T11:49:38.808263+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        86
+      ],
+      "timestamp_utc": "2026-10-15T11:49:38.810664+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        93
+      ],
+      "timestamp_utc": "2026-10-15T11:49:39.826264+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        93
+      ],
+      "timestamp_utc": "2026-10-15T11:49:39.828837+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        100
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.290203+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        100
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.292606+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 487,
+      "parameters": [
+        "4d53574c4f47494e30303031"
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.297281+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyTickTimeSync",
+      "opcode": 235,
+      "parameters": [
+        0,
+        [],
+        true,
+        1
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.305573+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        1,
+        "4d53574c4f47494e30303031",
+        1,
+        "Captain America (Bot)",
+        false,
+        false,
+        1001
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.309577+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        2,
+        "ai_fill_05dc3638b0fe48fa7d28825b",
+        1,
+        "Iron Man (Bot)",
+        true,
+        false,
+        1002
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.312111+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        3,
+        "ai_fill_c0950e6051c379d6d4514200",
+        1,
+        "Hawkeye (Bot)",
+        true,
+        false,
+        1004
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.314657+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        4,
+        "ai_fill_ffeb835983c90130ee9cb55f",
+        1,
+        "Cloak & Dagger (Bot)",
+        true,
+        false,
+        1018
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.317302+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        5,
+        "ai_fill_28a360b8f0bb5b3669e1071f",
+        1,
+        "Quicksilver (Bot)",
+        true,
+        false,
+        1013
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.319808+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        6,
+        "ai_fill_23293f3a4081d66b295ee7ca",
+        2,
+        "Captain America (Bot)",
+        true,
+        false,
+        1001
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.322188+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        7,
+        "ai_fill_eb3e54273491d8068a02df0b",
+        2,
+        "Iron Man (Bot)",
+        true,
+        false,
+        1002
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.324551+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        8,
+        "ai_fill_7dea9e723e74f395f3ff0f11",
+        2,
+        "Hawkeye (Bot)",
+        true,
+        false,
+        1004
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.327095+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        9,
+        "ai_fill_a0318f70a663af178e961f27",
+        2,
+        "Cloak & Dagger (Bot)",
+        true,
+        false,
+        1018
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.329438+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        10,
+        "ai_fill_267b4711914576e82ea51fe9",
+        2,
+        "Quicksilver (Bot)",
+        true,
+        false,
+        1013
+      ],
+      "timestamp_utc": "2026-10-15T11:49:40.331235+00:00"
+    }
+  ],
+  "mapinit-05": [
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyInitCombatGame",
+      "opcode": 223,
+      "parameters": [
+        {
+          "guid": "4d53574d4150303030303031",
+          "type": 1,
+          "map": "pvp_5v5_match_pre_com",
+          "stat": 1,
+          "slot": 5,
+          "match_id": 6,
+          "mem": [
+            {
+              "0": "4d53574c4f47494e30303031",
+              "1": "",
+              "4": 1,
+              "5": 1,
+              "11": 1,
+              "14": 0,
+              "15": "4d5357475250303030303031",
+              "28": 2
+            },
+            {
+              "0": "ai_fill_53e400310f1852552d5e8eb8",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 2,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_77e4f2ed6a2252eff448826e",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 3,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_c5e05a0da7c15fbd17547d8f",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 4,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_f921314c998d29ef713fc094",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 5,
+              "11": 1
+            },
+            {
+              "0": "ai_fill_57a20c447e77b06033fcdcb6",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 6,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_bdcebc63b9f025cf0abe43fd",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 7,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_bfe847017042bdb8780fab9c",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 8,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_3245351e53f6913a5989b08e",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 9,
+              "11": 2
+            },
+            {
+              "0": "ai_fill_adbd26149cbd3418bb4a5112",
+              "1": "",
+              "2": 41,
+              "4": 2,
+              "5": 10,
+              "11": 2
+            }
+          ],
+          "group_info": {
+            "4d5357475250303030303031": [
+              "4d53574c4f47494e30303031"
+            ]
+          }
+        },
+        1,
+        [
+          1,
+          2
+        ]
+      ],
+      "timestamp_utc": "2026-10-15T12:00:54.559109+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyStartHeroSelect",
+      "opcode": 1400,
+      "parameters": [
+        {
+          "select_id": "aitrain",
+          "select_type": 1,
+          "select_period": 0,
+          "can_cancel_confirm": false,
+          "can_exchange_hero": false,
+          "can_hero_repeat_in_game": true,
+          "can_hero_repeat_in_faction": false,
+          "ban_hero_pool": [],
+          "select_hero_pool": [
+            1001,
+            1002,
+            1003,
+            1004,
+            1005,
+            1006,
+            1007,
+            1008,
+            1009,
+            1010,
+            1011,
+            1012,
+            1013,
+            1014,
+            1015,
+            1016,
+            1017,
+            1018,
+            1019,
+            1020,
+            1021,
+            1022,
+            1023,
+            1024,
+            1025,
+            1026,
+            1027,
+            1028,
+            1029,
+            1030,
+            1031,
+            1032,
+            1033,
+            1034,
+            1035,
+            1036,
+            1037,
+            1038,
+            1039,
+            1040,
+            1041,
+            1042,
+            1043,
+            1044,
+            1045,
+            1046,
+            1047,
+            1048,
+            1049,
+            1051,
+            1052,
+            1053,
+            1054,
+            1055,
+            1056,
+            1057,
+            1058,
+            1059,
+            1060,
+            1061,
+            1062,
+            1063,
+            1064,
+            1065,
+            1066,
+            1067,
+            1069,
+            1070,
+            1071,
+            1072,
+            1073,
+            1074,
+            1075,
+            1077,
+            1082,
+            1084,
+            1086,
+            1087,
+            1089,
+            1090,
+            1092,
+            1093,
+            1094,
+            1097,
+            1098,
+            1100,
+            1106,
+            1114,
+            1118,
+            1121,
+            1122
+          ],
+          "own_hero_dict": {
+            "1001": 0,
+            "1002": 0,
+            "1003": 0,
+            "1004": 0,
+            "1005": 0,
+            "1006": 0,
+            "1007": 0,
+            "1008": 0,
+            "1009": 0,
+            "1010": 0,
+            "1011": 0,
+            "1012": 0,
+            "1013": 0,
+            "1014": 0,
+            "1015": 0,
+            "1016": 0,
+            "1017": 0,
+            "1018": 0,
+            "1019": 0,
+            "1020": 0,
+            "1021": 0,
+            "1022": 0,
+            "1023": 0,
+            "1024": 0,
+            "1025": 0,
+            "1026": 0,
+            "1027": 0,
+            "1028": 0,
+            "1029": 0,
+            "1030": 0,
+            "1031": 0,
+            "1032": 0,
+            "1033": 0,
+            "1034": 0,
+            "1035": 0,
+            "1036": 0,
+            "1037": 0,
+            "1038": 0,
+            "1039": 0,
+            "1040": 0,
+            "1041": 0,
+            "1042": 0,
+            "1043": 0,
+            "1044": 0,
+            "1045": 0,
+            "1046": 0,
+            "1047": 0,
+            "1048": 0,
+            "1049": 0,
+            "1051": 0,
+            "1052": 0,
+            "1053": 0,
+            "1055": 0,
+            "1056": 0,
+            "1058": 0,
+            "1059": 0,
+            "1060": 0,
+            "1061": 0,
+            "1062": 0,
+            "1063": 0,
+            "1064": 0,
+            "1065": 0,
+            "1066": 0,
+            "1067": 0,
+            "1069": 0,
+            "1070": 0,
+            "1071": 0,
+            "1072": 0,
+            "1073": 0,
+            "1074": 0,
+            "1075": 0,
+            "1077": 0,
+            "1082": 0,
+            "1084": 0,
+            "1086": 0,
+            "1087": 0,
+            "1089": 0,
+            "1090": 0,
+            "1092": 0,
+            "1093": 0,
+            "1094": 0,
+            "1097": 0,
+            "1098": 0,
+            "1100": 0,
+            "1106": 0,
+            "1114": 0,
+            "1118": 0
+          }
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:54.562072+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        1,
+        {
+          "left_duration": 0
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:54.563949+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        3,
+        {
+          "left_duration": 45000,
+          "active_player_list": [
+            "4d53574c4f47494e30303031",
+            "ai_fill_53e400310f1852552d5e8eb8",
+            "ai_fill_77e4f2ed6a2252eff448826e",
+            "ai_fill_c5e05a0da7c15fbd17547d8f",
+            "ai_fill_f921314c998d29ef713fc094",
+            "ai_fill_57a20c447e77b06033fcdcb6",
+            "ai_fill_bdcebc63b9f025cf0abe43fd",
+            "ai_fill_bfe847017042bdb8780fab9c",
+            "ai_fill_3245351e53f6913a5989b08e",
+            "ai_fill_adbd26149cbd3418bb4a5112"
+          ]
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:54.564801+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1800,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        0,
+        0
+      ],
+      "timestamp_utc": "2026-10-15T12:00:54.640975+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_53e400310f1852552d5e8eb8"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:56.651051+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_77e4f2ed6a2252eff448826e"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:56.903999+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_c5e05a0da7c15fbd17547d8f"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:57.156541+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_f921314c998d29ef713fc094"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:57.409185+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_57a20c447e77b06033fcdcb6"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:57.662270+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_bdcebc63b9f025cf0abe43fd"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:57.915099+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_bfe847017042bdb8780fab9c"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:58.167901+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_3245351e53f6913a5989b08e"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:58.420982+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1452,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        false
+      ],
+      "timestamp_utc": "2026-10-15T12:00:58.618661+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "4d53574c4f47494e30303031"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:58.620208+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySelectHero",
+      "opcode": 1405,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_adbd26149cbd3418bb4a5112"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 1,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:58.623878+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_53e400310f1852552d5e8eb8"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:58.876639+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1455,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        6,
+        0
+      ],
+      "timestamp_utc": "2026-10-15T12:00:58.981392+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_77e4f2ed6a2252eff448826e"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:58.984211+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_c5e05a0da7c15fbd17547d8f"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:59.243685+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_f921314c998d29ef713fc094"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:59.497262+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_57a20c447e77b06033fcdcb6"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:59.682522+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_bdcebc63b9f025cf0abe43fd"
+        },
+        {
+          "select_hero": 1002,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:00:59.935247+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_bfe847017042bdb8780fab9c"
+        },
+        {
+          "select_hero": 1004,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:01:00.188075+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_3245351e53f6913a5989b08e"
+        },
+        {
+          "select_hero": 1018,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:01:00.440962+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "ai_fill_adbd26149cbd3418bb4a5112"
+        },
+        {
+          "select_hero": 1013,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:01:00.694313+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1453,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:00.996965+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyConfirmSelectHero",
+      "opcode": 1406,
+      "parameters": [
+        {
+          "extension": 47,
+          "value": "4d53574c4f47494e30303031"
+        },
+        {
+          "select_hero": 1001,
+          "select_status": 2,
+          "hero_info": {}
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:01:00.998869+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        4,
+        {
+          "left_duration": 20000,
+          "exchange_hero_list": [],
+          "vote_left_duration": 10000
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:01:01.003843+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 1455,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1001,
+        6,
+        0
+      ],
+      "timestamp_utc": "2026-10-15T12:01:01.034081+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyStartLoading",
+      "opcode": 225,
+      "parameters": [
+        "pvp_5v5_match_pre_com",
+        false,
+        1
+      ],
+      "timestamp_utc": "2026-10-15T12:01:21.212105+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdatePeriod",
+      "opcode": 1402,
+      "parameters": [
+        5,
+        {
+          "left_duration": 0
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:01:21.213805+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        0
+      ],
+      "timestamp_utc": "2026-10-15T12:01:21.234844+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        0
+      ],
+      "timestamp_utc": "2026-10-15T12:01:21.236896+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 574,
+      "parameters": [
+        null,
+        false
+      ],
+      "timestamp_utc": "2026-10-15T12:01:23.262424+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T12:01:24.167029+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T12:01:24.168968+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T12:01:24.849581+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        1
+      ],
+      "timestamp_utc": "2026-10-15T12:01:24.852615+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        10
+      ],
+      "timestamp_utc": "2026-10-15T12:01:25.881028+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        10
+      ],
+      "timestamp_utc": "2026-10-15T12:01:25.883163+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        10
+      ],
+      "timestamp_utc": "2026-10-15T12:01:26.883749+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        10
+      ],
+      "timestamp_utc": "2026-10-15T12:01:26.885709+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T12:01:27.932127+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T12:01:27.934441+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 574,
+      "parameters": [
+        null,
+        false
+      ],
+      "timestamp_utc": "2026-10-15T12:01:27.947092+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T12:01:28.928462+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        15
+      ],
+      "timestamp_utc": "2026-10-15T12:01:28.930268+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        43
+      ],
+      "timestamp_utc": "2026-10-15T12:01:29.950966+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        43
+      ],
+      "timestamp_utc": "2026-10-15T12:01:29.953375+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T12:01:30.947674+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T12:01:30.949939+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T12:01:31.961896+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        49
+      ],
+      "timestamp_utc": "2026-10-15T12:01:31.964133+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        75
+      ],
+      "timestamp_utc": "2026-10-15T12:01:32.989225+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        75
+      ],
+      "timestamp_utc": "2026-10-15T12:01:32.991680+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        83
+      ],
+      "timestamp_utc": "2026-10-15T12:01:33.992845+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        83
+      ],
+      "timestamp_utc": "2026-10-15T12:01:33.995190+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        93
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.028861+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        93
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.031213+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 486,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        100
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.409933+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyLoadingPercent",
+      "opcode": 227,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        100
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.412290+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 487,
+      "parameters": [
+        "4d53574c4f47494e30303031"
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.416707+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyTickTimeSync",
+      "opcode": 235,
+      "parameters": [
+        0,
+        [],
+        true,
+        1
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.422084+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        1,
+        "4d53574c4f47494e30303031",
+        1,
+        "Captain America (Bot)",
+        false,
+        false,
+        1001
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.427263+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        2,
+        "ai_fill_53e400310f1852552d5e8eb8",
+        1,
+        "Iron Man (Bot)",
+        true,
+        false,
+        1002
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.429675+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        3,
+        "ai_fill_77e4f2ed6a2252eff448826e",
+        1,
+        "Hawkeye (Bot)",
+        true,
+        false,
+        1004
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.432060+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        4,
+        "ai_fill_c5e05a0da7c15fbd17547d8f",
+        1,
+        "Cloak & Dagger (Bot)",
+        true,
+        false,
+        1018
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.434472+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        5,
+        "ai_fill_f921314c998d29ef713fc094",
+        1,
+        "Quicksilver (Bot)",
+        true,
+        false,
+        1013
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.436828+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        6,
+        "ai_fill_57a20c447e77b06033fcdcb6",
+        2,
+        "Captain America (Bot)",
+        true,
+        false,
+        1001
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.439191+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        7,
+        "ai_fill_bdcebc63b9f025cf0abe43fd",
+        2,
+        "Iron Man (Bot)",
+        true,
+        false,
+        1002
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.441279+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        8,
+        "ai_fill_bfe847017042bdb8780fab9c",
+        2,
+        "Hawkeye (Bot)",
+        true,
+        false,
+        1004
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.443432+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        9,
+        "ai_fill_3245351e53f6913a5989b08e",
+        2,
+        "Cloak & Dagger (Bot)",
+        true,
+        false,
+        1018
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.445568+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateActor",
+      "opcode": 222,
+      "parameters": [
+        10,
+        "ai_fill_adbd26149cbd3418bb4a5112",
+        2,
+        "Quicksilver (Bot)",
+        true,
+        false,
+        1013
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.447682+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        11,
+        1001,
+        1,
+        -495.0,
+        -519.0,
+        -0.17000000178813934,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 214000,
+          "7": 2,
+          "10": 1,
+          "8": 0,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "0": 1,
+          "1": 0,
+          "3": 330.0,
+          "13": 0,
+          "4": 300,
+          "5": 300,
+          "9": false,
+          "15": false,
+          "19": true
+        },
+        {
+          "6": 2140000,
+          "7": 330000,
+          "10": 27000,
+          "11": 18000,
+          "14": 36000,
+          "1": 100000,
+          "8": 79000,
+          "9": 79000,
+          "3": [
+            650,
+            1001
+          ],
+          "56": 1000,
+          "57": 21000,
+          "15": 0
+        },
+        false,
+        1,
+        true,
+        [
+          10009,
+          10005
+        ],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.453688+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifySetMainUnit",
+      "opcode": 246,
+      "parameters": [
+        {
+          "extension": 43,
+          "value": "11"
+        }
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.456176+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        12,
+        1002,
+        1,
+        -520.0,
+        -495.0,
+        -0.17000000178813934,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 205800,
+          "7": 2,
+          "10": 1,
+          "8": 0,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "0": 1,
+          "1": 0,
+          "3": 360.0,
+          "13": 0,
+          "4": 300,
+          "5": 300,
+          "9": false,
+          "15": false,
+          "19": true
+        },
+        {
+          "6": 2058000,
+          "7": 360000,
+          "10": 26000,
+          "11": 20000,
+          "14": 34500,
+          "1": 103000,
+          "8": 70000,
+          "9": 75000,
+          "3": [
+            600,
+            1002
+          ],
+          "56": 1000,
+          "57": 21000,
+          "15": 0
+        },
+        false,
+        2,
+        true,
+        [
+          10009,
+          10005
+        ],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.458531+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        13,
+        1004,
+        1,
+        -512.0,
+        -474.0,
+        -0.17000000178813934,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 205600,
+          "7": 2,
+          "10": 1,
+          "8": 0,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "0": 1,
+          "1": 0,
+          "3": 300.0,
+          "13": 0,
+          "4": 300,
+          "5": 300,
+          "9": false,
+          "15": false,
+          "19": true
+        },
+        {
+          "6": 2056000,
+          "7": 300000,
+          "10": 26000,
+          "11": 15000,
+          "14": 34000,
+          "1": 93000,
+          "8": 66000,
+          "9": 75000,
+          "3": [
+            800,
+            1000
+          ],
+          "56": 1000,
+          "57": 21000,
+          "15": 0
+        },
+        false,
+        3,
+        true,
+        [
+          10009,
+          10005
+        ],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.460339+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        14,
+        1018,
+        1,
+        -476.0,
+        -510.0,
+        -0.17000000178813934,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 214800,
+          "7": 2,
+          "10": 1,
+          "8": 0,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "0": 1,
+          "1": 0,
+          "3": 360.0,
+          "13": 0,
+          "4": 300,
+          "5": 300,
+          "9": false,
+          "15": false,
+          "19": true
+        },
+        {
+          "6": 2148000,
+          "7": 360000,
+          "10": 26000,
+          "11": 20000,
+          "14": 35000,
+          "1": 101000,
+          "8": 73000,
+          "9": 75000,
+          "3": [
+            600,
+            1002
+          ],
+          "56": 1000,
+          "57": 21000,
+          "15": 0
+        },
+        false,
+        4,
+        true,
+        [
+          10009,
+          10005
+        ],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.461724+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        15,
+        1013,
+        1,
+        -482.0,
+        -480.0,
+        -0.17000000178813934,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 208900,
+          "7": 2,
+          "10": 1,
+          "8": 0,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "0": 1,
+          "1": 0,
+          "3": 330.0,
+          "13": 200.0,
+          "4": 300,
+          "5": 300,
+          "9": false,
+          "15": false,
+          "19": true
+        },
+        {
+          "6": 2089000,
+          "7": 330000,
+          "10": 27000,
+          "11": 18000,
+          "14": 36000,
+          "1": 110000,
+          "8": 79000,
+          "9": 81000,
+          "3": [
+            720,
+            1108
+          ],
+          "56": 1000,
+          "57": 21000,
+          "15": 200.0
+        },
+        false,
+        5,
+        true,
+        [
+          10001,
+          10005
+        ],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.463235+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        16,
+        1001,
+        2,
+        520.0,
+        498.0,
+        -2.5299999713897705,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 214000,
+          "7": 2,
+          "10": 1,
+          "8": 0,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "0": 1,
+          "1": 0,
+          "3": 330.0,
+          "13": 0,
+          "4": 300,
+          "5": 300,
+          "9": false,
+          "15": false,
+          "19": true
+        },
+        {
+          "6": 2140000,
+          "7": 330000,
+          "10": 27000,
+          "11": 18000,
+          "14": 36000,
+          "1": 100000,
+          "8": 79000,
+          "9": 79000,
+          "3": [
+            650,
+            1001
+          ],
+          "56": 1000,
+          "57": 21000,
+          "15": 0
+        },
+        false,
+        6,
+        true,
+        [
+          10009,
+          10005
+        ],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.465530+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        17,
+        1002,
+        2,
+        499.0,
+        521.0,
+        -2.5299999713897705,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 205800,
+          "7": 2,
+          "10": 1,
+          "8": 0,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "0": 1,
+          "1": 0,
+          "3": 360.0,
+          "13": 0,
+          "4": 300,
+          "5": 300,
+          "9": false,
+          "15": false,
+          "19": true
+        },
+        {
+          "6": 2058000,
+          "7": 360000,
+          "10": 26000,
+          "11": 20000,
+          "14": 34500,
+          "1": 103000,
+          "8": 70000,
+          "9": 75000,
+          "3": [
+            600,
+            1002
+          ],
+          "56": 1000,
+          "57": 21000,
+          "15": 0
+        },
+        false,
+        7,
+        true,
+        [
+          10009,
+          10005
+        ],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.467817+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        18,
+        1004,
+        2,
+        480.0,
+        516.0,
+        -2.5299999713897705,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 205600,
+          "7": 2,
+          "10": 1,
+          "8": 0,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "0": 1,
+          "1": 0,
+          "3": 300.0,
+          "13": 0,
+          "4": 300,
+          "5": 300,
+          "9": false,
+          "15": false,
+          "19": true
+        },
+        {
+          "6": 2056000,
+          "7": 300000,
+          "10": 26000,
+          "11": 15000,
+          "14": 34000,
+          "1": 93000,
+          "8": 66000,
+          "9": 75000,
+          "3": [
+            800,
+            1000
+          ],
+          "56": 1000,
+          "57": 21000,
+          "15": 0
+        },
+        false,
+        8,
+        true,
+        [
+          10009,
+          10005
+        ],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.470410+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        19,
+        1018,
+        2,
+        510.0,
+        476.0,
+        -2.5299999713897705,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 214800,
+          "7": 2,
+          "10": 1,
+          "8": 0,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "0": 1,
+          "1": 0,
+          "3": 360.0,
+          "13": 0,
+          "4": 300,
+          "5": 300,
+          "9": false,
+          "15": false,
+          "19": true
+        },
+        {
+          "6": 2148000,
+          "7": 360000,
+          "10": 26000,
+          "11": 20000,
+          "14": 35000,
+          "1": 101000,
+          "8": 73000,
+          "9": 75000,
+          "3": [
+            600,
+            1002
+          ],
+          "56": 1000,
+          "57": 21000,
+          "15": 0
+        },
+        false,
+        9,
+        true,
+        [
+          10009,
+          10005
+        ],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.473054+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        20,
+        1013,
+        2,
+        482.0,
+        484.0,
+        -2.5299999713897705,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 208900,
+          "7": 2,
+          "10": 1,
+          "8": 0,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "0": 1,
+          "1": 0,
+          "3": 330.0,
+          "13": 200.0,
+          "4": 300,
+          "5": 300,
+          "9": false,
+          "15": false,
+          "19": true
+        },
+        {
+          "6": 2089000,
+          "7": 330000,
+          "10": 27000,
+          "11": 18000,
+          "14": 36000,
+          "1": 110000,
+          "8": 79000,
+          "9": 81000,
+          "3": [
+            720,
+            1108
+          ],
+          "56": 1000,
+          "57": 21000,
+          "15": 200.0
+        },
+        false,
+        10,
+        true,
+        [
+          10001,
+          10005
+        ],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.475337+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        21,
+        4065,
+        1,
+        -452.0,
+        -212.0,
+        -4.710000038146973,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 1000000,
+          "7": 2,
+          "10": 6,
+          "8": 633,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 10000000,
+          "1": 520000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.478443+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        22,
+        4064,
+        1,
+        -459.5,
+        -77.0,
+        -4.710000038146973,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 750000,
+          "7": 2,
+          "10": 6,
+          "8": 632,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 7500000,
+          "1": 460000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.480587+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        23,
+        4063,
+        1,
+        -455.0,
+        239.6999969482422,
+        -5.5,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 500000,
+          "7": 2,
+          "10": 6,
+          "8": 631,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 5000000,
+          "1": 400000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.482843+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        24,
+        4066,
+        2,
+        -239.6999969482422,
+        455.0,
+        -2.359999895095825,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 500000,
+          "7": 2,
+          "10": 6,
+          "8": 631,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 5000000,
+          "1": 400000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.485068+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        25,
+        4067,
+        2,
+        77.19999694824219,
+        459.5,
+        -3.140000104904175,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 750000,
+          "7": 2,
+          "10": 6,
+          "8": 632,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 7500000,
+          "1": 460000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.487177+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        26,
+        4068,
+        2,
+        212.0,
+        452.0,
+        -3.140000104904175,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 1000000,
+          "7": 2,
+          "10": 6,
+          "8": 633,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 10000000,
+          "1": 520000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.489273+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        27,
+        4054,
+        1,
+        -384.3999938964844,
+        -384.3999938964844,
+        -1.8300000429153442,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 1100000,
+          "7": 2,
+          "10": 6,
+          "8": 61,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 11000000,
+          "1": 640000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.491503+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        28,
+        4071,
+        1,
+        -212.0,
+        -452.0,
+        -0.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 1000000,
+          "7": 2,
+          "10": 6,
+          "8": 633,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 10000000,
+          "1": 520000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.493672+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        29,
+        4070,
+        1,
+        -77.19999694824219,
+        -459.5,
+        -0.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 750000,
+          "7": 2,
+          "10": 6,
+          "8": 632,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 7500000,
+          "1": 460000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.495868+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        30,
+        4069,
+        1,
+        239.6999969482422,
+        -455.0,
+        -5.5,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 500000,
+          "7": 2,
+          "10": 6,
+          "8": 631,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 5000000,
+          "1": 400000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.497999+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        31,
+        4072,
+        2,
+        455.0,
+        -239.6999969482422,
+        -2.359999895095825,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 500000,
+          "7": 2,
+          "10": 6,
+          "8": 631,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 5000000,
+          "1": 400000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.500174+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        32,
+        4073,
+        2,
+        459.5,
+        77.0,
+        -1.5700000524520874,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 750000,
+          "7": 2,
+          "10": 6,
+          "8": 632,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 7500000,
+          "1": 460000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.502371+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        33,
+        4074,
+        2,
+        452.0,
+        212.0,
+        -1.5700000524520874,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 1000000,
+          "7": 2,
+          "10": 6,
+          "8": 633,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 10000000,
+          "1": 520000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.504651+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        34,
+        4062,
+        2,
+        384.3999938964844,
+        384.3999938964844,
+        -4.96999979019165,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 1100000,
+          "7": 2,
+          "10": 6,
+          "8": 61,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 11000000,
+          "1": 640000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.506834+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        35,
+        4053,
+        1,
+        -294.6000061035156,
+        -294.6000061035156,
+        -5.5,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 1000000,
+          "7": 2,
+          "10": 6,
+          "8": 633,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 10000000,
+          "1": 520000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.509014+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        36,
+        4052,
+        1,
+        -187.0,
+        -220.0,
+        -5.5,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 750000,
+          "7": 2,
+          "10": 6,
+          "8": 632,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 7500000,
+          "1": 460000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.511178+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        37,
+        4051,
+        1,
+        -111.0,
+        -81.0,
+        -5.5,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 500000,
+          "7": 2,
+          "10": 6,
+          "8": 631,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 5000000,
+          "1": 400000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.513350+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        38,
+        4059,
+        2,
+        111.0,
+        81.0,
+        -2.359999895095825,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 500000,
+          "7": 2,
+          "10": 6,
+          "8": 631,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 5000000,
+          "1": 400000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.515569+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        39,
+        4060,
+        2,
+        187.0,
+        220.0,
+        -2.359999895095825,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 750000,
+          "7": 2,
+          "10": 6,
+          "8": 632,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 7500000,
+          "1": 460000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.517704+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        40,
+        4061,
+        2,
+        294.6000061035156,
+        294.6000061035156,
+        -2.359999895095825,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 1000000,
+          "7": 2,
+          "10": 6,
+          "8": 633,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 10000000,
+          "1": 520000,
+          "8": 200000,
+          "9": 200000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.519902+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        41,
+        4075,
+        1,
+        -500.0,
+        -500.0,
+        -0.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 9999900,
+          "7": 2,
+          "10": 6,
+          "8": 64,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 99999000,
+          "1": 9999000,
+          "8": 99999000,
+          "9": 99999000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.522244+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        42,
+        4076,
+        2,
+        501.0,
+        500.010009765625,
+        -4.710000038146973,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 9999900,
+          "7": 2,
+          "10": 6,
+          "8": 64,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 99999000,
+          "1": 9999000,
+          "8": 99999000,
+          "9": 99999000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.524545+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        43,
+        4077,
+        1,
+        -500.8999938964844,
+        -502.0,
+        -3.930000066757202,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 9999900,
+          "7": 2,
+          "10": 6,
+          "8": 65,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 99999000,
+          "1": 9999000,
+          "8": 99999000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.526958+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        44,
+        4077,
+        2,
+        497.0,
+        498.0,
+        -0.7900000214576721,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 9999900,
+          "7": 2,
+          "10": 6,
+          "8": 65,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 99999000,
+          "1": 9999000,
+          "8": 99999000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.529257+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        45,
+        4311,
+        1,
+        -452.0,
+        -212.0,
+        -4.710000038146973,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.531216+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        46,
+        4310,
+        1,
+        -459.5,
+        -77.0,
+        -4.710000038146973,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.533195+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        47,
+        4309,
+        1,
+        -455.0,
+        239.6999969482422,
+        -5.5,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.535466+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        48,
+        4312,
+        2,
+        -239.6999969482422,
+        455.0,
+        -2.359999895095825,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.537837+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        49,
+        4313,
+        2,
+        77.19999694824219,
+        459.5,
+        -3.140000104904175,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.540302+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        50,
+        4314,
+        2,
+        212.0,
+        452.0,
+        -3.140000104904175,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.542664+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        51,
+        4317,
+        1,
+        -212.0,
+        -452.0,
+        -0.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.544839+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        52,
+        4316,
+        1,
+        -77.19999694824219,
+        -459.5,
+        -0.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.547425+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        53,
+        4315,
+        1,
+        239.6999969482422,
+        -455.0,
+        -5.5,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.549913+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        54,
+        4318,
+        2,
+        455.0,
+        -239.6999969482422,
+        -2.359999895095825,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.552343+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        55,
+        4319,
+        2,
+        459.5,
+        77.0,
+        -1.5700000524520874,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.554828+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        56,
+        4320,
+        2,
+        452.0,
+        212.0,
+        -1.5700000524520874,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.557283+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        57,
+        4303,
+        1,
+        -294.6000061035156,
+        -294.6000061035156,
+        -5.5,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.559416+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        58,
+        4302,
+        1,
+        -187.0,
+        -220.0,
+        -5.5,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.561624+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        59,
+        4301,
+        1,
+        -111.0,
+        -81.0,
+        -5.5,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.563855+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        60,
+        4305,
+        2,
+        111.0,
+        81.0,
+        -2.359999895095825,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.566051+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        61,
+        4306,
+        2,
+        187.0,
+        220.0,
+        -2.359999895095825,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.568283+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        62,
+        4307,
+        2,
+        294.6000061035156,
+        294.6000061035156,
+        -2.359999895095825,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 66,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.570480+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyBuildingStartDelayShow",
+      "opcode": 350,
+      "parameters": [
+        [
+          [
+            21,
+            6000
+          ],
+          [
+            22,
+            8000
+          ],
+          [
+            23,
+            13000
+          ],
+          [
+            24,
+            13000
+          ],
+          [
+            25,
+            8000
+          ],
+          [
+            26,
+            6000
+          ],
+          [
+            28,
+            6000
+          ],
+          [
+            29,
+            8000
+          ],
+          [
+            30,
+            13000
+          ],
+          [
+            31,
+            13000
+          ],
+          [
+            32,
+            8000
+          ],
+          [
+            33,
+            6000
+          ],
+          [
+            35,
+            6000
+          ],
+          [
+            36,
+            8000
+          ],
+          [
+            37,
+            10000
+          ],
+          [
+            38,
+            10000
+          ],
+          [
+            39,
+            8000
+          ],
+          [
+            40,
+            6000
+          ],
+          [
+            45,
+            6000
+          ],
+          [
+            46,
+            8000
+          ],
+          [
+            47,
+            13000
+          ],
+          [
+            48,
+            13000
+          ],
+          [
+            49,
+            8000
+          ],
+          [
+            50,
+            6000
+          ],
+          [
+            51,
+            6000
+          ],
+          [
+            52,
+            8000
+          ],
+          [
+            53,
+            13000
+          ],
+          [
+            54,
+            13000
+          ],
+          [
+            55,
+            8000
+          ],
+          [
+            56,
+            6000
+          ],
+          [
+            57,
+            6000
+          ],
+          [
+            58,
+            8000
+          ],
+          [
+            59,
+            10000
+          ],
+          [
+            60,
+            10000
+          ],
+          [
+            61,
+            8000
+          ],
+          [
+            62,
+            6000
+          ]
+        ]
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.572726+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        43,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -14471,
+            19,
+            -26899
+          ]
+        },
+        "grass_43",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.576896+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        44,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            14472,
+            20,
+            26881
+          ]
+        },
+        "grass_44",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.589973+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        45,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            3478,
+            19,
+            -35546
+          ]
+        },
+        "grass_45",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.592611+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        46,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -3476,
+            21,
+            35527
+          ]
+        },
+        "grass_46",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.595144+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        47,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -48758,
+            19,
+            8603
+          ]
+        },
+        "grass_47",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.597645+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        48,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            5310,
+            19,
+            -35910
+          ]
+        },
+        "grass_48",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.600219+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        49,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -5307,
+            21,
+            35891
+          ]
+        },
+        "grass_49",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.602828+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        50,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -5529,
+            15,
+            -27016
+          ]
+        },
+        "grass_50",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.604945+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        51,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -23159,
+            19,
+            -3618
+          ]
+        },
+        "grass_51",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.607492+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        52,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            22888,
+            21,
+            3786
+          ]
+        },
+        "grass_52",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.610071+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        53,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -21453,
+            18,
+            -2532
+          ]
+        },
+        "grass_53",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.612572+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        54,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            21552,
+            19,
+            2368
+          ]
+        },
+        "grass_54",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.615031+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        55,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -20302,
+            19,
+            -1027
+          ]
+        },
+        "grass_55",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.617544+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        56,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            20222,
+            21,
+            672
+          ]
+        },
+        "grass_56",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.620029+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        57,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -5294,
+            10,
+            -29154
+          ]
+        },
+        "grass_57",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.622568+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        58,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -5873,
+            34,
+            8283
+          ]
+        },
+        "grass_58",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.624933+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        59,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -7186,
+            34,
+            7043
+          ]
+        },
+        "grass_59",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.626199+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        60,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -8675,
+            34,
+            5388
+          ]
+        },
+        "grass_60",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.627679+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        61,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -10012,
+            34,
+            4299
+          ]
+        },
+        "grass_61",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.630319+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        62,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            34719,
+            25,
+            -45503
+          ]
+        },
+        "grass_62",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.632733+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        63,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -34797,
+            21,
+            45271
+          ]
+        },
+        "grass_63",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.635206+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        64,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -26814,
+            19,
+            14535
+          ]
+        },
+        "grass_64",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.637706+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        65,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            26996,
+            21,
+            -14627
+          ]
+        },
+        "grass_65",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.640123+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        66,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -26160,
+            19,
+            12727
+          ]
+        },
+        "grass_66",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.642793+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        67,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            26210,
+            21,
+            -12660
+          ]
+        },
+        "grass_67",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.645134+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        68,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -15984,
+            18,
+            -28173
+          ]
+        },
+        "grass_68",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.647545+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        69,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            15986,
+            19,
+            28154
+          ]
+        },
+        "grass_69",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.649836+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        70,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -48439,
+            19,
+            6642
+          ]
+        },
+        "grass_70",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.651725+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        71,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            4037,
+            19,
+            -48677
+          ]
+        },
+        "grass_71",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.654162+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        72,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -4035,
+            21,
+            48659
+          ]
+        },
+        "grass_72",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.656450+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        73,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            2213,
+            19,
+            -48822
+          ]
+        },
+        "grass_73",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.658961+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        74,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -2213,
+            21,
+            48779
+          ]
+        },
+        "grass_74",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.661266+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        75,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -37849,
+            19,
+            -7654
+          ]
+        },
+        "grass_75",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.663479+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        76,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            37852,
+            20,
+            7636
+          ]
+        },
+        "grass_76",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.665752+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        77,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -4759,
+            34,
+            9537
+          ]
+        },
+        "grass_77",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.668268+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        78,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            3248,
+            20,
+            29002
+          ]
+        },
+        "grass_78",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.670529+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        79,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            4996,
+            20,
+            28868
+          ]
+        },
+        "grass_79",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.672868+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        80,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            4628,
+            20,
+            26927
+          ]
+        },
+        "grass_80",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.675191+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        81,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            3811,
+            20,
+            25246
+          ]
+        },
+        "grass_81",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.677513+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        82,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -36099,
+            19,
+            -7315
+          ]
+        },
+        "grass_82",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.679896+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        83,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            36101,
+            20,
+            7296
+          ]
+        },
+        "grass_83",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.682388+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        84,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -34610,
+            19,
+            -7214
+          ]
+        },
+        "grass_84",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.684891+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        85,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            34612,
+            20,
+            7196
+          ]
+        },
+        "grass_85",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.686915+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        86,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -22927,
+            19,
+            -12197
+          ]
+        },
+        "grass_86",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.689233+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        87,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            22930,
+            20,
+            12179
+          ]
+        },
+        "grass_87",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.691564+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        88,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -21641,
+            19,
+            -13270
+          ]
+        },
+        "grass_88",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.694025+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        89,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            21644,
+            20,
+            13252
+          ]
+        },
+        "grass_89",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.696402+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        90,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            48544,
+            -19,
+            -8603
+          ]
+        },
+        "grass_90",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.698777+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        91,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            48431,
+            -19,
+            -6642
+          ]
+        },
+        "grass_91",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.701119+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        92,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            23044,
+            19,
+            -29689
+          ]
+        },
+        "grass_92",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.703545+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        93,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -23041,
+            21,
+            29670
+          ]
+        },
+        "grass_93",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.705999+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        94,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            23899,
+            19,
+            -31181
+          ]
+        },
+        "grass_94",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.708394+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        95,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -23898,
+            21,
+            31163
+          ]
+        },
+        "grass_95",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.710743+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        96,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -38729,
+            19,
+            15248
+          ]
+        },
+        "grass_96",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.712569+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        97,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            38732,
+            21,
+            -15266
+          ]
+        },
+        "grass_97",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.714954+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        98,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -36947,
+            19,
+            14350
+          ]
+        },
+        "grass_98",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.717524+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        99,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            36948,
+            21,
+            -14368
+          ]
+        },
+        "grass_99",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.720211+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        100,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -32197,
+            19,
+            21522
+          ]
+        },
+        "grass_100",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.722753+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        101,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            32199,
+            21,
+            -21540
+          ]
+        },
+        "grass_101",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.725264+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        102,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            34227,
+            94,
+            -43145
+          ]
+        },
+        "grass_102",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.727920+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        103,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -34167,
+            95,
+            43539
+          ]
+        },
+        "grass_103",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.730555+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        104,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            36170,
+            19,
+            -44041
+          ]
+        },
+        "grass_104",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.733156+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        105,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -36092,
+            21,
+            43934
+          ]
+        },
+        "grass_105",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.735743+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        106,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -30594,
+            19,
+            22868
+          ]
+        },
+        "grass_106",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.738363+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        107,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            30597,
+            21,
+            -22887
+          ]
+        },
+        "grass_107",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.740981+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        108,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -6110,
+            34,
+            10991
+          ]
+        },
+        "grass_108",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.743167+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        109,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -11683,
+            34,
+            5518
+          ]
+        },
+        "grass_109",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.745531+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        110,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -42127,
+            19,
+            35461
+          ]
+        },
+        "grass_110",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.747647+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        111,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            42189,
+            21,
+            -35842
+          ]
+        },
+        "grass_111",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.750276+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        112,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            6408,
+            34,
+            -12043
+          ]
+        },
+        "grass_112",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.752823+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        113,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            35741,
+            19,
+            -42200
+          ]
+        },
+        "grass_113",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.755236+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        114,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -35678,
+            21,
+            41941
+          ]
+        },
+        "grass_114",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.757600+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        115,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            4942,
+            34,
+            -10535
+          ]
+        },
+        "grass_115",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.759943+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        116,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            6339,
+            34,
+            -9158
+          ]
+        },
+        "grass_116",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.762533+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        117,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -43332,
+            19,
+            34338
+          ]
+        },
+        "grass_117",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.765239+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        118,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            43425,
+            21,
+            -34535
+          ]
+        },
+        "grass_118",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.767872+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        119,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -42696,
+            82,
+            37557
+          ]
+        },
+        "grass_119",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.770436+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        120,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            42700,
+            83,
+            -37885
+          ]
+        },
+        "grass_120",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.773102+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        121,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -43975,
+            19,
+            36456
+          ]
+        },
+        "grass_121",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.775749+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        122,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            44028,
+            21,
+            -36382
+          ]
+        },
+        "grass_122",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.778428+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        123,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -45538,
+            19,
+            34787
+          ]
+        },
+        "grass_123",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.781137+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        124,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            45656,
+            21,
+            -34830
+          ]
+        },
+        "grass_124",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.783730+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        125,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            7712,
+            34,
+            -8085
+          ]
+        },
+        "grass_125",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.786129+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        126,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            9119,
+            34,
+            -6345
+          ]
+        },
+        "grass_126",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.788551+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        127,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            10526,
+            34,
+            -5213
+          ]
+        },
+        "grass_127",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.791081+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        128,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            11940,
+            34,
+            -6418
+          ]
+        },
+        "grass_128",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.793032+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        129,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -23563,
+            19,
+            -1542
+          ]
+        },
+        "grass_129",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.795259+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        130,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            24014,
+            21,
+            2435
+          ]
+        },
+        "grass_130",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.797788+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        131,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -4217,
+            15,
+            -25190
+          ]
+        },
+        "grass_131",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.800457+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        132,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            37858,
+            19,
+            -42470
+          ]
+        },
+        "grass_132",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.802919+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        133,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -37807,
+            21,
+            42566
+          ]
+        },
+        "grass_133",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.805318+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        134,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            7815,
+            19,
+            -19490
+          ]
+        },
+        "grass_134",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.807671+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        135,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -7812,
+            20,
+            19472
+          ]
+        },
+        "grass_135",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.810096+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        136,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            8024,
+            33,
+            -21590
+          ]
+        },
+        "grass_136",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.812591+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        137,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -8021,
+            34,
+            21571
+          ]
+        },
+        "grass_137",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.815308+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        138,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            15307,
+            19,
+            -33406
+          ]
+        },
+        "grass_138",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.818037+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        139,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -15306,
+            21,
+            33387
+          ]
+        },
+        "grass_139",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.820623+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        140,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            17496,
+            19,
+            -33799
+          ]
+        },
+        "grass_140",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.823029+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        141,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -17529,
+            21,
+            33723
+          ]
+        },
+        "grass_141",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.824942+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateGrass",
+      "opcode": 325,
+      "parameters": [
+        142,
+        1,
+        {
+          "extension": 44,
+          "value": [
+            -3296,
+            10,
+            -29042
+          ]
+        },
+        "grass_142",
+        16
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.827691+00:00"
+    },
+    {
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyInitMapVisual",
+      "opcode": 409,
+      "parameters": [],
+      "timestamp_utc": "2026-10-15T12:01:35.831110+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 546,
+      "parameters": [
+        {
+          "extension": 43,
+          "value": "11"
+        },
+        [
+          1060,
+          1051,
+          1071,
+          1075,
+          1093,
+          1076
+        ]
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.900861+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 515,
+      "parameters": [
+        {
+          "extension": 43,
+          "value": "11"
+        },
+        "low_health_first",
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.925151+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 515,
+      "parameters": [
+        {
+          "extension": 43,
+          "value": "11"
+        },
+        "free_target_mod",
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.933531+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 515,
+      "parameters": [
+        {
+          "extension": 43,
+          "value": "11"
+        },
+        "cast_spell_by_rocker",
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.939267+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 515,
+      "parameters": [
+        {
+          "extension": 43,
+          "value": "11"
+        },
+        "accurate_select",
+        false
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.944954+00:00"
+    }
+  ]
+}

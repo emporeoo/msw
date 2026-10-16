@@ -1,5 +1,12 @@
 # Phase 5A development overrides
 
+Phase 7B adds `prepare.py combat-observe`, extending match-observe with read-only
+combat connect-reply and service-call names/routing observations. It changes no
+combat parameters, FSM, encryption or compression flags. Use
+analysis/phase7b-combat-login/device_session.py for fresh backup, staging, capture
+and verified restore. The dedicated gateway stops at PlayerLoginCombat; no client
+archive/native patch or combat bootstrap is added.
+
 Phase6C adds `prepare.py practice-observe`, retaining the proven guest/login/hall
 hooks and adding a read-only practice observer. It wraps original local entry,
 leave and NotifyServer calls and samples stage, roster, loading/game state,

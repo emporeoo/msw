@@ -1,0 +1,37 @@
+{
+  "classification": "CONFIRMED source and lock-01 live",
+  "method": "NotifyConfirmSelectHero",
+  "opcode": 1406,
+  "gate_index": 8,
+  "route": "IGateClient.notify_message",
+  "protobuf": "NotifyMessage field1 bytes",
+  "wrapper": "[EXT47(member_guid), {BIN select_hero: INT hero, BIN select_status: INT 2, BIN hero_info: MAP}, 1406]",
+  "one_way": true,
+  "confirmation_boolean": false,
+  "per_member_broadcast": true,
+  "cancel_allowed": false,
+  "period_effect": "none; completion checked on subsequent period update",
+  "sources": [
+    "33ca3459:NotifyPlayerConfirmSelectHero.RunNotify",
+    "e463b7d4:PlayerConfirmSelectHero",
+    "7bb86ac7:PackSelectHeroInfo",
+    "98534a45:NotifyConfirmSelectHero.RunNotify"
+  ],
+  "live_request": [
+    "4d53574c4f47494e30303031",
+    1001,
+    true
+  ],
+  "live_parameters": [
+    {
+      "extension": 47,
+      "guid": "4d53574c4f47494e30303031"
+    },
+    {
+      "select_hero": 1001,
+      "select_status": 2,
+      "hero_info": {}
+    }
+  ],
+  "timestamp_utc": "2026-10-15T06:26:04.381602+00:00"
+}

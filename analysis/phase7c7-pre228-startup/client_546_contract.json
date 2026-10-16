@@ -1,0 +1,39 @@
+{
+  "name": "NotifySetRecommendEquipments",
+  "opcode": 546,
+  "direction": "C->S",
+  "gate": 7,
+  "wrapper": "IGateSvr.notify_message NotifyMessage.message MessagePack",
+  "shape": [
+    "EXT43 unit ref (ASCII decimal guid)",
+    "ARRAY[int equipment proto ids]",
+    546
+  ],
+  "captured": [
+    {
+      "extension": 43,
+      "value": "11"
+    },
+    [
+      1060,
+      1051,
+      1071,
+      1075,
+      1093,
+      1076
+    ],
+    546
+  ],
+  "cause": "NotifySetMainUnit(246).RunNotify -> equip_visual.InitEquipmentRecommend -> EquipVisual.NotifySetRecommendEquipments",
+  "server_handler": "visual_notify.NotifySetRecommendEquipments.RunNotify -> equip_system.UnitSetRecommendEquips: unit.recommend_equips=equips; recommend_over=not equips",
+  "reply": null,
+  "gates_228": false,
+  "original_timing": "processed only after synchronous StartServerGame already sent 228",
+  "implementation": "validate main unit 11 + list of positive ints (<=32); store in temporary Pregame state; no reply; no SQL",
+  "live": {
+    "run": "pregame-02",
+    "applied": true,
+    "reply_sent": false
+  },
+  "classification": "CONFIRMED"
+}

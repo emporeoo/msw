@@ -1,0 +1,50 @@
+{
+  "classification": "CONFIRMED active online source and normalized bytecode; not sent live",
+  "name": "NotifyInitMapVisual",
+  "opcode": 409,
+  "direction": "S->C",
+  "gate": 8,
+  "protobuf": "NotifyMessage field1 bytes",
+  "wrapper": "[INT409]",
+  "parameters": [],
+  "msgpack_hex": "91cd0199",
+  "plain_frame_hex": "0800000008000a0491cd0199",
+  "absent_fields": [
+    "map_guid",
+    "map_name",
+    "scene",
+    "map_config",
+    "entities",
+    "units",
+    "players",
+    "faction",
+    "tick",
+    "time",
+    "seed",
+    "reconnect"
+  ],
+  "receiver": "NotifyInitMapVisual.RunNotify() -> MapVisual.MapInit(visual_env.map_name)",
+  "map_context": "existing223/225 map pvp_5v5_match_pre_com and installed data",
+  "visual_components": [
+    "SPAWN",
+    "RES_OCCUPY",
+    "MONSTER",
+    "BOOM"
+  ],
+  "effects": "construct visual components and invoke inherited empty Play_Init; BOOM constructor loads sound bank",
+  "explicit_client_ack": false,
+  "changes_client_step": false,
+  "changes_game_status": false,
+  "immediately_after_487": false,
+  "required_prior_source_actions": [
+    "CoreGameUpdate readiness -> PLAYING/ticks reset",
+    "NotifyTickTimeSync235",
+    "CreateActorForPlayer/NotifyCreateActor222",
+    "AI waypoint/statistic initialization",
+    "CreateHeroForPlayer",
+    "CreateBuildings",
+    "InitGrasses"
+  ],
+  "live_send_enabled": false,
+  "scope_stop": "Required startup synchronization and spawning precede409 and are forbidden by this prompt"
+}

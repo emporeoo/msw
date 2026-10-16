@@ -237,6 +237,80 @@
         }
       ],
       "enums": []
+    },
+    "ServiceId": {
+      "name": "ServiceId",
+      "fields": [
+        {
+          "name": "service_type",
+          "number": 1,
+          "label": 2,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        },
+        {
+          "name": "service_guid",
+          "number": 2,
+          "label": 1,
+          "type": 5,
+          "type_name": null,
+          "default": "0"
+        },
+        {
+          "name": "id",
+          "number": 3,
+          "label": 1,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "enums": []
+    },
+    "NotifyMessage": {
+      "name": "NotifyMessage",
+      "fields": [
+        {
+          "name": "message",
+          "number": 1,
+          "label": 2,
+          "type": 12,
+          "type_name": null,
+          "default": null
+        }
+      ],
+      "enums": []
+    },
+    "ServiceMessage": {
+      "name": "ServiceMessage",
+      "fields": [
+        {
+          "name": "entity_msg",
+          "number": 1,
+          "label": 2,
+          "type": 11,
+          "type_name": ".mobile.server.EntityMessage",
+          "default": null
+        },
+        {
+          "name": "service_id",
+          "number": 2,
+          "label": 1,
+          "type": 11,
+          "type_name": ".mobile.server.ServiceId",
+          "default": null
+        },
+        {
+          "name": "hash_key",
+          "number": 3,
+          "label": 1,
+          "type": 5,
+          "type_name": null,
+          "default": "0"
+        }
+      ],
+      "enums": []
     }
   },
   "services": {

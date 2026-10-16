@@ -1,0 +1,168 @@
+{
+  "map_name": "pvp_5v5_match_pre_com",
+  "event_name": "5v5_marvel",
+  "combat_vx_time": 8000,
+  "combat_vx": 1,
+  "rule_id": "sync_5v5_basic_com",
+  "quanshui_triggers": [
+    [
+      -500,
+      -500,
+      70,
+      1,
+      [
+        100025
+      ]
+    ],
+    [
+      500,
+      500,
+      70,
+      2,
+      [
+        100025
+      ]
+    ]
+  ],
+  "quanshui_has_sfx": false,
+  "map_spell_f1": [
+    10016
+  ],
+  "map_spell_f2": [],
+  "send_gold_sec": null,
+  "boss_events": [
+    {
+      "event_id": 10007,
+      "spawn_id": 5102,
+      "sub_type": 52,
+      "special_type": 1,
+      "start_sec": 390000,
+      "expire": 398000,
+      "next_spawn_time": 398000,
+      "countdown_sec": 60000,
+      "immediate_countdown": false
+    },
+    {
+      "event_id": 10008,
+      "spawn_id": 5104,
+      "sub_type": 51,
+      "special_type": 2,
+      "start_sec": 240000,
+      "expire": 248000,
+      "next_spawn_time": 248000,
+      "countdown_sec": 60000,
+      "immediate_countdown": false
+    },
+    {
+      "event_id": 10009,
+      "spawn_id": 5105,
+      "sub_type": 51,
+      "special_type": 3,
+      "start_sec": 1200000,
+      "expire": 1208000,
+      "next_spawn_time": 1208000,
+      "countdown_sec": 60000,
+      "immediate_countdown": false
+    }
+  ],
+  "helper_units": [
+    {
+      "source": "MapBuildingBoom.LearnBoomSpell",
+      "unit_id": 4086,
+      "faction": 1,
+      "x": 999,
+      "z": 999,
+      "rotate_y": 1,
+      "sub_type": 67,
+      "unit_type": 6,
+      "default_immune_effect": 102,
+      "atk1": null
+    },
+    {
+      "source": "MapBuildingBoom.LearnBoomSpell",
+      "unit_id": 4099,
+      "faction": 2,
+      "x": 999,
+      "z": 999,
+      "rotate_y": 1,
+      "sub_type": 67,
+      "unit_type": 6,
+      "default_immune_effect": 102,
+      "atk1": null
+    },
+    {
+      "source": "RuleSystem.InitGameStart God_Id",
+      "unit_id": 2085,
+      "faction": 0,
+      "x": 999,
+      "z": 999,
+      "rotate_y": 1,
+      "sub_type": 67,
+      "unit_type": 6,
+      "default_immune_effect": 102,
+      "atk1": 205100
+    }
+  ],
+  "unit_templates": {
+    "4086": {
+      "base": {
+        "2": 0,
+        "7": 2,
+        "10": 6,
+        "8": 67,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "6": {
+          "0": false,
+          "1": 0
+        }
+      },
+      "mods": {
+        "15": 0
+      },
+      "summoner_spells": []
+    },
+    "4099": {
+      "base": {
+        "2": 0,
+        "7": 2,
+        "10": 6,
+        "8": 67,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "6": {
+          "0": false,
+          "1": 0
+        }
+      },
+      "mods": {
+        "15": 0
+      },
+      "summoner_spells": []
+    },
+    "2085": {
+      "base": {
+        "2": 9999900,
+        "7": 2,
+        "10": 6,
+        "8": 67,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "6": {
+          "0": false,
+          "1": 0
+        }
+      },
+      "mods": {
+        "6": 99999000,
+        "1": 0,
+        "8": 99999000,
+        "15": 0
+      },
+      "summoner_spells": []
+    }
+  }
+}

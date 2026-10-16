@@ -1,0 +1,316 @@
+[
+  {
+    "stem": "61ccb70a",
+    "method": ".<module>.CoreGameUpdate",
+    "arguments": [
+      "delta_time",
+      "cur_tick",
+      "include_playing"
+    ],
+    "argcount": 3,
+    "pyc_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+  },
+  {
+    "stem": "61ccb70a",
+    "method": ".<module>.CoreGameUpdateFrame",
+    "arguments": [
+      "delta_time"
+    ],
+    "argcount": 1,
+    "pyc_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+  },
+  {
+    "stem": "916b9d2b",
+    "method": ".<module>.CombatSystem.StartServerGame",
+    "arguments": [
+      "self",
+      "is_sync_mode"
+    ],
+    "argcount": 2,
+    "pyc_sha256": "f37284d85f54ae90f3c714e790c6c0d809747031823a252986a26adc5e515cdf"
+  },
+  {
+    "stem": "b5abcd99",
+    "method": ".<module>.NotifyInitMapVisual.RunNotify",
+    "arguments": [],
+    "argcount": 0,
+    "pyc_sha256": "f86aa4356c8bd345d682995251d79f44c3e692e2792e63473eaaa0f85036a322"
+  },
+  {
+    "stem": "b5abcd99",
+    "method": ".<module>.NotifyTickTimeSync.RunNotify",
+    "arguments": [
+      "server_tick_time",
+      "sync_list",
+      "is_force",
+      "multi_tick_times"
+    ],
+    "argcount": 4,
+    "pyc_sha256": "f86aa4356c8bd345d682995251d79f44c3e692e2792e63473eaaa0f85036a322"
+  },
+  {
+    "stem": "f5eb33f9",
+    "method": ".<module>.ActorSystem.CreateActor",
+    "arguments": [
+      "self",
+      "guid",
+      "player_guid",
+      "faction",
+      "player_name",
+      "is_computer",
+      "is_pc_engine",
+      "select_hero_id",
+      "avatar_info",
+      "is_notify",
+      "main_unit_guid"
+    ],
+    "argcount": 11,
+    "pyc_sha256": "5bfc6d49c25ab726f4b6f93941c84c66699505ae2e339ab5e82e3bd8ad7b57ba"
+  },
+  {
+    "stem": "f5eb33f9",
+    "method": ".<module>.ActorSystem.CreateActorForPlayer",
+    "arguments": [
+      "self"
+    ],
+    "argcount": 1,
+    "pyc_sha256": "5bfc6d49c25ab726f4b6f93941c84c66699505ae2e339ab5e82e3bd8ad7b57ba"
+  },
+  {
+    "stem": "f5eb33f9",
+    "method": ".<module>.ActorSystem.CreateActorWithBattleMember",
+    "arguments": [
+      "self",
+      "member"
+    ],
+    "argcount": 2,
+    "pyc_sha256": "5bfc6d49c25ab726f4b6f93941c84c66699505ae2e339ab5e82e3bd8ad7b57ba"
+  },
+  {
+    "stem": "e79e8312",
+    "method": ".<module>.NotifyCreateActor.PackParms",
+    "arguments": [
+      "actor"
+    ],
+    "argcount": 1,
+    "pyc_sha256": "6ab18f5ba13a33b356c33187f57a130ae03101b243da388f28fd2e4cdb6bb390"
+  },
+  {
+    "stem": "e79e8312",
+    "method": ".<module>.NotifyCreateActor.UnpackParms",
+    "arguments": [
+      "guid",
+      "player_guid",
+      "faction",
+      "player_name",
+      "is_computer",
+      "is_pc_engine",
+      "select_hero_id"
+    ],
+    "argcount": 7,
+    "pyc_sha256": "6ab18f5ba13a33b356c33187f57a130ae03101b243da388f28fd2e4cdb6bb390"
+  },
+  {
+    "stem": "93d8a3c6",
+    "method": ".<module>.GuidMgr.NewGuid",
+    "arguments": [
+      "self"
+    ],
+    "argcount": 1,
+    "pyc_sha256": "6d2a6e427ff9910a621d79aa45cda331558362436f08c77bbc3f90571b09a2f8"
+  },
+  {
+    "stem": "6832c884",
+    "method": ".<module>.UnitSystem.CreateServerUnit",
+    "arguments": [
+      "self",
+      "unit_id",
+      "faction",
+      "pos_x",
+      "pos_z",
+      "rotate_y",
+      "actor",
+      "spawn_event_id",
+      "born_sfx",
+      "learn_spell",
+      "replace_guid",
+      "sub_type",
+      "skin_id",
+      "master",
+      "ctrl_type",
+      "ori_unit_id",
+      "blood_type",
+      "is_play_born_anim",
+      "guid",
+      "extra_info",
+      "tile_id",
+      "need_head_ui",
+      "hero_data",
+      "autocard_battle_pos"
+    ],
+    "argcount": 24,
+    "pyc_sha256": "d9f68c3b6a39869f464af156e45d0322a34438a38761413ed2beee92c2100a2c"
+  },
+  {
+    "stem": "6832c884",
+    "method": ".<module>.UnitSystem.CreateHeroForPlayer",
+    "arguments": [
+      "self"
+    ],
+    "argcount": 1,
+    "pyc_sha256": "d9f68c3b6a39869f464af156e45d0322a34438a38761413ed2beee92c2100a2c"
+  },
+  {
+    "stem": "01913d0a",
+    "method": ".<module>.NotifyCreateUnit.PackParms",
+    "arguments": [
+      "unit",
+      "pos_x",
+      "pos_z",
+      "rotate_y",
+      "visible_dict",
+      "born_sfx",
+      "summoner_spells",
+      "replace_guid",
+      "sub_type",
+      "skin_id",
+      "master",
+      "ori_unit_id",
+      "is_play_born_anim",
+      "tile_id",
+      "need_head_ui"
+    ],
+    "argcount": 15,
+    "pyc_sha256": "86ae3884d395cba001baa344d30dc5b3dea7eb18e8255e2a92f1d3b52f9a4f17"
+  },
+  {
+    "stem": "01913d0a",
+    "method": ".<module>.NotifyCreateUnit.UnpackParms",
+    "arguments": [
+      "guid",
+      "unit_id",
+      "faction",
+      "pos_x",
+      "pos_z",
+      "rotate_y",
+      "visible_dict",
+      "base_data",
+      "mod_data",
+      "ignore_mapper",
+      "actor_guid",
+      "born_sfx",
+      "summoner_spells",
+      "replace_guid",
+      "sub_type",
+      "skin_id",
+      "master_guid",
+      "ori_unit_id",
+      "is_play_born_anim",
+      "tile_id",
+      "need_head_ui"
+    ],
+    "argcount": 21,
+    "pyc_sha256": "86ae3884d395cba001baa344d30dc5b3dea7eb18e8255e2a92f1d3b52f9a4f17"
+  },
+  {
+    "stem": "01913d0a",
+    "method": ".<module>.NotifySetMainUnit.RunNotify",
+    "arguments": [
+      "unit",
+      "is_rebuild",
+      "is_refresh_spell_ui"
+    ],
+    "argcount": 3,
+    "pyc_sha256": "86ae3884d395cba001baa344d30dc5b3dea7eb18e8255e2a92f1d3b52f9a4f17"
+  },
+  {
+    "stem": "01913d0a",
+    "method": ".<module>.NotifyBuildingStartDelayShow.RunNotify",
+    "arguments": [
+      "building_data_list"
+    ],
+    "argcount": 1,
+    "pyc_sha256": "86ae3884d395cba001baa344d30dc5b3dea7eb18e8255e2a92f1d3b52f9a4f17"
+  },
+  {
+    "stem": "59510414",
+    "method": ".<module>.CombatUnit.PackBaseData",
+    "arguments": [
+      "self"
+    ],
+    "argcount": 1,
+    "pyc_sha256": "fd18ac39f22ba53750047ea2e8f590a0709fae3518f52638c081e1334c112693"
+  },
+  {
+    "stem": "59510414",
+    "method": ".<module>.CombatUnit.UnpackBaseData",
+    "arguments": [
+      "self",
+      "ori_data"
+    ],
+    "argcount": 2,
+    "pyc_sha256": "fd18ac39f22ba53750047ea2e8f590a0709fae3518f52638c081e1334c112693"
+  },
+  {
+    "stem": "0fed64ac",
+    "method": ".<module>.ModComponent.PackModData",
+    "arguments": [
+      "self"
+    ],
+    "argcount": 1,
+    "pyc_sha256": "3b4d15612603fe48871bb219e2f3fd7515661f0d0491a48726c2f6942374459d"
+  },
+  {
+    "stem": "1a331826",
+    "method": ".<module>.BuildingSystem.CreateBuildings",
+    "arguments": [
+      "self"
+    ],
+    "argcount": 1,
+    "pyc_sha256": "46827dd406f676d39c56f10449fb9c422bf06509a57bb01c823e533b632307a0"
+  },
+  {
+    "stem": "0e90aec8",
+    "method": ".<module>.GrassSystem.InitGrasses",
+    "arguments": [
+      "self"
+    ],
+    "argcount": 1,
+    "pyc_sha256": "17418dc6d98d62c2a13e86ab5d9e83f29aa03a1c0a4512ff3aa9e1b6f31a9167"
+  },
+  {
+    "stem": "0e90aec8",
+    "method": ".<module>.GrassSystem.CreateGrass",
+    "arguments": [
+      "self",
+      "grass_id",
+      "grass_type",
+      "grass_pos",
+      "proto_id",
+      "radius",
+      "is_notify"
+    ],
+    "argcount": 7,
+    "pyc_sha256": "17418dc6d98d62c2a13e86ab5d9e83f29aa03a1c0a4512ff3aa9e1b6f31a9167"
+  },
+  {
+    "stem": "d3eb7bf7",
+    "method": ".<module>.MapSystem.MapInit",
+    "arguments": [
+      "self",
+      "map_name"
+    ],
+    "argcount": 2,
+    "pyc_sha256": "ee8d637ffbd01b2ea3eb7e96c7a10b4d38dde36c8227f27487630ad2705ab6f6"
+  },
+  {
+    "stem": "46d3aa69",
+    "method": ".<module>.MapVisual.MapInit",
+    "arguments": [
+      "self",
+      "map_name"
+    ],
+    "argcount": 2,
+    "pyc_sha256": "ce8fc449bcfeeae4ffe5b708855b38e6d083be50cfe1dfadc1dedc2800f05ad4"
+  }
+]

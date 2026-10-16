@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 EXPECTED_PROBE = b'\x01' + bytes(21)
 
 
-def run(bind, port, out, duration, observation, traffic_origin, account_avatar=False, become_player=False, login_bootstrap=False, login_success=False, hall_bootstrap=False, hall_passive=False, persistent=None, practice=False, match=None, combat_tail=20):
+def run(bind, port, out, duration, observation, traffic_origin, account_avatar=False, become_player=False, login_bootstrap=False, login_success=False, hall_bootstrap=False, hall_passive=False, persistent=None, practice=False, match=None, combat_tail=20, combat_factory=None):
     out.mkdir(parents=True, exist_ok=False)
     start = time.monotonic_ns()
     events = (out / 'events.jsonl').open('w', encoding='utf8', buffering=1)
@@ -85,7 +85,9 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
                                     dict(stage=stage, endpoint=CombatEndpoint(1, bind, combat_port)))
         experiment = experiment_class(out, emit, save, send, send_pair, repository, bridge.credential)
     combat = None
-    if match:
+    if combat_factory:
+        combat = combat_factory(experiment, emit, save)
+    elif match:
         from .combat_capture import CombatCapture
         combat = CombatCapture(bind, match[1], emit, save)
 
@@ -107,6 +109,11 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
             combat.open(selector)
         done = False
         while not done and time.monotonic() < stop_at:
+            if combat_factory:
+                combat_reason = combat.poll()
+                if combat_reason:
+                    reason = combat_reason
+                    break
             proof_path = out / 'connected.json'
             if become_player and promotion_response is not None and order.state == 'PROMOTION_SENT' and (out / 'promoted.json').exists():
                 order.confirm_promoted(json.loads((out / 'promoted.json').read_text()))
@@ -163,7 +170,7 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
             for key, _ in selector.select(min(.25, max(0, stop_at - time.monotonic()))):
                 sock, kind = key.fileobj, key.data
                 if kind.startswith('combat'):
-                    if combat.handle(selector, sock, kind):
+                    if combat.handle(selector, sock, kind) and not combat_factory:
                         # Phase 7A boundary: first combat frame; observe retries briefly, never reply.
                         stop_at = min(stop_at, time.monotonic() + combat_tail)
                         reason = 'first_combat_packet_captured'
@@ -247,7 +254,7 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
                     break
         if hall_bootstrap and reply_sent_at is not None and not done and time.monotonic() >= stop_at:
             reason = 'hall_observation_complete'
-        if combat and combat.first_frame and not done:
+        if combat and combat.first_frame and not done and not combat_factory:
             reason = 'first_combat_packet_captured'
         if reply_sent_at is not None and reason == 'duration_expired':
             reason = ('post_promotion_observation_complete' if promotion_response else
@@ -267,6 +274,8 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
             experiment.close()
         if combat:
             combat.close()
+        if combat_factory and combat.stop_reason:
+            emit('combat_boundary_retained', transport_stop_reason=reason)
         emit('stopped', reason=reason)
         save('post_reply_capture.json', {'traffic_origin': traffic_origin, 'stop_reason': reason,
              'frames': post, 'chunks_after_reply': [c for c in chunks if c['after_reply']],
@@ -291,6 +300,7 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
                           'response_count': int(response is not None) + int(entity_response is not None) + int(promotion_response is not None) + (experiment.sent_count if experiment else 0), 'traffic_origin': traffic_origin,
                           'gateway_state': order.state,
                           'login_state': experiment.flow.state if experiment else None,
+                          'combat_boundary': combat.stop_reason if combat_factory else None,
                           'tcp_chunks': chunks})
         for sock in (client, udp, tcp):
             if sock is not None:
@@ -298,7 +308,12 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
         selector.close()
         events.close()
     success = response is not None and (not account_avatar or entity_response is not None) and (not become_player or promotion_response is not None)
-    return 0 if success and (reason in ('first_combat_packet_captured', 'hall_observation_complete', 'next_rpc_captured', 'post_login_boundary_captured', 'lobby_boundary_observed', 'post_reply_observation_complete', 'post_create_observation_complete', 'post_promotion_observation_complete') or become_player and reason == 'client_closed' and order.state == 'ACCOUNT_PROMOTED') else 1
+    if combat_factory and combat.stop_reason in ('player_login_combat_captured', 'battle_bootstrap_sent',
+                                               'human_lock_accepted', 'first_loading_request_captured',
+                                               'loading_completion_captured', 'map_init_dependency_captured',
+                                               'initial_tick_sync_sent', 'startup_actors_sent', 'map_visual_init_sent'):
+        return 0 if success else 1
+    return 0 if success and (reason in ('combat_handshake_observed', 'player_login_combat_captured', 'first_combat_packet_captured', 'hall_observation_complete', 'next_rpc_captured', 'post_login_boundary_captured', 'lobby_boundary_observed', 'post_reply_observation_complete', 'post_create_observation_complete', 'post_promotion_observation_complete') or become_player and reason == 'client_closed' and order.state == 'ACCOUNT_PROMOTED') else 1
 
 
 def main():

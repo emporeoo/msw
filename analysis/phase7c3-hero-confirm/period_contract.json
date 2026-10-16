@@ -1,0 +1,25 @@
+{
+  "opcode": 1402,
+  "method": "NotifyUpdatePeriod",
+  "gate_index": 8,
+  "route": "IGateClient.notify_message",
+  "wrapper": "[select_period,period_info,1402]",
+  "waiting": {
+    "period": 1,
+    "left_duration": 0
+  },
+  "selection": {
+    "period": 3,
+    "left_duration": 45000,
+    "active_player_list": "all ten roster GUIDs as BIN"
+  },
+  "wire_types": {
+    "keys": "BIN",
+    "guids": "BIN",
+    "period": "INT",
+    "left_duration": "INT relative milliseconds"
+  },
+  "client_member_status_before_1405": 0,
+  "server_member_status": 1,
+  "loading_implemented": false
+}

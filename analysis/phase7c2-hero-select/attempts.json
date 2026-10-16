@@ -1,0 +1,55 @@
+[
+  {
+    "attempt": "passive-01",
+    "starting_state": "retained player2 HallUI -> PvE Clash Easy -> Accept",
+    "roster": "one human, prior phase bootstrap unchanged",
+    "ai": "none",
+    "hero_select_info": null,
+    "hypothesis": "INITCOMBAT waits for an explicit server selection edge",
+    "exact_change": "none; use existing bootstrap stage",
+    "expected": "INITCOMBAT with no natural selection request",
+    "actual": "INITCOMBAT2; only CombatPing and voice metadata; 20s observation",
+    "blocker": null,
+    "conclusion": "no hidden roster/selection request precedes 1400"
+  },
+  {
+    "attempt": "select-02",
+    "starting_state": "fresh retained-player original PvE Easy path",
+    "roster": "one human position1, four allied AI, five enemy AI",
+    "ai": "ephemeral AI2 ai_fill_ ObjectId-shaped GUIDs",
+    "hero_select_info": "aitrain NORMAL1 NONE0, pool91, human permission87 value0",
+    "hypothesis": "core-filled roster and 1400 activate original selection UI",
+    "exact_change": "source-backed roster and one 1400 notification",
+    "expected": "SELECTHERO3 and complete hero UI",
+    "actual": "SELECTHERO3 model reached; panel_team initialization raises missing group_info KeyError",
+    "first_selection_request": null,
+    "blocker": "panel_utils.InitItemHead direct group membership lookup",
+    "conclusion": "partial UI is insufficient; add only source-required group_info"
+  },
+  {
+    "attempt": "select-03",
+    "starting_state": "fresh retained-player original PvE Easy path",
+    "roster": "same one human and nine ephemeral AI",
+    "hero_select_info": "unchanged 1400 payload",
+    "hypothesis": "group_info fixes original panel initialization",
+    "exact_change": "223 game_info.group_info = {existing group:[existing human]}",
+    "expected": "complete hero catalogue and one tile request",
+    "actual": "complete original hero catalogue, no initialization traceback; delayed SDK privacy overlay blocked tile input before 90s observer deadline",
+    "first_selection_request": null,
+    "blocker": "local observation deadline and external native overlay",
+    "conclusion": "selection contract accepted; repeat same payload with longer observation"
+  },
+  {
+    "attempt": "select-04",
+    "starting_state": "fresh retained-player original PvE Easy path",
+    "roster": "same one human and nine ephemeral AI",
+    "hero_select_info": "unchanged 1400 payload",
+    "hypothesis": "allowing time to dismiss delayed SDK overlay exposes the original tile request",
+    "exact_change": "local observation deadline90s ->300s; no payload or selection timer change",
+    "expected": "capture first genuine hero tile request, then stop",
+    "actual": "SELECTHERO3, original catalogue and ten members; one Captain America tile click captured gate7/opcode1452 [human_guid,1001,false]; no ack, lock or loading",
+    "first_selection_request": "NotifyPlayerSelectHero1452 at 2026-10-15T04:48:56.221710+00:00",
+    "blocker": null,
+    "conclusion": "phase complete at the first original selection request"
+  }
+]

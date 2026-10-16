@@ -1,0 +1,337 @@
+{
+  "source": "MapSystem.MapInit components (CPython2.7 dict order) then StartServerGame subsystems",
+  "steps": [
+    {
+      "step": "spawn.Play_Init",
+      "kind": "server-only",
+      "opcodes": [],
+      "deferred": "event subscription, 44 soldier spawn events (first wave at 38s)"
+    },
+    {
+      "step": "monster.Play_Init",
+      "kind": "client-facing",
+      "opcodes": [
+        591,
+        556,
+        591,
+        556,
+        591,
+        556
+      ],
+      "deferred": "spawn/mark timers, countdown timers, _PartMonsterEvent coroutine"
+    },
+    {
+      "step": "res_buffer.Play_Init",
+      "kind": "server-only",
+      "opcodes": [],
+      "deferred": "returns: event_name is not yule"
+    },
+    {
+      "step": "res_occupy.Play_Init",
+      "kind": "server-only",
+      "opcodes": [],
+      "deferred": "returns: event_name is not yule"
+    },
+    {
+      "step": "building_boom.Play_Init",
+      "kind": "static-unit",
+      "opcodes": [
+        245,
+        245
+      ],
+      "deferred": "kill subscription, spell208001 learn, NotifyAddImmune102"
+    },
+    {
+      "step": "river.Play_Init",
+      "kind": "server-only",
+      "opcodes": [],
+      "deferred": "river speed-buff configuration"
+    },
+    {
+      "step": "trigger.InitMapQuanshuiTrigger",
+      "kind": "server-only",
+      "opcodes": [],
+      "deferred": "two spring trigger circles; no sfx key"
+    },
+    {
+      "step": "building.InitMapFactionSpell",
+      "kind": "deferred-gameplay",
+      "opcodes": [],
+      "deferred": "F1 base spell10016: buff100161 + 2s soldier timer"
+    },
+    {
+      "step": "rule.InitGameStart",
+      "kind": "static-unit",
+      "opcodes": [
+        245
+      ],
+      "deferred": "NotifyAddImmune102, game-over timer; no send_gold_sec"
+    },
+    {
+      "step": "worldview_sound.WorldViewSoundSystemStart",
+      "kind": "server-only",
+      "opcodes": [],
+      "deferred": "switch IS_USE_WORLD_VIEW_SOUND False"
+    },
+    {
+      "step": "dynamic_data.GameStart_DynamicSys",
+      "kind": "deferred-recurring",
+      "opcodes": [],
+      "deferred": "10s GlobalStatisticTimer coroutine"
+    },
+    {
+      "step": "gaming_mvp.GamingMvpSystemStart",
+      "kind": "server-only",
+      "opcodes": [],
+      "deferred": "show_gaming_mvp flag only"
+    },
+    {
+      "step": "hero_interact.HeroInteractSystemStart",
+      "kind": "server-only",
+      "opcodes": [],
+      "deferred": "interaction manager construction"
+    }
+  ],
+  "packets": [
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.934202+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyInitMapVisual",
+      "opcode": 409,
+      "parameters": [],
+      "plain_frame_hex": "0800000008000a0491cd0199"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.940193+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdateSpawnEventStatus",
+      "opcode": 591,
+      "parameters": [
+        10007,
+        52,
+        398000,
+        5102
+      ],
+      "plain_frame_hex": "1400000008000a1095cd271734ce000612b0cd13eecd024f"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.942567+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyAddBossUnbornHead",
+      "opcode": 556,
+      "parameters": [
+        5102,
+        10007
+      ],
+      "plain_frame_hex": "0e00000008000a0a93cd13eecd2717cd022c"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.944958+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdateSpawnEventStatus",
+      "opcode": 591,
+      "parameters": [
+        10008,
+        51,
+        248000,
+        5104
+      ],
+      "plain_frame_hex": "1400000008000a1095cd271833ce0003c8c0cd13f0cd024f"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.947275+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyAddBossUnbornHead",
+      "opcode": 556,
+      "parameters": [
+        5104,
+        10008
+      ],
+      "plain_frame_hex": "0e00000008000a0a93cd13f0cd2718cd022c"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.949183+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdateSpawnEventStatus",
+      "opcode": 591,
+      "parameters": [
+        10009,
+        51,
+        1208000,
+        5105
+      ],
+      "plain_frame_hex": "1400000008000a1095cd271933ce00126ec0cd13f1cd024f"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.951154+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyAddBossUnbornHead",
+      "opcode": 556,
+      "parameters": [
+        5105,
+        10009
+      ],
+      "plain_frame_hex": "0e00000008000a0a93cd13f1cd2719cd022c"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.953198+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        63,
+        4086,
+        1,
+        999.0,
+        999.0,
+        1.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 67,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "plain_frame_hex": "4400000008000a40dc00163fcd0ff601ca4479c000ca4479c000ca3f80000092c3c388020007020a0608430cc011001200068200c20100810f00c200c390c0c000c000c300c3ccf5"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.955259+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        64,
+        4099,
+        2,
+        999.0,
+        999.0,
+        1.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 67,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "plain_frame_hex": "4400000008000a40dc001640cd100302ca4479c000ca4479c000ca3f80000092c3c388020007020a0608430cc011001200068200c20100810f00c200c390c0c000c000c300c3ccf5"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.957487+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        65,
+        2085,
+        0,
+        999.0,
+        999.0,
+        1.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 9999900,
+          "7": 2,
+          "10": 6,
+          "8": 67,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 99999000,
+          "1": 0,
+          "8": 99999000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "plain_frame_hex": "5600000008000a52dc001641cd082500ca4479c000ca4479c000ca3f80000092c3c38802ce0098961c07020a0608430cc011001200068200c201008406ce05f5dd18010008ce05f5dd180f00c200c390c0c000c000c300c3ccf5"
+    }
+  ],
+  "boundary": {
+    "missing_prerequisites": [],
+    "next_source_action": "NotifyAll(NotifyStartGameGo) opcode228",
+    "start_game_go_plain_frame_hex": "0700000008000a0391cce4",
+    "start_game_go_sent": false
+  }
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "attempt": "tick-01",
+    "stage": "tick",
+    "hypothesis": "Validate only the initial235 after genuine readiness",
+    "enabled_new_startup_opcodes": [
+      235
+    ],
+    "source_order": "487 -> later readiness poll -> PLAYING4/ticks0 ->235 ->actors222 ->heroes245/human246 ->buildings245/350 ->grass325 ->409",
+    "valid_combat_session": true,
+    "actor_count": 0,
+    "hero_count": 0,
+    "registered_client_units": 0,
+    "first_timestamp": "2026-10-15T08:58:51.771761+00:00",
+    "last_timestamp": "2026-10-15T09:10:05.469456+00:00",
+    "gateway_stop": "initial_tick_sync_sent",
+    "runtime_state": "WAITING5/game LOADING3/VS100%",
+    "blocker": null,
+    "exact_change": "one initial235",
+    "expected": "accept enabled stages without traceback; no228 or recurring sync",
+    "actual": "initial235 receiver/state accepted; stop before actors",
+    "conclusion": "checkpoint accepted"
+  },
+  {
+    "attempt": "actors-02",
+    "stage": "actors",
+    "hypothesis": "Validate ten actors after the proven235",
+    "enabled_new_startup_opcodes": [
+      235,
+      222
+    ],
+    "source_order": "487 -> later readiness poll -> PLAYING4/ticks0 ->235 ->actors222 ->heroes245/human246 ->buildings245/350 ->grass325 ->409",
+    "valid_combat_session": false,
+    "actor_count": 0,
+    "hero_count": 0,
+    "registered_client_units": 0,
+    "first_timestamp": "2026-10-15T09:11:00.402193+00:00",
+    "last_timestamp": "2026-10-15T09:11:00.402193+00:00",
+    "gateway_stop": "hall_observation_complete",
+    "runtime_state": "hall setup only",
+    "blocker": "interrupted approval review; hall timed out before combat",
+    "exact_change": "only add ten222",
+    "expected": "accept enabled stages without traceback; no228 or recurring sync",
+    "actual": "interrupted approval review; hall timed out before combat",
+    "conclusion": "new startup behavior not reached"
+  },
+  {
+    "attempt": "actors-03",
+    "stage": "actors",
+    "hypothesis": "Retry ten-actor checkpoint",
+    "enabled_new_startup_opcodes": [
+      235,
+      222
+    ],
+    "source_order": "487 -> later readiness poll -> PLAYING4/ticks0 ->235 ->actors222 ->heroes245/human246 ->buildings245/350 ->grass325 ->409",
+    "valid_combat_session": false,
+    "actor_count": 0,
+    "hero_count": 0,
+    "registered_client_units": 0,
+    "first_timestamp": "2026-10-15T11:17:01.355919+00:00",
+    "last_timestamp": "2026-10-15T11:17:01.355919+00:00",
+    "gateway_stop": "hall_observation_complete",
+    "runtime_state": "hall setup only",
+    "blocker": "offline source work outlasted hall observation; no combat",
+    "exact_change": "only add ten222",
+    "expected": "accept enabled stages without traceback; no228 or recurring sync",
+    "actual": "offline source work outlasted hall observation; no combat",
+    "conclusion": "new startup behavior not reached"
+  },
+  {
+    "attempt": "actors-04",
+    "stage": "actors",
+    "hypothesis": "Use prompt original UI controls and validate all ten actors",
+    "enabled_new_startup_opcodes": [
+      235,
+      222
+    ],
+    "source_order": "487 -> later readiness poll -> PLAYING4/ticks0 ->235 ->actors222 ->heroes245/human246 ->buildings245/350 ->grass325 ->409",
+    "valid_combat_session": true,
+    "actor_count": 10,
+    "hero_count": 0,
+    "registered_client_units": 0,
+    "first_timestamp": "2026-10-15T11:41:57.403952+00:00",
+    "last_timestamp": "2026-10-15T11:50:00.687668+00:00",
+    "gateway_stop": "startup_actors_sent",
+    "runtime_state": "WAITING5/game LOADING3/VS100%",
+    "blocker": null,
+    "exact_change": "only add ten222",
+    "expected": "accept enabled stages without traceback; no228 or recurring sync",
+    "actual": "ten222 receiver completions; all ten runtime associations accepted",
+    "conclusion": "checkpoint accepted"
+  },
+  {
+    "attempt": "mapinit-05",
+    "stage": "mapinit",
+    "hypothesis": "Add exact static constructor packets then409 and stop",
+    "enabled_new_startup_opcodes": [
+      235,
+      222,
+      245,
+      246,
+      350,
+      325,
+      409
+    ],
+    "source_order": "487 -> later readiness poll -> PLAYING4/ticks0 ->235 ->actors222 ->heroes245/human246 ->buildings245/350 ->grass325 ->409",
+    "valid_combat_session": true,
+    "actor_count": 10,
+    "hero_count": 10,
+    "registered_client_units": 50,
+    "first_timestamp": "2026-10-15T11:56:19.472188+00:00",
+    "last_timestamp": "2026-10-15T12:01:56.034473+00:00",
+    "gateway_stop": "map_visual_init_sent",
+    "runtime_state": "WAITING5/game LOADING3/VS100%",
+    "blocker": null,
+    "exact_change": "only add static construction and409",
+    "expected": "accept enabled stages without traceback; no228 or recurring sync",
+    "actual": "52 unit,100 grass and409 receiver completions; four map components; capture546/515",
+    "conclusion": "checkpoint accepted"
+  }
+]

@@ -1,0 +1,587 @@
+{
+  "methods": 55,
+  "checks": {
+    "StartServerGame order": true,
+    "StartServerGame has no yield": true,
+    "MapInit sends409 before component construction": true,
+    "MapInit 5v5 tuple includes BOOM and RIVER": true,
+    "monster _InitEvent: FirstSpawn before NotifyAddBossUnbornHead": true,
+    "TriggerSpawn: NewTimer then SyncSpawnEventStatus, countdown timer only if needed": true,
+    "SyncSpawnEventStatus emits591": true,
+    "2cdf5ef7 Play_Init gated on yule": true,
+    "7db6d234 Play_Init gated on yule": true,
+    "Boom creates4086 then4099 then learns spell": true,
+    "CreateServerUnit: 245 before main-unit246, passive, immune": true,
+    "Rule InitGameStart: God unit then gold then gameover timer": true,
+    "spellLearnBySpellId has no notification": true,
+    "246 receiver: equipment recommendation before RefreshBattleSetting": true,
+    "RefreshBattleSetting: four515 then SetRedundancyCnt": true,
+    "NotifySetRecommendEquipments.RunNotify has no reply notify": true,
+    "NotifyBattleSettingChange.RunNotify has no reply notify": true,
+    "228 RunNotify optional rebuid only": true,
+    "228 sets PLAYING and finishes loading": true
+  },
+  "passed": true,
+  "methods_detail": [
+    {
+      "stem": "916b9d2b",
+      "method": ".<module>.CombatSystem.StartServerGame",
+      "arguments": [
+        "self",
+        "is_sync_mode"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "f37284d85f54ae90f3c714e790c6c0d809747031823a252986a26adc5e515cdf"
+    },
+    {
+      "stem": "d3eb7bf7",
+      "method": ".<module>.MapSystem.MapInit",
+      "arguments": [
+        "self",
+        "map_name"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "ee8d637ffbd01b2ea3eb7e96c7a10b4d38dde36c8227f27487630ad2705ab6f6"
+    },
+    {
+      "stem": "037393b6",
+      "method": ".<module>.PlayComponent.Play_Init",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "0b511f17e79a09843f50f851b7f2bd1ebd73e8edd6f2c1db85f3523cf5eda7c4"
+    },
+    {
+      "stem": "037393b6",
+      "method": ".<module>.PlayComponent._InitSpawnSoldier",
+      "arguments": [
+        "self",
+        "event_name"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "0b511f17e79a09843f50f851b7f2bd1ebd73e8edd6f2c1db85f3523cf5eda7c4"
+    },
+    {
+      "stem": "30eaa454",
+      "method": ".<module>.PlayComponent.Play_Init",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "3db694c86b99df0ce18b78a5be0ecdcf4a57560c88f3f42b517937597f51131b"
+    },
+    {
+      "stem": "30eaa454",
+      "method": ".<module>.PlayComponent._MarkMonsterInit",
+      "arguments": [
+        "self",
+        "event_name"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "3db694c86b99df0ce18b78a5be0ecdcf4a57560c88f3f42b517937597f51131b"
+    },
+    {
+      "stem": "30eaa454",
+      "method": ".<module>.PlayComponent._SubscribeEvent",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "3db694c86b99df0ce18b78a5be0ecdcf4a57560c88f3f42b517937597f51131b"
+    },
+    {
+      "stem": "30eaa454",
+      "method": ".<module>.PlayComponent._InitEvent",
+      "arguments": [
+        "self",
+        "proto",
+        "event_name"
+      ],
+      "argcount": 3,
+      "pyc_sha256": "3db694c86b99df0ce18b78a5be0ecdcf4a57560c88f3f42b517937597f51131b"
+    },
+    {
+      "stem": "30eaa454",
+      "method": ".<module>.PlayComponent._PartMonsterEvent",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "3db694c86b99df0ce18b78a5be0ecdcf4a57560c88f3f42b517937597f51131b"
+    },
+    {
+      "stem": "10bcc6b2",
+      "method": ".<module>.MonsterEvent.Init",
+      "arguments": [
+        "self",
+        "proto"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "f470bdf09ce1eacf83efd94bde8896cbf0fcb1946269f2f9c06250ee6a29bf90"
+    },
+    {
+      "stem": "10bcc6b2",
+      "method": ".<module>.MonsterEvent.FirstSpawn",
+      "arguments": [
+        "self",
+        "callback"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "f470bdf09ce1eacf83efd94bde8896cbf0fcb1946269f2f9c06250ee6a29bf90"
+    },
+    {
+      "stem": "10bcc6b2",
+      "method": ".<module>.MonsterEvent.TriggerSpawn",
+      "arguments": [
+        "self",
+        "expire",
+        "callback"
+      ],
+      "argcount": 3,
+      "pyc_sha256": "f470bdf09ce1eacf83efd94bde8896cbf0fcb1946269f2f9c06250ee6a29bf90"
+    },
+    {
+      "stem": "10bcc6b2",
+      "method": ".<module>.MonsterEvent.NeedSyncNextSpawnTime",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "f470bdf09ce1eacf83efd94bde8896cbf0fcb1946269f2f9c06250ee6a29bf90"
+    },
+    {
+      "stem": "10bcc6b2",
+      "method": ".<module>.MonsterEvent.SyncSpawnEventStatus",
+      "arguments": [
+        "self",
+        "next_spawn_time"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "f470bdf09ce1eacf83efd94bde8896cbf0fcb1946269f2f9c06250ee6a29bf90"
+    },
+    {
+      "stem": "15f6ac53",
+      "method": ".<module>.MonsterMarkEvent.FirstSpawn",
+      "arguments": [
+        "self",
+        "callback"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "e3e5e30db732bc6e490afd38e5f5ce55575aee13be8c0e7b5fd584bb9864c1e7"
+    },
+    {
+      "stem": "15f6ac53",
+      "method": ".<module>.MonsterMarkEvent.TriggerMark",
+      "arguments": [
+        "self",
+        "expire",
+        "callback"
+      ],
+      "argcount": 3,
+      "pyc_sha256": "e3e5e30db732bc6e490afd38e5f5ce55575aee13be8c0e7b5fd584bb9864c1e7"
+    },
+    {
+      "stem": "2cdf5ef7",
+      "method": ".<module>.PlayComponent.Play_Init",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "955973147bff15d5609a0c7c86aedf66d216cebd5aeb682faf424c53e0c7cc58"
+    },
+    {
+      "stem": "7db6d234",
+      "method": ".<module>.PlayComponent.Play_Init",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "d7286190f50cc7ece9943b6341c1c3ced48cae2790cecfd3e170f9ba5ec19c13"
+    },
+    {
+      "stem": "08274ca8",
+      "method": ".<module>.PlayComponent.Play_Init",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "ff7a17b86df44ce661206f19ad938e4dbd9abb355748b587688d776ed065a7f4"
+    },
+    {
+      "stem": "18b377e8",
+      "method": ".<module>.PlayComponent.Play_Init",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "44f34676ca2ac916816d1c5c8b63cacac8ad766f3a50a6ed37b9aa83cd8c129b"
+    },
+    {
+      "stem": "18b377e8",
+      "method": ".<module>.PlayComponent.LearnBoomSpell",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "44f34676ca2ac916816d1c5c8b63cacac8ad766f3a50a6ed37b9aa83cd8c129b"
+    },
+    {
+      "stem": "6832c884",
+      "method": ".<module>.UnitSystem.CreateServerUnit",
+      "arguments": [
+        "self",
+        "unit_id",
+        "faction",
+        "pos_x",
+        "pos_z",
+        "rotate_y",
+        "actor",
+        "spawn_event_id",
+        "born_sfx",
+        "learn_spell",
+        "replace_guid",
+        "sub_type",
+        "skin_id",
+        "master",
+        "ctrl_type",
+        "ori_unit_id",
+        "blood_type",
+        "is_play_born_anim",
+        "guid",
+        "extra_info",
+        "tile_id",
+        "need_head_ui",
+        "hero_data",
+        "autocard_battle_pos"
+      ],
+      "argcount": 24,
+      "pyc_sha256": "d9f68c3b6a39869f464af156e45d0322a34438a38761413ed2beee92c2100a2c"
+    },
+    {
+      "stem": "f3484e0b",
+      "method": ".<module>.SpellComponent.spellLearnBySpellId",
+      "arguments": [
+        "self",
+        "spell_id",
+        "ui_slot",
+        "replace_slot"
+      ],
+      "argcount": 4,
+      "pyc_sha256": "bf7af00b5c76d5960578639f1a00121db3271a736136603133a8444befcb296c"
+    },
+    {
+      "stem": "a5e7d797",
+      "method": ".<module>.SpellSystem.SpellLearn",
+      "arguments": [
+        "self",
+        "spell"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "5e777a1bd1337207915c41f0bf482d45d614cf6047828d303d2f5b68ff121d1f"
+    },
+    {
+      "stem": "a5e7d797",
+      "method": ".<module>.SpellSystem.FastCastPassiveSpell",
+      "arguments": [
+        "self",
+        "caster",
+        "spell_id"
+      ],
+      "argcount": 3,
+      "pyc_sha256": "5e777a1bd1337207915c41f0bf482d45d614cf6047828d303d2f5b68ff121d1f"
+    },
+    {
+      "stem": "2a7b0d3f",
+      "method": ".<module>.TriggerSystem.AddTriggerCircle",
+      "arguments": [
+        "self",
+        "trigger_id",
+        "shape",
+        "callback",
+        "tick_interval",
+        "unit_guid"
+      ],
+      "argcount": 6,
+      "pyc_sha256": "360997361ccb063a6d7fc865fbe96094a20275e81167659b35382d28aa1d3730"
+    },
+    {
+      "stem": "2a7b0d3f",
+      "method": ".<module>.TriggerSystem.InitMapQuanshuiTrigger",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "360997361ccb063a6d7fc865fbe96094a20275e81167659b35382d28aa1d3730"
+    },
+    {
+      "stem": "1a331826",
+      "method": ".<module>.BuildingSystem.OnBuildingCreate",
+      "arguments": [
+        "self",
+        "building"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "46827dd406f676d39c56f10449fb9c422bf06509a57bb01c823e533b632307a0"
+    },
+    {
+      "stem": "1a331826",
+      "method": ".<module>.BuildingSystem.InitMapFactionSpell",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "46827dd406f676d39c56f10449fb9c422bf06509a57bb01c823e533b632307a0"
+    },
+    {
+      "stem": "5eed97ae",
+      "method": ".<module>.RuleSystem.InitGameStart",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "4a083592c2ec93c2678528cc5d6926180b2aa71f2a318e19784481aec32dac6c"
+    },
+    {
+      "stem": "5eed97ae",
+      "method": ".<module>.RuleSystem.InitSendGold",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "4a083592c2ec93c2678528cc5d6926180b2aa71f2a318e19784481aec32dac6c"
+    },
+    {
+      "stem": "5eed97ae",
+      "method": ".<module>.RuleSystem._Add_GameOver_Timer",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "4a083592c2ec93c2678528cc5d6926180b2aa71f2a318e19784481aec32dac6c"
+    },
+    {
+      "stem": "b03b860f",
+      "method": ".<module>.WorldViewSoundSystem.WorldViewSoundSystemStart",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "f4c86e4a7e200dadf7f32ea6be59fb96d4f76d61fce1769d3e409df151bbde20"
+    },
+    {
+      "stem": "42961cfe",
+      "method": ".<module>.DynamicDataSystem.GameStart_DynamicSys",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "0fa33e01ead0be3815a3e6e5a1a1632d296a7d397d65c33e7e7ee410e3f41774"
+    },
+    {
+      "stem": "42961cfe",
+      "method": ".<module>.DynamicDataSystem.GlobalStatisticTimer",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "0fa33e01ead0be3815a3e6e5a1a1632d296a7d397d65c33e7e7ee410e3f41774"
+    },
+    {
+      "stem": "91929217",
+      "method": ".<module>.GamingMvpSystem.GamingMvpSystemStart",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "068886b9ee5997e63d393c7edde5ebfdc22252e785774b995a8bd2d23e35716b"
+    },
+    {
+      "stem": "04a69d48",
+      "method": ".<module>.HeroInteractSystem.HeroInteractSystemStart",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "2c6ea8aea31d58e2cc73dac5b4362840cc5ebadd69e821c68690427c549fb335"
+    },
+    {
+      "stem": "b5abcd99",
+      "method": ".<module>.NotifyStartCombatVX.PreNotify",
+      "arguments": [
+        "player_guids"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "dbf0046e4c02a30d76f6724b5c900320a02cb2182cf489a98d1182700cac972c"
+    },
+    {
+      "stem": "b5abcd99",
+      "method": ".<module>.NotifyStartCombatVX.RunNotify",
+      "arguments": [
+        "player_guids"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "dbf0046e4c02a30d76f6724b5c900320a02cb2182cf489a98d1182700cac972c"
+    },
+    {
+      "stem": "b5abcd99",
+      "method": ".<module>.NotifyStartGameGo.RunNotify",
+      "arguments": [
+        "rebuid"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "dbf0046e4c02a30d76f6724b5c900320a02cb2182cf489a98d1182700cac972c"
+    },
+    {
+      "stem": "b5abcd99",
+      "method": ".<module>.NotifyStartGameGo.PostNotify",
+      "arguments": [],
+      "argcount": 0,
+      "pyc_sha256": "dbf0046e4c02a30d76f6724b5c900320a02cb2182cf489a98d1182700cac972c"
+    },
+    {
+      "stem": "eeeec4e9",
+      "method": ".<module>.NotifyAddBossUnbornHead.RunNotify",
+      "arguments": [
+        "unit_id",
+        "event_id"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "a715e3f5cfdb5874493babd2c26136c8e9228d36066cbfea05eb5b46b4fd9bda"
+    },
+    {
+      "stem": "eeeec4e9",
+      "method": ".<module>.NotifyUpdateSpawnEventStatus.RunNotify",
+      "arguments": [
+        "event_id",
+        "spawn_sub_type",
+        "next_spawn_time",
+        "unit_id"
+      ],
+      "argcount": 4,
+      "pyc_sha256": "a715e3f5cfdb5874493babd2c26136c8e9228d36066cbfea05eb5b46b4fd9bda"
+    },
+    {
+      "stem": "85d433af",
+      "method": ".<module>.NotifySetRecommendEquipments.RunNotify",
+      "arguments": [
+        "unit",
+        "equips"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "c8d6ce0dc81fd883eeec4694eda11678b13c00ba17a5a6bc04c355337894ad85"
+    },
+    {
+      "stem": "85d433af",
+      "method": ".<module>.NotifyBattleSettingChange.RunNotify",
+      "arguments": [
+        "main_unit",
+        "key",
+        "val"
+      ],
+      "argcount": 3,
+      "pyc_sha256": "c8d6ce0dc81fd883eeec4694eda11678b13c00ba17a5a6bc04c355337894ad85"
+    },
+    {
+      "stem": "099b639a",
+      "method": ".<module>.EquipSystem.UnitSetRecommendEquips",
+      "arguments": [
+        "self",
+        "unit",
+        "equips"
+      ],
+      "argcount": 3,
+      "pyc_sha256": "b7f90879a75e9cbb0bd2700a14efa9a4c6d57963c2ba9968a849bd1b976b2c2c"
+    },
+    {
+      "stem": "ac644ef9",
+      "method": ".<module>.SelectComponent.UpdateSelectConfig",
+      "arguments": [
+        "self",
+        "key",
+        "val"
+      ],
+      "argcount": 3,
+      "pyc_sha256": "c9c1e5ddd95f769bb0d4b7d5a24008fb9d70e5e5bb4b565f2b740355e3272486"
+    },
+    {
+      "stem": "3695e340",
+      "method": ".<module>.ConfigVisual.UpdateSetupData",
+      "arguments": [
+        "self",
+        "key",
+        "val"
+      ],
+      "argcount": 3,
+      "pyc_sha256": "16b10b62cf761565bad0b83fef4b64fe01e8a6622fdba3eea3d832430e1bbb46"
+    },
+    {
+      "stem": "3695e340",
+      "method": ".<module>.ConfigVisual.RefreshBattleSetting",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "16b10b62cf761565bad0b83fef4b64fe01e8a6622fdba3eea3d832430e1bbb46"
+    },
+    {
+      "stem": "4d36bf52",
+      "method": ".<module>.EquipVisual.NotifySetRecommendEquipments",
+      "arguments": [
+        "self",
+        "equips"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "ba7ff1d7f7f0cc4454947d24d695021fbc199cb64609a63bcfb7b59b2ea10e85"
+    },
+    {
+      "stem": "01913d0a",
+      "method": ".<module>.NotifySetMainUnit.RunNotify",
+      "arguments": [
+        "unit",
+        "is_rebuild",
+        "is_refresh_spell_ui"
+      ],
+      "argcount": 3,
+      "pyc_sha256": "1e2bfbfce237e795361f7d9dfb67485cd60f2735449fd41e9db4bdaa699d762c"
+    },
+    {
+      "stem": "85a212ac",
+      "method": ".<module>.NotifyManager._RunInSender",
+      "arguments": [
+        "self",
+        "notify_class"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "7d2f47beca3fad3637b4439caddb3290ac9b666467e9453ca7a3be8cdcde971b"
+    },
+    {
+      "stem": "5c357121",
+      "method": ".<module>.Notify.NewPackParams",
+      "arguments": [
+        "notify_class"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "0c203601466fd76e04a66f85e5e6f8b4ad754992dedcb5596d69edb2782a1006"
+    },
+    {
+      "stem": "2fbec080",
+      "method": ".<module>.LoadVisual.OnGameStart",
+      "arguments": [
+        "self"
+      ],
+      "argcount": 1,
+      "pyc_sha256": "6d37d16fbbd45a58d6fd05e9ff89c43e1cb4becb89a1e890c4433b5612672d45"
+    },
+    {
+      "stem": "6ebe9923",
+      "method": ".<module>.UnitManager.AddUnit",
+      "arguments": [
+        "self",
+        "unit"
+      ],
+      "argcount": 2,
+      "pyc_sha256": "d8e3881f8c07a1d05c2ed0ad8de1ff8a3901eb19565dfe826ff4b745d3a16e1c"
+    }
+  ]
+}

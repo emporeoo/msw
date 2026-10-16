@@ -1,0 +1,88 @@
+{
+  "classification": "CONFIRMED runtime state and observed client traffic",
+  "first_direct_state_edge": "MapVisual.play_comps empty -> spawn,res_occupy,monster,building_boom",
+  "first_observed_client_packet": {
+    "direction": "C->S",
+    "gate": 7,
+    "opcode": 546,
+    "parameters": [
+      {
+        "extension": 43,
+        "value": "11"
+      },
+      [
+        1060,
+        1051,
+        1071,
+        1075,
+        1093,
+        1076
+      ]
+    ],
+    "timestamp_utc": "2026-10-15T12:01:35.900861+00:00"
+  },
+  "following_client_packets": [
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 515,
+      "parameters": [
+        {
+          "extension": 43,
+          "value": "11"
+        },
+        "low_health_first",
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.925151+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 515,
+      "parameters": [
+        {
+          "extension": 43,
+          "value": "11"
+        },
+        "free_target_mod",
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.933531+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 515,
+      "parameters": [
+        {
+          "extension": 43,
+          "value": "11"
+        },
+        "cast_spell_by_rocker",
+        true
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.939267+00:00"
+    },
+    {
+      "direction": "C->S",
+      "gate": 7,
+      "opcode": 515,
+      "parameters": [
+        {
+          "extension": 43,
+          "value": "11"
+        },
+        "accurate_select",
+        false
+      ],
+      "timestamp_utc": "2026-10-15T12:01:35.944954+00:00"
+    }
+  ],
+  "source_cause": "NotifySetMainUnit246 -> EquipVisual.InitEquipmentRecommend/NotifySetRecommendEquipments; ConfigVisual.RefreshBattleSetting",
+  "causal_409_ack": false,
+  "requests_applied": false,
+  "responses_sent": 0,
+  "next_server_scope": "MapSystem core component constructors/Play_Init, before spring/faction-spell/rules/sound and228",
+  "exact_next_server_packet": "UNKNOWN; core component init order must be audited before sending"
+}

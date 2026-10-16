@@ -1,0 +1,29 @@
+{
+  "name": "NotifyTickTimeSync",
+  "opcode": 235,
+  "gate": 8,
+  "wrapper": [
+    0,
+    [],
+    true,
+    1,
+    235
+  ],
+  "wire_types": [
+    "INT",
+    "ARRAY",
+    "BOOL",
+    "INT",
+    "INT"
+  ],
+  "source": "CombatSystem.StartServerGame; CombatEnv initializes multi_tick_times=1",
+  "total_tick_time": 0,
+  "empty_tuple_encodes_as": "empty MessagePack ARRAY",
+  "is_force": "sets total_tick_time; if zero runs timer manager at zero; returns before sync_server_tick mutation",
+  "multi_tick_times": "scalar numeric speed multiplier, not a collection",
+  "explicit_ack": false,
+  "recurring_implementation": false,
+  "live_accepted": true,
+  "live_attempt": "tick-01",
+  "plain_frame_hex": "0b00000008000a07950090c301cceb"
+}

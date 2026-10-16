@@ -1,0 +1,231 @@
+[
+  {
+    "attempt": "progress-01",
+    "stage": "progress",
+    "hypothesis": "Manual original hero selection within45s",
+    "enabled_new_responses": [
+      "227"
+    ],
+    "valid_combat_handshake": true,
+    "empty_tcp_disconnects": 0,
+    "loading_percentages": [],
+    "broadcasts": 0,
+    "completion": null,
+    "readiness": null,
+    "first_timestamp": "2026-10-15T06:50:49.159393+00:00",
+    "last_timestamp": "2026-10-15T07:02:05.537789+00:00",
+    "gateway_stop": "client_closed",
+    "combat_boundary": "selection_period_expired",
+    "actual": "Original selection expired before a human pick/lock; no486/227/487",
+    "next_change": "Use a bounded original-input helper without altering the deadline",
+    "map_init_sent": false,
+    "conclusion": "No new loading-response behavior reached; preserved as failed setup/selection attempt"
+  },
+  {
+    "attempt": "progress-02",
+    "stage": "progress",
+    "hypothesis": "Read-only proof watcher should gate account creation",
+    "enabled_new_responses": [
+      "227"
+    ],
+    "valid_combat_handshake": false,
+    "empty_tcp_disconnects": 0,
+    "loading_percentages": [],
+    "broadcasts": 0,
+    "completion": null,
+    "readiness": null,
+    "first_timestamp": "2026-10-15T07:03:52.237521+00:00",
+    "last_timestamp": "2026-10-15T07:09:02.790412+00:00",
+    "gateway_stop": "client_closed",
+    "combat_boundary": null,
+    "actual": "Watcher consumed stale appended runtime records; creation was delayed and client closed before combat",
+    "next_change": "Scope proof records to the latest observer installation and start watcher promptly",
+    "map_init_sent": false,
+    "conclusion": "No new loading-response behavior reached; preserved as failed setup/selection attempt"
+  },
+  {
+    "attempt": "progress-03",
+    "stage": "progress",
+    "hypothesis": "Retry login with corrected watcher",
+    "enabled_new_responses": [
+      "227"
+    ],
+    "valid_combat_handshake": false,
+    "empty_tcp_disconnects": 0,
+    "loading_percentages": [],
+    "broadcasts": 0,
+    "completion": null,
+    "readiness": null,
+    "first_timestamp": "2026-10-15T07:12:12.414918+00:00",
+    "last_timestamp": "2026-10-15T07:12:38.260613+00:00",
+    "gateway_stop": "protocol_or_transport_error",
+    "combat_boundary": null,
+    "actual": "Old AccountAvatar remained in client registry; original promotion proof rejected its proxy",
+    "next_change": "Restart client for a fresh registry",
+    "map_init_sent": false,
+    "conclusion": "No new loading-response behavior reached; preserved as failed setup/selection attempt"
+  },
+  {
+    "attempt": "progress-04",
+    "stage": "progress",
+    "hypothesis": "Fresh login and original manual Match/Accept should reach loading",
+    "enabled_new_responses": [
+      "227"
+    ],
+    "valid_combat_handshake": false,
+    "empty_tcp_disconnects": 0,
+    "loading_percentages": [],
+    "broadcasts": 0,
+    "completion": null,
+    "readiness": null,
+    "first_timestamp": "2026-10-15T07:15:18.804032+00:00",
+    "last_timestamp": "2026-10-15T07:30:35.179181+00:00",
+    "gateway_stop": "hall_observation_complete",
+    "combat_boundary": null,
+    "actual": "Hall and stale MatchSuccess UI timing exhausted observation; no authenticated combat",
+    "next_change": "Longer bounded startup window and immediate original Match/Accept helper",
+    "map_init_sent": false,
+    "conclusion": "No new loading-response behavior reached; preserved as failed setup/selection attempt"
+  },
+  {
+    "attempt": "progress-05",
+    "stage": "progress",
+    "hypothesis": "Source227 broadcasts permit genuine local loading to finish",
+    "enabled_new_responses": [
+      "227"
+    ],
+    "valid_combat_handshake": true,
+    "empty_tcp_disconnects": 0,
+    "loading_percentages": [
+      0,
+      1,
+      1,
+      5,
+      5,
+      10,
+      15,
+      15,
+      40,
+      49,
+      49,
+      49,
+      73,
+      76,
+      80,
+      86,
+      92,
+      100
+    ],
+    "broadcasts": 18,
+    "completion": {
+      "direction": "C->S",
+      "gate_index": 7,
+      "opcode": 487,
+      "route": "IGateSvr.notify_message",
+      "automatic": true,
+      "per_player": true,
+      "method": "NotifyPlayerFinishLoading",
+      "parameters": [
+        "4d53574c4f47494e30303031"
+      ],
+      "acknowledged": false
+    },
+    "readiness": {
+      "all_required_loaded": false,
+      "next_action": "CoreGameUpdate -> PLAYING/ticks reset -> StartServerGame",
+      "first_notification": "NotifyTickTimeSync",
+      "opcode": 235,
+      "map_init_sent": false,
+      "reason": "actors/heroes/buildings/grass precede409"
+    },
+    "first_timestamp": "2026-10-15T07:41:22.575578+00:00",
+    "last_timestamp": "2026-10-15T07:49:38.518251+00:00",
+    "gateway_stop": "loading_completion_captured",
+    "combat_boundary": "loading_completion_captured",
+    "actual": "18 accepted227; automatic487 captured unapplied; server human99",
+    "next_change": "Enable only tested487 readiness handling",
+    "map_init_sent": false,
+    "conclusion": "Source-backed progress and genuine completion captured unapplied"
+  },
+  {
+    "attempt": "complete-06",
+    "stage": "complete",
+    "hypothesis": "Apply487 after the established progress path",
+    "enabled_new_responses": [
+      "227",
+      "487 temporary mutation only; no response"
+    ],
+    "valid_combat_handshake": false,
+    "empty_tcp_disconnects": 1,
+    "loading_percentages": [],
+    "broadcasts": 0,
+    "completion": null,
+    "readiness": null,
+    "first_timestamp": "2026-10-15T07:51:54.080570+00:00",
+    "last_timestamp": "2026-10-15T08:05:07.249829+00:00",
+    "gateway_stop": "client_closed",
+    "combat_boundary": null,
+    "actual": "Helper stopped on an earlier empty TCP disconnect before a real match; retry left expired matching UI",
+    "next_change": "Ignore pre-helper combat events and restart the client/session",
+    "map_init_sent": false,
+    "conclusion": "No new loading-response behavior reached; preserved as failed setup/selection attempt"
+  },
+  {
+    "attempt": "complete-07",
+    "stage": "complete",
+    "hypothesis": "Apply genuine487 and stop before startup dependencies",
+    "enabled_new_responses": [
+      "227",
+      "487 temporary mutation only; no response"
+    ],
+    "valid_combat_handshake": true,
+    "empty_tcp_disconnects": 0,
+    "loading_percentages": [
+      0,
+      1,
+      1,
+      7,
+      7,
+      10,
+      10,
+      15,
+      30,
+      49,
+      49,
+      74,
+      81,
+      90,
+      100
+    ],
+    "broadcasts": 15,
+    "completion": {
+      "direction": "C->S",
+      "gate_index": 7,
+      "opcode": 487,
+      "route": "IGateSvr.notify_message",
+      "automatic": true,
+      "per_player": true,
+      "method": "NotifyPlayerFinishLoading",
+      "parameters": [
+        "4d53574c4f47494e30303031"
+      ],
+      "acknowledged": true
+    },
+    "readiness": {
+      "all_required_loaded": true,
+      "next_action": "CoreGameUpdate -> PLAYING/ticks reset -> StartServerGame",
+      "first_notification": "NotifyTickTimeSync",
+      "opcode": 235,
+      "map_init_sent": false,
+      "reason": "actors/heroes/buildings/grass precede409"
+    },
+    "first_timestamp": "2026-10-15T08:05:09.901514+00:00",
+    "last_timestamp": "2026-10-15T08:12:39.074490+00:00",
+    "gateway_stop": "map_init_dependency_captured",
+    "combat_boundary": "map_init_dependency_captured",
+    "actual": "Human100/created, all-required-loaded true; stopped before235/222/409/228",
+    "next_change": "No235/222/409/228 enabled",
+    "map_init_sent": false,
+    "conclusion": "Human100/created, all-required-loaded true; stopped before235/222/409/228"
+  }
+]

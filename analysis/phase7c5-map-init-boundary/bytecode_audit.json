@@ -1,0 +1,1924 @@
+[
+  {
+    "stem": "85d433af",
+    "method": ".<module>.NotifyPlayerLoadingPercent.RunNotify",
+    "argcount": 2,
+    "arguments": [
+      "player_guid",
+      "load_pct"
+    ],
+    "pyc_sha256": "a50f608f97d9ea05d442b59c3b047cdb30051273c077696124d5b031090299cf",
+    "instructions": [
+      {
+        "offset": 3,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 6,
+        "opcode": "LOAD_ATTR",
+        "argument": "status"
+      },
+      {
+        "offset": 12,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 15,
+        "opcode": "LOAD_ATTR",
+        "argument": "EGameStatus"
+      },
+      {
+        "offset": 18,
+        "opcode": "LOAD_ATTR",
+        "argument": "LOADING"
+      },
+      {
+        "offset": 21,
+        "opcode": "COMPARE_OP",
+        "argument": "!="
+      },
+      {
+        "offset": 27,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 34,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 37,
+        "opcode": "LOAD_ATTR",
+        "argument": "FindCombatMember"
+      },
+      {
+        "offset": 58,
+        "opcode": "LOAD_ATTR",
+        "argument": "error"
+      },
+      {
+        "offset": 61,
+        "opcode": "LOAD_CONST",
+        "argument": "\"NotifyUpdateLoadProgress fail, can not find member, player_guid=%s pct=%s\""
+      },
+      {
+        "offset": 74,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 81,
+        "opcode": "LOAD_CONST",
+        "argument": "99"
+      },
+      {
+        "offset": 93,
+        "opcode": "STORE_ATTR",
+        "argument": "load_progress"
+      },
+      {
+        "offset": 99,
+        "opcode": "LOAD_ATTR",
+        "argument": "notify_mgr"
+      },
+      {
+        "offset": 102,
+        "opcode": "LOAD_ATTR",
+        "argument": "NotifyAll"
+      },
+      {
+        "offset": 105,
+        "opcode": "LOAD_CONST",
+        "argument": "\"NotifyLoadingPercent\""
+      },
+      {
+        "offset": 118,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      }
+    ]
+  },
+  {
+    "stem": "85d433af",
+    "method": ".<module>.NotifyPlayerFinishLoading.RunNotify",
+    "argcount": 1,
+    "arguments": [
+      "player_guid"
+    ],
+    "pyc_sha256": "a50f608f97d9ea05d442b59c3b047cdb30051273c077696124d5b031090299cf",
+    "instructions": [
+      {
+        "offset": 3,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_system"
+      },
+      {
+        "offset": 6,
+        "opcode": "LOAD_ATTR",
+        "argument": "PlayerFinishLoading"
+      },
+      {
+        "offset": 19,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      }
+    ]
+  },
+  {
+    "stem": "916b9d2b",
+    "method": ".<module>.CombatSystem.StartServerGame",
+    "argcount": 2,
+    "arguments": [
+      "self",
+      "is_sync_mode"
+    ],
+    "pyc_sha256": "f37284d85f54ae90f3c714e790c6c0d809747031823a252986a26adc5e515cdf",
+    "instructions": [
+      {
+        "offset": 3,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 6,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame, is_sync_mode:%s\""
+      },
+      {
+        "offset": 20,
+        "opcode": "LOAD_ATTR",
+        "argument": "notify_mgr"
+      },
+      {
+        "offset": 23,
+        "opcode": "LOAD_ATTR",
+        "argument": "NotifyAll"
+      },
+      {
+        "offset": 26,
+        "opcode": "LOAD_CONST",
+        "argument": "\"NotifyTickTimeSync\""
+      },
+      {
+        "offset": 32,
+        "opcode": "LOAD_ATTR",
+        "argument": "total_tick_time"
+      },
+      {
+        "offset": 35,
+        "opcode": "LOAD_CONST",
+        "argument": "()"
+      },
+      {
+        "offset": 44,
+        "opcode": "LOAD_ATTR",
+        "argument": "multi_tick_times"
+      },
+      {
+        "offset": 54,
+        "opcode": "LOAD_ATTR",
+        "argument": "actor_system"
+      },
+      {
+        "offset": 57,
+        "opcode": "LOAD_ATTR",
+        "argument": "CreateActorForPlayer"
+      },
+      {
+        "offset": 67,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 70,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_CreateActorForPlayer\""
+      },
+      {
+        "offset": 80,
+        "opcode": "LOAD_ATTR",
+        "argument": "ai_system"
+      },
+      {
+        "offset": 83,
+        "opcode": "LOAD_ATTR",
+        "argument": "InitAllWayPoints"
+      },
+      {
+        "offset": 93,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 96,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_InitAllWayPoints\""
+      },
+      {
+        "offset": 106,
+        "opcode": "LOAD_ATTR",
+        "argument": "ai_system"
+      },
+      {
+        "offset": 109,
+        "opcode": "LOAD_ATTR",
+        "argument": "ai_statistic_subsystem"
+      },
+      {
+        "offset": 112,
+        "opcode": "LOAD_ATTR",
+        "argument": "StartAIStatisticInit"
+      },
+      {
+        "offset": 122,
+        "opcode": "LOAD_ATTR",
+        "argument": "is_autocard"
+      },
+      {
+        "offset": 131,
+        "opcode": "LOAD_ATTR",
+        "argument": "unit_system"
+      },
+      {
+        "offset": 134,
+        "opcode": "LOAD_ATTR",
+        "argument": "AutoCard_CreateHeroForPlayer"
+      },
+      {
+        "offset": 147,
+        "opcode": "LOAD_ATTR",
+        "argument": "unit_system"
+      },
+      {
+        "offset": 150,
+        "opcode": "LOAD_ATTR",
+        "argument": "CreateHeroForPlayer"
+      },
+      {
+        "offset": 159,
+        "opcode": "STORE_ATTR",
+        "argument": "palyer_guids"
+      },
+      {
+        "offset": 165,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 168,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_CreateHeroForPlayer\""
+      },
+      {
+        "offset": 178,
+        "opcode": "LOAD_ATTR",
+        "argument": "building_system"
+      },
+      {
+        "offset": 181,
+        "opcode": "LOAD_ATTR",
+        "argument": "CreateBuildings"
+      },
+      {
+        "offset": 191,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 194,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_CreateBuildings\""
+      },
+      {
+        "offset": 204,
+        "opcode": "LOAD_ATTR",
+        "argument": "grass_system"
+      },
+      {
+        "offset": 207,
+        "opcode": "LOAD_ATTR",
+        "argument": "InitGrasses"
+      },
+      {
+        "offset": 217,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 220,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_CreateGrasses\""
+      },
+      {
+        "offset": 230,
+        "opcode": "LOAD_ATTR",
+        "argument": "map_system"
+      },
+      {
+        "offset": 233,
+        "opcode": "LOAD_ATTR",
+        "argument": "MapInit"
+      },
+      {
+        "offset": 239,
+        "opcode": "LOAD_ATTR",
+        "argument": "map_name"
+      },
+      {
+        "offset": 249,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 252,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_InitGameEditorEvents\""
+      },
+      {
+        "offset": 262,
+        "opcode": "LOAD_ATTR",
+        "argument": "trigger_system"
+      },
+      {
+        "offset": 265,
+        "opcode": "LOAD_ATTR",
+        "argument": "InitMapQuanshuiTrigger"
+      },
+      {
+        "offset": 275,
+        "opcode": "LOAD_ATTR",
+        "argument": "building_system"
+      },
+      {
+        "offset": 278,
+        "opcode": "LOAD_ATTR",
+        "argument": "InitMapFactionSpell"
+      },
+      {
+        "offset": 288,
+        "opcode": "LOAD_ATTR",
+        "argument": "rule_system"
+      },
+      {
+        "offset": 291,
+        "opcode": "LOAD_ATTR",
+        "argument": "InitGameStart"
+      },
+      {
+        "offset": 301,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 304,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_InitMapQuanshuiTrigger\""
+      },
+      {
+        "offset": 314,
+        "opcode": "LOAD_ATTR",
+        "argument": "worldview_sound_system"
+      },
+      {
+        "offset": 317,
+        "opcode": "LOAD_ATTR",
+        "argument": "WorldViewSoundSystemStart"
+      },
+      {
+        "offset": 327,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 330,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_InitWorldViewSoundSystem\""
+      },
+      {
+        "offset": 340,
+        "opcode": "LOAD_ATTR",
+        "argument": "dynamic_data_system"
+      },
+      {
+        "offset": 343,
+        "opcode": "LOAD_ATTR",
+        "argument": "GameStart_DynamicSys"
+      },
+      {
+        "offset": 353,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 356,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_InitGamingMvpSystem\""
+      },
+      {
+        "offset": 366,
+        "opcode": "LOAD_ATTR",
+        "argument": "gaming_mvp_system"
+      },
+      {
+        "offset": 369,
+        "opcode": "LOAD_ATTR",
+        "argument": "GamingMvpSystemStart"
+      },
+      {
+        "offset": 379,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 382,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_InitHeroInteractSystem\""
+      },
+      {
+        "offset": 392,
+        "opcode": "LOAD_ATTR",
+        "argument": "hero_interact_system"
+      },
+      {
+        "offset": 395,
+        "opcode": "LOAD_ATTR",
+        "argument": "HeroInteractSystemStart"
+      },
+      {
+        "offset": 405,
+        "opcode": "LOAD_ATTR",
+        "argument": "is_autocard"
+      },
+      {
+        "offset": 414,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 417,
+        "opcode": "LOAD_CONST",
+        "argument": "\"StartServerGame_AutoCard_OnGameStart\""
+      },
+      {
+        "offset": 427,
+        "opcode": "LOAD_ATTR",
+        "argument": "autocard_system"
+      },
+      {
+        "offset": 430,
+        "opcode": "LOAD_ATTR",
+        "argument": "AutoCard_OnGameStart"
+      },
+      {
+        "offset": 443,
+        "opcode": "LOAD_ATTR",
+        "argument": "notify_mgr"
+      },
+      {
+        "offset": 446,
+        "opcode": "LOAD_ATTR",
+        "argument": "NotifyAll"
+      },
+      {
+        "offset": 449,
+        "opcode": "LOAD_CONST",
+        "argument": "\"NotifyStartGameGo\""
+      },
+      {
+        "offset": 459,
+        "opcode": "LOAD_ATTR",
+        "argument": "is_autocard"
+      },
+      {
+        "offset": 468,
+        "opcode": "LOAD_ATTR",
+        "argument": "notify_mgr"
+      },
+      {
+        "offset": 471,
+        "opcode": "LOAD_ATTR",
+        "argument": "NotifyAll"
+      },
+      {
+        "offset": 474,
+        "opcode": "LOAD_CONST",
+        "argument": "\"NotifyStartCombatVX\""
+      },
+      {
+        "offset": 480,
+        "opcode": "LOAD_ATTR",
+        "argument": "palyer_guids"
+      },
+      {
+        "offset": 483,
+        "opcode": "LOAD_ATTR",
+        "argument": "values"
+      },
+      {
+        "offset": 499,
+        "opcode": "LOAD_ATTR",
+        "argument": "IS_SERVER"
+      },
+      {
+        "offset": 508,
+        "opcode": "LOAD_ATTR",
+        "argument": "SendGameLoaded"
+      },
+      {
+        "offset": 514,
+        "opcode": "LOAD_ATTR",
+        "argument": "map_guid"
+      },
+      {
+        "offset": 527,
+        "opcode": "STORE_ATTR",
+        "argument": "is_game_start_go"
+      },
+      {
+        "offset": 536,
+        "opcode": "LOAD_ATTR",
+        "argument": "activity_combat_event_subsystem"
+      },
+      {
+        "offset": 539,
+        "opcode": "LOAD_ATTR",
+        "argument": "StartActivityServerGame"
+      },
+      {
+        "offset": 546,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      }
+    ]
+  },
+  {
+    "stem": "916b9d2b",
+    "method": ".<module>.CombatSystem.StartLoading",
+    "argcount": 1,
+    "arguments": [
+      "self"
+    ],
+    "pyc_sha256": "f37284d85f54ae90f3c714e790c6c0d809747031823a252986a26adc5e515cdf",
+    "instructions": [
+      {
+        "offset": 3,
+        "opcode": "LOAD_ATTR",
+        "argument": "STOP_AT_SELECT_HERO"
+      },
+      {
+        "offset": 9,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 16,
+        "opcode": "LOAD_ATTR",
+        "argument": "achievement_system"
+      },
+      {
+        "offset": 19,
+        "opcode": "LOAD_ATTR",
+        "argument": "Init"
+      },
+      {
+        "offset": 29,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 32,
+        "opcode": "LOAD_ATTR",
+        "argument": "FoolsdaySurprise"
+      },
+      {
+        "offset": 42,
+        "opcode": "LOAD_ATTR",
+        "argument": "unit_system"
+      },
+      {
+        "offset": 45,
+        "opcode": "LOAD_ATTR",
+        "argument": "OnStartLoading"
+      },
+      {
+        "offset": 55,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 64,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 67,
+        "opcode": "LOAD_ATTR",
+        "argument": "EGameStatus"
+      },
+      {
+        "offset": 70,
+        "opcode": "LOAD_ATTR",
+        "argument": "LOADING"
+      },
+      {
+        "offset": 76,
+        "opcode": "STORE_ATTR",
+        "argument": "status"
+      },
+      {
+        "offset": 82,
+        "opcode": "LOAD_ATTR",
+        "argument": "cur_tick_time"
+      },
+      {
+        "offset": 88,
+        "opcode": "STORE_ATTR",
+        "argument": "start_loading_tick"
+      },
+      {
+        "offset": 94,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 97,
+        "opcode": "LOAD_CONST",
+        "argument": "\"yychee StartLoading map_name:%s, map_guid:%s, tick:%s\""
+      },
+      {
+        "offset": 103,
+        "opcode": "LOAD_ATTR",
+        "argument": "map_name"
+      },
+      {
+        "offset": 109,
+        "opcode": "LOAD_ATTR",
+        "argument": "guid"
+      },
+      {
+        "offset": 115,
+        "opcode": "LOAD_ATTR",
+        "argument": "cur_tick_time"
+      },
+      {
+        "offset": 128,
+        "opcode": "LOAD_ATTR",
+        "argument": "ai_combat_member_dict"
+      },
+      {
+        "offset": 131,
+        "opcode": "LOAD_ATTR",
+        "argument": "itervalues"
+      },
+      {
+        "offset": 144,
+        "opcode": "LOAD_CONST",
+        "argument": "100"
+      },
+      {
+        "offset": 150,
+        "opcode": "STORE_ATTR",
+        "argument": "load_progress"
+      },
+      {
+        "offset": 163,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_member_dict"
+      },
+      {
+        "offset": 166,
+        "opcode": "LOAD_ATTR",
+        "argument": "itervalues"
+      },
+      {
+        "offset": 182,
+        "opcode": "LOAD_ATTR",
+        "argument": "online_status"
+      },
+      {
+        "offset": 188,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 191,
+        "opcode": "LOAD_ATTR",
+        "argument": "EOnlineStatus"
+      },
+      {
+        "offset": 194,
+        "opcode": "LOAD_ATTR",
+        "argument": "ONLINE"
+      },
+      {
+        "offset": 197,
+        "opcode": "COMPARE_OP",
+        "argument": "!="
+      },
+      {
+        "offset": 212,
+        "opcode": "LOAD_ATTR",
+        "argument": "notify_mgr"
+      },
+      {
+        "offset": 215,
+        "opcode": "LOAD_ATTR",
+        "argument": "NotifyOne"
+      },
+      {
+        "offset": 221,
+        "opcode": "LOAD_ATTR",
+        "argument": "player_guid"
+      },
+      {
+        "offset": 224,
+        "opcode": "LOAD_CONST",
+        "argument": "\"NotifyStartLoading\""
+      },
+      {
+        "offset": 230,
+        "opcode": "LOAD_ATTR",
+        "argument": "map_name"
+      },
+      {
+        "offset": 239,
+        "opcode": "LOAD_ATTR",
+        "argument": "faction"
+      },
+      {
+        "offset": 253,
+        "opcode": "LOAD_ATTR",
+        "argument": "notify_mgr"
+      },
+      {
+        "offset": 256,
+        "opcode": "LOAD_ATTR",
+        "argument": "NotifyWatch"
+      },
+      {
+        "offset": 259,
+        "opcode": "LOAD_CONST",
+        "argument": "\"NotifyWatchStartLoading\""
+      },
+      {
+        "offset": 265,
+        "opcode": "LOAD_ATTR",
+        "argument": "map_name"
+      },
+      {
+        "offset": 274,
+        "opcode": "LOAD_ATTR",
+        "argument": "faction"
+      },
+      {
+        "offset": 281,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      }
+    ]
+  },
+  {
+    "stem": "916b9d2b",
+    "method": ".<module>.CombatSystem.PlayerFinishLoading",
+    "argcount": 4,
+    "arguments": [
+      "self",
+      "player_guid",
+      "is_reconnect",
+      "member_player_guid"
+    ],
+    "pyc_sha256": "f37284d85f54ae90f3c714e790c6c0d809747031823a252986a26adc5e515cdf",
+    "instructions": [
+      {
+        "offset": 3,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 6,
+        "opcode": "LOAD_ATTR",
+        "argument": "status"
+      },
+      {
+        "offset": 15,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 18,
+        "opcode": "LOAD_CONST",
+        "argument": "\"PlayerFinishLoading, player_guid=%s game_status=%s is_reconnect=%s member_player_guid=%s\""
+      },
+      {
+        "offset": 46,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 49,
+        "opcode": "LOAD_ATTR",
+        "argument": "FindCombatMember"
+      },
+      {
+        "offset": 67,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 70,
+        "opcode": "LOAD_ATTR",
+        "argument": "FindCombatMember"
+      },
+      {
+        "offset": 85,
+        "opcode": "LOAD_ATTR",
+        "argument": "player_guid"
+      },
+      {
+        "offset": 94,
+        "opcode": "LOAD_ATTR",
+        "argument": "actor_system"
+      },
+      {
+        "offset": 97,
+        "opcode": "LOAD_ATTR",
+        "argument": "RecordGuajiEventEnd"
+      },
+      {
+        "offset": 103,
+        "opcode": "LOAD_CONST",
+        "argument": "\"loading\""
+      },
+      {
+        "offset": 116,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 119,
+        "opcode": "LOAD_ATTR",
+        "argument": "EGameStatus"
+      },
+      {
+        "offset": 122,
+        "opcode": "LOAD_ATTR",
+        "argument": "PLAYING"
+      },
+      {
+        "offset": 125,
+        "opcode": "COMPARE_OP",
+        "argument": "=="
+      },
+      {
+        "offset": 134,
+        "opcode": "LOAD_ATTR",
+        "argument": "IS_SERVER"
+      },
+      {
+        "offset": 143,
+        "opcode": "LOAD_ATTR",
+        "argument": "ClearPlayerCacheNotifys"
+      },
+      {
+        "offset": 165,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 168,
+        "opcode": "LOAD_ATTR",
+        "argument": "GetRandomCombatMember"
+      },
+      {
+        "offset": 180,
+        "opcode": "LOAD_ATTR",
+        "argument": "player_guid"
+      },
+      {
+        "offset": 192,
+        "opcode": "LOAD_ATTR",
+        "argument": "actor_system"
+      },
+      {
+        "offset": 195,
+        "opcode": "LOAD_ATTR",
+        "argument": "SetActorReconnecting"
+      },
+      {
+        "offset": 211,
+        "opcode": "LOAD_ATTR",
+        "argument": "rebuild_system"
+      },
+      {
+        "offset": 214,
+        "opcode": "LOAD_ATTR",
+        "argument": "RebuildCombat"
+      },
+      {
+        "offset": 230,
+        "opcode": "LOAD_ATTR",
+        "argument": "actor_system"
+      },
+      {
+        "offset": 233,
+        "opcode": "LOAD_ATTR",
+        "argument": "FindActorByPlayerGuid"
+      },
+      {
+        "offset": 254,
+        "opcode": "LOAD_ATTR",
+        "argument": "control_unit"
+      },
+      {
+        "offset": 263,
+        "opcode": "LOAD_ATTR",
+        "argument": "control_unit"
+      },
+      {
+        "offset": 266,
+        "opcode": "LOAD_ATTR",
+        "argument": "take_over_status"
+      },
+      {
+        "offset": 272,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 275,
+        "opcode": "LOAD_ATTR",
+        "argument": "ETakeOverStatus"
+      },
+      {
+        "offset": 278,
+        "opcode": "LOAD_ATTR",
+        "argument": "TAKE_OVER_HOME"
+      },
+      {
+        "offset": 281,
+        "opcode": "COMPARE_OP",
+        "argument": ">"
+      },
+      {
+        "offset": 290,
+        "opcode": "LOAD_ATTR",
+        "argument": "guid_mgr"
+      },
+      {
+        "offset": 293,
+        "opcode": "LOAD_ATTR",
+        "argument": "NewGuid"
+      },
+      {
+        "offset": 308,
+        "opcode": "LOAD_ATTR",
+        "argument": "control_unit"
+      },
+      {
+        "offset": 311,
+        "opcode": "STORE_ATTR",
+        "argument": "try_show_caution_ui_guid"
+      },
+      {
+        "offset": 317,
+        "opcode": "LOAD_ATTR",
+        "argument": "control_unit"
+      },
+      {
+        "offset": 320,
+        "opcode": "LOAD_ATTR",
+        "argument": "statisticTryShowCautionUI"
+      },
+      {
+        "offset": 326,
+        "opcode": "LOAD_ATTR",
+        "argument": "control_unit"
+      },
+      {
+        "offset": 329,
+        "opcode": "LOAD_ATTR",
+        "argument": "last_cmd_tick"
+      },
+      {
+        "offset": 351,
+        "opcode": "COMPARE_OP",
+        "argument": "=="
+      },
+      {
+        "offset": 360,
+        "opcode": "LOAD_ATTR",
+        "argument": "total_tick_time"
+      },
+      {
+        "offset": 366,
+        "opcode": "LOAD_ATTR",
+        "argument": "disconnect_time"
+      },
+      {
+        "offset": 373,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts2"
+      },
+      {
+        "offset": 376,
+        "opcode": "LOAD_ATTR",
+        "argument": "PLAYER_LOSE_CONNECT_TIME"
+      },
+      {
+        "offset": 379,
+        "opcode": "COMPARE_OP",
+        "argument": ">"
+      },
+      {
+        "offset": 388,
+        "opcode": "LOAD_ATTR",
+        "argument": "IsRoom"
+      },
+      {
+        "offset": 394,
+        "opcode": "LOAD_ATTR",
+        "argument": "match_id"
+      },
+      {
+        "offset": 406,
+        "opcode": "LOAD_ATTR",
+        "argument": "faction"
+      },
+      {
+        "offset": 415,
+        "opcode": "LOAD_ATTR",
+        "argument": "ai_system"
+      },
+      {
+        "offset": 418,
+        "opcode": "LOAD_ATTR",
+        "argument": "CheckAutoGuaji"
+      },
+      {
+        "offset": 433,
+        "opcode": "LOAD_ATTR",
+        "argument": "notify_mgr"
+      },
+      {
+        "offset": 436,
+        "opcode": "LOAD_ATTR",
+        "argument": "NotifyFaction"
+      },
+      {
+        "offset": 439,
+        "opcode": "LOAD_CONST",
+        "argument": "\"NotifyCommonPromptByLang\""
+      },
+      {
+        "offset": 445,
+        "opcode": "LOAD_CONST",
+        "argument": "\"COMBAT_RECONNECTED\""
+      },
+      {
+        "offset": 454,
+        "opcode": "LOAD_ATTR",
+        "argument": "player_name"
+      },
+      {
+        "offset": 457,
+        "opcode": "LOAD_CONST",
+        "argument": "\"name\""
+      },
+      {
+        "offset": 480,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 483,
+        "opcode": "LOAD_ATTR",
+        "argument": "EGameStatus"
+      },
+      {
+        "offset": 486,
+        "opcode": "LOAD_ATTR",
+        "argument": "LOADING"
+      },
+      {
+        "offset": 489,
+        "opcode": "COMPARE_OP",
+        "argument": "=="
+      },
+      {
+        "offset": 501,
+        "opcode": "LOAD_CONST",
+        "argument": "100"
+      },
+      {
+        "offset": 507,
+        "opcode": "STORE_ATTR",
+        "argument": "load_progress"
+      },
+      {
+        "offset": 519,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 522,
+        "opcode": "LOAD_ATTR",
+        "argument": "watcher_status_dict"
+      },
+      {
+        "offset": 525,
+        "opcode": "COMPARE_OP",
+        "argument": "in"
+      },
+      {
+        "offset": 531,
+        "opcode": "LOAD_CONST",
+        "argument": "1"
+      },
+      {
+        "offset": 537,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 540,
+        "opcode": "LOAD_ATTR",
+        "argument": "watcher_status_dict"
+      },
+      {
+        "offset": 553,
+        "opcode": "LOAD_ATTR",
+        "argument": "IS_SERVER"
+      },
+      {
+        "offset": 562,
+        "opcode": "LOAD_ATTR",
+        "argument": "SetPlayerCreated"
+      },
+      {
+        "offset": 581,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      }
+    ]
+  },
+  {
+    "stem": "61ccb70a",
+    "method": ".<module>.CoreGameUpdate",
+    "argcount": 3,
+    "arguments": [
+      "delta_time",
+      "cur_tick",
+      "include_playing"
+    ],
+    "pyc_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173",
+    "instructions": [
+      {
+        "offset": 6,
+        "opcode": "STORE_ATTR",
+        "argument": "delta_time"
+      },
+      {
+        "offset": 15,
+        "opcode": "STORE_ATTR",
+        "argument": "cur_tick_time"
+      },
+      {
+        "offset": 21,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 24,
+        "opcode": "LOAD_ATTR",
+        "argument": "status"
+      },
+      {
+        "offset": 42,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 45,
+        "opcode": "LOAD_ATTR",
+        "argument": "EGameStatus"
+      },
+      {
+        "offset": 48,
+        "opcode": "LOAD_ATTR",
+        "argument": "PLAYING"
+      },
+      {
+        "offset": 51,
+        "opcode": "COMPARE_OP",
+        "argument": "=="
+      },
+      {
+        "offset": 67,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 77,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 80,
+        "opcode": "LOAD_ATTR",
+        "argument": "EGameStatus"
+      },
+      {
+        "offset": 83,
+        "opcode": "LOAD_ATTR",
+        "argument": "LOGINING"
+      },
+      {
+        "offset": 86,
+        "opcode": "COMPARE_OP",
+        "argument": "=="
+      },
+      {
+        "offset": 95,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 98,
+        "opcode": "LOAD_ATTR",
+        "argument": "IsMemberFinishInit"
+      },
+      {
+        "offset": 107,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 114,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 117,
+        "opcode": "LOAD_CONST",
+        "argument": "\"all member finish init player data\""
+      },
+      {
+        "offset": 127,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 130,
+        "opcode": "LOAD_ATTR",
+        "argument": "UpdateCombatMemberJiban"
+      },
+      {
+        "offset": 140,
+        "opcode": "LOAD_ATTR",
+        "argument": "hero_select_system"
+      },
+      {
+        "offset": 143,
+        "opcode": "LOAD_ATTR",
+        "argument": "StartHeroSelect"
+      },
+      {
+        "offset": 150,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 160,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 163,
+        "opcode": "LOAD_ATTR",
+        "argument": "EGameStatus"
+      },
+      {
+        "offset": 166,
+        "opcode": "LOAD_ATTR",
+        "argument": "SELECTHERO"
+      },
+      {
+        "offset": 169,
+        "opcode": "COMPARE_OP",
+        "argument": "=="
+      },
+      {
+        "offset": 178,
+        "opcode": "LOAD_ATTR",
+        "argument": "hero_select_system"
+      },
+      {
+        "offset": 181,
+        "opcode": "LOAD_ATTR",
+        "argument": "UpdateHeroSelect"
+      },
+      {
+        "offset": 188,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 198,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 201,
+        "opcode": "LOAD_ATTR",
+        "argument": "EGameStatus"
+      },
+      {
+        "offset": 204,
+        "opcode": "LOAD_ATTR",
+        "argument": "LOADING"
+      },
+      {
+        "offset": 207,
+        "opcode": "COMPARE_OP",
+        "argument": "=="
+      },
+      {
+        "offset": 216,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 219,
+        "opcode": "LOAD_ATTR",
+        "argument": "IsMemberFinishLoading"
+      },
+      {
+        "offset": 231,
+        "opcode": "LOAD_ATTR",
+        "argument": "IS_SYNC"
+      },
+      {
+        "offset": 240,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 243,
+        "opcode": "LOAD_ATTR",
+        "argument": "IsMemberLoadingTimeOut"
+      },
+      {
+        "offset": 255,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 258,
+        "opcode": "LOAD_CONST",
+        "argument": "\"all member finish loading\""
+      },
+      {
+        "offset": 268,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 271,
+        "opcode": "LOAD_ATTR",
+        "argument": "EGameStatus"
+      },
+      {
+        "offset": 274,
+        "opcode": "LOAD_ATTR",
+        "argument": "PLAYING"
+      },
+      {
+        "offset": 280,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 283,
+        "opcode": "STORE_ATTR",
+        "argument": "status"
+      },
+      {
+        "offset": 286,
+        "opcode": "LOAD_CONST",
+        "argument": "0"
+      },
+      {
+        "offset": 292,
+        "opcode": "STORE_ATTR",
+        "argument": "cur_tick_time"
+      },
+      {
+        "offset": 295,
+        "opcode": "LOAD_CONST",
+        "argument": "0"
+      },
+      {
+        "offset": 301,
+        "opcode": "STORE_ATTR",
+        "argument": "total_tick_time"
+      },
+      {
+        "offset": 307,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_system"
+      },
+      {
+        "offset": 310,
+        "opcode": "LOAD_ATTR",
+        "argument": "StartServerGame"
+      },
+      {
+        "offset": 320,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 323,
+        "opcode": "LOAD_ATTR",
+        "argument": "OnMemberLoadingTimeOut"
+      },
+      {
+        "offset": 333,
+        "opcode": "LOAD_ATTR",
+        "argument": "watch_event_system"
+      },
+      {
+        "offset": 336,
+        "opcode": "LOAD_ATTR",
+        "argument": "PublishEvent"
+      },
+      {
+        "offset": 342,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 345,
+        "opcode": "LOAD_ATTR",
+        "argument": "EWatchCallBack"
+      },
+      {
+        "offset": 348,
+        "opcode": "LOAD_ATTR",
+        "argument": "PLAYING"
+      },
+      {
+        "offset": 358,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 368,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 371,
+        "opcode": "LOAD_ATTR",
+        "argument": "EGameStatus"
+      },
+      {
+        "offset": 374,
+        "opcode": "LOAD_ATTR",
+        "argument": "OVER"
+      },
+      {
+        "offset": 377,
+        "opcode": "COMPARE_OP",
+        "argument": "=="
+      },
+      {
+        "offset": 386,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 389,
+        "opcode": "LOAD_ATTR",
+        "argument": "shutdown_battle_tick"
+      },
+      {
+        "offset": 395,
+        "opcode": "LOAD_ATTR",
+        "argument": "cur_tick_time"
+      },
+      {
+        "offset": 398,
+        "opcode": "COMPARE_OP",
+        "argument": ">"
+      },
+      {
+        "offset": 404,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 411,
+        "opcode": "LOAD_ATTR",
+        "argument": "IS_SERVER"
+      },
+      {
+        "offset": 420,
+        "opcode": "LOAD_ATTR",
+        "argument": "CombatGameShutdown"
+      },
+      {
+        "offset": 433,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      }
+    ]
+  },
+  {
+    "stem": "03257f9c",
+    "method": ".<module>.CombatGame.IsMemberFinishLoading",
+    "argcount": 1,
+    "arguments": [
+      "self"
+    ],
+    "pyc_sha256": "0638c0261bba914308000f13c2a4f7d19355ef54fd5b305d5e81ff4286091733",
+    "instructions": [
+      {
+        "offset": 6,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_member_dict"
+      },
+      {
+        "offset": 9,
+        "opcode": "LOAD_ATTR",
+        "argument": "itervalues"
+      },
+      {
+        "offset": 25,
+        "opcode": "LOAD_ATTR",
+        "argument": "online_status"
+      },
+      {
+        "offset": 31,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 34,
+        "opcode": "LOAD_ATTR",
+        "argument": "EOnlineStatus"
+      },
+      {
+        "offset": 37,
+        "opcode": "LOAD_ATTR",
+        "argument": "ONLINE"
+      },
+      {
+        "offset": 40,
+        "opcode": "COMPARE_OP",
+        "argument": "!="
+      },
+      {
+        "offset": 55,
+        "opcode": "LOAD_ATTR",
+        "argument": "load_progress"
+      },
+      {
+        "offset": 58,
+        "opcode": "LOAD_CONST",
+        "argument": "100"
+      },
+      {
+        "offset": 61,
+        "opcode": "COMPARE_OP",
+        "argument": "<"
+      },
+      {
+        "offset": 81,
+        "opcode": "LOAD_ATTR",
+        "argument": "watcher_status_dict"
+      },
+      {
+        "offset": 84,
+        "opcode": "LOAD_ATTR",
+        "argument": "itervalues"
+      }
+    ]
+  },
+  {
+    "stem": "b5abcd99",
+    "method": ".<module>.NotifyLoadingPercent.RunNotify",
+    "argcount": 2,
+    "arguments": [
+      "player_guid",
+      "load_pct"
+    ],
+    "pyc_sha256": "f86aa4356c8bd345d682995251d79f44c3e692e2792e63473eaaa0f85036a322",
+    "instructions": [
+      {
+        "offset": 3,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 6,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 9,
+        "opcode": "COMPARE_OP",
+        "argument": "is"
+      },
+      {
+        "offset": 15,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 22,
+        "opcode": "LOAD_ATTR",
+        "argument": "combat_game"
+      },
+      {
+        "offset": 25,
+        "opcode": "LOAD_ATTR",
+        "argument": "FindCombatMember"
+      },
+      {
+        "offset": 40,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 43,
+        "opcode": "COMPARE_OP",
+        "argument": "is"
+      },
+      {
+        "offset": 49,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      },
+      {
+        "offset": 59,
+        "opcode": "STORE_ATTR",
+        "argument": "load_progress"
+      },
+      {
+        "offset": 65,
+        "opcode": "LOAD_ATTR",
+        "argument": "UpdateLoadingPercent"
+      },
+      {
+        "offset": 78,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      }
+    ]
+  },
+  {
+    "stem": "b5abcd99",
+    "method": ".<module>.NotifyInitMapVisual.RunNotify",
+    "argcount": 0,
+    "arguments": [],
+    "pyc_sha256": "f86aa4356c8bd345d682995251d79f44c3e692e2792e63473eaaa0f85036a322",
+    "instructions": [
+      {
+        "offset": 3,
+        "opcode": "LOAD_ATTR",
+        "argument": "map_visual"
+      },
+      {
+        "offset": 6,
+        "opcode": "LOAD_ATTR",
+        "argument": "MapInit"
+      },
+      {
+        "offset": 12,
+        "opcode": "LOAD_ATTR",
+        "argument": "map_name"
+      },
+      {
+        "offset": 19,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      }
+    ]
+  },
+  {
+    "stem": "d3eb7bf7",
+    "method": ".<module>.MapSystem.MapInit",
+    "argcount": 2,
+    "arguments": [
+      "self",
+      "map_name"
+    ],
+    "pyc_sha256": "ee8d637ffbd01b2ea3eb7e96c7a10b4d38dde36c8227f27487630ad2705ab6f6",
+    "instructions": [
+      {
+        "offset": 3,
+        "opcode": "LOAD_ATTR",
+        "argument": "notify_mgr"
+      },
+      {
+        "offset": 6,
+        "opcode": "LOAD_ATTR",
+        "argument": "NotifyAll"
+      },
+      {
+        "offset": 9,
+        "opcode": "LOAD_CONST",
+        "argument": "\"NotifyInitMapVisual\""
+      },
+      {
+        "offset": 19,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 22,
+        "opcode": "LOAD_ATTR",
+        "argument": "EMapComponent"
+      },
+      {
+        "offset": 31,
+        "opcode": "LOAD_ATTR",
+        "argument": "match_id"
+      },
+      {
+        "offset": 40,
+        "opcode": "LOAD_ATTR",
+        "argument": "IsTowerDefend"
+      },
+      {
+        "offset": 55,
+        "opcode": "LOAD_ATTR",
+        "argument": "TOWER_DEFEND_LEVEL"
+      },
+      {
+        "offset": 61,
+        "opcode": "LOAD_ATTR",
+        "argument": "TOWER_DEFEND_RIDE"
+      },
+      {
+        "offset": 76,
+        "opcode": "LOAD_ATTR",
+        "argument": "IsAutoCard"
+      },
+      {
+        "offset": 88,
+        "opcode": "LOAD_CONST",
+        "argument": "()"
+      },
+      {
+        "offset": 100,
+        "opcode": "LOAD_ATTR",
+        "argument": "Is5V5Map"
+      },
+      {
+        "offset": 112,
+        "opcode": "LOAD_ATTR",
+        "argument": "SPAWN"
+      },
+      {
+        "offset": 118,
+        "opcode": "LOAD_ATTR",
+        "argument": "MONSTER"
+      },
+      {
+        "offset": 124,
+        "opcode": "LOAD_ATTR",
+        "argument": "RES_OCCUPY"
+      },
+      {
+        "offset": 130,
+        "opcode": "LOAD_ATTR",
+        "argument": "RIVER"
+      },
+      {
+        "offset": 136,
+        "opcode": "LOAD_ATTR",
+        "argument": "RES_BUFFER"
+      },
+      {
+        "offset": 142,
+        "opcode": "LOAD_ATTR",
+        "argument": "BOOM"
+      },
+      {
+        "offset": 157,
+        "opcode": "LOAD_ATTR",
+        "argument": "SPAWN"
+      },
+      {
+        "offset": 163,
+        "opcode": "LOAD_ATTR",
+        "argument": "MONSTER"
+      },
+      {
+        "offset": 169,
+        "opcode": "LOAD_ATTR",
+        "argument": "RES_OCCUPY"
+      },
+      {
+        "offset": 175,
+        "opcode": "LOAD_ATTR",
+        "argument": "RIVER"
+      },
+      {
+        "offset": 181,
+        "opcode": "LOAD_ATTR",
+        "argument": "RES_BUFFER"
+      },
+      {
+        "offset": 193,
+        "opcode": "LOAD_ATTR",
+        "argument": "match_id_proto"
+      },
+      {
+        "offset": 196,
+        "opcode": "LOAD_ATTR",
+        "argument": "get"
+      },
+      {
+        "offset": 199,
+        "opcode": "LOAD_CONST",
+        "argument": "\"group_id\""
+      },
+      {
+        "offset": 214,
+        "opcode": "LOAD_CONST",
+        "argument": "\"1v1\""
+      },
+      {
+        "offset": 220,
+        "opcode": "COMPARE_OP",
+        "argument": "in"
+      },
+      {
+        "offset": 232,
+        "opcode": "LOAD_ATTR",
+        "argument": "consts"
+      },
+      {
+        "offset": 235,
+        "opcode": "LOAD_ATTR",
+        "argument": "EMapComponent"
+      },
+      {
+        "offset": 238,
+        "opcode": "LOAD_ATTR",
+        "argument": "SOLO"
+      },
+      {
+        "offset": 251,
+        "opcode": "LOAD_ATTR",
+        "argument": "info"
+      },
+      {
+        "offset": 254,
+        "opcode": "LOAD_CONST",
+        "argument": "\"solo append playcomp\""
+      },
+      {
+        "offset": 280,
+        "opcode": "LOAD_ATTR",
+        "argument": "_GetMapCompModule"
+      },
+      {
+        "offset": 295,
+        "opcode": "LOAD_ATTR",
+        "argument": "PlayComponent"
+      },
+      {
+        "offset": 310,
+        "opcode": "LOAD_ATTR",
+        "argument": "play_comps"
+      },
+      {
+        "offset": 327,
+        "opcode": "LOAD_ATTR",
+        "argument": "play_comps"
+      },
+      {
+        "offset": 330,
+        "opcode": "LOAD_ATTR",
+        "argument": "itervalues"
+      },
+      {
+        "offset": 346,
+        "opcode": "LOAD_ATTR",
+        "argument": "Play_Init"
+      },
+      {
+        "offset": 357,
+        "opcode": "LOAD_CONST",
+        "argument": "None"
+      }
+    ]
+  }
+]

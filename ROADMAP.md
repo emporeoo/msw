@@ -2,6 +2,50 @@
 
 This roadmap describes work in stages. A stage is complete when its exit criteria are met and the result is recorded. Order may change as evidence arrives.
 
+## Current Phase 7C-7: post-409 startup to the pre-228 boundary complete
+
+- [x] Audit 546/515 (and the uncovered SetRedundancyCnt): 246-caused, no replies, cannot gate 228; apply in memory.
+- [x] Trace MapInit components in CPython 2.7 dict order and all StartServerGame subsystems before 228 (bytecode-verified).
+- [x] Send the nine required one-shot packets: boss 591/556 x3, helper 245 4086/4099, God 245 2085.
+- [x] Reconstruct and test the exact 228 contract and prerequisites; keep 228 withheld.
+- [x] Live-prove the final pre-game state (pregame-02): 0 tracebacks, WAITING5/LOADING3, all prerequisites met.
+
+Next: [7C-8 readiness](analysis/phase7c7-pre228-startup/phase7c8_readiness.md), a separately authorized single 228.
+
+## Historical Phase 7C-6: bounded startup and map visual initialization complete
+
+- [x] Preserve genuine487 readiness and apply the later all-loaded -> server PLAYING4/ticks0 edge once.
+- [x] Reconstruct/test/live-accept one initial235 [0,[],true,1,235].
+- [x] Accept ten ordered222 actors with separate IDs and correct human/AI/member/hero associations.
+- [x] Construct ten heroes/human246,42 static buildings/350 and100 grasses from installed data.
+- [x] Send exact [409] in original order; prove four visual map components and coherent runtime references.
+- [x] Capture post-send546/515 and source-correlate their246 origin; stop before core post409 startup/228.
+- [x] Pass236 tests with218 historical cases/18 test sources unchanged; retain DB and restore113 device hashes.
+- [x] Stop task services/DB, verify free ports, retain guest/private evidence and run the secret audit.
+
+Five gateway runs include three live startup checkpoints. No228 or recurring
+simulation/synchronization exists. Client remains WAITING5/game LOADING3/VS100%.
+Next: [7C-7 readiness](analysis/phase7c6-startup-map-init/phase7c7_readiness.md),
+captured546/515 and original post409 core component initialization before planning
+any separately authorized gameplay start. See the [report](analysis/phase7c6-startup-map-init/REPORT.md).
+
+## Historical Phase 7C-5: loading verified; required pre409 startup scope blocked
+
+- [x] Trace/handle486 and exact per-human BIN-guid227 progress; all33 live broadcasts accepted.
+- [x] Capture genuine487, then apply temporary100/created/readiness with one human and nine AI.
+- [x] Prove WAITING5/game LOADING3/100% VS UI with healthy independent hall/combat streams.
+- [x] Reconstruct online409 as gate8 [409], zero arguments, and bytecode-check original ordering.
+- [x] Preserve202 historical tests/17 sources, pass218 total, retain unchanged DB and restore113 device hashes.
+- [ ] Send409 and capture the post409 edge. Blocked by this milestone's no-sync/no-spawn scope:
+  initial235 and actors222/heroes/buildings/grass occur before409.
+
+Full7C-5 completion is not claimed. Stop after487/readiness=True, before the
+original server PLAYING/tick reset/235. No235/222/409/228 or combat simulation is
+served. Seven gateway runs include three authenticated combat attempts and two
+successful loading runs. See [report](analysis/phase7c5-map-init-boundary/REPORT.md)
+and [next bounded task](analysis/phase7c5-map-init-boundary/phase7c6_readiness.md).
+The next scope must permit the initial startup prerequisites; do not skip to409.
+
 ## 1. Preserve and inventory - in progress
 
 - [x] Extracted APK and OBB contents are present in the workspace.
@@ -277,9 +321,89 @@ combat networking appeared. No room allocator/game_server service was needed.
 See analysis/phase7a-match-handoff/REPORT.md. Three live attempts. No combat server, combat
 reply, roster/AI, hero select or synchronization implemented.
 
-## Phase 7B combat gate session: not started
+## Phase 7B combat gate session: complete
 
-Next bounded milestone: separate combat gateway answering connect_reply on the combat stream,
-audit ConnectCombatSuccCb (stub/verify code/time, sender connection), stop at the first
-CombatService.PlayerLoginCombat. See analysis/phase7a-match-handoff/phase7b_readiness.md.
-No generalized matching, multiple humans or authoritative combat has begun.
+- [x] Dedicated combat TCP listener validates PlayerAvatar/game_1 against hall allocation.
+- [x] Combat connect_reply CONNECTED 1 accepted as the first compressed server response.
+- [x] Independent persistent zlib streams; encryption disabled; hall stays connected.
+- [x] Combat-stream ConnectCombatSuccCb (81488578) map/stub/code/time accepted on existing player.
+- [x] Plain verification label storage/UDID suffix/reconnect use mapped; no initial-login echo.
+- [x] RequestCombatServerTime (339456955) then PlayerLoginCombat (1790729274) captured unanswered.
+- [x] Exact ServiceMessage routing and seven-field login data contract captured/redacted.
+- [x] 148 tests pass, all 120 historical tests and their source files unchanged; DB unchanged; cleanup/audit verified.
+
+Two live attempts. No login response, roster, hero selection, loading or synchronization.
+Original server verification generator/expiry/reconnect validation remain unknown; fresh
+login needs none of those. See [Phase 7B report](analysis/phase7b-combat-login/REPORT.md).
+
+## Phase 7C-1 post-login battle bootstrap: complete
+
+- [x] Trace active fresh login and explicitly ordered NotifyPlayerLogin -> NotifyInitCombatGame.
+- [x] Passively observe75s after real login with only7B replies, no local battle construction.
+- [x] Identify/implement one gate8 NotifyMessage, [game_info,1,[1,2],223], implicit PlayerAvatar.
+- [x] Real client builds exact map and existing human CombatGame, LOGIN1 -> INITCOMBAT2.
+- [x] Capture automatic voice report1800; stop before roster/NotifyStartHeroSelect1400.
+- [x]156 tests pass, all148 historical tests unchanged; DB unchanged; cleanup/audit verified.
+
+Two live attempts. No AI roster, hero selection, loading or continuous synchronization.
+Full source/contract/state ownership and limits are in the
+[7C-1 report](analysis/phase7c1-battle-bootstrap/REPORT.md).
+
+## Phase 7C-2 roster and hero preparation: complete
+
+- [x] Trace installed is_ai_fill=True/(5,5) core policy and synchronous online unpack.
+- [x] Supply one existing human, four allied AI and five enemy ephemeral CombatMembers.
+- [x] Preserve human references; use source global positions1..10 and required group_info.
+- [x] Derive online aitrain SET availability91/87 without SQL ownership or bot accounts.
+- [x] Reconstruct/test gate8 [hero_select_info,1400], BIN keys/strings, NORMAL1/NONE0.
+- [x] Real client reaches SELECTHERO3 and original hero catalogue with ten members.
+- [x] Capture original Captain America tile -> gate7 NotifyPlayerSelectHero1452 [human,1001,false].
+- [x] Stop without ack, lock, loading or sync;169 tests,156 historical unchanged; DB/cleanup verified.
+
+Four live attempts. Initial team UI dependency fixed with source-required group_info;
+delayed SDK overlay handled through original UI. Production queue population policy
+remains unknown; core AI fill and the live client contract are proven. See the
+[7C-2 report](analysis/phase7c2-hero-select/REPORT.md).
+
+## Phase 7C-3 selection period, accepted pick and confirmation capture: complete
+
+- [x] Trace active source state order, timer units, member eligibility and AI timing.
+- [x] Gate8 NotifyUpdatePeriod1402: WAITING1/0ms thenSELECT_HERO3/45000ms, active list10 BIN GUIDs.
+- [x] Real selectable period/countdown and original Captain America1452[human,1001,false].
+- [x] Validate session/human/roster/period/status/deadline/pool/bans/duplicates; temporary hero1001 only.
+- [x] Gate8 NotifySelectHero1405 [EXT47(member),{select_hero1001,select_status1,hero_info{}},1405].
+- [x] UI plus runtime1001/status1 proven, zero tracebacks,10-member roster and independent hall intact.
+- [x] Original Lock Hero1453[human,1001,true] captured and understood, left unanswered.
+- [x] Stop before1406,selection completion and225; no loading/map/spawn/synchronization implemented.
+- [x]190 tests pass,169 historical tests/15 source files unchanged; DB/hash/cleanup/secret audit verified.
+
+Two live combat attempts. AI picks deferred because they are not prerequisites
+for the human confirmation request. Source/bytecode confirms true lock would
+setCONFIRM2 and send1406; the UI's optimistic Unlock is not an authoritative lock.
+See [7C-3 report](analysis/phase7c3-hero-confirm/REPORT.md).
+
+## Phase 7C-4 selection completion and first loading boundary: complete
+
+- [x] Validate original1453 and send exact EXT47/1406 with human1001/statusCONFIRM2.
+- [x] Prove authoritative locked UI and runtime, independent of optimistic controls.
+- [x] Deterministic benefitaihero/public pool, lane and duplicate-valid temporary AI picks.
+- [x] Individual1405/1406 for all9 AI; all10 members confirmed without SQL changes.
+- [x] All-confirmed -> FINAL_PREPARE4/full20s -> END5; source wire order225 then END1402.
+- [x] Gate8 NotifyStartLoading225 [BIN map_name,BOOLfalse,INT1] accepted online.
+- [x] Real LOADING4/game status3 and VS loading UI; first automatic gate7 opcode486/0 captured unanswered.
+- [x] Stop before227 response,409,228,entities or synchronization; source limits documented.
+- [x]202 tests pass,190 historical tests/16 sources unchanged; DB/hash/cleanup verified.
+
+Two live attempts. Allied AI heroes1002/1004/1018/1013; enemy1001/1002/1004/1018/1013.
+Actual final preparation20.213585s. First486 arrives33.832ms after225. Production
+random scheduling/optional forge parity remains unclaimed. Local scene/resource
+loading is client-owned; no authoritative map initialization or entities were sent.
+See [7C-4 report](analysis/phase7c4-loading-boundary/REPORT.md).
+
+## Phase 7C-5 loading progress/completion and next map boundary: not started
+
+Start at captured486 [human_guid,0], audit/test progress and227 broadcast, then
+trace online487 completion and the first required map-init dependency. Reconstruct
+exact409 ordering before a separate bounded map-init attempt. Gameplay228,entities
+and synchronization remain later work. See
+[7C-5 readiness](analysis/phase7c4-loading-boundary/phase7c5_readiness.md).

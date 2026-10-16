@@ -1,0 +1,28 @@
+{
+  "direction": "C->S",
+  "gate_index": 7,
+  "route": "IGateSvr.notify_message",
+  "opcode": 1452,
+  "method": "NotifyPlayerSelectHero",
+  "parameters": [
+    "4d53574c4f47494e30303031",
+    1001,
+    false
+  ],
+  "understood": true,
+  "acknowledged": true,
+  "timestamp_utc": "2026-10-15T05:44:42.609509+00:00",
+  "plain_frame_hex": "2600000007000a2294c418346435333537346334663437343934653330333033303331cd03e9c2cd05ac",
+  "parameter_wire_types": [
+    "BIN",
+    "INT",
+    "BOOL"
+  ],
+  "selection_period": 3,
+  "trigger": "original Captain America tile",
+  "action_origin": "agent using original visible UI through emulator input",
+  "automatic": false,
+  "service_route": null,
+  "callback_id": null,
+  "state_effect": "temporary member hero1001/statusSELECT1"
+}

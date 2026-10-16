@@ -1,0 +1,30 @@
+{
+  "direction": "C->S",
+  "gate_index": 7,
+  "route": "IGateSvr.notify_message",
+  "opcode": 1452,
+  "method": "NotifyPlayerSelectHero",
+  "parameters": [
+    "4d53574c4f47494e30303031",
+    1001,
+    false
+  ],
+  "understood": true,
+  "acknowledged": false,
+  "trigger": "original hero tile click",
+  "automatic": false,
+  "state_effect": "captured only; no selected-hero mutation or acknowledgement",
+  "allocation_map_guid": "4d53574d4150303030303031",
+  "timestamp_utc": "2026-10-15T04:48:56.221710+00:00",
+  "plain_frame_hex": "2600000007000a2294c418346435333537346334663437343934653330333033303331cd03e9c2cd05ac",
+  "parameter_wire_types": [
+    "BIN",
+    "INT",
+    "BOOL"
+  ],
+  "wrapper": "[human_guid,1001,false,1452]",
+  "entity_target": "implicit combat connection / human argument",
+  "service_route": null,
+  "callback_id": null,
+  "selection_period_at_capture": 0
+}

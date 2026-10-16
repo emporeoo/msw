@@ -1,0 +1,25 @@
+{
+  "new": [
+    "server/combat_gateway/startup.py",
+    "server/combat_gateway/actors.py",
+    "server/combat_gateway/actor_names.json",
+    "server/combat_gateway/static_world.py",
+    "server/combat_gateway/startup_data.json",
+    "server/combat_gateway/map_init.py",
+    "server/combat_gateway/tests/test_startup.py",
+    "server/combat_gateway/tests/test_actors.py",
+    "server/combat_gateway/tests/test_static_world.py"
+  ],
+  "modified": [
+    "server/combat_gateway/gateway.py",
+    "server/combat_gateway/session.py",
+    "server/combat_gateway/server.py",
+    "server/dev_gateway/server.py",
+    "dev-overrides/src/combat_observe.py",
+    "HANDOFF.md",
+    "ROADMAP.md",
+    "server/combat_gateway/README.md"
+  ],
+  "artifacts": "analysis/phase7c6-startup-map-init",
+  "preexisting_changes_preserved": true
+}

@@ -1,0 +1,124 @@
+{
+  "state": "CONFIRM_CAPTURED",
+  "human_count": 1,
+  "allied_ai": 4,
+  "enemy_ai": 5,
+  "select_id": "aitrain",
+  "select_type": 1,
+  "select_period": 3,
+  "pool_count": 91,
+  "available_count": 87,
+  "first_request": {
+    "direction": "C->S",
+    "gate_index": 7,
+    "route": "IGateSvr.notify_message",
+    "opcode": 1452,
+    "method": "NotifyPlayerSelectHero",
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      1001,
+      false
+    ],
+    "understood": true,
+    "acknowledged": true
+  },
+  "confirmation": {
+    "direction": "C->S",
+    "gate_index": 7,
+    "route": "IGateSvr.notify_message",
+    "opcode": 1453,
+    "method": "NotifyPlayerConfirmSelectHero",
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      1001,
+      true
+    ],
+    "understood": true,
+    "acknowledged": false
+  },
+  "deadline_ms": 18499868,
+  "active_player_count": 10,
+  "members": [
+    {
+      "guid": "4d53574c4f47494e30303031",
+      "type": 1,
+      "position": 1,
+      "faction": 1,
+      "hero": 1001,
+      "status": 1
+    },
+    {
+      "guid": "ai_fill_568776edd0910d91d178af1f",
+      "type": 2,
+      "position": 2,
+      "faction": 1,
+      "hero": 0,
+      "status": 1
+    },
+    {
+      "guid": "ai_fill_0025a4559045505869e7eca8",
+      "type": 2,
+      "position": 3,
+      "faction": 1,
+      "hero": 0,
+      "status": 1
+    },
+    {
+      "guid": "ai_fill_14194c2942459f873c55f893",
+      "type": 2,
+      "position": 4,
+      "faction": 1,
+      "hero": 0,
+      "status": 1
+    },
+    {
+      "guid": "ai_fill_1411a06f3dbf56b5b583e36f",
+      "type": 2,
+      "position": 5,
+      "faction": 1,
+      "hero": 0,
+      "status": 1
+    },
+    {
+      "guid": "ai_fill_fe4a166bd572d157685db756",
+      "type": 2,
+      "position": 6,
+      "faction": 2,
+      "hero": 0,
+      "status": 1
+    },
+    {
+      "guid": "ai_fill_f0401515b25fc2be5bb58136",
+      "type": 2,
+      "position": 7,
+      "faction": 2,
+      "hero": 0,
+      "status": 1
+    },
+    {
+      "guid": "ai_fill_695b56bfa4661ba33ebfcd14",
+      "type": 2,
+      "position": 8,
+      "faction": 2,
+      "hero": 0,
+      "status": 1
+    },
+    {
+      "guid": "ai_fill_757adef0222d194ee230350e",
+      "type": 2,
+      "position": 9,
+      "faction": 2,
+      "hero": 0,
+      "status": 1
+    },
+    {
+      "guid": "ai_fill_1e45b987de051ac9d6f2bc91",
+      "type": 2,
+      "position": 10,
+      "faction": 2,
+      "hero": 0,
+      "status": 1
+    }
+  ],
+  "persisted": false
+}

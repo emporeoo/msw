@@ -1,0 +1,66 @@
+{
+  "method": "PlayerConfirmSelectHero",
+  "stem": "e463b7d4",
+  "pyc_sha256": "acc6a0785c3fc7a1f2dfae30695390692c91a69bc7ca3e38fa875452fc2111e1",
+  "inspection": "xdis data-only bytecode inspection",
+  "true_confirmation": "assign CONFIRM2 at200; human branch236 jumps to320",
+  "cancellation": "only false-confirm branch261..317 assigns SELECT1",
+  "result": "true confirmation emits1406 with statusCONFIRM2; does not reset status",
+  "selected_instructions": [
+    {
+      "offset": 194,
+      "opcode": "LOAD_ATTR",
+      "argument": "CONFIRM"
+    },
+    {
+      "offset": 200,
+      "opcode": "STORE_ATTR",
+      "argument": "select_status"
+    },
+    {
+      "offset": 212,
+      "opcode": "STORE_ATTR",
+      "argument": "select_confirm_time"
+    },
+    {
+      "offset": 236,
+      "opcode": "POP_JUMP_IF_FALSE",
+      "argument": "to 320"
+    },
+    {
+      "offset": 255,
+      "opcode": "JUMP_ABSOLUTE",
+      "argument": "to 320"
+    },
+    {
+      "offset": 261,
+      "opcode": "LOAD_FAST",
+      "argument": "self"
+    },
+    {
+      "offset": 267,
+      "opcode": "POP_JUMP_IF_TRUE",
+      "argument": "to 274"
+    },
+    {
+      "offset": 295,
+      "opcode": "POP_JUMP_IF_FALSE",
+      "argument": "to 302"
+    },
+    {
+      "offset": 302,
+      "opcode": "LOAD_GLOBAL",
+      "argument": "both"
+    },
+    {
+      "offset": 317,
+      "opcode": "STORE_ATTR",
+      "argument": "select_status"
+    },
+    {
+      "offset": 320,
+      "opcode": "LOAD_GLOBAL",
+      "argument": "logger"
+    }
+  ]
+}

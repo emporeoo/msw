@@ -1,0 +1,23 @@
+{
+  "new": [
+    "server/combat_gateway/pregame.py",
+    "server/combat_gateway/pregame_data.json",
+    "server/combat_gateway/tests/test_pregame.py",
+    "analysis/phase7c7-pre228-startup/ (all non-private files)"
+  ],
+  "modified": {
+    "server/combat_gateway/gateway.py": "pregame stage, pre-228 request routing, FINAL_PREPARE expiry race fix",
+    "server/combat_gateway/server.py": "pregame stage choice, phase7c7 private out root",
+    "server/combat_gateway/startup.py": "pregame slot, snapshot and cleanup",
+    "server/combat_gateway/static_world.py": "unit_frame optional templates parameter",
+    "dev-overrides/src/combat_observe.py": "read-only pre-game state records (guarded)",
+    "HANDOFF.md, ROADMAP.md, server/combat_gateway/README.md": "Phase 7C-7 documentation"
+  },
+  "preexisting_unrelated_changes_left_untouched": [
+    "dev-overrides/README.md",
+    "dev-overrides/prepare.py",
+    "server/dev_gateway/*",
+    "server/persistence/README.md"
+  ],
+  "historical_tests_modified": false
+}

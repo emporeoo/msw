@@ -1,0 +1,60 @@
+{
+  "name": "NotifyBattleSettingChange",
+  "opcode": 515,
+  "direction": "C->S",
+  "gate": 7,
+  "shape": [
+    "EXT43 main unit",
+    "BIN key",
+    "BOOL value",
+    515
+  ],
+  "keys": {
+    "low_health_first": "True: select MIX [MINHEALTH,MINHEALTHPCT]; False: DISTANCE",
+    "free_target_mod": "is_lock_mode = not val",
+    "cast_spell_by_rocker": "auto-select expiry ROCKER vs SIMPLE",
+    "accurate_select": "is_accurate_select = val"
+  },
+  "captured": [
+    [
+      "low_health_first",
+      true
+    ],
+    [
+      "free_target_mod",
+      true
+    ],
+    [
+      "cast_spell_by_rocker",
+      true
+    ],
+    [
+      "accurate_select",
+      false
+    ]
+  ],
+  "correction": "7C-6 report said all True; capture shows accurate_select False",
+  "cause": "NotifySetMainUnit(246) -> config_visual.RefreshBattleSetting -> UpdateSetupData x4 (fixed tuple order)",
+  "server_handler": "main_unit.UpdateSelectConfig(key,val) (select_comp)",
+  "independent": true,
+  "reply": null,
+  "gates_228": false,
+  "followed_by": {
+    "gate": 4,
+    "service": "CombatService",
+    "method": "SetRedundancyCnt",
+    "method_index": 994915640,
+    "parameters": {
+      "rdcnt": 0
+    },
+    "reply": null,
+    "server_body": "UNKNOWN (server source absent); fire-and-forget on client"
+  },
+  "implementation": "strict key whitelist + bool; independent in-memory keys; no reply; no SQL",
+  "live": {
+    "run": "pregame-02",
+    "applied": 4,
+    "redundancy_applied": true
+  },
+  "classification": "CONFIRMED (SetRedundancyCnt effect INFERRED)"
+}

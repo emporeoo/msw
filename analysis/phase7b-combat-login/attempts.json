@@ -1,0 +1,27 @@
+[
+  {
+    "run": "connect-01",
+    "starting_state": "Fresh client with restored persisted guest; original HallUI -> PvE Clash -> Easy -> Match -> Accept",
+    "hypothesis": "Compressed CONNECTED is sufficient for transport acceptance; source sends no RPC until ConnectCombatSuccCb",
+    "exact_change": "Dedicated combat TCP listener validates allocated PlayerAvatar/game_1 and sends only compressed connect_reply CONNECTED",
+    "expected_result": "Combat remains connected with no application RPC; hall stays active",
+    "status": "completed",
+    "tests_before_live": 145,
+    "actual_result": "Combat CONNECTED, compression True, encryption False, zero next combat RPCs over 20 seconds; hall traffic continued",
+    "conclusion": "Handshake accepted; session callback is the next source-proven dependency",
+    "exact_blocker": "No ConnectCombatSuccCb has been sent"
+  },
+  {
+    "run": "session-02",
+    "starting_state": "Fresh client process, same retained guest and hall match flow",
+    "hypothesis": "ConnectCombatSuccCb on combat stream initializes proxy and emits PlayerLoginCombat",
+    "exact_change": "After proven connect_reply, send only ConnectCombatSuccCb map/stub/code/time",
+    "expected_result": "First compressed CombatService.PlayerLoginCombat, then stop without response",
+    "status": "completed",
+    "tests_before_live": 145,
+    "actual_result": "ConnectCombatSuccCb accepted on combat stream; RequestCombatServerTime then PlayerLoginCombat1790729274 captured and validated, automatic CombatPing observed unanswered",
+    "conclusion": "Success boundary reached; no login response or later combat bootstrap implemented",
+    "exact_blocker": null,
+    "transport_cleanup": "Combat boundary close after 3 seconds; hall ping/pong still valid; original client reconnect-failure cleanup then closed hall"
+  }
+]

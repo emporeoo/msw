@@ -1,0 +1,352 @@
+{
+  "run": "pregame-02",
+  "classification": "CONFIRMED live",
+  "startup_opcode_counts": {
+    "222": 10,
+    "235": 1,
+    "245": 55,
+    "246": 1,
+    "325": 100,
+    "350": 1,
+    "409": 1,
+    "556": 3,
+    "591": 3
+  },
+  "startup_packets_total": 175,
+  "opcode_228_sent": false,
+  "opcode_235_count": 1,
+  "post_409": [
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.934202+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyInitMapVisual",
+      "opcode": 409,
+      "parameters": [],
+      "plain_frame_hex": "0800000008000a0491cd0199"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.940193+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdateSpawnEventStatus",
+      "opcode": 591,
+      "parameters": [
+        10007,
+        52,
+        398000,
+        5102
+      ],
+      "plain_frame_hex": "1400000008000a1095cd271734ce000612b0cd13eecd024f"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.942567+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyAddBossUnbornHead",
+      "opcode": 556,
+      "parameters": [
+        5102,
+        10007
+      ],
+      "plain_frame_hex": "0e00000008000a0a93cd13eecd2717cd022c"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.944958+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdateSpawnEventStatus",
+      "opcode": 591,
+      "parameters": [
+        10008,
+        51,
+        248000,
+        5104
+      ],
+      "plain_frame_hex": "1400000008000a1095cd271833ce0003c8c0cd13f0cd024f"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.947275+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyAddBossUnbornHead",
+      "opcode": 556,
+      "parameters": [
+        5104,
+        10008
+      ],
+      "plain_frame_hex": "0e00000008000a0a93cd13f0cd2718cd022c"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.949183+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyUpdateSpawnEventStatus",
+      "opcode": 591,
+      "parameters": [
+        10009,
+        51,
+        1208000,
+        5105
+      ],
+      "plain_frame_hex": "1400000008000a1095cd271933ce00126ec0cd13f1cd024f"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.951154+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyAddBossUnbornHead",
+      "opcode": 556,
+      "parameters": [
+        5105,
+        10009
+      ],
+      "plain_frame_hex": "0e00000008000a0a93cd13f1cd2719cd022c"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.953198+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        63,
+        4086,
+        1,
+        999.0,
+        999.0,
+        1.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 67,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "plain_frame_hex": "4400000008000a40dc00163fcd0ff601ca4479c000ca4479c000ca3f80000092c3c388020007020a0608430cc011001200068200c20100810f00c200c390c0c000c000c300c3ccf5"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.955259+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        64,
+        4099,
+        2,
+        999.0,
+        999.0,
+        1.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 0,
+          "7": 2,
+          "10": 6,
+          "8": 67,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "plain_frame_hex": "4400000008000a40dc001640cd100302ca4479c000ca4479c000ca3f80000092c3c388020007020a0608430cc011001200068200c20100810f00c200c390c0c000c000c300c3ccf5"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.957487+00:00",
+      "direction": "S->C",
+      "gate": 8,
+      "method": "NotifyCreateUnit",
+      "opcode": 245,
+      "parameters": [
+        65,
+        2085,
+        0,
+        999.0,
+        999.0,
+        1.0,
+        [
+          true,
+          true
+        ],
+        {
+          "2": 9999900,
+          "7": 2,
+          "10": 6,
+          "8": 67,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "6": {
+            "0": false,
+            "1": 0
+          }
+        },
+        {
+          "6": 99999000,
+          "1": 0,
+          "8": 99999000,
+          "15": 0
+        },
+        false,
+        0,
+        true,
+        [],
+        null,
+        null,
+        0,
+        null,
+        0,
+        true,
+        0,
+        true
+      ],
+      "plain_frame_hex": "5600000008000a52dc001641cd082500ca4479c000ca4479c000ca3f80000092c3c38802ce0098961c07020a0608430cc011001200068200c201008406ce05f5dd18010008ce05f5dd180f00c200c390c0c000c000c300c3ccf5"
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.961261+00:00",
+      "event": "pregame_boundary_reached",
+      "missing_prerequisites": []
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.968565+00:00",
+      "direction": "C->S",
+      "gate": 7,
+      "method": "NotifySetRecommendEquipments",
+      "opcode": 546,
+      "parameters": [
+        [
+          1060,
+          1051,
+          1071,
+          1075,
+          1093,
+          1076
+        ]
+      ],
+      "applied_in_memory": true,
+      "reply": null
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.973168+00:00",
+      "direction": "C->S",
+      "gate": 7,
+      "method": "NotifyBattleSettingChange",
+      "opcode": 515,
+      "parameters": [
+        "low_health_first",
+        true
+      ],
+      "applied_in_memory": true,
+      "reply": null
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.977841+00:00",
+      "direction": "C->S",
+      "gate": 7,
+      "method": "NotifyBattleSettingChange",
+      "opcode": 515,
+      "parameters": [
+        "free_target_mod",
+        true
+      ],
+      "applied_in_memory": true,
+      "reply": null
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.982743+00:00",
+      "direction": "C->S",
+      "gate": 7,
+      "method": "NotifyBattleSettingChange",
+      "opcode": 515,
+      "parameters": [
+        "cast_spell_by_rocker",
+        true
+      ],
+      "applied_in_memory": true,
+      "reply": null
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.987995+00:00",
+      "direction": "C->S",
+      "gate": 7,
+      "method": "NotifyBattleSettingChange",
+      "opcode": 515,
+      "parameters": [
+        "accurate_select",
+        false
+      ],
+      "applied_in_memory": true,
+      "reply": null
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:04:58.993482+00:00",
+      "direction": "C->S",
+      "gate": 4,
+      "method": "CombatService.SetRedundancyCnt",
+      "opcode": null,
+      "parameters": {
+        "rdcnt": 0
+      },
+      "applied_in_memory": true,
+      "reply": null
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:05:12.876458+00:00",
+      "event": "combat_boundary_packet_ignored",
+      "method_index": 4
+    },
+    {
+      "timestamp_utc": "2026-10-15T13:05:29.078745+00:00",
+      "event": "combat_disconnected",
+      "reason": "boundary_close"
+    }
+  ]
+}

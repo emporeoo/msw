@@ -1,0 +1,875 @@
+[
+  {
+    "direction": "C->S",
+    "gate_index": 2,
+    "timestamp_utc": "2026-10-15T06:25:28.764728+00:00",
+    "parameters": "<private device/session/service data omitted>"
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 2,
+    "timestamp_utc": "2026-10-15T06:25:28.766206+00:00",
+    "method": "connect_reply"
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 5,
+    "timestamp_utc": "2026-10-15T06:25:28.766779+00:00",
+    "method": "ConnectCombatSuccCb"
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 4,
+    "timestamp_utc": "2026-10-15T06:25:28.971619+00:00",
+    "parameters": "<private device/session/service data omitted>",
+    "method_index": 339456955
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 4,
+    "timestamp_utc": "2026-10-15T06:25:28.973195+00:00",
+    "parameters": "<private device/session/service data omitted>",
+    "method_index": 1790729274
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:28.975416+00:00",
+    "method": "NotifyInitCombatGame",
+    "opcode": 223,
+    "parameters": [
+      {
+        "guid": "4d53574d4150303030303031",
+        "type": 1,
+        "map": "pvp_5v5_match_pre_com",
+        "stat": 1,
+        "slot": 5,
+        "match_id": 6,
+        "mem": [
+          {
+            "0": "4d53574c4f47494e30303031",
+            "1": "",
+            "4": 1,
+            "5": 1,
+            "11": 1,
+            "14": 0,
+            "15": "4d5357475250303030303031",
+            "28": 2
+          },
+          {
+            "0": "ai_fill_812f44ecd2f91c5a718b5d69",
+            "1": "",
+            "2": 41,
+            "4": 2,
+            "5": 2,
+            "11": 1
+          },
+          {
+            "0": "ai_fill_77eb959d8ba7816e7e9c4a8d",
+            "1": "",
+            "2": 41,
+            "4": 2,
+            "5": 3,
+            "11": 1
+          },
+          {
+            "0": "ai_fill_56e4704c07a71c3fea489f9d",
+            "1": "",
+            "2": 41,
+            "4": 2,
+            "5": 4,
+            "11": 1
+          },
+          {
+            "0": "ai_fill_707673316d9d149dfe16114c",
+            "1": "",
+            "2": 41,
+            "4": 2,
+            "5": 5,
+            "11": 1
+          },
+          {
+            "0": "ai_fill_3d5ba5ef8e6d5ce06316bd04",
+            "1": "",
+            "2": 41,
+            "4": 2,
+            "5": 6,
+            "11": 2
+          },
+          {
+            "0": "ai_fill_68f477e4bf310d42cc3f709e",
+            "1": "",
+            "2": 41,
+            "4": 2,
+            "5": 7,
+            "11": 2
+          },
+          {
+            "0": "ai_fill_7dd204b3342cb5a09b2e1ca9",
+            "1": "",
+            "2": 41,
+            "4": 2,
+            "5": 8,
+            "11": 2
+          },
+          {
+            "0": "ai_fill_3738f8ced75fce4af73c23b3",
+            "1": "",
+            "2": 41,
+            "4": 2,
+            "5": 9,
+            "11": 2
+          },
+          {
+            "0": "ai_fill_f30a19a29f8edc90311ee04a",
+            "1": "",
+            "2": 41,
+            "4": 2,
+            "5": 10,
+            "11": 2
+          }
+        ],
+        "group_info": {
+          "4d5357475250303030303031": [
+            "4d53574c4f47494e30303031"
+          ]
+        }
+      },
+      1,
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:28.977558+00:00",
+    "method": "NotifyStartHeroSelect",
+    "opcode": 1400,
+    "parameters": [
+      {
+        "select_id": "aitrain",
+        "select_type": 1,
+        "select_period": 0,
+        "can_cancel_confirm": false,
+        "can_exchange_hero": false,
+        "can_hero_repeat_in_game": true,
+        "can_hero_repeat_in_faction": false,
+        "ban_hero_pool": [],
+        "select_hero_pool": [
+          1001,
+          1002,
+          1003,
+          1004,
+          1005,
+          1006,
+          1007,
+          1008,
+          1009,
+          1010,
+          1011,
+          1012,
+          1013,
+          1014,
+          1015,
+          1016,
+          1017,
+          1018,
+          1019,
+          1020,
+          1021,
+          1022,
+          1023,
+          1024,
+          1025,
+          1026,
+          1027,
+          1028,
+          1029,
+          1030,
+          1031,
+          1032,
+          1033,
+          1034,
+          1035,
+          1036,
+          1037,
+          1038,
+          1039,
+          1040,
+          1041,
+          1042,
+          1043,
+          1044,
+          1045,
+          1046,
+          1047,
+          1048,
+          1049,
+          1051,
+          1052,
+          1053,
+          1054,
+          1055,
+          1056,
+          1057,
+          1058,
+          1059,
+          1060,
+          1061,
+          1062,
+          1063,
+          1064,
+          1065,
+          1066,
+          1067,
+          1069,
+          1070,
+          1071,
+          1072,
+          1073,
+          1074,
+          1075,
+          1077,
+          1082,
+          1084,
+          1086,
+          1087,
+          1089,
+          1090,
+          1092,
+          1093,
+          1094,
+          1097,
+          1098,
+          1100,
+          1106,
+          1114,
+          1118,
+          1121,
+          1122
+        ],
+        "own_hero_dict": {
+          "1001": 0,
+          "1002": 0,
+          "1003": 0,
+          "1004": 0,
+          "1005": 0,
+          "1006": 0,
+          "1007": 0,
+          "1008": 0,
+          "1009": 0,
+          "1010": 0,
+          "1011": 0,
+          "1012": 0,
+          "1013": 0,
+          "1014": 0,
+          "1015": 0,
+          "1016": 0,
+          "1017": 0,
+          "1018": 0,
+          "1019": 0,
+          "1020": 0,
+          "1021": 0,
+          "1022": 0,
+          "1023": 0,
+          "1024": 0,
+          "1025": 0,
+          "1026": 0,
+          "1027": 0,
+          "1028": 0,
+          "1029": 0,
+          "1030": 0,
+          "1031": 0,
+          "1032": 0,
+          "1033": 0,
+          "1034": 0,
+          "1035": 0,
+          "1036": 0,
+          "1037": 0,
+          "1038": 0,
+          "1039": 0,
+          "1040": 0,
+          "1041": 0,
+          "1042": 0,
+          "1043": 0,
+          "1044": 0,
+          "1045": 0,
+          "1046": 0,
+          "1047": 0,
+          "1048": 0,
+          "1049": 0,
+          "1051": 0,
+          "1052": 0,
+          "1053": 0,
+          "1055": 0,
+          "1056": 0,
+          "1058": 0,
+          "1059": 0,
+          "1060": 0,
+          "1061": 0,
+          "1062": 0,
+          "1063": 0,
+          "1064": 0,
+          "1065": 0,
+          "1066": 0,
+          "1067": 0,
+          "1069": 0,
+          "1070": 0,
+          "1071": 0,
+          "1072": 0,
+          "1073": 0,
+          "1074": 0,
+          "1075": 0,
+          "1077": 0,
+          "1082": 0,
+          "1084": 0,
+          "1086": 0,
+          "1087": 0,
+          "1089": 0,
+          "1090": 0,
+          "1092": 0,
+          "1093": 0,
+          "1094": 0,
+          "1097": 0,
+          "1098": 0,
+          "1100": 0,
+          "1106": 0,
+          "1114": 0,
+          "1118": 0
+        }
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:28.979326+00:00",
+    "method": "NotifyUpdatePeriod",
+    "opcode": 1402,
+    "parameters": [
+      1,
+      {
+        "left_duration": 0
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:28.980031+00:00",
+    "method": "NotifyUpdatePeriod",
+    "opcode": 1402,
+    "parameters": [
+      3,
+      {
+        "left_duration": 45000,
+        "active_player_list": [
+          "4d53574c4f47494e30303031",
+          "ai_fill_812f44ecd2f91c5a718b5d69",
+          "ai_fill_77eb959d8ba7816e7e9c4a8d",
+          "ai_fill_56e4704c07a71c3fea489f9d",
+          "ai_fill_707673316d9d149dfe16114c",
+          "ai_fill_3d5ba5ef8e6d5ce06316bd04",
+          "ai_fill_68f477e4bf310d42cc3f709e",
+          "ai_fill_7dd204b3342cb5a09b2e1ca9",
+          "ai_fill_3738f8ced75fce4af73c23b3",
+          "ai_fill_f30a19a29f8edc90311ee04a"
+        ]
+      }
+    ]
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 4,
+    "timestamp_utc": "2026-10-15T06:25:28.982647+00:00",
+    "parameters": "<private device/session/service data omitted>",
+    "method_index": 994814091
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T06:25:29.059156+00:00",
+    "opcode": 1800,
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      0,
+      0
+    ],
+    "method": "NotifyUploadVoiceState"
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:30.993008+00:00",
+    "method": "NotifySelectHero",
+    "opcode": 1405,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_812f44ecd2f91c5a718b5d69"
+      },
+      {
+        "select_hero": 1002,
+        "select_status": 1,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:31.245162+00:00",
+    "method": "NotifySelectHero",
+    "opcode": 1405,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_77eb959d8ba7816e7e9c4a8d"
+      },
+      {
+        "select_hero": 1004,
+        "select_status": 1,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:31.497354+00:00",
+    "method": "NotifySelectHero",
+    "opcode": 1405,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_56e4704c07a71c3fea489f9d"
+      },
+      {
+        "select_hero": 1018,
+        "select_status": 1,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:31.749789+00:00",
+    "method": "NotifySelectHero",
+    "opcode": 1405,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_707673316d9d149dfe16114c"
+      },
+      {
+        "select_hero": 1013,
+        "select_status": 1,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:32.002446+00:00",
+    "method": "NotifySelectHero",
+    "opcode": 1405,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_3d5ba5ef8e6d5ce06316bd04"
+      },
+      {
+        "select_hero": 1001,
+        "select_status": 1,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:32.255211+00:00",
+    "method": "NotifySelectHero",
+    "opcode": 1405,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_68f477e4bf310d42cc3f709e"
+      },
+      {
+        "select_hero": 1002,
+        "select_status": 1,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:32.508117+00:00",
+    "method": "NotifySelectHero",
+    "opcode": 1405,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_7dd204b3342cb5a09b2e1ca9"
+      },
+      {
+        "select_hero": 1004,
+        "select_status": 1,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:32.761102+00:00",
+    "method": "NotifySelectHero",
+    "opcode": 1405,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_3738f8ced75fce4af73c23b3"
+      },
+      {
+        "select_hero": 1018,
+        "select_status": 1,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:33.013996+00:00",
+    "method": "NotifyConfirmSelectHero",
+    "opcode": 1406,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_812f44ecd2f91c5a718b5d69"
+      },
+      {
+        "select_hero": 1002,
+        "select_status": 2,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:33.016176+00:00",
+    "method": "NotifySelectHero",
+    "opcode": 1405,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_f30a19a29f8edc90311ee04a"
+      },
+      {
+        "select_hero": 1013,
+        "select_status": 1,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:33.268808+00:00",
+    "method": "NotifyConfirmSelectHero",
+    "opcode": 1406,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_77eb959d8ba7816e7e9c4a8d"
+      },
+      {
+        "select_hero": 1004,
+        "select_status": 2,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:33.522230+00:00",
+    "method": "NotifyConfirmSelectHero",
+    "opcode": 1406,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_56e4704c07a71c3fea489f9d"
+      },
+      {
+        "select_hero": 1018,
+        "select_status": 2,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:33.775006+00:00",
+    "method": "NotifyConfirmSelectHero",
+    "opcode": 1406,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_707673316d9d149dfe16114c"
+      },
+      {
+        "select_hero": 1013,
+        "select_status": 2,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:34.028044+00:00",
+    "method": "NotifyConfirmSelectHero",
+    "opcode": 1406,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_3d5ba5ef8e6d5ce06316bd04"
+      },
+      {
+        "select_hero": 1001,
+        "select_status": 2,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:34.280522+00:00",
+    "method": "NotifyConfirmSelectHero",
+    "opcode": 1406,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_68f477e4bf310d42cc3f709e"
+      },
+      {
+        "select_hero": 1002,
+        "select_status": 2,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:34.533387+00:00",
+    "method": "NotifyConfirmSelectHero",
+    "opcode": 1406,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_7dd204b3342cb5a09b2e1ca9"
+      },
+      {
+        "select_hero": 1004,
+        "select_status": 2,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:34.786427+00:00",
+    "method": "NotifyConfirmSelectHero",
+    "opcode": 1406,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_3738f8ced75fce4af73c23b3"
+      },
+      {
+        "select_hero": 1018,
+        "select_status": 2,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:35.039938+00:00",
+    "method": "NotifyConfirmSelectHero",
+    "opcode": 1406,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "ai_fill_f30a19a29f8edc90311ee04a"
+      },
+      {
+        "select_hero": 1013,
+        "select_status": 2,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T06:25:47.544026+00:00",
+    "opcode": 1452,
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      1001,
+      false
+    ],
+    "method": "NotifyPlayerSelectHero"
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:25:47.545331+00:00",
+    "method": "NotifySelectHero",
+    "opcode": 1405,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "4d53574c4f47494e30303031"
+      },
+      {
+        "select_hero": 1001,
+        "select_status": 1,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T06:25:47.847642+00:00",
+    "opcode": 1455,
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      1001,
+      6,
+      0
+    ],
+    "method": "NotifyPlayerSelectHeroInfo"
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T06:26:04.380261+00:00",
+    "opcode": 1453,
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      1001,
+      true
+    ],
+    "method": "NotifyPlayerConfirmSelectHero"
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:26:04.381602+00:00",
+    "method": "NotifyConfirmSelectHero",
+    "opcode": 1406,
+    "parameters": [
+      {
+        "extension": 47,
+        "guid": "4d53574c4f47494e30303031"
+      },
+      {
+        "select_hero": 1001,
+        "select_status": 2,
+        "hero_info": {}
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:26:04.384628+00:00",
+    "method": "NotifyUpdatePeriod",
+    "opcode": 1402,
+    "parameters": [
+      4,
+      {
+        "left_duration": 20000,
+        "exchange_hero_list": [],
+        "vote_left_duration": 10000
+      }
+    ]
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T06:26:04.428538+00:00",
+    "opcode": 1455,
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      1001,
+      6,
+      0
+    ],
+    "method": "NotifyPlayerSelectHeroInfo"
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:26:24.598213+00:00",
+    "method": "NotifyStartLoading",
+    "opcode": 225,
+    "parameters": [
+      "pvp_5v5_match_pre_com",
+      false,
+      1
+    ]
+  },
+  {
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T06:26:24.599533+00:00",
+    "method": "NotifyUpdatePeriod",
+    "opcode": 1402,
+    "parameters": [
+      5,
+      {
+        "left_duration": 0
+      }
+    ]
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T06:26:24.632045+00:00",
+    "opcode": 486,
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      0
+    ],
+    "method": "NotifyPlayerLoadingPercent"
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T06:26:27.106663+00:00",
+    "opcode": 574,
+    "parameters": [
+      null,
+      false
+    ],
+    "method": "NotifyServerShoppingStatus"
+  }
+]

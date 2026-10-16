@@ -1,0 +1,48 @@
+"""Run the proven hall allocation with a separate bounded combat gateway."""
+import argparse
+import ipaddress
+from pathlib import Path
+
+from server.dev_gateway import server as hall_server
+from server.dev_gateway.guest_bridge import GuestBridge
+from server.persistence.db import database_url, migrate
+from server.persistence.guests import GuestRepository
+from .gateway import CombatGateway
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument('--bind', required=True)
+    cli.add_argument('--port', type=int, default=22104)
+    cli.add_argument('--combat-port', type=int, default=22105)
+    cli.add_argument('--out', type=Path, required=True)
+    cli.add_argument('--project-guest-device', required=True)
+    cli.add_argument('--stage', choices=('connect', 'session', 'observe', 'bootstrap', 'select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'), default='connect')
+    cli.add_argument('--duration', type=float, default=3600)
+    cli.add_argument('--observation', type=float, default=900)
+    args = cli.parse_args()
+    address = ipaddress.IPv4Address(args.bind)
+    if not address.is_private:
+        cli.error('bind must be private LAN or loopback')
+    if not (1 <= args.port <= 65535 and 1 <= args.combat_port <= 65535 and args.port != args.combat_port
+            and 0 < args.duration <= 3600 and 0 < args.observation <= 900):
+        cli.error('invalid ports or bounded observation duration')
+    out = args.out.resolve()
+    roots = [ROOT / ('analysis/' + phase + '/private') for phase in
+             ('phase7b-combat-login', 'phase7c1-battle-bootstrap', 'phase7c2-hero-select', 'phase7c3-hero-confirm', 'phase7c4-loading-boundary', 'phase7c5-map-init-boundary', 'phase7c6-startup-map-init', 'phase7c7-pre228-startup')]
+    if not any(out.is_relative_to(private) and out != private for private in roots):
+        cli.error('out must be a new directory inside Phase 7B or 7C private evidence')
+    dsn = database_url()
+    migrate(dsn)
+    bridge = GuestBridge(args.project_guest_device)
+    factory = lambda hall, emit, save: CombatGateway(str(address), args.combat_port, hall, emit, save, args.stage)
+    return hall_server.run(str(address), args.port, out, args.duration, args.observation, 'live-client',
+        account_avatar=True, become_player=True, hall_bootstrap=True,
+        persistent=(GuestRepository(dsn), bridge), practice=True, match=('handoff', args.combat_port),
+        combat_factory=factory)
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

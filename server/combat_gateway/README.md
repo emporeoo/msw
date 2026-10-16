@@ -1,0 +1,393 @@
+# Bounded combat startup through the pre-228 boundary
+
+Phase 7C-7 adds `--stage pregame`. It runs the same chain as `mapinit`, then
+`pregame.py` continues in the same poll with the post-409 MapInit components and
+StartServerGame subsystems. That emits 591/556 for the three boss events and 245 for
+helpers 4086/4099 and God 2085. It then stops with 228 withheld
+(`pregame_boundary.json`).
+
+After the boundary, the client's 546, four 515 and gate-4 SetRedundancyCnt are
+validated and applied in memory with no reply. An invalid request disconnects. The
+observation window is 30 s. The stage never sends 228 or a recurring 235.
+
+See the [7C-7 report](../../analysis/phase7c7-pre228-startup/REPORT.md). A command for
+a fresh evidence cycle:
+
+```powershell
+.\.venv\Scripts\python.exe -m server.combat_gateway.server --bind 192.168.1.42 --project-guest-device 127.0.0.1:16384 --stage pregame --out analysis/phase7c7-pre228-startup/private/NEW-RUN
+```
+
+The gateway also fixes a FINAL_PREPARE race: the selection-expiry stop no longer fires
+while a loading-capable stage is in FINAL_PREPARE.
+
+## Historical Phase 7C-6 startup and map visual initialization
+
+Phase7C-6 is complete. See the [report](../../analysis/phase7c6-startup-map-init/REPORT.md)
+and [next boundary](../../analysis/phase7c6-startup-map-init/phase7c7_readiness.md).
+
+| Stage | Added behavior after genuine487 | Stop |
+|---|---|---|
+| tick | Later readiness poll -> server PLAYING4/ticks0 -> one235 [0,[],true,1,235] | Before actors |
+| actors | Same initial235, then ten ordered individual222 actors | Before hero units |
+| mapinit | Same actors, ten245 heroes/human246,42 building245/350,100 grass325, exact [409] | After visual map init, before remaining core startup/228 |
+
+All stages have an8s observation tail and12s hall cleanup tail. They do not
+advance server clocks or run a recurring update loop. startup.py owns the edge,
+actors.py owns actor identity/encoding, static_world.py owns constructor packets,
+map_init.py enforces the final ordering/duplicate guard, and session.py clears
+temporary state on disconnect. No database schema/profile change exists.
+
+Exact222: [INT actor_guid,BIN member_guid,INT faction,BIN name,BOOL computer,
+BOOL pc_engine,INT hero_config,222]. Actor IDs1..10 and hero unit IDs11..20 are
+isolated deterministic replacement allocations. Hero245 has21 source-backed
+arguments; human246 is [EXT43('11'),246]. Positions come from installed born data.
+Static construction includes42 placements and100 system grasses. Two original
+4077 doors are not registered in the client's unit dictionary, leaving50 units.
+
+One409 is gate8 [409], plain frame0800000008000a0491cd0199. Runtime confirms four
+map visual components, ten hero models, main unit11 and100 grasses. Client stays
+WAITING5/game LOADING3/VS100%; gameplay has not started. First observed post-send
+client traffic is546 then four515, caused by246 setup, not a409 acknowledgment.
+They remain unanswered. Remaining core map/spring/faction-spell/rules/sound startup
+and228 are outside this implementation. Passive/buff/AI behavior is deferred.
+
+236/236 tests pass;218 historical cases/18 files are unchanged. Before a new live
+response behavior run the full suite, including local PostgreSQL integration:
+
+```powershell
+.\.venv\Scripts\python.exe -m server.persistence.dev_db start
+.\.venv\Scripts\python.exe analysis/phase7c6-startup-map-init/run_tests.py
+```
+
+For a new milestone create a fresh private device backup/wrapper following the
+historical reversible workflow below. Never overwrite/reuse this completed
+phase's backup for staging. After fresh staging, a bounded gateway command is:
+
+```powershell
+.\.venv\Scripts\python.exe -m server.combat_gateway.server --bind 192.168.1.42 --project-guest-device 127.0.0.1:16384 --stage mapinit --out analysis/phase7c6-startup-map-init/private/NEW-RUN
+```
+
+The phase's start_attempt.py can start this gateway and proof watcher with private
+console output. Navigate original login/HallUI/PvE Easy controls after observing
+their screens. selection_input.py NEW-RUN match operates original Match/Accept/
+Captain America/Lock controls after real events; it changes no client game state.
+Automatic menu timing is not a verified reusable workflow.
+
+Current cleanup restores113 document/package/config hashes, retains guest/DB and
+stops client/gateways/watchers/PostgreSQL with development ports free. Raw captures
+remain ignored. See phase artifacts for contracts, source/bytecode, three accepted
+checkpoints, all five run outcomes and the secret audit.
+
+## Historical Phase7C-5 loading boundary
+
+Phase7C-5 loading/completion is live-proven. Full map-init completion is blocked
+by required pre409 startup outside the allowed scope. See the
+[report](../../analysis/phase7c5-map-init-boundary/REPORT.md) and
+[next task](../../analysis/phase7c5-map-init-boundary/phase7c6_readiness.md).
+
+| Stage | New behavior after225 | Stop |
+|---|---|---|
+| progress | Validate486; store min(99,pct); broadcast exact227 with original pct | Genuine487 captured unapplied,8s combat/12s hall tail |
+| complete | Same227; apply genuine487 as human100/temporary created flag | Readiness captured before PLAYING/ticks/235/actors/409/228 |
+
+486 gate7 is `[BIN human_guid,INT or FLOAT percent,486]`.227 gate8 is
+`[BIN human_guid,original numeric percent,227]`. Every repeat/regression follows
+the original handler; server progress stays at most99 until487. The adapter
+validates current owner/session/allocation/map/roster/MAN1/role, finite0..100 and
+exact wrapper shape. BOOL, stale identities and malformed duplicate fields fail.
+
+487 gate7 is `[BIN human_guid,487]`, automatic after final486/100. It has no
+separate reply/final227. It sets temporary progress100 and records the original
+SetPlayerCreated(guid,True) call without creating an actor/avatar. AI start100,
+emit no486/487 and require no227; nonfake AI labels initialize100 locally.
+Original all-loaded checks online humans/watchers, excluding AI. This allocation
+has one online human and no watchers. Disconnect clears all temporary flags.
+
+The real client accepts33/33 broadcasts across two loading runs and remains
+WAITING5/game LOADING3 with100% VS UI. No tracebacks. Exact409 is gate8 `[409]`,
+zero parameters, plain frame0800000008000a0491cd0199. Original startup first sends
+235, then creates actors222/heroes/buildings/grass before409. There is no live409
+sender because skipping those prerequisites would violate the source order.
+No235/222/409/228, entity startup or continuous synchronization is implemented.
+
+218/218 tests;202 historical cases/17 files unchanged. Run the full suite before
+enabling a new response. For a new experiment create a fresh backup/wrapper;
+the completed phase backup must not be reused for staging. After fresh staging:
+
+```powershell
+.\.venv\Scripts\python.exe -m server.persistence.dev_db start
+.\.venv\Scripts\python.exe analysis/phase7c5-map-init-boundary/run_tests.py
+.\.venv\Scripts\python.exe -m server.combat_gateway.server --bind 192.168.1.42 --project-guest-device 127.0.0.1:16384 --stage complete --out analysis/phase7c5-map-init-boundary/private/NEW-RUN
+```
+
+loading.py owns progress/completion; gateway.py only dispatches and captures the
+startup stop. No map_init.py is needed while its sender remains disabled.
+Historical stages and their captured boundaries remain available below.
+
+## Historical Phase 7C-4 loading-entry workflow
+
+Phase 7C-4 is complete at the first genuine loading request. See the
+[report](../../analysis/phase7c4-loading-boundary/REPORT.md) and
+[next boundary](../../analysis/phase7c4-loading-boundary/phase7c5_readiness.md).
+
+| Stage | New behavior | Stop |
+|---|---|---|
+| lock | Accept original1453; send1406 authoritative human CONFIRM2 | 10s lock observation, no AI/loading |
+| loading | Same lock, timed deterministic AI1405/1406, all-confirmed completion, full20s final preparation,225 then END1402 | Capture first486/487 unanswered;3s combat tail,12s hall tail |
+
+1453 must match the current owner/player/allocation/map/member, activeSELECT_HERO3,
+SELECT1, accepted nonzero equal hero and BOOLtrue before the45s deadline. aitrain
+disables cancellation. Invalid requests disconnect; duplicate confirmation never
+mutates/sends twice. 1406 is gate8 `[EXT47(member_guid),{BIN select_hero:1001,
+BIN select_status:2,BIN hero_info:{}},1406]`, one member broadcast, no period change.
+
+AI picks use benefitaihero intersected with the public pool, bans/duplicate rules
+and remaining primary lanes. Fixed preferences1..5 and lowest eligible hero replace
+source randomness. Timers pick2..4s afterSELECT_HERO, confirm2s later. Optional forge
+parity and general re-picking are deferred. All9 AI use individual1405/status1 then
+1406/status2. Same-faction duplicates forbidden; opposing duplicates allowed.
+Temporary allies1002/1004/1018/1013 and enemies1001/1002/1004/1018/1013 are live-proven.
+No AI accounts, SQL ownership, selection, progression or loading persistence.
+
+All active confirmed enters period4: `[4,{BIN left_duration:20000,
+BIN exchange_hero_list:[],BIN vote_left_duration:10000},1402]`. Its full20s expires
+intoEND5. BaseEnd starts loading before the period notification, so send gate8
+`[BIN pvp_5v5_match_pre_com,BOOLfalse,INT1,225]`, then `[5,{BIN left_duration:0},1402]`.
+225 has no roster/hero/skin/tick; it reuses existing member state. Loading.start
+sets temporary status3/AI progress100/human0. Disconnect clears selection/loading.
+Missing genuine human lock still closes at expiry; no synthesized human lock.
+
+Client stepLOADING4/status3 and ten-card VS UI are confirmed. First loading request
+is automatic gate7 NotifyPlayerLoadingPercent486 `[BIN human_guid,INT0,486]`.
+It remains unanswered; no227/409/228/entities/sync is served. A30s maximum loading
+capture window applies if no request arrives. Original client scene/resource loads
+are intrinsic to225; later99%/WAITING5 after disconnect is not ready/gameplay proof.
+202/202 tests, all190 historical tests/16 files unchanged.
+
+No further7C-4 live run is needed. For a new milestone use a fresh wrapper/private
+backup, following the established device_session.py backup -> prepare.py combat-observe
+-> device_session.py stage workflow below. Never reuse this completed phase backup.
+Run the full suite before enabling a new response. Startup example after fresh
+staging, with NEW-RUN a new directory:
+
+```powershell
+.\.venv\Scripts\python.exe -m server.persistence.dev_db start
+.\.venv\Scripts\python.exe analysis/phase7c4-loading-boundary/run_tests.py
+.\.venv\Scripts\python.exe -m server.combat_gateway.server --bind 192.168.1.42 --project-guest-device 127.0.0.1:16384 --stage loading --out analysis/phase7c4-loading-boundary/private/NEW-RUN
+```
+
+Modules: hero_select.py owns locks/AI/periods, loading.py owns225 and capture-only
+486/487 validation, gateway.py schedules transport/events, session.py clears memory.
+hero_lines.json derives from audited installed HeroUnitProto; verify with
+analysis/phase7c4-loading-boundary/extract_hero_lines.py. The new success stop reasons
+are recognized by the hall runner. Historical stage behavior remains below.
+
+## Historical Phase 7C-3 workflow
+
+Phase7C-3 is complete through an accepted Captain America1001 pick and the first
+original Lock Hero request captured unanswered. See the
+[report](../../analysis/phase7c3-hero-confirm/REPORT.md).
+
+New explicit stages preserve all historical behavior:
+
+| Stage | New responses after1400 | Stop |
+|---|---|---|
+|period|1402 WAITING1/0ms, then1402 SELECT_HERO3/45000ms|capture1452 unanswered|
+|accept|same periods, then1405 after valid1452|capture1453 unanswered|
+
+1402 gate8 NotifyMessage is `[period,period_info,1402]`. WAITING has onlyBIN
+left_duration0; SELECT_HERO hasBIN left_duration45000 andBIN active_player_list
+containing all10 BIN GUIDs. Duration is relative milliseconds. Server member
+status becomesSELECT1; the normal client receiver updates period/list/countdown,
+leaving replica status0 until1405. There is no per-member state inside1402.
+
+1452 gate7 `[human_guid,hero_id,false,1452]` validates the exact owner session,
+current hall allocation/player/map, active human roster member/role_guid,
+gameSELECTHERO2/period3/status1, unexpired deadline, public and temporary human
+pools, actual bans and faction duplicate policy. Duplicate same pick is a no-op;
+auto_confirm=True is rejected at this boundary. Selection mutates only temporary
+member hero/status/empty hero_info. No SQL/profile/ownership or AI account changes.
+
+1405 gate8 NotifySelectHero is `[EXT47(human_guid),{BIN select_hero:1001,
+BIN select_status:1,BIN hero_info:{}},1405]`. Extension47 resolves the existing
+CombatMember. No skin/faction/slot/timer fields are required. Original UI model,
+tile,team portrait and runtime member1001/status1 agree. AI choices remain deferred.
+
+The original Lock Hero button emits1453 `[human_guid,1001,true,1453]`, BIN/INT/BOOL.
+accept verifies/captures it without1406 or authoritativeCONFIRM2. The UI changes
+optimistically. Dispatch freezes; combat closes after10s, then12s hall tail.
+The source45s deadline closes the experiment if no boundary is reached; it never
+auto-confirms, advances toFINAL_PREPARE/END or sends225. Disconnect clears state.
+Full suite190/190, all169 historical tests/15 sources unchanged.
+
+For a fresh evidence cycle, make a new phase wrapper/private backup so existing
+backups are never overwritten. The completed7C-3 cycle is already cleaned up.
+Commands, with NEW-RUN replaced by a fresh directory name:
+
+```powershell
+.\.venv\Scripts\python.exe -m server.persistence.dev_db start
+.\.venv\Scripts\python.exe analysis/phase7c3-hero-confirm/run_tests.py
+.\.venv\Scripts\python.exe -m server.combat_gateway.server --bind 192.168.1.42 --project-guest-device 127.0.0.1:16384 --stage accept --out analysis/phase7c3-hero-confirm/private/NEW-RUN
+```
+
+Use the established reversible staging, original visible match controls and proof
+watcher described below with the new wrapper. Run the full suite before every new
+live response behavior. Phase7C-4 begins at1406 and required temporary AI picks/
+locks, then auditsFINAL_PREPARE20s ->END ->225. No loading/map/spawn/sync is served.
+See [readiness](../../analysis/phase7c3-hero-confirm/phase7c4_readiness.md).
+
+## Historical Phase7C-2 capture workflow
+
+Phase7C-2 is complete at the first original hero-tile request, captured without
+acknowledgment. `--stage select` applies installed map-rule AI fill to the existing
+single-human PvE Easy allocation: one MAN1, four allied AI2, five enemy AI2. Global
+positions1..10 follow UnpackMatch(slot+1). AI GUIDs are ai_fill_ plus24 opaque hex
+characters; no aid/role/account/SQL data exists for AI. Human references and required
+group_info stay attached to the existing team. No participants are client-generated.
+
+After223, select sends one gate8 NotifyMessage `[hero_select_info,1400]`, BIN
+keys/strings, select_id=aitrain, NORMAL1, periodNONE0. Online SET policy derives
+91 public heroes and87 temporary human permissions with value0, excluding pay-only
+heroes. No ownership grant. AI hero choices and cosmetic/loadout state remain empty;
+the recovered later policy is server-owned benefitaihero lane selection/timers.
+
+Real client: INITCOMBAT2 -> SELECTHERO3, original catalogue. First actual action is
+Captain America tile -> gate7 NotifyPlayerSelectHero1452 `[human_guid,1001,false]`.
+Gateway validates/captures it and freezes application dispatch. No ack or hero
+mutation, no lock/selection completion, loading or synchronization is implemented.
+1400's initial periodNONE0 is original ordering;1402 WAITING/SELECT_HERO activation
+and1405 first-pick acknowledgment are the exact next boundary. Source policy and
+its production-queue limits are in the [7C-2 report](../../analysis/phase7c2-hero-select/REPORT.md).
+
+Modules: roster.py owns fill/validation, hero_select.py owns temporary state,
+encoding and first request capture; session.py clears both records on disconnect.
+hero_catalogue.json is extracted by analysis/phase7c2-hero-select/config_audit.py
+from audited installed tables. Transport and persistence remain separate.
+
+Fresh evidence cycle, using the retained project guest/database:
+
+```powershell
+.\.venv\Scripts\python.exe -m server.persistence.dev_db start
+.\.venv\Scripts\python.exe analysis/phase7c2-hero-select/device_session.py backup
+.\.venv\Scripts\python.exe dev-overrides/prepare.py combat-observe
+.\.venv\Scripts\python.exe analysis/phase7c2-hero-select/device_session.py stage
+.\.venv\Scripts\python.exe analysis/phase7c2-hero-select/run_tests.py
+.\.venv\Scripts\python.exe -m server.combat_gateway.server --bind 192.168.1.42 --project-guest-device 127.0.0.1:16384 --stage select --out analysis/phase7c2-hero-select/private/NEW-RUN
+```
+
+Backup intentionally rejects an existing evidence-cycle snapshot. Preserve/move
+the completed phase private directory before starting a new cycle, or use a new
+phase wrapper; never overwrite an original backup. Use original visible match
+controls and release_promotion.py NEW-RUN player after fresh startup as below.
+Select observes up to300s, then closes; a captured request shortens the tail to10s
+plus12s hall cleanup. No authoritative selection timer runs. Tests169/169, all156
+historical sources unchanged. Cleanup: device_session.py cleanup, project DB stop,
+verify_cleanup.py and secret_audit.py. Current completed evidence is already clean.
+
+## Historical Phase7C-1 workflow
+
+Phase 7C-1 is complete through the first battle initialization after validated
+PlayerLoginCombat. `--stage bootstrap` adds one source-proven notification:
+S->C IGateClient.notify_message gate8, NotifyMessage field1 bytes containing
+MessagePack `[game_info,1,[1,2],223]`. Opcode223 is NotifyInitCombatGame, not a
+salted entity method index. The combat socket implicitly targets the existing
+genv.player through SvrNotify and NotifyManager.
+
+`game_info` supplies allocated guid, MATCH type1, LOGINING stat1, map
+`pvp_5v5_match_pre_com`, match_id6, five slots per camp, and only the allocated
+human member. Integer COMBAT_MEMBER_MAP fields bind GUID/MAN1/position0/faction1,
+existing name/hall_stub/group/role_guid. VisualEnv derives `aitrain` from static
+mode config and reads its local mapper/rules/events. No AI roster is invented.
+
+Real client acceptance: LOGIN1 -> INITCOMBAT2, exact map/human CombatGame created,
+both sockets connected for19.26s sampled. Next client packet is voice metadata
+NotifyUploadVoiceState gate7/opcode1800, unanswered. Hero selection begins with
+the separate NotifyStartHeroSelect1400 contract, which is not implemented. Loading,
+scene spawning, frame synchronization and gameplay are not implemented.
+
+New module `battle_bootstrap.py` owns only the one-shot payload and progress.
+Session holds it in memory and clears it on disconnect; no SQL/profile changes.
+The gateway checks the same active allocation/player/team/match before sending.
+Duplicate login or later application packets cannot trigger a second response.
+
+Stages retain historical behavior:
+
+| Stage | Responses | Stop |
+|---|---|---|
+| connect | CONNECTED |20s handshake observation|
+| session | CONNECTED, ConnectCombatSuccCb |login capture,3s tail|
+| observe | same as session |login capture,75s passive tail|
+| bootstrap | same plus NotifyInitCombatGame223 |20s init observation,12s hall tail|
+
+For a new private run after the established reversible backup/staging workflow:
+
+```powershell
+.\.venv\Scripts\python.exe -m server.persistence.dev_db start
+.\.venv\Scripts\python.exe -m server.combat_gateway.server --bind 192.168.1.42 --project-guest-device 127.0.0.1:16384 --stage bootstrap --out analysis/phase7c1-battle-bootstrap/private/NEW-RUN
+.\.venv\Scripts\python.exe analysis/phase7c1-battle-bootstrap/run_tests.py
+```
+
+156 tests pass, all148 historical tests and13 source files unchanged. See the
+[7C-1 report](../../analysis/phase7c1-battle-bootstrap/REPORT.md),
+[contract](../../analysis/phase7c1-battle-bootstrap/checkpoints/02-bootstrap-contract.md)
+and [7C-2 boundary](../../analysis/phase7c1-battle-bootstrap/phase7c2_readiness.md).
+Do not reuse/overwrite an existing device backup when starting a new evidence cycle.
+
+## Historical Phase 7B workflow
+
+Phase 7B accepted the original TCP combat connection after the existing hall match
+handoff and stops at the first real PlayerLoginCombat. It implements only compressed
+connect_reply and ConnectCombatSuccCb. Its session stage still sends no login response.
+
+Modules: transport.py (plain first frame, then independent persistent zlib),
+session.py (active hall allocation/player association), rpc.py (callback and login
+contract), gateway.py (TCP listener/dispatch/lifecycle), server.py (development CLI).
+Shared framing and matched ARM64 protobuf stay in dev_gateway; team/match allocation
+stays there too. The old hall and Phase 7A commands continue to work independently.
+
+Use the retained PostgreSQL cluster and existing guest. For a fresh evidence cycle,
+take device_session.py backup before staging. Its private backup must not already
+exist; preserve prior evidence rather than overwrite it.
+
+```powershell
+.\.venv\Scripts\python.exe -m server.persistence.dev_db start
+.\.venv\Scripts\python.exe analysis/phase7b-combat-login/device_session.py backup
+.\.venv\Scripts\python.exe dev-overrides/prepare.py combat-observe
+.\.venv\Scripts\python.exe analysis/phase7b-combat-login/device_session.py stage
+.\.venv\Scripts\python.exe -m server.combat_gateway.server --bind 192.168.1.42 --project-guest-device 127.0.0.1:16384 --stage session --out analysis/phase7b-combat-login/private/NEW-RUN
+```
+
+`--stage connect` sends only CONNECTED and observes for 20 seconds. `session` also
+sends the proven session callback and captures login unanswered. Both sockets use
+separate zlib streams, encryption disabled. connect_server is plain; connect_reply
+is already compressed: `4889626160606062106004000000ffff`.
+
+Launch with device_session.py launch. Start release_promotion.py NEW-RUN player
+near Enter Game after the fresh log replaces the old one. Use original HallUI ->
+Match -> PvE Clash -> Easy -> Match -> Accept. The observer records state and RPC
+names; it changes no combat parameters, FSM or transport flags.
+
+The first service calls are RequestCombatServerTime (339456955) (unanswered),
+PlayerLoginCombat (1790729274) (captured), then automatic CombatPing (994814091).
+The callback ConnectCombatSuccCb (81488578) uses named map/stub/code/time, target the
+existing PlayerAvatar. Code is an ephemeral plain session label; client adds UDID
+for future reconnects. Fresh login carries no code and validates d_i.udid against
+connect authmsg. Original server code generation and reconnect validation are unknown.
+
+After capture, dispatch freezes. Combat closes after 3 seconds; hall remains open
+briefly for cleanup evidence. The original client may clear both connections after
+its combat reconnect fails. No hero selection/loading/synchronization is served.
+
+```powershell
+.\.venv\Scripts\python.exe analysis/phase7b-combat-login/run_tests.py
+.\.venv\Scripts\python.exe analysis/phase7b-combat-login/snapshot.py after-db
+.\.venv\Scripts\python.exe analysis/phase7b-combat-login/device_session.py cleanup
+.\.venv\Scripts\python.exe -m server.persistence.dev_db stop
+.\.venv\Scripts\python.exe analysis/phase7b-combat-login/secret_audit.py
+```
+
+148 tests pass with all 120 historical test sources unchanged. Tests need local
+socket and project PostgreSQL access. Raw packets/device values remain under ignored
+private evidence directories. Reports/catalogs redact them. See the
+[Phase 7B report](../../analysis/phase7b-combat-login/REPORT.md) and
+[Phase 7C boundary](../../analysis/phase7b-combat-login/phase7c_readiness.md).

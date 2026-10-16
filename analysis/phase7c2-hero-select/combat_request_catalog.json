@@ -1,0 +1,63 @@
+[
+  {
+    "direction": "C->S",
+    "gate_index": 2,
+    "timestamp_utc": "2026-10-15T04:48:25.631728+00:00",
+    "method": "connect_server",
+    "parameters": "<private transport identity omitted>"
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 4,
+    "timestamp_utc": "2026-10-15T04:48:25.861851+00:00",
+    "method": "RequestCombatServerTime",
+    "method_index": 339456955,
+    "service_type": "CombatService",
+    "service_guid": 1,
+    "parameters": "<infrastructure>"
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 4,
+    "timestamp_utc": "2026-10-15T04:48:25.863349+00:00",
+    "method": "PlayerLoginCombat",
+    "method_index": 1790729274,
+    "service_type": "CombatService",
+    "service_guid": 1,
+    "parameters": "<private device data omitted>"
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T04:48:25.947130+00:00",
+    "opcode": 1800,
+    "method": "NotifyUploadVoiceState",
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      0,
+      0
+    ]
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 4,
+    "timestamp_utc": "2026-10-15T04:48:26.907447+00:00",
+    "method": "CombatPing",
+    "method_index": 994814091,
+    "service_type": "CombatService",
+    "service_guid": 1,
+    "parameters": "<infrastructure>"
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T04:48:56.221710+00:00",
+    "opcode": 1452,
+    "method": "NotifyPlayerSelectHero",
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      1001,
+      false
+    ]
+  }
+]

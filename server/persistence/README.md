@@ -1,5 +1,11 @@
 # Project PostgreSQL development database
 
+Phase 7B adds no database tables, migrations or profile fields. Combat sessions and
+verification state are in memory, linked to the existing hall allocation/player.
+Before/after snapshots retain the sole account/player2 and identical timestamps/profile.
+Current full suite: `python analysis/phase7b-combat-login/run_tests.py`,148 tests,
+including all 120 historical tests. Normal startup/stop and guest retention stay the same.
+
 This uses already installed PostgreSQL **18** binaries. The tested host has
 18.1 in `C:/Program Files/PostgreSQL/18/bin`. No Docker/Compose is installed, so
 the project runs a separate user-owned cluster without touching the existing

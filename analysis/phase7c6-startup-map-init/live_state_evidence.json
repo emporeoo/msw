@@ -1,0 +1,82 @@
+{
+  "tick-01": {
+    "startup_packets": 1,
+    "opcode_counts": {
+      "235": 1
+    },
+    "receiver_completions_verified": true,
+    "tracebacks": 0,
+    "both_sockets_connected_at_checkpoint": true,
+    "actor_count": 0,
+    "client_tick_at_checkpoint": 0,
+    "server_ticks": [
+      0,
+      0
+    ],
+    "recurring_sync": false,
+    "gameplay_start_sent": false,
+    "completion_to_first_tick_ms": 5.994
+  },
+  "actors-04": {
+    "startup_packets": 11,
+    "opcode_counts": {
+      "222": 10,
+      "235": 1
+    },
+    "receiver_completions_verified": true,
+    "tracebacks": 0,
+    "both_sockets_connected_at_checkpoint": true,
+    "actor_count": 10,
+    "client_tick_at_checkpoint": 33,
+    "server_ticks": [
+      0,
+      0
+    ],
+    "recurring_sync": false,
+    "gameplay_start_sent": false,
+    "completion_to_first_tick_ms": 8.292000000000002
+  },
+  "mapinit-05": {
+    "startup_packets": 166,
+    "opcode_counts": {
+      "222": 10,
+      "235": 1,
+      "245": 52,
+      "246": 1,
+      "325": 100,
+      "350": 1,
+      "409": 1
+    },
+    "receiver_completions_verified": true,
+    "tracebacks": 0,
+    "both_sockets_connected_at_checkpoint": true,
+    "actor_count": 10,
+    "client_tick_at_checkpoint": 33,
+    "server_ticks": [
+      0,
+      0
+    ],
+    "recurring_sync": false,
+    "gameplay_start_sent": false,
+    "completion_to_first_tick_ms": 5.377,
+    "registered_units": 50,
+    "hero_models": 10,
+    "map_components": [
+      "building_boom",
+      "monster",
+      "res_occupy",
+      "spawn"
+    ],
+    "grass_count": 100,
+    "main_unit_guid": 11,
+    "client_step": 5,
+    "client_game_status": 3,
+    "post_map_notification_opcodes": [
+      546,
+      515,
+      515,
+      515,
+      515
+    ]
+  }
+}

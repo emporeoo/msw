@@ -1,0 +1,273 @@
+{
+  "passive-01": [
+    {
+      "run": "passive-01",
+      "direction": "C->S",
+      "gate_index": 2,
+      "timestamp_utc": "2026-10-15T03:17:53.815487+00:00",
+      "plain_length": 74,
+      "method": "connect_server",
+      "parameters": {
+        "type": 0,
+        "entityid": "MSWLOGIN0001",
+        "dstn": "game_1",
+        "deviceid": "<redacted>",
+        "authmsg": "<redacted device UDID>"
+      }
+    },
+    {
+      "run": "passive-01",
+      "direction": "S->C",
+      "gate_index": 2,
+      "timestamp_utc": "2026-10-15T03:17:53.817002+00:00",
+      "plain_length": 8,
+      "method": "connect_reply",
+      "wire_length": 16,
+      "parameters": {
+        "type": 1
+      }
+    },
+    {
+      "run": "passive-01",
+      "direction": "S->C",
+      "gate_index": 5,
+      "timestamp_utc": "2026-10-15T03:17:53.817506+00:00",
+      "plain_length": 113,
+      "method": "ConnectCombatSuccCb",
+      "wire_length": 88,
+      "method_index": 81488578,
+      "target_entity_hex": "4d53574c4f47494e30303031",
+      "parameters": {
+        "map": "4d53574d4150303030303031",
+        "stub": 1,
+        "code": "<private session label>",
+        "time": 1792034273817
+      }
+    },
+    {
+      "run": "passive-01",
+      "direction": "C->S",
+      "gate_index": 4,
+      "timestamp_utc": "2026-10-15T03:17:54.020475+00:00",
+      "plain_length": 49,
+      "method": "RequestCombatServerTime",
+      "method_index": 339456955,
+      "target_entity_hex": "4d53574c4f47494e30303031",
+      "service_type": "CombatService",
+      "service_subid": 1,
+      "parameters": {},
+      "response_sent": false
+    },
+    {
+      "run": "passive-01",
+      "direction": "C->S",
+      "gate_index": 4,
+      "timestamp_utc": "2026-10-15T03:17:54.022057+00:00",
+      "plain_length": 1165,
+      "method": "PlayerLoginCombat",
+      "method_index": 1790729274,
+      "target_entity_hex": "4d53574c4f47494e30303031",
+      "service_type": "CombatService",
+      "service_subid": 1,
+      "parameters": {
+        "data": {
+          "is_watch": false,
+          "map_guid": "4d53574d4150303030303031",
+          "hs": 0,
+          "use_kcp": false,
+          "is_reconnect": false,
+          "watch_guid": null,
+          "d_i": "<45-key device map redacted>"
+        }
+      },
+      "synchronous_result_sent": false,
+      "battle_bootstrap_sent": false
+    },
+    {
+      "run": "passive-01",
+      "direction": "C->S",
+      "gate_index": 4,
+      "timestamp_utc": "2026-10-15T03:17:54.024254+00:00",
+      "plain_length": 67,
+      "method": "CombatPing",
+      "method_index": 994814091,
+      "target_entity_hex": "4d53574c4f47494e30303031",
+      "service_type": "CombatService",
+      "service_subid": 1,
+      "parameters": {
+        "time": "<client milliseconds>"
+      },
+      "response_sent": false
+    },
+    {
+      "run": "passive-01",
+      "direction": "C->S",
+      "gate_index": 4,
+      "timestamp_utc": "2026-10-15T03:18:53.866234+00:00",
+      "plain_length": 49,
+      "method": "RequestCombatServerTime",
+      "method_index": 339456955,
+      "target_entity_hex": "4d53574c4f47494e30303031",
+      "service_type": "CombatService",
+      "service_subid": 1,
+      "parameters": {},
+      "response_sent": false
+    }
+  ],
+  "bootstrap-02": [
+    {
+      "run": "bootstrap-02",
+      "direction": "C->S",
+      "gate_index": 2,
+      "timestamp_utc": "2026-10-15T03:27:30.899404+00:00",
+      "plain_length": 74,
+      "method": "connect_server",
+      "parameters": {
+        "type": 0,
+        "entityid": "MSWLOGIN0001",
+        "dstn": "game_1",
+        "deviceid": "<redacted>",
+        "authmsg": "<redacted device UDID>"
+      }
+    },
+    {
+      "run": "bootstrap-02",
+      "direction": "S->C",
+      "gate_index": 2,
+      "timestamp_utc": "2026-10-15T03:27:30.901063+00:00",
+      "plain_length": 8,
+      "method": "connect_reply",
+      "wire_length": 16,
+      "parameters": {
+        "type": 1
+      }
+    },
+    {
+      "run": "bootstrap-02",
+      "direction": "S->C",
+      "gate_index": 5,
+      "timestamp_utc": "2026-10-15T03:27:30.901685+00:00",
+      "plain_length": 113,
+      "method": "ConnectCombatSuccCb",
+      "wire_length": 88,
+      "method_index": 81488578,
+      "target_entity_hex": "4d53574c4f47494e30303031",
+      "parameters": {
+        "map": "4d53574d4150303030303031",
+        "stub": 1,
+        "code": "<private session label>",
+        "time": 1792034850901
+      }
+    },
+    {
+      "run": "bootstrap-02",
+      "direction": "C->S",
+      "gate_index": 4,
+      "timestamp_utc": "2026-10-15T03:27:31.093538+00:00",
+      "plain_length": 49,
+      "method": "RequestCombatServerTime",
+      "method_index": 339456955,
+      "target_entity_hex": "4d53574c4f47494e30303031",
+      "service_type": "CombatService",
+      "service_subid": 1,
+      "parameters": {},
+      "response_sent": false
+    },
+    {
+      "run": "bootstrap-02",
+      "direction": "C->S",
+      "gate_index": 4,
+      "timestamp_utc": "2026-10-15T03:27:31.095133+00:00",
+      "plain_length": 1166,
+      "method": "PlayerLoginCombat",
+      "method_index": 1790729274,
+      "target_entity_hex": "4d53574c4f47494e30303031",
+      "service_type": "CombatService",
+      "service_subid": 1,
+      "parameters": {
+        "data": {
+          "is_watch": false,
+          "map_guid": "4d53574d4150303030303031",
+          "hs": 0,
+          "use_kcp": false,
+          "is_reconnect": false,
+          "watch_guid": null,
+          "d_i": "<45-key device map redacted>"
+        }
+      },
+      "synchronous_result_sent": false,
+      "battle_bootstrap_sent": true
+    },
+    {
+      "run": "bootstrap-02",
+      "direction": "S->C",
+      "gate_index": 8,
+      "timestamp_utc": "2026-10-15T03:27:31.097134+00:00",
+      "plain_length": 183,
+      "method": "NotifyInitCombatGame",
+      "wire_length": 127,
+      "notification_opcode": 223,
+      "parameters": [
+        {
+          "guid": "4d53574d4150303030303031",
+          "type": 1,
+          "map": "pvp_5v5_match_pre_com",
+          "stat": 1,
+          "slot": 5,
+          "match_id": 6,
+          "mem": [
+            {
+              "0": "4d53574c4f47494e30303031",
+              "1": "",
+              "4": 1,
+              "5": 0,
+              "11": 1,
+              "14": 0,
+              "15": "4d5357475250303030303031",
+              "28": 2
+            }
+          ]
+        },
+        1,
+        [
+          1,
+          2
+        ]
+      ],
+      "target": "implicit genv.player on the combat connection",
+      "one_way": true
+    },
+    {
+      "run": "bootstrap-02",
+      "direction": "C->S",
+      "gate_index": 4,
+      "timestamp_utc": "2026-10-15T03:27:31.099298+00:00",
+      "plain_length": 67,
+      "method": "CombatPing",
+      "method_index": 994814091,
+      "target_entity_hex": "4d53574c4f47494e30303031",
+      "service_type": "CombatService",
+      "service_subid": 1,
+      "parameters": {
+        "time": "<client milliseconds>"
+      },
+      "response_sent": false
+    },
+    {
+      "run": "bootstrap-02",
+      "direction": "C->S",
+      "gate_index": 7,
+      "timestamp_utc": "2026-10-15T03:27:31.175184+00:00",
+      "plain_length": 40,
+      "method": "NotifyUploadVoiceState",
+      "notification_opcode": 1800,
+      "parameters": [
+        "4d53574c4f47494e30303031",
+        0,
+        0
+      ],
+      "response_sent": false,
+      "category": "voice infrastructure"
+    }
+  ]
+}

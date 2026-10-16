@@ -1,0 +1,45 @@
+[
+  {
+    "attempt": "pregame-01",
+    "stage": "pregame",
+    "hypothesis": "post-409 chain then withhold 228",
+    "enabled_new_opcodes": [
+      591,
+      556,
+      245
+    ],
+    "valid_combat_session": true,
+    "reached": "FINAL_PREPARE",
+    "gateway_stop": "selection_period_expired race -> boundary_close 20s after selection_completed",
+    "blocker": "pre-existing poll race: FINAL_PREPARE deadline crossed between now_ms read and time.monotonic() expiry check",
+    "fix": "gateway expiry check skips FINAL_PREPARE for loading stages; regression test added; full suite rerun",
+    "new_behavior_reached": false,
+    "ui_note": "late privacy dialogs required manual original-control taps",
+    "conclusion": "no post-409 evidence; not a protocol failure"
+  },
+  {
+    "attempt": "pregame-02",
+    "stage": "pregame",
+    "hypothesis": "same, after race fix",
+    "enabled_new_opcodes": [
+      591,
+      556,
+      245
+    ],
+    "valid_combat_session": true,
+    "reached": "pregame_boundary",
+    "startup_packets": 175,
+    "post_409_packets": 9,
+    "receivers_completed": "221/221",
+    "tracebacks": 0,
+    "client_requests_applied": [
+      "546",
+      "515 x4",
+      "SetRedundancyCnt"
+    ],
+    "gateway_stop": "pregame_boundary -> boundary_close after 30s",
+    "runtime_state": "WAITING5/game LOADING3/VS100% for 722s",
+    "start_game_go_sent": false,
+    "conclusion": "checkpoint accepted"
+  }
+]

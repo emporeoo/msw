@@ -1,5 +1,13 @@
 # Bounded development gateway
 
+Phase 7B adds a separate [combat gateway](../combat_gateway/README.md), hosted through
+an injected listener factory. It preserves this hall CLI and Phase 7A passive mode.
+The combat CLI serves only compressed connect_reply and ConnectCombatSuccCb, then
+captures PlayerLoginCombat (1790729274) unanswered. Shared protobuf now also decodes
+native ServiceMessage/ServiceId/int32 routing. No battle bootstrap is implemented.
+Current full suite: analysis/phase7b-combat-login/run_tests.py,148 passing with all
+120 historical test sources unchanged. Database/profile remain unchanged.
+
 Phase 7A is complete for the original online **vs-computer match handoff** (HallUI -> MATCH ->
 PvE Clash -> Easy -> Match -> Accept). `--match-stage` builds on `--practice` and answers, in
 memory only, team_CreateTeam, RequestMatch, ConfirmMatch (plus CancelMatch/team_LeaveTeam)

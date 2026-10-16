@@ -1,0 +1,115 @@
+"""Bounded hero, building and system-grass construction before map initialization."""
+from dataclasses import dataclass, field
+import copy
+import json
+import math
+from pathlib import Path
+
+import msgpack
+
+from .hero_select import notify_frame
+
+DATA = json.loads(Path(__file__).with_name('startup_data.json').read_text())
+
+
+def vector(position):
+    values = tuple(int(float(v) * 100) for v in position)
+    return msgpack.ExtType(44, msgpack.packb(values, use_bin_type=True))
+
+
+def unit_frame(record, templates=None):
+    template = (templates or DATA['unit_templates'])[str(record['unit_id'])]
+    base = {int(k): v for k, v in template['base'].items()}
+    base[6] = {int(k): v for k, v in base[6].items()}
+    mods = {int(k): v for k, v in template['mods'].items()}
+    return notify_frame(record['guid'], record['unit_id'], record['faction'],
+        record['x'], record['z'], record['yaw'], [True, True], base, mods, False,
+        record['actor_guid'], True, template['summoner_spells'], None, None, 0, None,
+        0, True, 0, True, 245)
+
+
+@dataclass
+class StaticWorld:
+    heroes: list = field(default_factory=list)
+    buildings: list = field(default_factory=list)
+    grasses: list = field(default_factory=list)
+    buildings_initialized: bool = False
+    grasses_initialized: bool = False
+
+    @classmethod
+    def create(cls, session, hall):
+        startup = session.startup
+        if startup is None:
+            raise ValueError('static world requires startup')
+        startup.check_playing(session, hall)
+        if startup.world is not None or len(startup.actors) != 10:
+            raise ValueError('static world requires exactly ten actors and no existing world')
+        world = cls()
+        session.startup.world = world
+        return world
+
+    def check_owner(self, session, hall):
+        if session.startup is None:
+            raise ValueError('static world has no active startup')
+        session.startup.check_playing(session, hall)
+        if session.startup.world is not self:
+            raise ValueError('static world is detached from the active startup')
+
+    def create_heroes(self, session, hall):
+        self.check_owner(session, hall)
+        if self.heroes:
+            raise ValueError('heroes already created')
+        records, frames = [], []
+        for actor in session.startup.actors.values():
+            member = session.selection.members[actor.member_guid]
+            if member[7] != actor.hero_id or member[5] != actor.position or member[11] != actor.faction:
+                raise ValueError('hero actor no longer matches its selected member')
+            x, angle, z = DATA['born'][actor.position - 1]
+            record = dict(guid=10 + actor.position, unit_id=actor.hero_id, faction=actor.faction,
+                          actor_guid=actor.guid, member_guid=actor.member_guid.decode(),
+                          x=round(float(x), 2), z=round(float(z), 2), yaw=round(-math.radians(angle), 2))
+            records.append(record)
+            frames.append(('NotifyCreateUnit', unit_frame(record)))
+            if not actor.is_computer:
+                frames.append(('NotifySetMainUnit', notify_frame(msgpack.ExtType(43, str(record['guid']).encode()), 246)))
+        self.heroes = records
+        return frames
+
+    def create_buildings(self, session, hall):
+        self.check_owner(session, hall)
+        if len(self.heroes) != 10 or self.buildings_initialized:
+            raise ValueError('building construction must follow ten heroes exactly once')
+        frames, delays = [], []
+        for i, proto in enumerate(DATA['buildings']):
+            record = dict(guid=21 + i, unit_id=proto['unit_id'], faction=proto['faction'], actor_guid=0,
+                          x=round(float(proto['pos'][0]), 2), z=round(float(proto['pos'][2]), 2),
+                          yaw=round(-math.radians(proto.get('facing', 0)), 2), map_building_id=proto['id'])
+            self.buildings.append(record)
+            frames.append(('NotifyCreateUnit', unit_frame(record)))
+            if proto.get('delay_show_time'):
+                delays.append((record['guid'], proto['delay_show_time'] * 1000))
+        frames.append(('NotifyBuildingStartDelayShow', notify_frame(delays, 350)))
+        self.buildings_initialized = True
+        return frames
+
+    def init_grasses(self, session, hall):
+        self.check_owner(session, hall)
+        if not self.buildings_initialized or self.grasses_initialized:
+            raise ValueError('grass initialization must follow buildings exactly once')
+        frames = [('NotifyCreateGrass', notify_frame(g['guid'], 1, vector(g['position']),
+                                                    g['proto_id'].encode(), 16, 325))
+                  for g in DATA['grasses']]
+        self.grasses = copy.deepcopy(DATA['grasses'])
+        self.grasses_initialized = True
+        return frames
+
+    def snapshot(self):
+        return dict(heroes=self.heroes, buildings=self.buildings, system_grass_count=len(self.grasses),
+                    buildings_initialized=self.buildings_initialized, grasses_initialized=self.grasses_initialized,
+                    static_grass_source='client installed mapper; no server notification', persisted=False)
+
+    def close(self):
+        self.heroes.clear()
+        self.buildings.clear()
+        self.grasses.clear()
+        self.buildings_initialized = self.grasses_initialized = False

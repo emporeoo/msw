@@ -1,0 +1,35 @@
+{
+  "name": "NotifyCreateActor",
+  "opcode": 222,
+  "gate": 8,
+  "wrapper": "[INT actor_guid,BIN member_player_guid,INT faction,BIN actor_player_name,BOOL is_computer,BOOL is_pc_engine,INT selected_hero_id,INT222]",
+  "batch": false,
+  "count": 10,
+  "order": "sorted CombatMember.position1..10",
+  "actor_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "identity_policy": "source positive integer incrementing shape; isolated deterministic replacement allocation1..10, not global original parity",
+  "source": "ActorSystem.CreateActorForPlayer -> CreateActorWithBattleMember -> CreateActor(is_notify=True); actor_notify.PackParms",
+  "receiver": "UnpackParms creates Actor; retrieves avatar_info from FindCombatMember(player_guid,True)",
+  "absent_fields": [
+    "position",
+    "orientation",
+    "born_position",
+    "unit_guid",
+    "aid",
+    "role_guid"
+  ],
+  "name_fallback": "installed English HeroUnitProto.name + en_lang.PLAYER_NAME_AI_APPEND for blank name; also applies to blank human",
+  "live_accepted": true,
+  "persisted": false
+}

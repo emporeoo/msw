@@ -1,0 +1,29 @@
+{
+  "classification": "CONFIRMED source and loading-02 live",
+  "method": "NotifyStartLoading",
+  "opcode": 225,
+  "gate_index": 8,
+  "route": "IGateClient.notify_message",
+  "protobuf": "NotifyMessage field1 bytes",
+  "parameters": [
+    "BIN pvp_5v5_match_pre_com",
+    "BOOL false",
+    "INT 1"
+  ],
+  "wrapper": "[map_name,is_reconnect,this_faction,225]",
+  "one_way": true,
+  "roster": "reuses223 and1405/1406; no roster in225",
+  "timestamps": "none",
+  "loading_timer": "none in225",
+  "source": "916b9d2b:CombatSystem.StartLoading -> b5abcd99:NotifyStartLoading.RunNotify",
+  "wire_order": [
+    "1402 FINAL_PREPARE4",
+    "20 seconds",
+    "225",
+    "1402 END5"
+  ],
+  "server_status": 3,
+  "client_status": 3,
+  "client_step": 4,
+  "plain_frame_hex": "2000000008000a1c94c4157076705f3576355f6d617463685f7072655f636f6dc201cce1"
+}

@@ -1,0 +1,42 @@
+{
+  "classification": "CONFIRMED active source and live progress-05/complete-07",
+  "request": {
+    "name": "NotifyPlayerLoadingPercent",
+    "opcode": 486,
+    "direction": "C->S",
+    "gate": 7,
+    "protobuf": "NotifyMessage field1 bytes",
+    "wrapper": "[BIN player_guid, INT or FLOAT percent, INT486]",
+    "automatic": true
+  },
+  "response": {
+    "name": "NotifyLoadingPercent",
+    "opcode": 227,
+    "direction": "S->C",
+    "gate": 8,
+    "protobuf": "NotifyMessage field1 bytes",
+    "wrapper": "[BIN player_guid, same numeric percent, INT227]",
+    "per_member": true,
+    "broadcast": "all human players; watchers follow original notify flags",
+    "guid_extension": false,
+    "source_stored_percent": "min(99,reported)",
+    "wire_percent": "unclamped original report, including100",
+    "every_update": true
+  },
+  "validation": {
+    "source": "LOADING3; human dictionary membership",
+    "bounded_extra": "current session/allocation/player/map/roster/role; finite INT or FLOAT 0..100; BOOL rejected; exact wrapper",
+    "source_monotonic": false,
+    "source_repeat_suppression": false,
+    "source_input_range_guard": false
+  },
+  "client_effect": "mutates CombatMember.load_progress and updates GUI; no game-status transition",
+  "ai": {
+    "server_progress": 100,
+    "emits_486_or_487": false,
+    "requires_227": false,
+    "client_nonfake_ai": "100% label initialized locally",
+    "client_fake_ai": "FakeLoadingPercent animation only"
+  },
+  "persistence": false
+}

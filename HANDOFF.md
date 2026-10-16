@@ -1,8 +1,296 @@
 # MSW revival analysis handoff
 
-Updated: 2026-10-15. Workspace: D:\projects\superwar.
+Updated: 2026-10-16. Workspace: D:\projects\superwar.
 
-## Current: Phase 7A online match allocation and combat handoff complete
+## Current: Phase 7C-7 post-409 startup to the pre-228 boundary complete
+
+See [analysis/phase7c7-pre228-startup/REPORT.md](analysis/phase7c7-pre228-startup/REPORT.md).
+Two live attempts. pregame-01 was closed by a pre-existing FINAL_PREPARE poll race,
+which is now fixed and has a regression test. pregame-02 is the accepted checkpoint.
+
+The 546/515 requests (plus a gate-4 CombatService.SetRedundancyCnt {rdcnt:0} that
+7C-6 captured but did not report) all come from the 246 receiver. None has a reply,
+and none can gate 228, because the original StartServerGame is synchronous. They are
+applied in memory only. accurate_select is False, not True.
+
+After 409 the source order is: MapInit components in CPython 2.7 dict order (spawn,
+monster, res_buffer, res_occupy, building_boom, river; the same model predicted and
+live-confirmed the client's own order), then quanshui, faction spell, rules,
+world-view sound, dynamic data, MVP, hero interaction, then 228 and 388.
+
+Required packets, in order: 591/556 for boss events 10007, 10008 and 10009; 245
+helpers 63:4086 (F1) and 64:4099 (F2); 245 God 65:2085. Deferred: NotifyAddImmune,
+faction buff 100161 with its 2 s timer, and all timers/coroutines.
+
+228 is [228] (0700000008000a0391cce4). It closes the VS UI and moves the client to
+PLAYING. It is not sent.
+
+Live result: 175 packets, a single 235, no 228, 221 of 221 receivers completed with
+zero tracebacks. The client held WAITING5/LOADING3 at VS 100% for 722 s, with 53 units,
+building_dict 40, boss heads registered and clocks at 0.
+
+252/252 tests pass (236 historical unchanged). The database is identical, the device
+is restored, services are stopped, ports are free, and the secret audit is clean.
+Next: [7C-8 readiness](analysis/phase7c7-pre228-startup/phase7c8_readiness.md).
+
+## Historical: Phase 7C-6 bounded startup and online map visual initialization complete
+
+See [analysis/phase7c6-startup-map-init/REPORT.md](analysis/phase7c6-startup-map-init/REPORT.md).
+Five gateway runs, three live startup checkpoints: tick-01, actors-04, mapinit-05.
+The two other actor runs expired in hall setup without combat. Same retained
+aid2/role_guid2/region4, match6, one human Captain America1001 and nine temporary AI.
+
+Genuine487 sets readiness only. A later selector poll follows CoreGameUpdate:
+server LOADING3 -> PLAYING4, current/total ticks0, StartServerGame. One gate8
+NotifyTickTimeSync235 is [0,[],true,1,235], force reset plus scalar multiplier1.
+Then ten individual222 records in sorted positions1..10:
+[INT actor_guid,BIN member_guid,INT faction,BIN name,BOOL computer,BOOL pc_engine,
+INT hero_config,222]. Actor IDs1..10 are isolated deterministic positive integers,
+not original global ID parity. Human actor1 remains computer=False even with the
+original blank-name fallback 'Captain America (Bot)'. No new avatars or SQL rows.
+
+Ten hero245 constructors use installed MapInfoProto born[position-1], negative
+radian yaw rounded2; unit IDs11..20 bind actors1..10. Human-only246 [EXT43('11'),246]
+sets main unit11. Then42 building245 records and350 delay metadata,100325 system
+grasses, and exact gate8 [409]. Final startup is166 notifications. All receivers
+complete without traceback. Runtime: ten hero models,50 registered units (two4077
+doors43/44 are source-excluded),100 grasses and SPAWN/RES_OCCUPY/MONSTER/BUILDING_BOOM
+visual map components. Original VS100%, client WAITING5/game LOADING3 remain.
+Map initialization is proven; gameplay/UI entry has not started.
+
+First C->S observed after409 is546 [EXT43('11'),six equipment IDs,546], followed by
+four515 settings. Source cause is246 main-unit setup, not a409 acknowledgment.
+They remain unanswered. Exact stop: after409 acceptance, before original core
+MapSystem component constructors/Play_Init and later spring/faction-spell/rules/
+sound startup. Exact next server packet remains UNKNOWN. Do not jump to228.
+No228, recurring235, server update frame, movement, spells/buffs, damage or AI
+simulation exists. Source continuous simulation begins at the next PLAYING
+CoreGameUpdateFrame; server clocks stay0, client's own visual clock reaches33ms.
+
+236/236 tests, all218 historical cases/18 test files unchanged. DB account/player/
+profile/timestamps/migrations identical. All113 original document and package/
+config hashes restored; client/gateways/watchers/project DB stopped; ports free.
+Guest/database retained, raw evidence ignored, secret audit in phase artifacts.
+Exact next task: [7C-7 readiness](analysis/phase7c6-startup-map-init/phase7c7_readiness.md).
+Audit captured546/515 and required post409 core component initialization before
+planning any separately authorized gameplay-start or synchronization milestone.
+
+## Historical: Phase 7C-5 loading complete; map-init blocked by required startup scope
+
+See [analysis/phase7c5-map-init-boundary/REPORT.md](analysis/phase7c5-map-init-boundary/REPORT.md).
+Loading486/227 and genuine487 are live-proven. The full7C-5 success definition is
+not claimed:409 acceptance/post409 capture would require prohibited pre409 tick
+synchronization and actor/hero/building/grass spawning. Exact stop after487 with
+temporary human100/created/readiness=True, before server PLAYING/tick reset/235.
+Client WAITING5/game LOADING3, original ten-card VS UI100%; no235/222/409/228 sent.
+
+Same retained aid2/role_guid2/region4 and original PvE Clash Easy. Seven gateway
+runs, three authenticated combat attempts, two successful loading runs. Exact
+gate7 request486 [BIN human_guid,INT or FLOAT percent,486]. Store min(99,pct),
+broadcast gate8 [BIN human_guid,original pct,227] on every update, including repeats.
+Source allows regressions/floats; bounded range/identity/session validation is
+stricter. All33 broadcasts complete without traceback. Periodic99 is not observed;
+both runs naturally send final486/100 then gate7 [BIN human_guid,487].
+
+487 has no extra data or reply. It sets temporary human100 and records original
+SetPlayerCreated(guid,True); no actor/avatar is created. AI start100, emit no
+loading traffic and are excluded from the online-human/watcher all-loaded check.
+Nonfake AI labels initialize100 locally. Human487 is the sole blocker here.
+
+Active source and bytecode: CoreGameUpdate -> PLAYING/ticks0 -> StartServerGame ->
+235 -> actors222 -> AI setup/heroes/buildings/grass -> MapInit409 -> remaining
+startup ->228 later.409 is gate8 [409], zero arguments, plain frame
+0800000008000a0491cd0199; no map/seed/tick/roster/entity payload. It reuses map
+context and initializes visual components. It cannot be sent directly after487
+without skipping the original order. First post409 wire edge remains UNKNOWN live.
+
+218/218 tests, all202 historical cases/17 sources unchanged. DB account/player/
+profile/timestamps/migrations identical.113 original document and package/config
+hashes restored; raw evidence ignored; guest/data retained; task processes/DB
+stopped and ports free. Secret audit is in phase artifacts. Existing changes kept.
+Exact next task: [7C-6 readiness](analysis/phase7c5-map-init-boundary/phase7c6_readiness.md),
+bounded initial235 then222/entity-chain audit with explicit startup/spawn scope.
+Do not send409 alone or enable228/continuous simulation. No further loading-only
+run is needed. New stages progress/complete preserve historical loading capture.
+
+## Historical: Phase 7C-4 authoritative selection and first loading boundary complete
+
+See [analysis/phase7c4-loading-boundary/REPORT.md](analysis/phase7c4-loading-boundary/REPORT.md).
+Two live attempts, retained aid2/role_guid2/region4, original PvE Clash Easy controls.
+Human 1453 [BIN human_guid,1001,true] validates current owner/session/allocation/map,
+active human roster/role, SELECT_HERO3, unexpired deadline, SELECT1 and equal accepted
+hero. Temporary status becomes CONFIRM2. Exact gate8 1406 is [EXT47(member_guid),
+{BIN select_hero:1001,BIN select_status:2,BIN hero_info:{}},1406]. UI and runtime agree.
+
+Deterministic source-valid AI pool/lane/duplicate policy: allies1002/1004/1018/1013,
+enemies1001/1002/1004/1018/1013. Individual1405 then1406, all10 reachCONFIRM2.
+Development initial delays2..4s and confirmation2s replace production randomness;
+optional forge/loadout parity is deferred. No AI accounts or SQL selection state.
+All-confirmed -> FINAL_PREPARE4/full20s, payload left_duration20000,
+exchange_hero_list[],vote_left_duration10000. Actual20.213585s. END5 enters
+StartLoading inside period entry, so225 precedes END1402 on the wire.
+
+Exact gate8 NotifyStartLoading225 [BIN pvp_5v5_match_pre_com,BOOLfalse,INT1,225].
+No roster/skin/tick in225; existing member updates supply heroes. Real client
+LOADING step4/game status3 and ten-card VS loading UI proven. First genuine loading
+request06:26:24.632045Z: gate7 NotifyPlayerLoadingPercent486 [BIN human_guid,INT0],
+33.832ms after225, automatic/per-player, captured UNANSWERED. Expected227 broadcast
+is not implemented. No409,228,entities or synchronization. Client-owned scene/resource
+loading is part of225; laterWAITING5/99% after socket close is not readiness proof.
+
+202/202 tests; all190 historical tests/16 source files unchanged. Database account,
+player/profile/timestamps/migration identical.113 original document hashes and
+package/config hashes restored. One loading-generated .dat file preserved privately
+before removal. Client/gateways/watchers/project DB stopped, ports free, guest/data
+retained; secret audit recorded in phase artifacts. Prior workspace changes preserved.
+Exact next task: [7C-5 readiness](analysis/phase7c4-loading-boundary/phase7c5_readiness.md),
+bounded486/227 progress then487 and first online map-init dependency audit.
+No further7C-4 live run is needed.
+
+## Historical: Phase 7C-3 accepted hero and first confirmation request complete
+
+See [analysis/phase7c3-hero-confirm/REPORT.md](analysis/phase7c3-hero-confirm/REPORT.md).
+Two live attempts, same retained aid2/role_guid2/region4 and original PvE Clash Easy.
+Source order:1400 atNONE0 ->1402 WAITING1/0ms ->1402 SELECT_HERO3/45000ms,
+active_player_list all10 BIN GUIDs. Server members becomeSELECT1; normal1402
+receiver updates period/list/countdown while client member status stays0 until1405.
+
+Original Captain America tile ->1452[human_guid,1001,false], accepted at
+2026-10-15T05:44:42.609509Z. Exact session/allocation/human/roster/period/status/
+deadline/pool/ban/duplicate validation; temporary member hero1001/status1 only.
+Gate8 NotifySelectHero1405 [EXT47(human GUID),{BIN select_hero:1001,
+BIN select_status:1,BIN hero_info:{}},1405]. EXT47 resolves the existing member.
+Real UI model/tile/team portrait and runtime selected/display/member1001/status1
+agree.49 distinct connected accepted sample ticks span25.277s; zero tracebacks.
+
+Original Lock Hero button -> gate7 NotifyPlayerConfirmSelectHero1453
+[human_guid,1001,true] at05:44:58.257165Z, captured/understood UNANSWERED.
+UI's optimistic Unlock is not an authoritative lock; member remainsSELECT1.
+No1406 lock ack, loading225, map409,spawn,228 or combat sync implemented.
+Source next:1406 statusCONFIRM2, required temporary AI picks/locks, all-confirmed
+or timeout ->FINAL_PREPARE4/aitrain20s ->END5 ->StartLoading225. Bytecode confirms
+true lock skips cancellation, correcting misleading decompiled indentation.
+
+AI timed lane/pool-based picks are server-owned and deferred because human1453
+needs none. Same one human/four alliedAI/five enemyAI; no bot SQL/accounts/profile.
+Combat gateway now has period and accept stages, preserving historicalselect.
+accept freezes at1453; expiry disconnects without automatic continuation.
+
+190/190 tests; all169 historical tests/15 sources unchanged. Both combat zlib
+directions and independent hall stream verified, five hall pongs during selection.
+Same database account/player/profile/timestamps/migrations.113 document and original
+package/config hashes restored, guest/data retained, client/gateways/watchers/project
+DB stopped and all development ports free. Secret audit: zero matches across704
+publishable files, see phase7c3-hero-confirm/secret_audit.json. Raw evidence ignored.
+No further7C-3 live run is needed.
+Exact next task: [Phase7C-4 readiness](analysis/phase7c3-hero-confirm/phase7c4_readiness.md).
+
+## Historical: Phase 7C-2 online roster and first hero-selection request complete
+
+See [analysis/phase7c2-hero-select/REPORT.md](analysis/phase7c2-hero-select/REPORT.md).
+Four live combat attempts, retained aid2/role_guid2/region4, original PvE Clash Easy.
+Installed map rule is_ai_fill=True, faction slots(5,5). Server supplies one human
+position1, four allied AI positions2..5 and five enemy AI positions6..10 in223.mem.
+Client generates no extra participants. AI are ephemeral AI2 CombatMembers with
+ai_fill_ plus24-hex GUIDs, empty name/icon41, no aid/role/account/credential.
+Human identity/profile/group references preserved; position follows slot+1.
+group_info={existing group:[existing human]} is required by the hero team panel.
+Original proprietary queue population policy remains UNKNOWN; core fill is proven.
+
+--stage select adds gate8 NotifyMessage [hero_select_info,1400], BIN keys/strings.
+aitrain NORMAL1/NONE0 uses online SET pool91, temporary human availability87 with
+value0; pay-only four excluded, no SQL ownership. AI pool benefitaihero, later
+server lane-aware picks/timers remain unimplemented. Real client INITCOMBAT2 ->
+SELECTHERO3, original catalogue, ten-member model, FSM[11,2,15,5]. First tile click
+Captain America -> gate7 NotifyPlayerSelectHero1452 [human_guid,1001,false], captured
+2026-10-15T04:48:56.221710+00:00, unanswered. Four total combat responses: CONNECTED,
+session callback,223,1400. No speculative helper notification or native patch.
+
+Stop: request captured, not applied. Client hero/status0 and selection periodNONE0
+remain. Original1400 precedes WAITING; next milestone must audit1402 period activation
+and1405 acknowledgment before claiming an accepted pick. No lock, loading or sync.
+See [Phase7C-3 boundary](analysis/phase7c2-hero-select/phase7c3_readiness.md).
+
+169/169 tests, all156 historical tests/14 sources unchanged. Sole DB account/player2,
+profile/timestamps/migrations unchanged.113 original document/package/config hashes
+restored; guest/data retained; client/gateways/watchers/project DB stopped; ports
+free. Secret audit: zero matches, see phase7c2-hero-select/secret_audit.json. Raw evidence ignored.
+Existing bootstrap/session/observe stages remain available. Combat gateway README
+contains current startup and reversible staging commands.
+
+## Historical: Phase 7C-1 first post-login battle bootstrap complete
+
+See [analysis/phase7c1-battle-bootstrap/REPORT.md](analysis/phase7c1-battle-bootstrap/REPORT.md)
+and four checkpoints. Two live combat attempts, same guest2 / role_guid2 / region4,
+original HallUI -> PvE Clash -> Easy -> Match -> Accept. Passive75s reproduced
+LOGIN1/no battle with only clock/ping follow-ups. One new source-backed response in
+bootstrap-02: S->C IGateClient.notify_message gate8 / NotifyMessage.message bytes,
+MessagePack [game_info,1,[1,2],223]. NotifyInitCombatGame opcode223 is not an entity
+RPC hash. Dispatch is combat socket -> genv.player.SvrNotify -> NotifyManager.
+
+Minimum game_info: allocated guid, type1 MATCH, stat1 LOGINING, slot5, match_id6,
+map pvp_5v5_match_pre_com, mem containing only existing human GUID/MAN1/slot0/camp1,
+existing name/hall_stub/group/role_guid, integer active COMBAT_MEMBER_MAP keys.
+Original NotifyPlayerLogin explicitly sends this before PlayerLoginGame/rebuild.
+Its proprietary CombatService adapter is inferred; recovered ordering and live
+client contract are confirmed. No named login success result or empty rebuild needed.
+
+Original InitVisualEnv/mapper5v5_marvel/InitCombatGame completed; LOGIN1 -> INITCOMBAT2,
+correct map and human CombatGame, FSM[11,2,15,5].20 healthy connected samples cover19.26s.
+Client derives visual selection type 'aitrain', map rules/resources, camera and unit
+pools. It does not fill online AI in the unpack path. The original core/local
+constructor can fill AI, but no AI is created here. Full roster is the next task.
+
+Next captured client message: NotifyUploadVoiceState gate7/opcode1800 [human,0,0],
+automatic CCTalk metadata, unanswered. Stop before NotifyStartHeroSelect gate8/opcode1400
+(hero_select_info), which enters SELECTHERO3/gui.GotoHeroSelect. No hero request/UI,
+loading, scene spawn, continuous sync or gameplay implemented. Existing match/team UI
+remains while visual state waits at INITCOMBAT. No further live run belongs to7C-1.
+
+156/156 tests, all148 historical tests/13 sources unchanged. DB sole account/player2,
+profile/timestamps/migrations unchanged.113 original document and package/config hashes
+restored, guest/data retained, client/gateways/watchers/project PostgreSQL stopped,
+development ports free, secret audit0 matches. No new crash, binary patch or native work.
+Use server/combat_gateway/README.md. Exact next task is
+[Phase7C-2 roster/hero preparation](analysis/phase7c1-battle-bootstrap/phase7c2_readiness.md).
+
+## Historical: Phase 7B combat handshake and session login complete
+
+See [analysis/phase7b-combat-login/REPORT.md](analysis/phase7b-combat-login/REPORT.md)
+and four checkpoints. Two live attempts, same persisted aid 2 / role_guid 2 / MAS 4 and
+original HallUI -> PvE Clash -> Easy -> Match -> Accept. Dedicated
+server/combat_gateway TCP listener validates NEW_CONNECTION / MSWLOGIN0001 /
+private UDID / game_1 against the active hall allocation. First request is plain, 74 B;
+connect_reply gate 2 CONNECTED 1 is already compressed: plain `0400000002001001` ->
+wire `4889626160606062106004000000ffff`. Separate persistent zlib streams, encryption False.
+
+Attempt 1: only CONNECTED, 20 s connected with hall active and no combat RPC.
+Attempt 2: combat-stream ConnectCombatSuccCb (81488578) {map,stub 1,code,time} accepted
+on existing PlayerAvatar -> RequestCombatServerTime (339456955) (no parameters) ->
+PlayerLoginCombat (1790729274) -> automatic CombatPing (994814091). All unanswered.
+Login gate 4 ServiceMessage / CombatService / service_subid 1 (native service_guid),
+raw player id, reliable default True, hash_key 0; data {map_guid, is_reconnect=False,
+is_watch=False, watch_guid=None, d_i=45-key DeviceInfo.Pack(), hs=0, use_kcp=False}. No code,
+aid/role/mode/team field. UDID privately matches connect authmsg. Stop at login capture.
+
+Code is a plain server-supplied string stored by the client, which appends -UDID
+for future reconnects. No transformation or initial-login echo. Local deterministic
+allocation label is sufficient; original server generation/expiry/reconnect validation
+remain unknown. No new authentication or PostgreSQL session state. Hall remains
+ONLINE through login (FSM [11,2,15,5]); valid hall pong after planned combat close,
+then original reconnect-failure cleanup clears both connections. No KCP implemented.
+
+148/148 tests (120 historical tests; their 12 source files unchanged). DB account/player 2,
+profile, timestamps and migrations unchanged. 113 document/config and package hashes restored,
+guest/data retained, client/gateways/watchers/PostgreSQL stopped, ports free,
+Secret audit: 0 matches. No native crash/patch, roster, hero select, loading or sync.
+Startup: [server/combat_gateway/README.md](server/combat_gateway/README.md).
+
+STOP: Phase 7B complete. Exact next Phase 7C task is a bounded audit of the first
+server battle bootstrap after the captured, unanswered PlayerLoginCombat. No named
+PlayerLoginCombatResult was found. See phase7b-combat-login/phase7c_readiness.md.
+
+## Historical: Phase 7A online match allocation and combat handoff complete
 
 See analysis/phase7a-match-handoff/REPORT.md and five checkpoints. Persisted guest
 aid2/role_guid2/MAS4 -> HallUI -> MATCH -> PvE Clash -> Easy (UI 121, match 6 COM5V0,

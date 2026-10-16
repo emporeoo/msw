@@ -1,0 +1,167 @@
+[
+  {
+    "run": "passive-01",
+    "direction": "S->C",
+    "gate_index": 2,
+    "timestamp_utc": "2026-10-15T03:17:53.817002+00:00",
+    "plain_length": 8,
+    "method": "connect_reply",
+    "wire_length": 16,
+    "parameters": {
+      "type": 1
+    }
+  },
+  {
+    "run": "passive-01",
+    "direction": "S->C",
+    "gate_index": 5,
+    "timestamp_utc": "2026-10-15T03:17:53.817506+00:00",
+    "plain_length": 113,
+    "method": "ConnectCombatSuccCb",
+    "wire_length": 88,
+    "method_index": 81488578,
+    "target_entity_hex": "4d53574c4f47494e30303031",
+    "parameters": {
+      "map": "4d53574d4150303030303031",
+      "stub": 1,
+      "code": "<private session label>",
+      "time": 1792034273817
+    }
+  },
+  {
+    "run": "bootstrap-02",
+    "direction": "S->C",
+    "gate_index": 2,
+    "timestamp_utc": "2026-10-15T03:27:30.901063+00:00",
+    "plain_length": 8,
+    "method": "connect_reply",
+    "wire_length": 16,
+    "parameters": {
+      "type": 1
+    }
+  },
+  {
+    "run": "bootstrap-02",
+    "direction": "S->C",
+    "gate_index": 5,
+    "timestamp_utc": "2026-10-15T03:27:30.901685+00:00",
+    "plain_length": 113,
+    "method": "ConnectCombatSuccCb",
+    "wire_length": 88,
+    "method_index": 81488578,
+    "target_entity_hex": "4d53574c4f47494e30303031",
+    "parameters": {
+      "map": "4d53574d4150303030303031",
+      "stub": 1,
+      "code": "<private session label>",
+      "time": 1792034850901
+    }
+  },
+  {
+    "run": "bootstrap-02",
+    "direction": "S->C",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T03:27:31.097134+00:00",
+    "plain_length": 183,
+    "method": "NotifyInitCombatGame",
+    "wire_length": 127,
+    "notification_opcode": 223,
+    "parameters": [
+      {
+        "guid": "4d53574d4150303030303031",
+        "type": 1,
+        "map": "pvp_5v5_match_pre_com",
+        "stat": 1,
+        "slot": 5,
+        "match_id": 6,
+        "mem": [
+          {
+            "0": "4d53574c4f47494e30303031",
+            "1": "",
+            "4": 1,
+            "5": 0,
+            "11": 1,
+            "14": 0,
+            "15": "4d5357475250303030303031",
+            "28": 2
+          }
+        ]
+      },
+      1,
+      [
+        1,
+        2
+      ]
+    ],
+    "target": "implicit genv.player on the combat connection",
+    "one_way": true
+  },
+  {
+    "method": "UpdateCombatServerTime",
+    "method_index": 237517345,
+    "gate_index": 5,
+    "direction": "S->C",
+    "parameters_schema": [
+      "t:int"
+    ],
+    "implemented": false,
+    "one_way": true,
+    "target_entity_hex": "4d53574c4f47494e30303031",
+    "classification": "CONFIRMED source contract; not fresh bootstrap"
+  },
+  {
+    "method": "CombatPong",
+    "method_index": 1503647615,
+    "gate_index": 5,
+    "direction": "S->C",
+    "parameters_schema": [
+      "time:int"
+    ],
+    "implemented": false,
+    "one_way": true,
+    "target_entity_hex": "4d53574c4f47494e30303031",
+    "classification": "CONFIRMED source contract; not fresh bootstrap"
+  },
+  {
+    "method": "CombatSync",
+    "method_index": 2114217531,
+    "gate_index": 5,
+    "direction": "S->C",
+    "parameters_schema": [
+      "combat_info:dict"
+    ],
+    "implemented": false,
+    "one_way": true,
+    "target_entity_hex": "4d53574c4f47494e30303031",
+    "classification": "CONFIRMED source contract; not fresh bootstrap"
+  },
+  {
+    "method": "ReconnectCombatGameSuccCb",
+    "method_index": 619585895,
+    "gate_index": 5,
+    "direction": "S->C",
+    "parameters_schema": [
+      "map:str",
+      "stub:int",
+      "time:int"
+    ],
+    "implemented": false,
+    "one_way": true,
+    "target_entity_hex": "4d53574c4f47494e30303031",
+    "classification": "CONFIRMED source contract; not fresh bootstrap"
+  },
+  {
+    "method": "CombatGameCancel",
+    "method_index": 326887034,
+    "gate_index": 5,
+    "direction": "S->C",
+    "parameters_schema": [
+      "ret:int",
+      "map:str"
+    ],
+    "implemented": false,
+    "one_way": true,
+    "target_entity_hex": "4d53574c4f47494e30303031",
+    "classification": "CONFIRMED source contract; not fresh bootstrap"
+  }
+]

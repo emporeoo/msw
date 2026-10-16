@@ -1,0 +1,78 @@
+[
+  {
+    "run": "connect-01",
+    "first_reply_compressed_and_persistent_output_verified": true,
+    "persistent_combat_input_verified": false,
+    "combat_input_frames": 0,
+    "runtime_combat_replies": [
+      {
+        "compressed": true,
+        "con_type": 1,
+        "encrypted": false,
+        "event": "connect_reply_completed",
+        "is_combat": true,
+        "received_seq": 0,
+        "tick": 1792029722947
+      }
+    ],
+    "both_connected_samples": 20,
+    "client_states": [
+      "[11, 0, 0, 0]",
+      "[11, 1, 15, 5]",
+      "[11, 1, 15, 7]",
+      "[11, 1, 15, 9]",
+      "[11, 1, 16, 5]",
+      "[12, 1, 15, 9]"
+    ],
+    "hall_responses_after_combat_reply": [
+      {
+        "request": "HallPing",
+        "timestamp_utc": "2026-10-15T02:02:10.509607+00:00"
+      },
+      {
+        "request": "HallPing",
+        "timestamp_utc": "2026-10-15T02:02:20.533449+00:00"
+      }
+    ],
+    "independent_hall_output_verified": true,
+    "hall_output_frames": 34,
+    "independent_hall_input_verified": true,
+    "hall_compressed_input_chunks": 100
+  },
+  {
+    "run": "session-02",
+    "first_reply_compressed_and_persistent_output_verified": true,
+    "persistent_combat_input_verified": true,
+    "combat_input_frames": 3,
+    "runtime_combat_replies": [
+      {
+        "compressed": true,
+        "con_type": 1,
+        "encrypted": false,
+        "event": "connect_reply_completed",
+        "is_combat": true,
+        "received_seq": 0,
+        "tick": 1792030037611
+      }
+    ],
+    "both_connected_samples": 3,
+    "client_states": [
+      "[11, 0, 0, 0]",
+      "[11, 1, 15, 5]",
+      "[11, 1, 15, 7]",
+      "[11, 1, 15, 9]",
+      "[11, 1, 16, 5]",
+      "[11, 2, 15, 5]"
+    ],
+    "hall_responses_after_combat_reply": [
+      {
+        "request": "HallPing",
+        "timestamp_utc": "2026-10-15T02:07:21.793730+00:00"
+      }
+    ],
+    "independent_hall_output_verified": true,
+    "hall_output_frames": 22,
+    "independent_hall_input_verified": true,
+    "hall_compressed_input_chunks": 68
+  }
+]

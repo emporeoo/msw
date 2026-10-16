@@ -1,0 +1,86 @@
+[
+  {
+    "attempt": "period-01",
+    "responses_enabled": [
+      "CONNECTED",
+      "ConnectCombatSuccCb",
+      223,
+      1400,
+      "1402 WAITING1",
+      "1402 SELECT_HERO3"
+    ],
+    "period": 3,
+    "roster": {
+      "humans": 1,
+      "allied_ai": 4,
+      "enemy_ai": 5
+    },
+    "server_member_status": 1,
+    "client_member_status_before_ack": 0,
+    "user_action": "Original PvE Clash Easy Match Accept, then Captain America tile via emulator input",
+    "incoming_request": [
+      1452,
+      "human_guid",
+      1001,
+      false
+    ],
+    "exact_change": "Add only source-defined WAITING0ms and SELECT_HERO45000ms period notifications",
+    "expected": "Real selectable period and original1452, no acknowledgement",
+    "actual": "Live countdown, active list10, client_step3/period3, zero tracebacks,1452 captured unanswered",
+    "conclusion": "Period activation proven; proceed to1405 in a fresh attempt",
+    "full_suite_before_new_response_behavior": {
+      "tests_run": 190,
+      "passed": true,
+      "historical_tests": 169,
+      "historical_sources_unchanged": true
+    }
+  },
+  {
+    "attempt": "accept-02",
+    "responses_enabled": [
+      "CONNECTED",
+      "ConnectCombatSuccCb",
+      223,
+      1400,
+      "1402 WAITING1",
+      "1402 SELECT_HERO3",
+      1405
+    ],
+    "period": 3,
+    "roster": {
+      "humans": 1,
+      "allied_ai": 4,
+      "enemy_ai": 5
+    },
+    "user_action": "Original Captain America tile, then original Lock Hero button via emulator input",
+    "incoming_requests": [
+      [
+        1452,
+        "human_guid",
+        1001,
+        false
+      ],
+      [
+        1453,
+        "human_guid",
+        1001,
+        true
+      ]
+    ],
+    "exact_change": "Enable source-backed1405 acceptance only; same period contract",
+    "expected": "Accepted1001 in UI/runtime then capture1453 unanswered",
+    "actual": "Captain America model/tile/team and runtime1001/status1; original1453 captured; zero tracebacks; no loading",
+    "resulting_member_state": {
+      "hero": 1001,
+      "select_status": 1,
+      "confirmation_applied": false
+    },
+    "conclusion": "Phase7C-3 complete at its intended stop boundary",
+    "full_suite_before_new_response_behavior": {
+      "tests_run": 190,
+      "passed": true,
+      "historical_tests": 169,
+      "historical_sources_unchanged": true
+    }
+  }
+]

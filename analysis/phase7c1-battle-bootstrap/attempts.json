@@ -1,0 +1,38 @@
+[
+  {
+    "run": "passive-01",
+    "starting_state": "Fresh client, retained guest2, original HallUI -> PvE Clash -> Easy -> Match -> Accept",
+    "responses_enabled": ["connect_reply CONNECTED", "ConnectCombatSuccCb"],
+    "observed_PlayerLoginCombat": true,
+    "hypothesis": "Without the source-defined init notification the fresh client remains at LOGIN, sending only infrastructure requests",
+    "exact_change": "Retain the established combat socket for75s after login instead of the Phase7B three-second tail",
+    "expected_result": "No spontaneous battle object or hero/loading request",
+    "actual_result": "LOGIN1, no map/CombatGame/members, FSM[11,2,15,5]; CombatPing and periodic time request only",
+    "next_client_state": "LOGIN1",
+    "blocker": "No NotifyInitCombatGame has been sent",
+    "evidence": ["private/passive-01/combat_capture.json", "private/passive-final-runtime.txt", "live_state_evidence.json"],
+    "tests_before_live": 148,
+    "both_sockets_connected_samples": 75,
+    "both_sockets_connected_span_seconds": 74.648,
+    "conclusion": "No synchronous login result or client-generated initial online battle; proceed with proven opcode223",
+    "status": "completed"
+  },
+  {
+    "run": "bootstrap-02",
+    "starting_state": "Restarted client, same guest2 and original visible PvE Easy flow",
+    "responses_enabled": ["connect_reply CONNECTED", "ConnectCombatSuccCb", "NotifyInitCombatGame223"],
+    "observed_PlayerLoginCombat": true,
+    "hypothesis": "One gate8 notification with allocated map and existing human initializes the battle and reaches pre-hero roster preparation",
+    "exact_change": "Send only source-proven NotifyInitCombatGame [game_info,1,[1,2],223] after validated login/current-allocation checks",
+    "expected_result": "Original InitVisualEnv and CombatGame unpack complete at INITCOMBAT2 without selection/loading",
+    "actual_result": "Original mapper/unit-pool/CombatGame initialization completed; exact map/human, INITCOMBAT2, game LOGINING1; automatic voice1800 captured unanswered",
+    "next_client_state": "INITCOMBAT2, awaiting roster/NotifyStartHeroSelect1400",
+    "blocker": null,
+    "evidence": ["private/bootstrap-02/combat_capture.json", "private/bootstrap-final-runtime.txt", "message_order.json", "live_state_evidence.json"],
+    "tests_before_live": 156,
+    "both_sockets_connected_samples": 20,
+    "both_sockets_connected_span_seconds": 19.26,
+    "conclusion": "First complete bootstrap edge accepted. Stop before hero selection, loading and synchronization",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "waiting": [
+    1,
+    {
+      "left_duration": 0
+    },
+    1402
+  ],
+  "select": [
+    3,
+    {
+      "left_duration": 45000,
+      "active_player_list": "all10 BIN GUIDs"
+    },
+    1402
+  ],
+  "final_prepare": [
+    4,
+    {
+      "left_duration": 20000,
+      "exchange_hero_list": [],
+      "vote_left_duration": 10000
+    },
+    1402
+  ],
+  "end": [
+    5,
+    {
+      "left_duration": 0
+    },
+    1402
+  ],
+  "end_order": "EnterNextPeriod sets5; BaseEnd.EnterPeriod starts225; NotifyUpdatePeriod5 follows",
+  "active_players": "server set retained; final/end payload omit active list so client clears it",
+  "expiry": "source auto-selects/confirms remaining members; bounded experiment closes on missing human lock instead of synthesizing it"
+}

@@ -1,0 +1,108 @@
+{
+  "passive-01": {
+    "sample_count": 87,
+    "sample_span_seconds": 86.773,
+    "first": {
+      "client_step": 1,
+      "event": "bootstrap_sample",
+      "game_status": null,
+      "map_guid": null,
+      "map_name": null,
+      "match_id": null,
+      "members": null,
+      "stage": 2,
+      "status": [
+        11,
+        2,
+        15,
+        5
+      ],
+      "tick": 1792034273724,
+      "visual_sync": true
+    },
+    "last": {
+      "client_step": 1,
+      "event": "bootstrap_sample",
+      "game_status": null,
+      "map_guid": null,
+      "map_name": null,
+      "match_id": null,
+      "members": null,
+      "stage": 2,
+      "status": [
+        11,
+        2,
+        15,
+        5
+      ],
+      "tick": 1792034360497,
+      "visual_sync": true
+    },
+    "notification_records": [],
+    "both_sockets_connected": {
+      "sample_count": 75,
+      "span_seconds": 74.648
+    }
+  },
+  "bootstrap-02": {
+    "sample_count": 29,
+    "sample_span_seconds": 28.483,
+    "first": {
+      "client_step": 2,
+      "event": "bootstrap_sample",
+      "game_status": 1,
+      "map_guid": "4d53574d4150303030303031",
+      "map_name": "pvp_5v5_match_pre_com",
+      "match_id": 6,
+      "members": [
+        "4d53574c4f47494e30303031"
+      ],
+      "stage": 2,
+      "status": [
+        11,
+        2,
+        15,
+        5
+      ],
+      "tick": 1792034851771,
+      "visual_sync": true
+    },
+    "last": {
+      "client_step": 2,
+      "event": "bootstrap_sample",
+      "game_status": 1,
+      "map_guid": "4d53574d4150303030303031",
+      "map_name": "pvp_5v5_match_pre_com",
+      "match_id": 6,
+      "members": [
+        "4d53574c4f47494e30303031"
+      ],
+      "stage": 2,
+      "status": [
+        11,
+        2,
+        15,
+        5
+      ],
+      "tick": 1792034880254,
+      "visual_sync": true
+    },
+    "notification_records": [
+      {
+        "argument_count": 3,
+        "event": "bootstrap_notify_enter",
+        "opcode": 223,
+        "tick": 1792034850961
+      },
+      {
+        "client_step": 2,
+        "event": "bootstrap_notify_completed",
+        "tick": 1792034851034
+      }
+    ],
+    "both_sockets_connected": {
+      "sample_count": 20,
+      "span_seconds": 19.26
+    }
+  }
+}

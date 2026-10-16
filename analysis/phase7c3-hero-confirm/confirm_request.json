@@ -1,0 +1,28 @@
+{
+  "direction": "C->S",
+  "gate_index": 7,
+  "route": "IGateSvr.notify_message",
+  "opcode": 1453,
+  "method": "NotifyPlayerConfirmSelectHero",
+  "parameters": [
+    "4d53574c4f47494e30303031",
+    1001,
+    true
+  ],
+  "understood": true,
+  "acknowledged": false,
+  "timestamp_utc": "2026-10-15T05:44:58.257165+00:00",
+  "plain_frame_hex": "2600000007000a2294c418346435333537346334663437343934653330333033303331cd03e9c3cd05ad",
+  "parameter_wire_types": [
+    "BIN",
+    "INT",
+    "BOOL"
+  ],
+  "selection_period": 3,
+  "trigger": "original Lock Hero button",
+  "action_origin": "agent using original visible UI through emulator input",
+  "automatic": false,
+  "service_route": null,
+  "callback_id": null,
+  "state_effect": "captured only; remains SELECT1"
+}

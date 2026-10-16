@@ -1,0 +1,23 @@
+{
+  "reached": "INITCOMBAT=2, pre-hero roster preparation",
+  "next_server_notification": "NotifyStartHeroSelect",
+  "notification_opcode": 1400,
+  "gate_index": 8,
+  "parameters": [
+    "hero_select_info"
+  ],
+  "implemented": false,
+  "resulting_state": "SELECTHERO=3, gui.GotoHeroSelect()",
+  "first_post_bootstrap_client_notification": "NotifyUploadVoiceState",
+  "client_gate_index": 7,
+  "client_notification_opcode": 1800,
+  "client_parameters": [
+    "existing human guid",
+    0,
+    0
+  ],
+  "client_notification_category": "voice infrastructure, not a roster or hero request",
+  "first_hero_request_observed": false,
+  "loading_observed": false,
+  "synchronization_observed": false
+}

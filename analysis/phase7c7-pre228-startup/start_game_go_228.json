@@ -1,0 +1,43 @@
+{
+  "name": "NotifyStartGameGo",
+  "opcode": 228,
+  "direction": "S->C",
+  "gate": 8,
+  "wrapper": "IGateClient.notify_message NotifyMessage.message",
+  "messagepack": [
+    228
+  ],
+  "arguments": [],
+  "plain_frame_hex": "0700000008000a0391cce4",
+  "sender": "CombatSystem.StartServerGame: core_env.notify_mgr.NotifyAll('NotifyStartGameGo') after HeroInteractSystemStart",
+  "receiver": "gcore/notifys/game_notify.py NotifyStartGameGo.RunNotify(rebuid=False)",
+  "receiver_effects": [
+    "load_visual.OnGameStart -> LoadingPostProcess, stop CheckLoading, gui.FinishLoading (closes VS UI)",
+    "client_step WAITING5 -> PLAYING6",
+    "combat_game.status LOADING3 -> PLAYING4",
+    "head_light, StartBattleSound",
+    "combat_ui.NotifyUIGameStartGo, ShowSoftGuidePanel, CorrectPanelState(False)",
+    "map_visual.MapStartGameVisual -> Play_StartGameVisual (res_occupy returns: not yule)",
+    "MusicInit if NEW_BATTLE_MUSIC; ON_COMBAT_BEGIN; GameStartRecord",
+    "PostNotify starts DC network tool"
+  ],
+  "server_prerequisites": [
+    "server PLAYING4 with ticks reset to 0",
+    "initial 235",
+    "ten 222",
+    "ten hero 245 + human 246",
+    "42 building 245 + 350",
+    "100 grass 325",
+    "409",
+    "post-409 components",
+    "quanshui/faction-spell/rules/sound/dynamic/MVP/interaction"
+  ],
+  "unmet_prerequisites_at_live_boundary": [],
+  "activates_recurring_loop": "not by itself: server StartServerGame returns, then the next PLAYING CoreGameUpdateFrame advances ticks and emits recurring 235 every 1000 ms",
+  "immediately_after": [
+    "388 NotifyStartCombatVX [unit guids..., 388] (PreNotify adds buffs 100043/100045/100044)",
+    "SendGameLoaded(map_guid); is_game_start_go=True",
+    "StartActivityServerGame"
+  ],
+  "sent_in_phase_7c7": false
+}

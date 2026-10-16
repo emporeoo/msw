@@ -1,0 +1,164 @@
+[
+  {
+    "direction": "C->S",
+    "gate_index": 2,
+    "timestamp_utc": "2026-10-15T05:44:18.613511+00:00",
+    "method": "connect_server",
+    "parameters": "<private device identity omitted>"
+  },
+  {
+    "direction": "S->C",
+    "method": "connect_reply",
+    "gate_index": 2,
+    "timestamp_utc": "2026-10-15T05:44:18.615126+00:00",
+    "wire_length": 16,
+    "plain_length": 8
+  },
+  {
+    "direction": "S->C",
+    "method": "ConnectCombatSuccCb",
+    "gate_index": 5,
+    "timestamp_utc": "2026-10-15T05:44:18.615715+00:00",
+    "wire_length": 88,
+    "plain_length": 113
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 4,
+    "timestamp_utc": "2026-10-15T05:44:18.814619+00:00",
+    "method_index": 339456955,
+    "parameters": "<private login data / infrastructure omitted>"
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 4,
+    "timestamp_utc": "2026-10-15T05:44:18.816127+00:00",
+    "method_index": 1790729274,
+    "parameters": "<private login data / infrastructure omitted>"
+  },
+  {
+    "direction": "S->C",
+    "method": "NotifyInitCombatGame",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T05:44:18.818118+00:00",
+    "wire_length": 356,
+    "plain_length": 672,
+    "opcode": 223
+  },
+  {
+    "direction": "S->C",
+    "method": "NotifyStartHeroSelect",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T05:44:18.819869+00:00",
+    "wire_length": 504,
+    "plain_length": 836,
+    "opcode": 1400
+  },
+  {
+    "direction": "S->C",
+    "method": "NotifyUpdatePeriod",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T05:44:18.821342+00:00",
+    "wire_length": 31,
+    "plain_length": 30,
+    "opcode": 1402,
+    "parameters": [
+      1,
+      {
+        "left_duration": 0
+      }
+    ]
+  },
+  {
+    "direction": "S->C",
+    "method": "NotifyUpdatePeriod",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T05:44:18.821886+00:00",
+    "wire_length": 71,
+    "plain_length": 386,
+    "opcode": 1402,
+    "parameters": [
+      3,
+      {
+        "left_duration": 45000,
+        "active_player_list": [
+          "4d53574c4f47494e30303031",
+          "ai_fill_568776edd0910d91d178af1f",
+          "ai_fill_0025a4559045505869e7eca8",
+          "ai_fill_14194c2942459f873c55f893",
+          "ai_fill_1411a06f3dbf56b5b583e36f",
+          "ai_fill_fe4a166bd572d157685db756",
+          "ai_fill_f0401515b25fc2be5bb58136",
+          "ai_fill_695b56bfa4661ba33ebfcd14",
+          "ai_fill_757adef0222d194ee230350e",
+          "ai_fill_1e45b987de051ac9d6f2bc91"
+        ]
+      }
+    ]
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T05:44:18.899958+00:00",
+    "opcode": 1800,
+    "method": "NotifyUploadVoiceState",
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      0,
+      0
+    ]
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 4,
+    "timestamp_utc": "2026-10-15T05:44:19.807225+00:00",
+    "method_index": 994814091,
+    "parameters": "<private login data / infrastructure omitted>"
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T05:44:42.609509+00:00",
+    "opcode": 1452,
+    "method": "NotifyPlayerSelectHero",
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      1001,
+      false
+    ]
+  },
+  {
+    "direction": "S->C",
+    "method": "NotifySelectHero",
+    "gate_index": 8,
+    "timestamp_utc": "2026-10-15T05:44:42.610328+00:00",
+    "wire_length": 46,
+    "plain_length": 84,
+    "opcode": 1405
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T05:44:42.878769+00:00",
+    "opcode": 1455,
+    "method": "NotifyPlayerSelectHeroInfo",
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      1001,
+      6,
+      0
+    ]
+  },
+  {
+    "direction": "C->S",
+    "gate_index": 7,
+    "timestamp_utc": "2026-10-15T05:44:58.257165+00:00",
+    "opcode": 1453,
+    "method": "NotifyPlayerConfirmSelectHero",
+    "parameters": [
+      "4d53574c4f47494e30303031",
+      1001,
+      true
+    ]
+  }
+]

@@ -38,7 +38,7 @@ def decode(payload, message_name):
             raise ValueError(f'unexpected field {number}; raw capture retained')
         if field['name'] in result:
             raise ValueError('duplicate field outside the observed request shape')
-        if wire != {12: 2, 14: 0, 11: 2, 17: 0, 8: 0}[field['type']]:
+        if wire != {12: 2, 14: 0, 11: 2, 17: 0, 8: 0, 5: 0}[field['type']]:
             raise ValueError('field wire type mismatch')
         value, offset = read_varint(payload, offset)
         if wire == 2:
@@ -54,6 +54,12 @@ def decode(payload, message_name):
             if value > 0xffffffff:
                 raise ValueError('sint32 exceeds uint32 ZigZag encoding')
             value = (value >> 1) ^ -(value & 1)
+        elif field['type'] == 5:
+            if value > 0xffffffff and value < 0xffffffff80000000:
+                raise ValueError('int32 outside sign-extended encoding')
+            value &= 0xffffffff
+            if value >= 0x80000000:
+                value -= 0x100000000
         elif field['type'] == 8:
             if value not in (0, 1):
                 raise ValueError('bool outside the bounded message shape')
