@@ -1,0 +1,16 @@
+{
+  "start": "gameplay_start_228.json",
+  "intro": "post228_388.json",
+  "loaded": "send_game_loaded.json",
+  "clock_gold": "recurring_235.json",
+  "input": "first_gameplay_input.json",
+  "movement": "movement_contract.json",
+  "ping": {
+    "request": 801,
+    "response": 802,
+    "request_shape": "[BIN allocated human GUID,client_wall_ms,ping_data,801]",
+    "response_shape": "[client_wall_ms,ping_data,802]",
+    "cadence": "client sends when >100ms elapsed"
+  },
+  "authority": "server authority with state snapshots and client interpolation/extrapolation"
+}

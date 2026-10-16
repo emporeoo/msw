@@ -132,6 +132,17 @@ def _combat_observe(gate):
             available_count=len(selection.own_hero_dict) if selection else None,
             select_ui=bool(gui.select_ui), combat_ui=bool(gui.combat_ui))
         load = getattr(visual, 'load_visual', None)
+        if visual and getattr(visual, 'client_step', None) == both.consts.EClientStep.PLAYING:
+            unit = getattr(visual, 'main_unit', None)
+            if unit:
+                record('gameplay_sample', client_step=visual.client_step, game_status=game.status,
+                    total_tick=visual.total_tick_time, sync_server_tick=visual.sync_server_tick_time,
+                    frame_index=visual.frame_index, main_unit_guid=unit.guid,
+                    x=unit.position.x, z=unit.position.z, speed=unit.speed, orientation=unit.orientation,
+                    move_rocker_o=unit.move_rocker_o, input_last_rocker_o=unit.input_last_rocker_o,
+                    last_back_pong=visual.last_back_pong, last_send_ping=visual.last_send_ping,
+                    snapshot_count=len(unit.snapshot), receive_new_packet=unit.receive_new_packet,
+                    force_ai=unit.force_ai, combat_fx_playing=gui.combat_fx_playing)
         if load and getattr(visual, 'client_step', None) in (both.consts.EClientStep.LOADING, both.consts.EClientStep.WAITING):
             record('loading_sample', client_step=visual.client_step,
                 game_status=getattr(game, 'status', None),

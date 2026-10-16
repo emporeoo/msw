@@ -19,7 +19,7 @@ def main():
     cli.add_argument('--combat-port', type=int, default=22105)
     cli.add_argument('--out', type=Path, required=True)
     cli.add_argument('--project-guest-device', required=True)
-    cli.add_argument('--stage', choices=('connect', 'session', 'observe', 'bootstrap', 'select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'), default='connect')
+    cli.add_argument('--stage', choices=('connect', 'session', 'observe', 'bootstrap', 'select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'), default='connect')
     cli.add_argument('--duration', type=float, default=3600)
     cli.add_argument('--observation', type=float, default=900)
     args = cli.parse_args()
@@ -31,7 +31,7 @@ def main():
         cli.error('invalid ports or bounded observation duration')
     out = args.out.resolve()
     roots = [ROOT / ('analysis/' + phase + '/private') for phase in
-             ('phase7b-combat-login', 'phase7c1-battle-bootstrap', 'phase7c2-hero-select', 'phase7c3-hero-confirm', 'phase7c4-loading-boundary', 'phase7c5-map-init-boundary', 'phase7c6-startup-map-init', 'phase7c7-pre228-startup')]
+             ('phase7b-combat-login', 'phase7c1-battle-bootstrap', 'phase7c2-hero-select', 'phase7c3-hero-confirm', 'phase7c4-loading-boundary', 'phase7c5-map-init-boundary', 'phase7c6-startup-map-init', 'phase7c7-pre228-startup', 'phase7c8-sync')]
     if not any(out.is_relative_to(private) and out != private for private in roots):
         cli.error('out must be a new directory inside Phase 7B or 7C private evidence')
     dsn = database_url()

@@ -1,0 +1,24 @@
+"""A 15 Hz development scheduler; original server scheduling is outside recovered Python."""
+from dataclasses import dataclass
+
+
+@dataclass
+class FrameLoop:
+    start_ms: int
+    frame_index: int = 0
+    total_tick: int = 0
+    last_poll_ms: int | None = None
+
+    def advance(self, now_ms):
+        if type(now_ms) is not int or now_ms < self.start_ms:
+            raise ValueError('invalid monotonic frame time')
+        if self.last_poll_ms is not None and now_ms < self.last_poll_ms:
+            raise ValueError('frame clock regressed')
+        self.last_poll_ms = now_ms
+        deltas = []
+        while (self.frame_index + 1) * 1000 // 15 <= now_ms - self.start_ms:
+            self.frame_index += 1
+            total = self.frame_index * 1000 // 15
+            deltas.append(total - self.total_tick)
+            self.total_tick = total
+        return deltas

@@ -2,7 +2,33 @@
 
 This roadmap describes work in stages. A stage is complete when its exit criteria are met and the result is recorded. Order may change as evidence arrives.
 
-## Current Phase 7C-7: post-409 startup to the pre-228 boundary complete
+## Bounded Phase 7C-8 complete: healthy online movement and synchronization
+
+- [x] Exactly one228; VS exit and battlefield PLAYING, source-traced388/start order.
+- [x] Bounded15Hz frames, nonforce235 clock/gold,801/802 and owned human489/full12 movement.
+- [x] Healthy accepted180s proof:2700 snapshots, visible movement/release, zero tracebacks.
+- [x] Preserve C1 combat-only scheduled-send/owner failure isolation and regression.
+- [x] Fix capture growth: ordered private JSONL worker,256-event tail/10s, gameplay1Hz/final flush.
+- [x] Capture/ignore legitimate unsupported489 actions and null-unit re-sends without disconnect.
+- [x] Pass288 tests (168 combat,101 dev,19 persistence); all252 historical tests/22 files unchanged.
+- [x] Recheck retained DB/device/guest integrity, refresh evidence/audit and complete cleanup.
+- [x] Record SendGameLoaded as a compatibility gap; re-gate results/reconnect/hall lifecycle.
+
+Review: [REPORT](analysis/phase7c8-sync/REPORT.md), [REVIEW_PACKAGE](analysis/phase7c8-sync/REVIEW_PACKAGE.md).
+No broad combat simulation was added. No closure live rerun was needed. Native
+collision/pathfinding, scheduler/UDP/visibility parity and multiple humans remain open.
+
+## Phase 7C-9 ready, not started
+
+Next separately authorized bounded task: matching ARM64 mapper/collision/pathfinding,
+fountain/intro mapper-layer effects, then movement replication fidelity (idle12
+need_send and catch-up/dropped-time policy included). Validate additional-client
+replication before broad combat systems. UDP/KCP and visibility/AOI remain explicit
+parity gates. [Exact scope and exit evidence](analysis/phase7c8-sync/phase7c9_readiness.md).
+SendGameLoaded does not block that work; re-gate before results/game-over, reconnect
+or hall match lifecycle.
+
+## Historical Phase 7C-7: post-409 startup to the pre-228 boundary complete
 
 - [x] Audit 546/515 (and the uncovered SetRedundancyCnt): 246-caused, no replies, cannot gate 228; apply in memory.
 - [x] Trace MapInit components in CPython 2.7 dict order and all StartServerGame subsystems before 228 (bytecode-verified).

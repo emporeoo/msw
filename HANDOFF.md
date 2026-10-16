@@ -2,7 +2,54 @@
 
 Updated: 2026-10-16. Workspace: D:\projects\superwar.
 
-## Current: Phase 7C-7 post-409 startup to the pre-228 boundary complete
+## Current: bounded Phase 7C-8 complete
+
+Read [the report](analysis/phase7c8-sync/REPORT.md),
+[final review package](analysis/phase7c8-sync/REVIEW_PACKAGE.md) and
+[independent review](analysis/phase7c8-sync/OPUS_REVIEW.md).
+Healthy one-human online free-space movement and synchronization are proven. The
+accepted move-04 run remains180000ms/2700 frames,2700 full12 snapshots,180 recurring235
+plus initial235,1610 pongs and14 real joystick489 inputs. Human11/actor1 moved16.896
+world units and stopped; client/server residual0.1171, stable over100s, green10ms
+display, pong-age p95135ms, no receiver tracebacks. No broad combat simulation was added.
+
+Closure keeps C1: timer-send/reset or stale-owner failures close only combat, with
+the original regression intact. Capture growth is fixed: complete private JSONL is
+serialized/written by an ordered worker; combat_capture.json holds a256-event tail
+at most every10s plus errors/disconnect/close. Gameplay state/progress are1Hz plus
+final state before teardown; worker shutdown drains pending evidence. Its4096-record
+queue reports overflow/write failures explicitly, and listeners close on those errors.
+Valid unsupported489 actions3..9, nonzero turn deltas and null-unit re-sends are
+captured/ignored without disconnect or movement mutation. Malformed/dangerous packets
+and wrong owner/session still fail closed. Supported movement and wire encoding are
+unchanged. No closure live rerun was needed.
+
+Sync remains server-authoritative snapshots with client interpolation/extrapolation.
+235 carries milliseconds/gold,489 angle/release intent,12 full position*10/heading*100,
+wall time and move_id0. Replacement15Hz combines world/separate human schedules;
+original cadence is UNKNOWN. Native collision/pathfinding and additional humans are
+unproven. Original use_udp is not reproduced; visibility/AOI parity remains open.
+
+SendGameLoaded(map_guid) is a compatibility gap, not a blocker for bounded7C-8 or
+7C-9 collision/movement. Callsite/order and ignored return are confirmed; external
+host effects are UNKNOWN. Keep external_callback_implemented=False. Re-gate before
+results/game-over, reconnect or hall match lifecycle. Do not invent the missing glue.
+
+Final suite:288/288, including168 combat,101 dev gateway and19 persistence tests with
+PostgreSQL. All252 historical cases/22 test files unchanged;36 phase tests. Account,
+player/profile/timestamps/migrations match the retained baseline. All113 original
+document hashes, package/config hashes and guest credential freshly reverified.
+Client/gateways/watchers/project DB stopped, five ports free, raw evidence ignored.
+Tests, inventory, secret audit and closure integrity are refreshed in the phase folder.
+The user's pre-existing .gitignore change is preserved.
+
+Next bounded task: [7C-9 readiness](analysis/phase7c8-sync/phase7c9_readiness.md).
+Start with matching ARM64 mapper/collision/pathfinding and fountain/intro mapper-layer
+effects, then movement replication fidelity and additional-client replication before
+broad combat systems. Include idle12 need_send and catch-up/dropped-time policy there.
+Phase7C-9 has not started. Use a fresh backup for any new live cycle.
+
+## Historical: Phase 7C-7 post-409 startup to the pre-228 boundary complete
 
 See [analysis/phase7c7-pre228-startup/REPORT.md](analysis/phase7c7-pre228-startup/REPORT.md).
 Two live attempts. pregame-01 was closed by a pre-existing FINAL_PREPARE poll race,

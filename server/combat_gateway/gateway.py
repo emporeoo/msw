@@ -1,5 +1,6 @@
 """Dedicated combat listener with explicit selection and loading stop boundaries."""
 import selectors
+from collections import deque
 import socket
 import time
 import zlib
@@ -18,6 +19,7 @@ from .actors import create_actors
 from .static_world import StaticWorld
 from .map_init import map_init_frame
 from .pregame import Pregame, start_game_go_frame
+from .gameplay_start import GameplayStart
 
 
 class CombatGateway:
@@ -30,14 +32,27 @@ class CombatGateway:
         self.first_frame = None
         self.stop_at = None
         self.stop_reason = None
-        self.records = []
+        self.records = deque(maxlen=256)
+        self.event_count = 0
         self.selector = None
+        self.capture_at = None
+        self.gameplay_snapshot_at = None
 
     def event(self, name, **values):
         event = self.emit(name, **values)
         self.records.append(event)
-        self.save('combat_capture.json', dict(stage=self.stage, records=self.records))
+        self.event_count += 1
+        now = time.monotonic()
+        if (name in ('combat_disconnected', 'combat_protocol_or_transport_error')
+                or self.capture_at is None or now - self.capture_at >= 10):
+            self.save_capture()
+            self.capture_at = now
         return event
+
+    def save_capture(self):
+        self.save('combat_capture.json', dict(stage=self.stage, records=list(self.records),
+                  event_count=self.event_count, retained_records=len(self.records),
+                  complete_event_log='events.jsonl'))
 
     def open(self, selector):
         self.selector = selector
@@ -82,6 +97,22 @@ class CombatGateway:
             self.event('combat_tcp_bytes', hex=data.hex(), length=len(data))
             for frame in self.transport.feed(data):
                 self.event('combat_frame', method_index=frame.method_index, frame_hex=frame.encode().hex())
+                if self.stop_reason == 'gameplay_active':
+                    session = self.sessions.current
+                    self.update_gameplay()
+                    request = session.startup.pregame.receive(frame, session, self.hall)
+                    response = None
+                    if request is None:
+                        request, response = session.gameplay.receive(frame, session, self.hall)
+                    if response is not None:
+                        self.send('NotifyPong', response)
+                    self.event('gameplay_request' if request else 'gameplay_unhandled_capture',
+                               method_index=frame.method_index, request=request)
+                    continue
+                if self.stop_reason == 'gameplay_entry':
+                    self.event('gameplay_entry_packet_captured', method_index=frame.method_index,
+                               frame_hex=frame.encode().hex())
+                    continue
                 if self.stop_reason == 'pregame_boundary':
                     session = self.sessions.current
                     request = session.startup.pregame.receive(frame, session, self.hall)
@@ -104,7 +135,7 @@ class CombatGateway:
                     self.save('combat_session.json', session.snapshot())
                     self.send('connect_reply', Frame(2, serialize_connect_reply()))
                     self.stop_at = time.monotonic() + 20
-                    if self.stage in ('session', 'observe', 'bootstrap', 'select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'):
+                    if self.stage in ('session', 'observe', 'bootstrap', 'select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
                         self.send('ConnectCombatSuccCb', session_callback(session, time.time_ns() // 1000000))
                         session.state = 'SESSION_SENT'
                 else:
@@ -112,7 +143,7 @@ class CombatGateway:
                         raise ValueError('duplicate connect_server on established combat stream')
                     if self.sessions.current.loading is not None:
                         loading = self.sessions.current.loading
-                        if self.stage in ('progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'):
+                        if self.stage in ('progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
                             request, response = loading.receive(frame, self.sessions.current, self.hall,
                                                                 complete=self.stage != 'progress')
                             if response is not None:
@@ -126,7 +157,7 @@ class CombatGateway:
                                         next_action='CoreGameUpdate -> PLAYING/ticks reset -> StartServerGame',
                                         first_notification='NotifyTickTimeSync', opcode=235,
                                         map_init_sent=False, reason='actors/heroes/buildings/grass precede409'))
-                                    self.stop_reason = ('startup_pending' if ready and self.stage in ('tick', 'actors', 'mapinit', 'pregame')
+                                    self.stop_reason = ('startup_pending' if ready and self.stage in ('tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move')
                                                         else 'map_init_dependency_captured' if ready
                                                         else 'loading_completion_captured')
                                     self.event(self.stop_reason, all_required_loaded=ready,
@@ -148,10 +179,10 @@ class CombatGateway:
                         continue
                     if self.sessions.current.selection is not None:
                         selection = self.sessions.current.selection
-                        if self.stage in ('period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'):
+                        if self.stage in ('period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
                             request, response = selection.receive(frame, self.sessions.current, self.hall,
-                                time.monotonic_ns() // 1000000, self.stage in ('accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'),
-                                confirm=self.stage in ('lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'))
+                                time.monotonic_ns() // 1000000, self.stage in ('accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'),
+                                confirm=self.stage in ('lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'))
                             if response is not None:
                                 self.send('NotifyConfirmSelectHero' if request['opcode'] == 1453 else 'NotifySelectHero', response)
                             if request is not None:
@@ -160,7 +191,7 @@ class CombatGateway:
                                 self.save('hero_selection.json', selection.snapshot())
                                 self.event('confirmation_request_captured' if confirm else 'human_selection_received',
                                            **selection.snapshot())
-                                if confirm and self.stage not in ('loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame') or self.stage == 'period':
+                                if confirm and self.stage not in ('loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move') or self.stage == 'period':
                                     self.stop_reason = ('human_lock_accepted' if confirm and self.stage == 'lock'
                                                         else 'confirmation_request_captured' if confirm
                                                         else 'first_selection_request_captured')
@@ -183,16 +214,16 @@ class CombatGateway:
                         self.save('player_login_combat_private.json', login)
                         self.save('combat_session.json', self.sessions.current.snapshot())
                         self.event('player_login_combat_captured', method_index=login['method_index'])
-                        if self.stage in ('bootstrap', 'select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'):
+                        if self.stage in ('bootstrap', 'select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
                             battle = BattleBootstrap.create(self.sessions.current, self.hall)
-                            if self.stage in ('select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'):
+                            if self.stage in ('select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
                                 fill_roster(battle)
                             self.send('NotifyInitCombatGame', battle.frame())
                             battle.sent(self.sessions.current)
                             self.save('battle_bootstrap.json', battle.snapshot())
                             self.save('combat_session.json', self.sessions.current.snapshot())
                             self.event('battle_bootstrap_sent', **battle.snapshot())
-                            if self.stage in ('select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'):
+                            if self.stage in ('select', 'period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
                                 selection = HeroSelection.create(self.sessions.current, self.hall)
                                 self.send('NotifyStartHeroSelect', selection.frame())
                                 selection.sent(self.sessions.current)
@@ -200,7 +231,7 @@ class CombatGateway:
                                 self.event('hero_selection_sent', **selection.snapshot())
                                 self.stop_reason = 'hero_selection_sent'
                                 self.stop_at = time.monotonic() + 300
-                                if self.stage in ('period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'):
+                                if self.stage in ('period', 'accept', 'lock', 'loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
                                     self.send('NotifyUpdatePeriod', selection.enter_waiting(self.sessions.current, self.hall))
                                     self.stop_reason = 'selection_waiting'
                                 continue
@@ -219,19 +250,27 @@ class CombatGateway:
 
     def poll(self):
         session = self.sessions.current
+        if session is not None and self.stop_reason == 'gameplay_active':
+            # Timer-driven sends must fail like handle(): close combat only, never the hall loop.
+            try:
+                self.update_gameplay()
+            except (ValueError, OSError) as error:
+                self.event('combat_protocol_or_transport_error', error=str(error))
+                self.disconnect('protocol_or_transport_error')
+                return None
         if session is not None and self.stop_reason == 'startup_pending':
             startup = Startup.create(session, self.hall)
             self.send('NotifyTickTimeSync', startup.start(session, self.hall))
             self.save('startup.json', startup.snapshot())
             self.event('initial_tick_sync_sent', **startup.snapshot())
             self.stop_reason = 'initial_tick_sync_sent'
-            if self.stage in ('actors', 'mapinit', 'pregame'):
+            if self.stage in ('actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
                 for actor in create_actors(session, self.hall):
                     self.send('NotifyCreateActor', actor.frame())
                 self.save('startup.json', startup.snapshot())
                 self.event('startup_actors_sent', **startup.snapshot())
                 self.stop_reason = 'startup_actors_sent'
-            if self.stage in ('mapinit', 'pregame'):
+            if self.stage in ('mapinit', 'pregame', 'entry', 'sync', 'move'):
                 world = StaticWorld.create(session, self.hall)
                 for name, frame in world.create_heroes(session, self.hall):
                     self.send(name, frame)
@@ -244,7 +283,7 @@ class CombatGateway:
                 self.save('startup.json', startup.snapshot())
                 self.event('map_visual_init_sent', **startup.snapshot())
                 self.stop_reason = 'map_visual_init_sent'
-            if self.stage == 'pregame':
+            if self.stage in ('pregame', 'entry', 'sync', 'move'):
                 # Same synchronous StartServerGame call: post-409 components/subsystems, then withhold228.
                 pregame = Pregame.create(session, self.hall)
                 for name, frame in pregame.continue_startup(session, self.hall):
@@ -257,7 +296,17 @@ class CombatGateway:
                 self.save('pregame_boundary.json', boundary)
                 self.event('pregame_boundary_reached', **boundary)
                 self.stop_reason = 'pregame_boundary'
-            self.stop_at = time.monotonic() + (30 if self.stage == 'pregame' else 8)
+                if self.stage in ('entry', 'sync', 'move'):
+                    session.gameplay = GameplayStart()
+                    self.send('NotifyStartGameGo', session.gameplay.release(session, self.hall))
+                    self.event('gameplay_entry_sent', recurring_frames=False, recurring_sync=False)
+                    self.stop_reason = 'gameplay_entry'
+                    if self.stage in ('sync', 'move'):
+                        self.send('NotifyStartCombatVX', session.gameplay.post_start(session, self.hall))
+                        self.event('game_loaded_bookkeeping', **session.gameplay.loaded(session, self.hall))
+                        session.gameplay.start_loop(session, self.hall, time.monotonic_ns() // 1000000, movement=self.stage == 'move')
+                        self.stop_reason = 'gameplay_active'
+            self.stop_at = time.monotonic() + (180 if self.stage in ('entry', 'sync', 'move') else 30 if self.stage == 'pregame' else 8)
         if session is not None and self.stop_reason == 'selection_waiting':
             selection = session.selection
             self.send('NotifyUpdatePeriod', selection.start_select(session, self.hall,
@@ -266,9 +315,9 @@ class CombatGateway:
             self.event('selection_period_activated', **selection.snapshot())
             self.stop_reason = 'selection_period_active'
             self.stop_at = selection.deadline_ms / 1000
-            if self.stage in ('loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'):
+            if self.stage in ('loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'):
                 selection.schedule_ai(time.monotonic_ns() // 1000000)
-        if session is not None and self.stage in ('loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame') and self.stop_reason == 'selection_period_active':
+        if session is not None and self.stage in ('loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move') and self.stop_reason == 'selection_period_active':
             selection = session.selection
             now_ms = time.monotonic_ns() // 1000000
             if selection.info[b'select_period'] == 3:
@@ -291,7 +340,7 @@ class CombatGateway:
             self.save('hero_selection.json', selection.snapshot())
         final_prepare = (session is not None and session.selection is not None
                          and session.selection.state == 'FINAL_PREPARE'
-                         and self.stage in ('loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame'))
+                         and self.stage in ('loading', 'progress', 'complete', 'tick', 'actors', 'mapinit', 'pregame', 'entry', 'sync', 'move'))
         # FINAL_PREPARE expiry is the loading transition above; a clock read between the two
         # checks must not turn the same deadline into an experiment stop.
         if self.stop_reason == 'selection_period_active' and not final_prepare and time.monotonic() >= self.stop_at:
@@ -301,7 +350,7 @@ class CombatGateway:
                                 'hero_selection_sent', 'first_selection_request_captured',
                                 'confirmation_request_captured', 'human_lock_accepted',
                                 'first_loading_request_captured', 'loading_active', 'loading_completion_captured',
-                                'map_init_dependency_captured', 'initial_tick_sync_sent', 'startup_actors_sent', 'map_visual_init_sent', 'pregame_boundary', 'selection_period_expired'):
+                                'map_init_dependency_captured', 'initial_tick_sync_sent', 'startup_actors_sent', 'map_visual_init_sent', 'pregame_boundary', 'gameplay_entry', 'gameplay_active', 'selection_period_expired'):
             if self.client and time.monotonic() >= self.stop_at:
                 self.disconnect('boundary_close')
                 self.stop_at = time.monotonic() + 12
@@ -311,17 +360,41 @@ class CombatGateway:
             return 'combat_handshake_observed'
         return None
 
+    def poll_interval(self):
+        return .01 if self.stop_reason == 'gameplay_active' else .25
+
+    def update_gameplay(self):
+        session = self.sessions.current
+        frames = session.gameplay.update(session, self.hall, time.monotonic_ns() // 1000000)
+        for name, frame in frames:
+            self.send(name, frame)
+        now = time.monotonic()
+        if frames and (self.gameplay_snapshot_at is None or now - self.gameplay_snapshot_at >= 1):
+            snapshot = session.gameplay.snapshot(session)
+            self.save('gameplay.json', snapshot)
+            self.event('gameplay_frame_progress', **snapshot)
+            self.gameplay_snapshot_at = now
+
     def disconnect(self, reason):
-        if self.client:
-            self.selector.unregister(self.client)
-            self.client.close()
-            self.client = None
-            self.event('combat_disconnected', reason=reason,
-                       state=self.sessions.current.state if self.sessions.current else None)
-        self.sessions.close()
+        session = self.sessions.current
+        try:
+            had_client = self.client is not None
+            if self.client:
+                self.selector.unregister(self.client)
+                self.client.close()
+                self.client = None
+            if session is not None and session.gameplay is not None:
+                self.save('gameplay.json', session.gameplay.snapshot(session))
+            if had_client:
+                self.event('combat_disconnected', reason=reason, state=session.state if session else None)
+        finally:
+            self.sessions.close()
 
     def close(self):
-        self.disconnect('gateway_cleanup')
-        if self.tcp:
-            self.tcp.close()
-            self.tcp = None
+        try:
+            self.disconnect('gateway_cleanup')
+            self.save_capture()
+        finally:
+            if self.tcp:
+                self.tcp.close()
+                self.tcp = None

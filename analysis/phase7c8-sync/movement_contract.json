@@ -1,0 +1,109 @@
+{
+  "input_opcode": 489,
+  "output_opcode": 12,
+  "input_gate": 7,
+  "output_gate": 8,
+  "direction_scale": 10000,
+  "snapshot_direction_scale": 100,
+  "position_scale": 10,
+  "full_marker": 1,
+  "snapshot_fields": [
+    "unit_guid",
+    "heading_radians_x100_or_null",
+    "[x_x10,z_x10,FULL1]",
+    "wall_ms",
+    "client_time0"
+  ],
+  "first_snapshot": {
+    "timestamp_utc": "2026-10-16T01:12:33.088099+00:00",
+    "method": "NotifyPosToAllList",
+    "opcode": 12,
+    "values": [
+      [
+        [
+          11,
+          null,
+          [
+            -4950,
+            -5190,
+            1
+          ],
+          1792113153080,
+          0
+        ]
+      ],
+      12
+    ],
+    "plain_frame_hex": "1c00000008000a189291950bc093d1ecaad1ebba01cf000001a142449438000c"
+  },
+  "first_changed_snapshot": {
+    "timestamp_utc": "2026-10-16T01:13:06.550684+00:00",
+    "method": "NotifyPosToAllList",
+    "opcode": 12,
+    "values": [
+      [
+        [
+          11,
+          34,
+          [
+            -4927,
+            -5181,
+            1
+          ],
+          1792113186547,
+          0
+        ]
+      ],
+      12
+    ],
+    "plain_frame_hex": "1c00000008000a189291950b2293d1ecc1d1ebc301cf000001a1424516f3000c"
+  },
+  "last_snapshot": {
+    "timestamp_utc": "2026-10-16T01:15:33.019018+00:00",
+    "method": "NotifyPosToAllList",
+    "opcode": 12,
+    "values": [
+      [
+        [
+          11,
+          null,
+          [
+            -4788,
+            -5142,
+            1
+          ],
+          1792113333014,
+          0
+        ]
+      ],
+      12
+    ],
+    "plain_frame_hex": "1c00000008000a189291950bc093d1ed4cd1ebea01cf000001a142475316000c"
+  },
+  "changed_position_snapshots": 7,
+  "state": {
+    "unit_guid": 11,
+    "actor_guid": 1,
+    "x": -478.8667757492546,
+    "z": -514.2962054440785,
+    "speed": 36.0,
+    "direction": null,
+    "input_count": 14,
+    "snapshots_sent": 2700,
+    "collision_implemented": false,
+    "persisted": false
+  },
+  "client_final_position": [
+    -478.79998779296875,
+    -514.2000122070312
+  ],
+  "displacement": 16.896161644604685,
+  "client_server_error": 0.1171058066812697,
+  "visible_free_space_movement": true,
+  "healthy_connection": true,
+  "wire_input_sequence": null,
+  "actual_transport": "ordered compressed TCP",
+  "original_transport_hint": "NotifyPosToAllList sets use_udp=True in original server adapter",
+  "original_collision_parity": false,
+  "additional_human_clients_tested": false
+}

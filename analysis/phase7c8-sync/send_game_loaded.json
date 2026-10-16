@@ -1,0 +1,21 @@
+{
+  "source": "CombatSystem.StartServerGame -> core_env.SendGameLoaded(core_env.map_guid)",
+  "direction": "internal original combat-server callback, not client RPC",
+  "parameters": [
+    "map_guid"
+  ],
+  "order": "after388; before is_game_start_go=True; synchronous call; return ignored",
+  "external_service_route": "UNKNOWN",
+  "downstream_state": "UNKNOWN",
+  "reply_wait_in_python": false,
+  "replacement": "in-memory invocation boundary/start flag; external_callback_implemented=False",
+  "source_definition_available": false,
+  "compatibility_gap": true,
+  "blocks_bounded_7c8": false,
+  "blocks_7c9_collision_movement": false,
+  "regate_before": [
+    "results/game-over",
+    "reconnect",
+    "hall match lifecycle"
+  ]
+}

@@ -18,6 +18,7 @@ from .promotion import PromotionOrder, become_player_frame
 from .login_experiment import LoginExperiment
 from .success_experiment import LoginSuccessExperiment
 from .hall import HallExperiment
+from .capture import EvidenceWriter
 
 ROOT = Path(__file__).resolve().parents[2]
 EXPECTED_PROBE = b'\x01' + bytes(21)
@@ -26,7 +27,8 @@ EXPECTED_PROBE = b'\x01' + bytes(21)
 def run(bind, port, out, duration, observation, traffic_origin, account_avatar=False, become_player=False, login_bootstrap=False, login_success=False, hall_bootstrap=False, hall_passive=False, persistent=None, practice=False, match=None, combat_tail=20, combat_factory=None):
     out.mkdir(parents=True, exist_ok=False)
     start = time.monotonic_ns()
-    events = (out / 'events.jsonl').open('w', encoding='utf8', buffering=1)
+    capture = None
+    events = None if combat_factory else (out / 'events.jsonl').open('w', encoding='utf8', buffering=1)
     selector = selectors.DefaultSelector()
     request, response = None, None
     post, udp_packets, chunks = [], [], []
@@ -46,12 +48,18 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
     def emit(kind, **values):
         event = {'event': kind, 'timestamp_utc': datetime.now(timezone.utc).isoformat(),
                  'elapsed_ms': (time.monotonic_ns() - start) / 1e6, **values}
-        events.write(json.dumps(event) + '\n')
-        print(json.dumps(event), flush=True)
+        if capture:
+            capture.event(event)
+        else:
+            events.write(json.dumps(event) + '\n')
+            print(json.dumps(event), flush=True)
         return event
 
     def save(name, value):
-        (out / name).write_text(json.dumps(value, indent=2) + '\n', encoding='utf8')
+        if capture:
+            capture.save(name, value)
+        else:
+            (out / name).write_text(json.dumps(value, indent=2) + '\n', encoding='utf8')
 
     def send(frame):
         wire = transport.encode(frame.encode())
@@ -91,6 +99,8 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
         from .combat_capture import CombatCapture
         combat = CombatCapture(bind, match[1], emit, save)
 
+    if combat_factory:
+        capture = EvidenceWriter(out)
     try:
         udp = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
         tcp = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -167,7 +177,7 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
                 emit('gateway_state', state=order.state)
                 promotion_sent_at = time.monotonic()
                 stop_at = promotion_sent_at + observation
-            for key, _ in selector.select(min(.25, max(0, stop_at - time.monotonic()))):
+            for key, _ in selector.select(min(combat.poll_interval() if combat_factory else .25, max(0, stop_at - time.monotonic()))):
                 sock, kind = key.fileobj, key.data
                 if kind.startswith('combat'):
                     if combat.handle(selector, sock, kind) and not combat_factory:
@@ -270,43 +280,50 @@ def run(bind, port, out, duration, observation, traffic_origin, account_avatar=F
         reason = 'persistent_guest_error'
         emit(reason, error=str(error))
     finally:
-        if practice and experiment:
-            experiment.close()
-        if combat:
-            combat.close()
-        if combat_factory and combat.stop_reason:
-            emit('combat_boundary_retained', transport_stop_reason=reason)
-        emit('stopped', reason=reason)
-        save('post_reply_capture.json', {'traffic_origin': traffic_origin, 'stop_reason': reason,
-             'frames': post, 'chunks_after_reply': [c for c in chunks if c['after_reply']],
-             'incomplete_hex': parser.buffer.hex(), 'client_close_observed': reason in ('client_closed', 'client_reset'),
-             'closed_by_gateway': reason not in ('client_closed', 'client_reset'),
-             'observation_seconds': time.monotonic() - reply_sent_at if reply_sent_at else None})
-        save('udp_capture.json', {'traffic_origin': traffic_origin, 'packets': udp_packets, 'sent_datagrams': 0})
-        if account_avatar:
-            save('post_create_capture.json', {'traffic_origin': traffic_origin, 'stop_reason': reason,
-                 'frames': post, 'creation_sent': entity_response is not None,
-                 'client_close_observed': reason in ('client_closed', 'client_reset'),
+        try:
+            try:
+                if practice and experiment:
+                    experiment.close()
+            finally:
+                if combat:
+                    combat.close()
+            if combat_factory and combat.stop_reason:
+                emit('combat_boundary_retained', transport_stop_reason=reason)
+            emit('stopped', reason=reason)
+            save('post_reply_capture.json', {'traffic_origin': traffic_origin, 'stop_reason': reason,
+                 'frames': post, 'chunks_after_reply': [c for c in chunks if c['after_reply']],
+                 'incomplete_hex': parser.buffer.hex(), 'client_close_observed': reason in ('client_closed', 'client_reset'),
                  'closed_by_gateway': reason not in ('client_closed', 'client_reset'),
-                 'observation_seconds': time.monotonic() - entity_sent_at if entity_sent_at else None})
-        if become_player:
-            save('post_promotion_capture.json', {'traffic_origin': traffic_origin, 'stop_reason': reason,
-                 'frames': post, 'promotion_sent': promotion_response is not None,
-                 'promotion_proven': order.state == 'ACCOUNT_PROMOTED', 'gateway_state': order.state,
-                 'client_close_observed': reason in ('client_closed', 'client_reset'),
-                 'observation_seconds': time.monotonic() - promotion_sent_at if promotion_sent_at else None})
-        save('run.json', {'stop_reason': reason, 'application_bytes_sent':
-                          (response['length'] if response else 0) + (entity_response['length'] if entity_response else 0) + (promotion_response['length'] if promotion_response else 0) + (experiment.sent_bytes if experiment else 0),
-                          'response_count': int(response is not None) + int(entity_response is not None) + int(promotion_response is not None) + (experiment.sent_count if experiment else 0), 'traffic_origin': traffic_origin,
-                          'gateway_state': order.state,
-                          'login_state': experiment.flow.state if experiment else None,
-                          'combat_boundary': combat.stop_reason if combat_factory else None,
-                          'tcp_chunks': chunks})
-        for sock in (client, udp, tcp):
-            if sock is not None:
-                sock.close()
-        selector.close()
-        events.close()
+                 'observation_seconds': time.monotonic() - reply_sent_at if reply_sent_at else None})
+            save('udp_capture.json', {'traffic_origin': traffic_origin, 'packets': udp_packets, 'sent_datagrams': 0})
+            if account_avatar:
+                save('post_create_capture.json', {'traffic_origin': traffic_origin, 'stop_reason': reason,
+                     'frames': post, 'creation_sent': entity_response is not None,
+                     'client_close_observed': reason in ('client_closed', 'client_reset'),
+                     'closed_by_gateway': reason not in ('client_closed', 'client_reset'),
+                     'observation_seconds': time.monotonic() - entity_sent_at if entity_sent_at else None})
+            if become_player:
+                save('post_promotion_capture.json', {'traffic_origin': traffic_origin, 'stop_reason': reason,
+                     'frames': post, 'promotion_sent': promotion_response is not None,
+                     'promotion_proven': order.state == 'ACCOUNT_PROMOTED', 'gateway_state': order.state,
+                     'client_close_observed': reason in ('client_closed', 'client_reset'),
+                     'observation_seconds': time.monotonic() - promotion_sent_at if promotion_sent_at else None})
+            save('run.json', {'stop_reason': reason, 'application_bytes_sent':
+                              (response['length'] if response else 0) + (entity_response['length'] if entity_response else 0) + (promotion_response['length'] if promotion_response else 0) + (experiment.sent_bytes if experiment else 0),
+                              'response_count': int(response is not None) + int(entity_response is not None) + int(promotion_response is not None) + (experiment.sent_count if experiment else 0), 'traffic_origin': traffic_origin,
+                              'gateway_state': order.state,
+                              'login_state': experiment.flow.state if experiment else None,
+                              'combat_boundary': combat.stop_reason if combat_factory else None,
+                              'tcp_chunks': chunks})
+        finally:
+            for sock in (client, udp, tcp):
+                if sock is not None:
+                    sock.close()
+            selector.close()
+            if capture:
+                capture.close()
+            else:
+                events.close()
     success = response is not None and (not account_avatar or entity_response is not None) and (not become_player or promotion_response is not None)
     if combat_factory and combat.stop_reason in ('player_login_combat_captured', 'battle_bootstrap_sent',
                                                'human_lock_accepted', 'first_loading_request_captured',

@@ -1,0 +1,197 @@
+{
+  "methods": [
+    {
+      "stem": "916b9d2b",
+      "method": ".<module>.CombatSystem.StartServerGame",
+      "arguments": [
+        "self",
+        "is_sync_mode"
+      ],
+      "source_sha256": "f37284d85f54ae90f3c714e790c6c0d809747031823a252986a26adc5e515cdf"
+    },
+    {
+      "stem": "61ccb70a",
+      "method": ".<module>.CoreGameUpdate",
+      "arguments": [
+        "delta_time",
+        "cur_tick",
+        "include_playing"
+      ],
+      "source_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+    },
+    {
+      "stem": "61ccb70a",
+      "method": ".<module>.CoreGameMovementUpdate_Interpolation",
+      "arguments": [
+        "delta_time",
+        "cur_tick"
+      ],
+      "source_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+    },
+    {
+      "stem": "61ccb70a",
+      "method": ".<module>.CoreGameMovementUpdateOne_Interpolation",
+      "arguments": [
+        "delta_time",
+        "cur_tick",
+        "hero"
+      ],
+      "source_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+    },
+    {
+      "stem": "61ccb70a",
+      "method": ".<module>.MapperMoveOneStep4Server",
+      "arguments": [
+        "unit",
+        "move_rocker_o",
+        "delta_time"
+      ],
+      "source_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+    },
+    {
+      "stem": "61ccb70a",
+      "method": ".<module>.CoreGameUpdateFrame",
+      "arguments": [
+        "delta_time"
+      ],
+      "source_sha256": "0b7c8fff05554c89f7d80b8868968677753b7637f8b09a26ceb5da5be28c6173"
+    },
+    {
+      "stem": "b5abcd99",
+      "method": ".<module>.NotifyStartCombatVX.PreNotify",
+      "arguments": [
+        "player_guids"
+      ],
+      "source_sha256": "f86aa4356c8bd345d682995251d79f44c3e692e2792e63473eaaa0f85036a322"
+    },
+    {
+      "stem": "b5abcd99",
+      "method": ".<module>.NotifyStartCombatVX.RunNotify",
+      "arguments": [
+        "player_guids"
+      ],
+      "source_sha256": "f86aa4356c8bd345d682995251d79f44c3e692e2792e63473eaaa0f85036a322"
+    },
+    {
+      "stem": "b5abcd99",
+      "method": ".<module>.NotifyTickTimeSync.RunNotify",
+      "arguments": [
+        "server_tick_time",
+        "sync_list",
+        "is_force",
+        "multi_tick_times"
+      ],
+      "source_sha256": "f86aa4356c8bd345d682995251d79f44c3e692e2792e63473eaaa0f85036a322"
+    },
+    {
+      "stem": "6832c884",
+      "method": ".<module>.UnitSystem.SyncGoldPer5Sec",
+      "arguments": [
+        "self"
+      ],
+      "source_sha256": "d9f68c3b6a39869f464af156e45d0322a34438a38761413ed2beee92c2100a2c"
+    },
+    {
+      "stem": "aaaea201",
+      "method": ".<module>.VisualUpdateFrame",
+      "arguments": [
+        "delta_time",
+        "delta_time_logic"
+      ],
+      "source_sha256": "b74c2ff4618b55e23175d011d138044c47425c5e550eb2ec122c88c315a73572"
+    },
+    {
+      "stem": "f4e6c5de",
+      "method": ".<module>.InputVisual.SetInputAction",
+      "arguments": [
+        "self",
+        "atype",
+        "data",
+        "auto_cast",
+        "is_force",
+        "btn_info",
+        "private_dict_data"
+      ],
+      "source_sha256": "26d0f77ba0070d9be6b0e969ea05362fe24fefbeacc9170e5b1e733e20f53850"
+    },
+    {
+      "stem": "f4e6c5de",
+      "method": ".<module>.InputVisual.UpdateFrame_InputVisual",
+      "arguments": [
+        "self",
+        "is_force"
+      ],
+      "source_sha256": "26d0f77ba0070d9be6b0e969ea05362fe24fefbeacc9170e5b1e733e20f53850"
+    },
+    {
+      "stem": "85d433af",
+      "method": ".<module>.NotifySetInputAction.RunNotify",
+      "arguments": [
+        "unit",
+        "atype",
+        "data",
+        "auto_cast",
+        "custom",
+        "is_set_rocker_state",
+        "private_dict_data"
+      ],
+      "source_sha256": "a50f608f97d9ea05d442b59c3b047cdb30051273c077696124d5b031090299cf"
+    },
+    {
+      "stem": "85d433af",
+      "method": ".<module>.NotifyPing.RunNotify",
+      "arguments": [
+        "player_guid",
+        "ping_t",
+        "ping_data"
+      ],
+      "source_sha256": "a50f608f97d9ea05d442b59c3b047cdb30051273c077696124d5b031090299cf"
+    },
+    {
+      "stem": "ba7dd511",
+      "method": ".<module>.NotifyPosToAllList.RunNotify",
+      "arguments": [
+        "data_list"
+      ],
+      "source_sha256": "2fc88b0e9207b26e7c0834b13849cf383ea07ab700708b96e127cc378b1e24f2"
+    },
+    {
+      "stem": "ba7dd511",
+      "method": ".<module>.NotifyPosToAll.ResetUnitPos",
+      "arguments": [
+        "unit",
+        "x",
+        "z",
+        "is_rocker_up",
+        "wall_time",
+        "cl_time",
+        "move_o",
+        "move_id"
+      ],
+      "source_sha256": "2fc88b0e9207b26e7c0834b13849cf383ea07ab700708b96e127cc378b1e24f2"
+    },
+    {
+      "stem": "ba7dd511",
+      "method": ".<module>.NotifyPosToAll.RunNotify",
+      "arguments": [
+        "unit",
+        "move_o",
+        "move_data",
+        "wall_time",
+        "cl_time",
+        "move_id"
+      ],
+      "source_sha256": "2fc88b0e9207b26e7c0834b13849cf383ea07ab700708b96e127cc378b1e24f2"
+    },
+    {
+      "stem": "01913d0a",
+      "method": ".<module>.NotifyPong.RunNotify",
+      "arguments": [
+        "ping_t",
+        "ping_data"
+      ],
+      "source_sha256": "86ae3884d395cba001baa344d30dc5b3dea7eb18e8255e2a92f1d3b52f9a4f17"
+    }
+  ],
+  "recovered_code_executed": false
+}

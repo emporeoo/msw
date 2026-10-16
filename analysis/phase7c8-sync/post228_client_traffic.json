@@ -1,0 +1,70 @@
+{
+  "attempt": "entry-01",
+  "first_per_opcode": [
+    {
+      "timestamp_utc": "2026-10-16T00:46:23.599006+00:00",
+      "gate": 7,
+      "opcode": 546,
+      "method": "NotifySetRecommendEquipments",
+      "shape": "[EXT43(main),six equipment IDs,546]",
+      "applied": false,
+      "reply_sent": false
+    },
+    {
+      "timestamp_utc": "2026-10-16T00:46:23.605676+00:00",
+      "gate": 7,
+      "opcode": 515,
+      "method": "NotifyBattleSettingChange",
+      "shape": "[EXT43(main),BIN setting,BOOL,515]",
+      "applied": false,
+      "reply_sent": false
+    },
+    {
+      "timestamp_utc": "2026-10-16T00:46:23.823852+00:00",
+      "gate": 7,
+      "opcode": 574,
+      "method": "NotifyServerShoppingStatus",
+      "shape": "[EXT43(main),BOOL shopping,574]",
+      "applied": false,
+      "reply_sent": false
+    },
+    {
+      "timestamp_utc": "2026-10-16T00:46:23.834692+00:00",
+      "gate": 7,
+      "opcode": 801,
+      "method": "NotifyPing",
+      "shape": "[BIN allocated human GUID,client_wall_ms,0,801]",
+      "applied": false,
+      "reply_sent": false
+    },
+    {
+      "timestamp_utc": "2026-10-16T00:46:33.313679+00:00",
+      "gate": 7,
+      "opcode": 804,
+      "method": "NotifyClientUseSightPlugin",
+      "shape": "[EXT43(main),804]",
+      "applied": false,
+      "reply_sent": false
+    }
+  ],
+  "counts": {
+    "546": 1,
+    "515": 4,
+    "574": 1,
+    "801": 1639,
+    "804": 85
+  },
+  "gate4": "also captured SetRedundancyCnt/CombatPing service traffic; raw identities remain private",
+  "opcode574": {
+    "name": "NotifyServerShoppingStatus",
+    "source": "equipment panel Hide/Open",
+    "original_handler": "NotifyFaction NotifyClientShoppingStatus575(unit,in_shopping)",
+    "replacement": "captured unanswered; faction shopping UI replication deferred"
+  },
+  "opcode804": {
+    "name": "NotifyClientUseSightPlugin",
+    "cause": "SightPluginCheck sees enemy model visible outside native faction sight ten times",
+    "original_handler": "increments actor-owned open_sight_cheat_cnt; logging at50; no reply",
+    "replacement": "captured only; all-visible startup mask/AOI parity unresolved"
+  }
+}

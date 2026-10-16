@@ -34,6 +34,7 @@ class CombatSession:
     selection: object = field(default=None, repr=False)
     loading: object = field(default=None, repr=False)
     startup: object = field(default=None, repr=False)
+    gameplay: object = field(default=None, repr=False)
 
     def __post_init__(self):
         # The client only stores this string, appending UDID for future reconnects.
@@ -51,6 +52,9 @@ class CombatSession:
 
     def close(self):
         self.state = 'CLOSED'
+        if self.gameplay is not None:
+            self.gameplay.close()
+        self.gameplay = None
         if self.selection is not None:
             self.selection.close()
         if self.loading is not None:
