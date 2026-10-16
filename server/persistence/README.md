@@ -3,8 +3,11 @@
 Phase 7B adds no database tables, migrations or profile fields. Combat sessions and
 verification state are in memory, linked to the existing hall allocation/player.
 Before/after snapshots retain the sole account/player2 and identical timestamps/profile.
-Current full suite: `python analysis/phase7b-combat-login/run_tests.py`,148 tests,
-including all 120 historical tests. Normal startup/stop and guest retention stay the same.
+At Phase 7B the full suite was `analysis/phase7b-combat-login/run_tests.py`, 148 tests.
+The current full suite is the latest phase runner (see [CLAUDE.md](../../CLAUDE.md));
+through Phase 7D-2 no tables, migrations or profile fields were added. Normal
+startup/stop and guest retention stay the same. Do not reset this database unless the
+project owner explicitly asks (see below).
 
 This uses already installed PostgreSQL **18** binaries. The tested host has
 18.1 in `C:/Program Files/PostgreSQL/18/bin`. No Docker/Compose is installed, so

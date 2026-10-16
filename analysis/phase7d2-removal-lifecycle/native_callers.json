@@ -1,0 +1,122 @@
+{
+  "library_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "method": [
+    "raw AArch64 decode of every exec word for BL/B/ADR/ADRP+ADD/ADRP+LDR to each target",
+    "R_AARCH64_RELATIVE addends and raw data words for vtable/binding-table pointers",
+    "every load of the mapper singleton global and every ldr [x,#0x80]+blr dispatch in the mapper range",
+    "hash-gated headless Ghidra decompilation/disassembly of every caller"
+  ],
+  "remove_manager_0xa6fc20": [
+    {
+      "site": "0xa26348",
+      "via": "mapper vtable +0x80 (0x276bd90)",
+      "binding": "RemoveBuilding 0xa1454c",
+      "manager": "mapper+0x20 BuildingManager",
+      "classification": "binding-only (Python)"
+    },
+    {
+      "site": "0xa262f8",
+      "via": "mapper vtable +0x60 (0x276bd70)",
+      "binding": "RemoveTree 0xa13bec",
+      "manager": "mapper+0x28 TreeManager",
+      "classification": "binding-only; not buildings"
+    },
+    {
+      "site": "0xa26204",
+      "via": "mapper vtable +0x58 (0x276bd68)",
+      "binding": "RemoveBullet 0xa13b00",
+      "manager": "mapper+0x38 BulletManager",
+      "classification": "binding-only; not buildings"
+    }
+  ],
+  "slot_0x80_virtual_dispatch": {
+    "functions_loading_mapper_global": 201,
+    "all_in_binding_range": true,
+    "on_mapper_object": [
+      "0xa145e0 in RemoveBuilding binding"
+    ],
+    "other_mapper_range_sites": [
+      {
+        "site": "0xa01338",
+        "func": "0xa012cc",
+        "classification": "unrelated render-context draw loop (param is a renderer, not the mapper)"
+      }
+    ]
+  },
+  "building_destructor": [
+    {
+      "caller": "0xa36c60 deleting dtor (vtable 0x276c418)",
+      "reached_by": [
+        "ManagerBase remove 0xa6fc20 obj->vfunc[+8] (RemoveBuilding only, for buildings)",
+        "BuildingManager dtor 0xa374d4 obj->vfunc[+8] (teardown)"
+      ]
+    }
+  ],
+  "building_manager_destructor": [
+    {
+      "caller": "0xa3755c deleting dtor (vtable 0x276c450)",
+      "reached_by": "Terminate/BattleField cleanup 0xa258e0 mapper+0x20->vfunc[+8]",
+      "classification": "match teardown / global cleanup"
+    }
+  ],
+  "teardown": {
+    "cleanup": "0xa258e0",
+    "callers": [
+      "Terminate binding 0xa21ee8 (vtable +0x620 0x276c330)",
+      "BattleField dtor 0xa25b1c (bl 0xa25b3c)"
+    ],
+    "python": [
+      "gvisual/visual_env.py PreRelease_VisualEnv / AutoCard reset",
+      "gcore/combat_env.py env release (IS_SERVER)"
+    ],
+    "leak_check": "logs 'mapper obj leak! obj_count = %d' if 0x2e57538 != 0"
+  },
+  "circle_cell_remove_0xa55234": [
+    {
+      "site": "0xa36be8",
+      "function": "Building dtor 0xa36aac",
+      "gate": "radius>0 and circle"
+    },
+    {
+      "site": "0xa4df38",
+      "function": "StaticObstacles dtor 0xa4ded8",
+      "classification": "gadget obstacles (spells/tutorial)"
+    },
+    {
+      "site": "0xa65208",
+      "function": "Tree dtor 0xa651d0",
+      "classification": "AddTree/RemoveTree (spell sight areas)"
+    }
+  ],
+  "obb_register_0xa5f7d0": {
+    "building_sites": [
+      "0xa36a0c",
+      "0xa36a28 (ctor add)",
+      "0xa36bb8",
+      "0xa36bd4 (dtor remove)"
+    ],
+    "other": [
+      "0xa4a280",
+      "0xa4c0d0 (gadget polygon obstacles)"
+    ]
+  },
+  "python_callers": {
+    "RemoveBuilding": [
+      "gcore/components/unit_comp.py unitReleaseForMapper:424 (subtypes 68/35/74/73)"
+    ],
+    "unitReleaseForMapper": [
+      "gcore/systems/unit_system.py _DeathRemove (server KillUnit, same tick as death)",
+      "gcore/systems/unit_system.py RemoveUnitSet / UnpackVerifyData reborn (client verify/rebuild)",
+      "gcore/notifys/unit_notify.py NotifyUnitDie.PostNotify (receiving client mirror)",
+      "gcore/notifys/unit_notify.py NotifyDelUnitEx Pre/RunNotify",
+      "gcore/notifys/unit_notify.py NotifyUpdateKuileiStatus / NotifyBindUnitModel (units)",
+      "gvisual/visuals_components/bullet_visual_comp.py (bullet units)"
+    ],
+    "not_mapper": [
+      "SafeReleaseUnit/Release_Unit components",
+      "DelayDelUnit/NotifyDelayDelUnit",
+      "UnitManager.DelUnit (+ clogic.unit_mgr.del_unit, which never loads the mapper global)"
+    ]
+  },
+  "conclusion": "No native-only gameplay caller removes a building. A Building is deleted only by RemoveBuilding (Python unitReleaseForMapper) or by global mapper teardown."
+}

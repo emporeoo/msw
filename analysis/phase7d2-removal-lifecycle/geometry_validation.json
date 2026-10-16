@@ -1,0 +1,63 @@
+{
+  "library_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "add_building_dict_fields": {
+    "order": [
+      "id",
+      "x",
+      "z",
+      "radius",
+      "radius2",
+      "model_radius",
+      "model_radius2",
+      "sight_day",
+      "sight_night",
+      "faction",
+      "obstacle_class",
+      "shape",
+      "o",
+      "w",
+      "unobstructed_sight",
+      "tile_id"
+    ],
+    "note": "binding 0xa129b4 strcmp chain; info[3]=radius is the ctor collision gate (this+0x30)"
+  },
+  "ctor_gate": "cells added only when 0 < radius; shape flag selects circle 0xa54e08 or two OBB triangles 0xa5f7d0",
+  "dtor_gate": "same radius/shape gate reverses exactly the constructed cells",
+  "push_out": "0xa6b7cc runs after construction; no-op when radius < 2.0",
+  "tower_cure": {
+    "unit": 4999,
+    "sub_type": 73,
+    "unit_type": 6,
+    "radius": 0.0,
+    "model_radius": 7.0,
+    "sight": 70.0,
+    "shape": "circle (no radius2)",
+    "placement": "tier-1 tower position - (cos o, sin o) * 20, same o",
+    "native_result": "registers (AddBuilding True), zero cells, no push-out, RemoveBuilding True"
+  },
+  "summon_door_68": [
+    {
+      "table": "wrfUnitProto",
+      "id": 1121301,
+      "radius": 5.0,
+      "radius2": 19.5,
+      "shape": "OBB",
+      "source": "hero skill summon"
+    },
+    {
+      "table": "yxyUnitProto",
+      "id": 1075403,
+      "radius": 4.0,
+      "radius2": 35.0,
+      "shape": "OBB",
+      "source": "hero skill summon"
+    }
+  ],
+  "summon_building_35": "no proto in any of 29 unit tables",
+  "map_boom_74": {
+    "unit": 4998,
+    "unit_type": 13,
+    "note": "unitInitForMapper sets ignore_mapper; never registered"
+  },
+  "catalog": "42 placements, all circles; radius 0 for wells 64 (no cells)"
+}

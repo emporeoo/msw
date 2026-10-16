@@ -1,0 +1,18 @@
+{
+  "online_gameplay_attempts": 0,
+  "online_gameplay_note": "No live gameplay run: no authentic collision-changing lifecycle exists to exercise (see runtime_subtype_selection.md). No gateway was started.",
+  "native_probe_launches": [
+    {
+      "name": "lifecycle-probe-01",
+      "device": "127.0.0.1:16384 (primary retained client)",
+      "observer": "combat-observe overlay + private/lifecycle_probe.py appended (runs at game_hall import, before login)",
+      "result": "PASSED",
+      "marker": "PHASE7D2_LIFECYCLE_OK 6 48 64",
+      "cures": 6,
+      "movement_cases": 48,
+      "mutation_cases": 64,
+      "cleanup": "probe_cleanup.json: 113 documents restored byte-identical, neox.xml and package hashes identical, 3 temporary device files removed, 1 runtime-modified document (setup_config) restored"
+    }
+  ],
+  "rejected_or_partial": []
+}

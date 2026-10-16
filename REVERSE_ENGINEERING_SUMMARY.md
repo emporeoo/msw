@@ -13,8 +13,8 @@ This document details the reverse engineering progress, findings, toolchain adap
 * Neither file exists in the package; tools designed for Unity (such as `Il2CppDumper`) are **not applicable**.
 
 ### Actual Engine Architecture
-* **Engine:** NetEase's in-house **NeoX Engine** (PPG3D), configured via [`extracted-apk/assets/neox.xml`](file:///d:/projects/superwar/extracted-apk/assets/neox.xml).
-* **Core Native Libraries:** Located in [`extracted-apk/lib/arm64-v8a/`](file:///d:/projects/superwar/extracted-apk/lib/arm64-v8a/):
+* **Engine:** NetEase's in-house **NeoX Engine** (PPG3D), configured via [`extracted-apk/assets/neox.xml`](extracted-apk/assets/neox.xml).
+* **Core Native Libraries:** Located in [`extracted-apk/lib/arm64-v8a/`](extracted-apk/lib/arm64-v8a/):
   * `libclient.so` (core game runtime & NeoX Python embedding)
   * `libNgModules.so` (NeoX engine modules)
 * **Embedded Scripting Runtime:** **Python 2.7.3**
@@ -23,27 +23,27 @@ This document details the reverse engineering progress, findings, toolchain adap
     F:\common\neox_conan\python\2.7.3\G104\stable\source\Objects\dictobject.c
     ```
   * Game project internal code: `G104`.
-* **Script Storage:** Compiled game scripts are packaged in [`extracted-obb/script.npk`](file:///d:/projects/superwar/extracted-obb/script.npk).
+* **Script Storage:** Compiled game scripts are packaged in [`extracted-obb/script.npk`](extracted-obb/script.npk).
 
 ---
 
 ## 3. Toolchain Adaptation: `denpk2` Patching & Extraction
 
-The archive `script.npk` was unpacked using a patched version of [`denpk2`](file:///d:/projects/superwar/tools/denpk2/).
+The archive `script.npk` was unpacked using a patched version of [`denpk2`](tools/denpk2/).
 
 ### Upstream Issues Resolved
 1. **Missing Private Dependency (`pytools`):**
    * Upstream `Cargo.toml` referenced `pytools = { path = "../pytools" }`, an uncommitted local crate meant for Python 3.11 bytecode manipulation in *Identity V*. Removed in favor of pure extraction.
 2. **Windows Platform Incompatibility:**
-   * [`src/mmap.rs`](file:///d:/projects/superwar/tools/denpk2/src/mmap.rs) had an unconditional Unix import (`use std::os::fd::AsRawFd;`). Added `#[cfg(target_os = "linux")]` guard.
+   * [`src/mmap.rs`](tools/denpk2/src/mmap.rs) had an unconditional Unix import (`use std::os::fd::AsRawFd;`). Added `#[cfg(target_os = "linux")]` guard.
 3. **Archive Magic Byte Mismatch:**
-   * `denpk2` hardcoded `0x4B50584E` (`NXPK`). Marvel Super War uses `0x4B505845` (`EXPK`). Updated [`src/npk.rs`](file:///d:/projects/superwar/tools/denpk2/src/npk.rs) to accept both.
+   * `denpk2` hardcoded `0x4B50584E` (`NXPK`). Marvel Super War uses `0x4B505845` (`EXPK`). Updated [`src/npk.rs`](tools/denpk2/src/npk.rs) to accept both.
 4. **Extraction Pipeline:**
-   * Reworked [`src/main.rs`](file:///d:/projects/superwar/tools/denpk2/src/main.rs) to directly unpack all entries into `./extracted/blobs/<id>.bin` and gracefully handle malformed stream edge cases.
+   * Reworked [`src/main.rs`](tools/denpk2/src/main.rs) to directly unpack all entries into `./extracted/blobs/<id>.bin` and gracefully handle malformed stream edge cases.
 
 ### Extraction Result
 * **Command:** `cargo run --release -- ..\..\extracted-obb\script.npk`
-* **Output Path:** [`D:\projects\superwar\tools\denpk2\extracted\blobs\`](file:///d:/projects/superwar/tools/denpk2/extracted/blobs)
+* **Output Path:** [`D:\projects\superwar\tools\denpk2\extracted\blobs\`](tools/denpk2/extracted/blobs)
 * **Total Extracted Files:** **11,485 unique files** (out of 11,488 archive entries).
 
 ---
@@ -79,7 +79,13 @@ Across all 11,485 files, only two distinct 2-byte prefixes exist:
 
 ---
 
-## 5. Reverse Engineering Roadmap
+## 5. Reverse Engineering Roadmap (historical, completed)
+
+> **Historical.** This roadmap and the action items below describe the early script-decryption
+> stage, which is **complete**: the native loader was analysed, `redirect.nxs` and the rotor/opcode
+> mapping were recovered, and the batch pipeline now recovers 11,484/11,485 original and
+> 988/988 revival sources. The content is kept unchanged for context. Current work and next
+> actions are in [HANDOFF.md](HANDOFF.md) and [ROADMAP.md](ROADMAP.md).
 
 ```mermaid
 flowchart TD
@@ -90,7 +96,7 @@ flowchart TD
     E --> F["Decompile with uncompyle6 / pycdc to .py Source"]
 ```
 
-### Next Immediate Action Items:
+### Next Immediate Action Items (historical, completed; not current):
 1. **Native Loader Analysis:** Disassemble/decompile the `neox::python` initialization function in `libclient.so` referencing `redirect.nxs` to retrieve the primary decryption routine/key.
 2. **Decrypt `redirect.nxs`:** Obtain the plaintext bootstrap script to read the exact rotor initialization string (`rotor.newrotor(...)`) and opcode mapping dictionary.
 3. **Batch Pipeline:** Build an automated unpacker to restore original file paths, decrypt all blobs, apply the opcode fix, and decompile into Python sources.

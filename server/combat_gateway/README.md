@@ -1,5 +1,50 @@
 # Bounded collision-aware movement and two-client replication
 
+## Phase 7D-2 complete and reviewed: building removal lifecycle (Success A)
+
+Read the [report](../../analysis/phase7d2-removal-lifecycle/REPORT.md), the
+[review package](../../analysis/phase7d2-removal-lifecycle/REVIEW_PACKAGE.md) and the
+[final review](../../analysis/phase7d2-removal-lifecycle/FINAL_REVIEW.md). Current status
+lives in [HANDOFF.md](../../HANDOFF.md).
+
+**Towers, bases, doors, flags and wells keep their collision through death.** Release is
+sight-only at the mapper (`SetDisableQuery` is called by Python but is a native no-op on
+buildings), on the server and in the client's `NotifyUnitDie` PostNotify mirror.
+Dead-building targetability is Python/unit state. Only `mapper.Terminate` at match teardown removes footprints.
+
+The exact ARM64 caller cross-reference finds no native-only gameplay remover. A
+`game::Building` is deleted only by `RemoveBuilding`, whose only caller is Python
+`unitReleaseForMapper` for 68/35/74/73, or by global teardown.
+
+The only authentic runtime add/remove in this map is the tower cure: unit 4999,
+`MAP_CURE` 73, radius 0, spawned behind each tier-1 delay-show tower. The native probe
+proves it collision-neutral: 0 cells in either faction, and identical movement.
+
+Native removal never resets unit traces. The current server's reset on every revision
+(D1), its lazy stopped-unit correction (D2) and unmodelled target-bound movement end (D3)
+differ from native only under the development mutation mechanism.
+
+`building_lifecycle.py` is the source/native release contract: a world is mutated only
+for a listed subtype with radius > 0. It has no runtime caller yet. No existing
+production file changed.
+
+Final suite: 343 run, 342 pass plus 1 intentional expected failure.
+
+```powershell
+.\.venv\Scripts\python.exe analysis/phase7d2-removal-lifecycle/run_tests.py review
+```
+
+Start PostgreSQL first (see [persistence](../persistence/README.md)). Without a label the
+runner writes the accepted `tests.json`; use a label such as `review` for reruns.
+
+**Next:** Phase 7E-1, a bounded combat-entity lifecycle without collision mutation
+(delay-show for the 36 placements, six tier-1 cure spawns, sight-only building release);
+scope is in [ROADMAP.md](../../ROADMAP.md). Before any hero-skill summon door (68, OBB)
+mutates collision, align D1, D2 and D3, add OBB native differentials, and bind a
+per-match registry.
+
+## Historical Phase 7D-1: dynamic building collision
+
 Bounded Phase7D-1 is closed. Read the [closure](../../analysis/phase7d1-dynamic-collision/CLOSURE.md),
 [report](../../analysis/phase7d1-dynamic-collision/REPORT.md),
 [review package](../../analysis/phase7d1-dynamic-collision/REVIEW_PACKAGE.md) and

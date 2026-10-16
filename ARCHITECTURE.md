@@ -24,14 +24,36 @@ These are planning boundaries, not confirmed MSW subsystems or message formats.
 - Keep account, match, and game state explicit enough to inspect and reproduce.
 - Do not claim compatibility for a flow until it has been exercised end to end.
 
+## Current implemented shape (2026-10)
+
+The planning boundaries above now have bounded implementations. Details stay in their
+canonical documents:
+
+- **Client target:** the installed Android ARM64 build (native `libclient.so`
+  `63a1f6e4…4e9f`) on an emulator, driven through reversible development overlays
+  ([dev-overrides](dev-overrides/README.md)).
+- **Login/hall service:** [server/dev_gateway](server/dev_gateway/README.md).
+- **Persistence:** a local project PostgreSQL cluster ([server/persistence](server/persistence/README.md)).
+- **Combat service:** [server/combat_gateway](server/combat_gateway/README.md). It covers
+  bootstrap, TCP movement sync, native-exact static collision and a development-only
+  dynamic-obstacle registry.
+- **Status and next milestone:** [HANDOFF.md](HANDOFF.md) and [ROADMAP.md](ROADMAP.md).
+
 ## Decisions still open
 
-- Which client build and platform are the initial compatibility target?
-- What is the first playable slice?
-- Does the client permit a configurable local endpoint, or will local patching / runtime instrumentation be required?
-- Which services are required for the selected slice?
-- What state must persist between sessions?
+Resolved items are marked; see HANDOFF.md for the evidence.
+
+- Which client build and platform are the initial compatibility target? *Resolved: the
+  installed Android ARM64 build.*
+- What is the first playable slice? *In progress: login → hall → vs-computer PvE match
+  with movement and collision; combat entities are next (Phase 7E-1).*
+- Does the client permit a configurable local endpoint, or will local patching / runtime
+  instrumentation be required? *Resolved for development: reversible device overlays.*
+- Which services are required for the selected slice? *Partly resolved: login/hall and
+  combat gateways.*
+- What state must persist between sessions? *Currently one guest/account/player profile.*
 - What deployment and distribution model, if any, is appropriate for a fan project?
+  *Open.*
 
 ## Evidence log
 

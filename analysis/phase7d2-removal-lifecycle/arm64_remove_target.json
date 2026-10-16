@@ -1,0 +1,38 @@
+{
+  "status": "CONFIRMED",
+  "abi": "arm64-v8a",
+  "source_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "analysis_image_sha256": "cc69ceb71f043935514b81f97e064cd523c7482c2cee3236326ea0051046f07c",
+  "analysis_program": "analysis/phase5b-connect-reply/native/project/arm64-final:/arm64-mapped.bin",
+  "analysis_language": "AARCH64:LE:64:v8A",
+  "ghidra_project_opened_read_only": true,
+  "arm32_excluded": true,
+  "arm32_note": "The interactive Ghidra MCP session had the ARMv7 libclient.so open; it was not used.",
+  "rtti": {
+    "mapper": "game::BattleField : game::MapInterface (vtable 0x276bd10)",
+    "building": "game::Building : game::MovableUnit (vtable 0x276c410)",
+    "building_manager": "game::BuildingManager : game::ManagerBase (vtable 0x276c448)",
+    "manager_base": "game::ManagerBase : game::IObject (vtable 0x276e1c0)"
+  },
+  "mapper_singleton_global": "0x2e57500",
+  "live_object_counter": "0x2e57538",
+  "functions": {
+    "RemoveBuilding binding": "0xa1454c (PyMethodDef slot 0x28fd788)",
+    "mapper slot +0x80 thunk": "0xa26340: ldr x0,[x0,#0x20]; cbz; b 0xa6fc20",
+    "ManagerBase remove": "0xa6fc20: map find id -> mgr->vfunc[+0x30](obj) -> obj->vfunc[+8] (deleting dtor) -> erase",
+    "BuildingManager unregister (+0x30)": "0xa3785c: 0xa26080 unit notify, 0xa37938 spatial unlink, 0xa455a0 sight/AOI",
+    "Building ctor": "0xa367bc (only caller 0xa375e8 in AddBuilding impl 0xa37580)",
+    "Building complete dtor": "0xa36aac (only caller 0xa36c70 inside deleting dtor 0xa36c60)",
+    "circle cell add/remove": "0xa54e08 / 0xa55234",
+    "OBB triangle register (mode 1 add / 0 remove)": "0xa5f7d0",
+    "unit push-out on add": "0xa6b7cc (radius >= 2.0 only) -> 0xa6735c per overlapping unit",
+    "BuildingManager dtor": "0xa374d4 (deleting 0xa3755c)",
+    "Terminate / BattleField cleanup": "0xa258e0 (binding 0xa21ee8 via slot +0x620; BattleField dtor 0xa25b1c)",
+    "InitUnitTrace": "0xa17d40 -> slot +0x210 0xa28e7c -> per-unit 0xa6be78",
+    "AddBuilding duplicate id": "0xa37580 logs 'id = %d already exist' and returns 0"
+  },
+  "limitations": [
+    "Client native in RUN_ENV_SERVER, not an original dedicated-server binary",
+    "Mapped raw image is not auto-analysed; function starts for call sites were found heuristically and each confirmed by reading the hash-gated export"
+  ]
+}

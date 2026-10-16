@@ -6,21 +6,29 @@ The work includes client and protocol research, script and asset analysis, serve
 
 ## Current Status
 
-The client research and script-recovery pipeline are now functional.
+This is an in-progress research and development effort. It is **not** publicly playable,
+and nothing here is production-ready.
 
-Completed so far:
+Established so far, at a high level:
 
-- Identified the client as NetEase NeoX with embedded Python 2.7.3.
-- Added support for extracting MSW's EXPK-based `script.npk`.
-- Reverse-engineered the EXPK entry transformation and bootstrap-loading process.
-- Recovered and reconstructed `redirect.py`.
-- Recovered the `.nxs` script decoding pipeline: EXPK transform, rotor, zlib, XOR/reverse, and Python marshal loading.
-- Reverse-engineered NeoX's customized Python opcode dispatch sufficiently to normalize recovered bytecode.
-- Built a reusable Python 3 MSW script decoder.
-- Successfully recovered 35/35 validation scripts into readable, grammar-checked Python.
-- Completed controlled full recovery and the seven-gap follow-up: 11,484/11,485 original sources and 988/988 revival sources, with validated normalized bytecode for every input.
+- **Client research.** The client is NetEase NeoX with embedded Python 2.7.3. The script
+  pipeline is recovered (11,484/11,485 original and 988/988 revival sources, with validated
+  normalized bytecode); the one gap is stdlib `py_compile.py`.
+- **Replacement login and hall.** A bounded development gateway takes the original client
+  through login, a minimal hall and the vs-computer match handoff, with project-owned
+  guest/account/player records persisted in a local PostgreSQL database.
+- **Combat bootstrap and movement.** A bounded combat gateway brings original clients into
+  a PvE map, synchronizes movement over TCP, reproduces native static collision exactly,
+  and has a development-only dynamic-obstacle mechanism. Two real clients have been shown
+  in one match.
+- **Building lifecycle (Phase 7D-2).** Tower and base collision persists through death;
+  the only authentic runtime add/remove in the current map (tower cure) is
+  collision-neutral.
 
-One source reconstruction gap remains in original lib/py_compile.py, with its unusual value-stack control flow documented. Revival login_main.py and choose_friend.py are recovered. Phase 5 original login and Phase 6A stable minimal HallUI are live-proven. Phase 6B now persists one project-owned guest/account/player in PostgreSQL and reloads the same IDs, region and minimal profile after client/backend/database restarts, with no duplicate rows. All 84 tests pass. Guest association uses a narrow local ADB development bridge; official SDK identity and full game services remain absent. See [Phase 6B report](analysis/phase6b-persistence/REPORT.md), [database setup](server/persistence/README.md), [gateway workflow](server/dev_gateway/README.md), and HANDOFF.md. Phase 6C has not started.
+There is still no damage, skill or full match engine. The original dedicated server is
+unavailable, so server behaviour is reconstructed from the client and its native library.
+The current technical state and the next milestone (Phase 7E-1) are in HANDOFF.md and
+ROADMAP.md.
 
 This repository contains research notes, original tooling, and replacement-server work. Proprietary game binaries, assets, and bulk recovered game source are not distributed here.
 
@@ -34,10 +42,17 @@ This repository contains research notes, original tooling, and replacement-serve
 
 ## Documentation
 
-- ROADMAP.md tracks milestones and their completion criteria.
-- ARCHITECTURE.md captures the proposed client, server, and research boundaries as they become known.
-- HANDOFF.md tracks the current script-decryption workstream and its next actions.
-- AI_WORKFLOW.md describes how GPT, Gemini, and other AI agents should contribute and hand work off.
+- [HANDOFF.md](HANDOFF.md): current technical state and next actions (start here).
+- [ROADMAP.md](ROADMAP.md): short milestone index (detailed history lives in `analysis/<phase>/`).
+- [CLAUDE.md](CLAUDE.md): operating rules for AI agents working in this repository.
+- [AI_WORKFLOW.md](AI_WORKFLOW.md): how AI agents contribute and hand work off.
+- [ARCHITECTURE.md](ARCHITECTURE.md): project boundaries and design principles.
+- [REVERSE_ENGINEERING_SUMMARY.md](REVERSE_ENGINEERING_SUMMARY.md): script-recovery summary.
+- Server operations: [dev gateway](server/dev_gateway/README.md),
+  [combat gateway](server/combat_gateway/README.md),
+  [persistence](server/persistence/README.md),
+  [device overrides](dev-overrides/README.md).
+- Per-phase evidence: `analysis/<phase>/REPORT.md` and `REVIEW_PACKAGE.md`.
 
 ## Workspace map
 
@@ -46,6 +61,8 @@ This repository contains research notes, original tooling, and replacement-serve
 - tools: unpacking and analysis utilities
 - dump and unpacked: working outputs
 - recovered-client: local recovered sources, normalized bytecode, manifests, and recovery report
-- server: bounded replacement login/hall gateway and project PostgreSQL persistence
+- server: bounded development gateway, combat gateway and project PostgreSQL persistence
+- analysis: per-phase reports, review packages and analysis tooling (private evidence is ignored)
+- dev-overrides: reversible development overlays for the retained test client
 
 Update these notes as the project changes. Do not treat the proposed architecture as confirmed protocol behavior.
