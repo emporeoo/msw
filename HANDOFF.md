@@ -2,7 +2,59 @@
 
 Updated: 2026-10-16. Workspace: D:\projects\superwar.
 
-## Current: bounded Phase 7C-9 complete
+## Current: bounded Phase 7D-1 closed
+
+Read [the closure](analysis/phase7d1-dynamic-collision/CLOSURE.md),
+[independent review](analysis/phase7d1-dynamic-collision/OPUS_REVIEW.md),
+[the report](analysis/phase7d1-dynamic-collision/REPORT.md),
+[review package](analysis/phase7d1-dynamic-collision/REVIEW_PACKAGE.md),
+[remaining boundaries](analysis/phase7d1-dynamic-collision/unresolved.md) and
+[7D-2 starting task](analysis/phase7d1-dynamic-collision/phase7d2_readiness.md).
+
+F1 now fans out the owner's current authoritative human layer position, preserving
+local AI/single-client behavior and idle12. Two-client early movement recheck passes.
+The same exact installed ARM64 hash below matches438 cases/26,640 positions and168
+recorded mutation cases/10,800 positions with error0/tolerance0. The 168 mutation
+cases are 120 distinct native setups (48 present/restored pairs identical); the 24
+mid-run cases all call InitUnitTrace explicitly, so mutation without a trace reset is
+unproven. All42 actual placement footprints, overlap and faction doors are
+native-derived, not guessed geometry.
+
+The new dynamic registry is process-scoped in the analysis runner (one per process,
+one match per accepted run; cross-match leakage not exercised). Bind a fresh registry
+per match before non-analysis wiring. It supports counted add/remove/verified replacement
+over immutable terrain. One shared lock and revision-based trace invalidation keep
+both owners coherent. Radius2/factions1-2/layers0-3/known placements are supported.
+One-human and two-real-human present/remove/restore proofs pass full-footprint
+crossing only after removal, blocking after restore, both peer models/ownership and
+survivor movement. Maximum stopped dynamic own/peer residual0.096931 world units.
+Eight online attempts, including rejected setups/restore and a partial crossing,
+are recorded. The analysis dev runner opts into dynamic assets; ordinary CLI is static.
+
+Closure rerun: 332 run, 331 pass plus 1 intentional expected failure: 212 combat,
+101 dev, 19 real PostgreSQL. All314 accepted tests/29
+source files and252 historical tests/22 files unchanged. DB2/2 profiles/timestamps/
+migrations and both guests unchanged. Fresh113/111 document hashes/configs/packages
+restored, task services/DB stopped, nine binds free, secondary VM restored stopped.
+Private evidence stays ignored; accepted7C-9 backups remain intact.
+
+Exact stop: explicit dev RemoveBuilding/AddBuilding plus trace reset on building 27 /
+unit 4054, which is `BUILDING_BASE` sub_type 61 (the faction-1 base, not a tower).
+This is a mechanism proof; ordinary gameplay is not proven to remove this footprint,
+and recovered Python source indicates tower/base release does not call RemoveBuilding.
+Normal death/query-disable is not proven obstacle removal. Early-disconnect boundary
+N1: a peer leaving before the 1 s/7 s intro deadline may leave the survivor without
+that unit's later layer transition (expected-failure test `test_phase7d1_review.py`);
+fix before reconnect/early-disconnect claims.
+Next: commit and push 7D-1, then start re-scoped 7D-2 (do not assume "tower death ->
+RemoveBuilding"): cross-reference native remove/destructor callers, settle whether any
+catalogued footprint is removed in normal play, record persistence if none, and only
+then trace a removable runtime subtype (68/35/73) and its InitUnitTrace, without damage.
+Carry F2 before WAN/backpressure/>2 clients, F4 before arbitrary hero selection and
+UDP/KCP lost-stop before transport changes. Dedicated server/arbitrary geometry/
+radii/enemy fog/AOI and external SendGameLoaded effects remain unproven.
+
+## Historical: bounded Phase 7C-9 complete
 
 Read [the report](analysis/phase7c9-collision-replication/REPORT.md),
 [review package](analysis/phase7c9-collision-replication/REVIEW_PACKAGE.md),

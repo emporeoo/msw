@@ -1,5 +1,55 @@
 # Bounded collision-aware movement and two-client replication
 
+Bounded Phase7D-1 is closed. Read the [closure](../../analysis/phase7d1-dynamic-collision/CLOSURE.md),
+[report](../../analysis/phase7d1-dynamic-collision/REPORT.md),
+[review package](../../analysis/phase7d1-dynamic-collision/REVIEW_PACKAGE.md) and
+[next lifecycle boundary](../../analysis/phase7d1-dynamic-collision/phase7d2_readiness.md).
+
+`DynamicMapperAssets` verifies exact native base masks and42 known placement
+footprints through dynamic_mapper_data.json, reproducing accepted startup bytes.
+`DynamicObstacles` provides in-memory counted add/remove/replace, preserving
+terrain/overlap/faction/layer rules. One shared grid lock makes replacement atomic
+to movement; changed revisions clear steering traces before the next substep.
+Supported catalog is radius2, factions1/2, layers0/3. Arbitrary shapes/radii need
+new native evidence. The ordinary CLI below still uses static MapperAssets.
+The registry is process-scoped: `run_dynamic.py` builds one per process, and each
+accepted run served one match, so cross-match leakage is not exercised. Bind a fresh
+registry per match before any non-analysis or reusable server wiring.
+
+The analysis-only run_dynamic.py entrypoint supplies the same dynamic assets to
+one/two retained clients. Its explicit dev RemoveBuilding/AddBuilding/native trace
+reset proves full crossing after removal and restored blocking without damage. The
+obstacle is building 27 / unit 4054, `BUILDING_BASE` sub_type 61 (the faction-1
+base), so this is a mechanism proof; ordinary gameplay is not proven to remove it, and
+recovered source indicates tower/base release does not call RemoveBuilding.
+Normal death/query-disable is not assumed to remove obstacles. The dev control
+files/native overlay are proof plumbing, not a new gameplay protocol.
+
+F1 owner-current human layer fanout is fixed without duplicate AI notifications.
+A peer that disconnects before the 1 s/7 s intro deadline may leave the survivor
+without that unit's later layer transition (N1, expected-failure test
+`tests/test_phase7d1_review.py`); fix before reconnect/early-disconnect claims.
+438 native cases/26,640 positions plus168 recorded mutation cases (120 distinct
+setups; mid-run cases call InitUnitTrace explicitly)/10,800 positions match
+exactly. One/two-client dynamic proofs pass with maximum stopped own/peer rendered
+or native residual0.096931 world units, isolated ownership and peer closure.
+332 run, 331 pass plus 1 intentional expected failure: 212 combat, 101 dev, 19 real
+PostgreSQL. All29 accepted test sources
+for314 cases and22 historical files for252 cases remain unchanged.
+
+Use fresh backups and the current complete suite before new behavior:
+
+```powershell
+.\.venv\Scripts\python.exe analysis/phase7d1-dynamic-collision/run_tests.py
+```
+
+Start7D-2 by settling whether any catalogued footprint is ever removed natively, then
+(only if needed) one removable runtime subtype (68/35/73), not a broad damage engine.
+Do not assume tower death calls RemoveBuilding.
+F2 send locking, F4 duplicate selection and UDP/KCP lost-stop remain their prior gates.
+
+## Historical Phase7C-9 and static entrypoints
+
 Bounded Phase7C-9 is complete. Read the [report](../../analysis/phase7c9-collision-replication/REPORT.md),
 [review package](../../analysis/phase7c9-collision-replication/REVIEW_PACKAGE.md) and
 [remaining gates](../../analysis/phase7c9-collision-replication/unresolved.md).

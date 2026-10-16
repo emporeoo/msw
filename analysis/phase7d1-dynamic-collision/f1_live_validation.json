@@ -1,0 +1,99 @@
+{
+  "status": "PASSED",
+  "attempt": "f1-pair-02",
+  "live_attempt_count": 2,
+  "setup_only_rejected_attempts": [
+    "f1-pair-01: primary privacy overlay covered Accept"
+  ],
+  "real_clients": 2,
+  "authoritative_human_tile_fanout_identical": true,
+  "duplicate_ai_layer_packets": 0,
+  "clients": [
+    {
+      "client": 0,
+      "owned_unit": 11,
+      "layer_packets": 20,
+      "unique_unit_layer_pairs": 20,
+      "own_layer_arguments": [
+        [
+          3,
+          -495.0,
+          -519.0
+        ],
+        [
+          0,
+          -495.0,
+          -519.0
+        ]
+      ],
+      "first_applied_input_after_228_ms": 50483.90966796875,
+      "inputs": 97,
+      "total_tick": 115000,
+      "dropped_frames": 0,
+      "server_final": [
+        -377.9178466796875,
+        -460.31451416015625
+      ],
+      "client_final": [
+        -377.54852294921875,
+        -459.9522705078125
+      ],
+      "final_reconciliation_error": 0.5173204824387814,
+      "snapshots_by_unit": {
+        "12": 88,
+        "11": 47
+      },
+      "both_human_models_observed": true,
+      "receiver_tracebacks": 0,
+      "all_receivers_completed": true,
+      "event_sha256": "d7f7687874bbe77f26724426206600e31698553b4413ba945b9687696a5bf0a3"
+    },
+    {
+      "client": 1,
+      "owned_unit": 12,
+      "layer_packets": 20,
+      "unique_unit_layer_pairs": 20,
+      "own_layer_arguments": [
+        [
+          3,
+          -520.0,
+          -495.0
+        ],
+        [
+          0,
+          -438.0,
+          -486.0
+        ]
+      ],
+      "first_applied_input_after_228_ms": 2140.3720703125,
+      "inputs": 178,
+      "total_tick": 72000,
+      "dropped_frames": 0,
+      "server_final": [
+        -329.1949157714844,
+        -486.0
+      ],
+      "client_final": [
+        -329.1000061035156,
+        -486.0
+      ],
+      "final_reconciliation_error": 0.09490966796875,
+      "snapshots_by_unit": {
+        "12": 87,
+        "11": 32
+      },
+      "both_human_models_observed": true,
+      "receiver_tracebacks": 0,
+      "all_receivers_completed": true,
+      "event_sha256": "da7b77310c9d1789f49975acbbad173922332900a9d613b9ab222cd9f24744c6"
+    }
+  ],
+  "peer_disconnect_isolated": true,
+  "survivor_responses_after_disconnect": {
+    "NotifyPosToAllList": 16,
+    "NotifyPong": 388,
+    "NotifyTickTimeSync": 43
+  },
+  "early_movement_disabled": false,
+  "transport": "bounded healthy compressed TCP"
+}

@@ -99,6 +99,10 @@ class GameplayStart:
                     movement.mapper.set_grid(self.mapper_assets.grid(faction, layer))
                     movement.x, movement.z = movement.mapper.x, movement.mapper.z
                     for hero in startup.world.heroes:
+                        if (getattr(hall, 'shared_match', None) is not None
+                                and hero['guid'] != movement.unit_guid
+                                and not startup.actors[hero['actor_guid']].is_computer):
+                            continue
                         x, z = (previous_position if hero['guid'] == movement.unit_guid
                                 else (hero['x'], hero['z']))
                         frames.append(('NotifySetParentTile', notify_frame(

@@ -1,0 +1,89 @@
+{
+  "timestamp_utc": "2026-10-16T13:24:32.668941+00:00",
+  "status": "PASSED",
+  "clients": [
+    {
+      "client": 0,
+      "original_documents": 113,
+      "all_document_hashes_restored": true,
+      "config_package_native_hashes_restored": true,
+      "guest_retained": true,
+      "client_stopped": true
+    },
+    {
+      "client": 1,
+      "original_documents": 111,
+      "all_document_hashes_restored": true,
+      "config_package_native_hashes_restored": true,
+      "guest_retained": true,
+      "client_stopped": true
+    }
+  ],
+  "host_generated_files_removed": true,
+  "preexisting_generated_engine_xml_retained": true,
+  "port_bind_checks": [
+    {
+      "host": "192.168.1.42",
+      "port": 22104,
+      "protocol": "TCP",
+      "free": true
+    },
+    {
+      "host": "192.168.1.42",
+      "port": 22104,
+      "protocol": "UDP",
+      "free": true
+    },
+    {
+      "host": "192.168.1.42",
+      "port": 22105,
+      "protocol": "TCP",
+      "free": true
+    },
+    {
+      "host": "192.168.1.42",
+      "port": 22105,
+      "protocol": "UDP",
+      "free": true
+    },
+    {
+      "host": "192.168.1.42",
+      "port": 22114,
+      "protocol": "TCP",
+      "free": true
+    },
+    {
+      "host": "192.168.1.42",
+      "port": 22114,
+      "protocol": "UDP",
+      "free": true
+    },
+    {
+      "host": "192.168.1.42",
+      "port": 22115,
+      "protocol": "TCP",
+      "free": true
+    },
+    {
+      "host": "192.168.1.42",
+      "port": 22115,
+      "protocol": "UDP",
+      "free": true
+    },
+    {
+      "host": "127.0.0.1",
+      "port": 55432,
+      "protocol": "TCP",
+      "free": true
+    }
+  ],
+  "gateways_watchers_input_helpers_stopped": true,
+  "project_postgresql_stopped": true,
+  "database_data_retained": true,
+  "database_reset": false,
+  "secondary_emulator_restored_stopped": true,
+  "primary_emulator_retained_running": true,
+  "both_guest_credentials_retained": true,
+  "accepted_7c9_backups_untouched": true,
+  "ignored_private_evidence_preserved": true
+}

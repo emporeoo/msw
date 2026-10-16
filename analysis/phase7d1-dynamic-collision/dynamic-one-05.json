@@ -1,0 +1,153 @@
+{
+  "attempt": "dynamic-one-05",
+  "status": "PASSED",
+  "real_humans": 1,
+  "obstacle": 27,
+  "unit_id": 4054,
+  "placement": [
+    -384.4,
+    -384.4
+  ],
+  "radius": 32,
+  "shared_world_revisions": [
+    42,
+    43,
+    44
+  ],
+  "native_state_agrees_before_after": true,
+  "clients": [
+    {
+      "client": 0,
+      "owned_unit": 11,
+      "phases": [
+        {
+          "phase": "present",
+          "total_tick": 24733,
+          "sequence": 2,
+          "world_revision": 42,
+          "obstacle_present": true,
+          "native_obstacle_present": true,
+          "server_position": [
+            -408.9449157714844,
+            -350.1311950683594
+          ],
+          "native_position": [
+            -408.8999938964844,
+            -350.1000061035156
+          ],
+          "rendered_position": [
+            -408.8999938964844,
+            -350.1000061035156
+          ],
+          "native_reconciliation_residual": 0.05468753405978641,
+          "rendered_reconciliation_residual": 0.05468753405978641,
+          "progress_samples": 10,
+          "formerly_blocked_progress_samples": 0,
+          "planned_relocation_excluded_from_traversal": true,
+          "stopped": true,
+          "receiver_tracebacks": 0,
+          "all_receivers_completed": true
+        },
+        {
+          "phase": "removed",
+          "total_tick": 34266,
+          "sequence": 5,
+          "world_revision": 43,
+          "obstacle_present": false,
+          "native_obstacle_present": false,
+          "server_position": [
+            -319.2347412109375,
+            -386.0
+          ],
+          "native_position": [
+            -319.20001220703125,
+            -386.0
+          ],
+          "rendered_position": [
+            -319.20001220703125,
+            -386.0
+          ],
+          "native_reconciliation_residual": 0.03472900390625,
+          "rendered_reconciliation_residual": 0.03472900390625,
+          "progress_samples": 6,
+          "formerly_blocked_progress_samples": 2,
+          "planned_relocation_excluded_from_traversal": true,
+          "stopped": true,
+          "receiver_tracebacks": 0,
+          "all_receivers_completed": true
+        },
+        {
+          "phase": "restored",
+          "total_tick": 41400,
+          "sequence": 8,
+          "world_revision": 44,
+          "obstacle_present": true,
+          "native_obstacle_present": true,
+          "server_position": [
+            -408.9449157714844,
+            -350.1311950683594
+          ],
+          "native_position": [
+            -408.8999938964844,
+            -350.1000061035156
+          ],
+          "rendered_position": [
+            -408.8999938964844,
+            -350.1000061035156
+          ],
+          "native_reconciliation_residual": 0.05468753405978641,
+          "rendered_reconciliation_residual": 0.05468753405978641,
+          "progress_samples": 5,
+          "formerly_blocked_progress_samples": 0,
+          "planned_relocation_excluded_from_traversal": true,
+          "stopped": true,
+          "receiver_tracebacks": 0,
+          "all_receivers_completed": true
+        }
+      ],
+      "genuine_owned_inputs": 219,
+      "snapshots_received_by_unit": {
+        "11": 95
+      },
+      "responses": {
+        "connect_reply": 1,
+        "ConnectCombatSuccCb": 1,
+        "NotifyInitCombatGame": 1,
+        "NotifyStartHeroSelect": 1,
+        "NotifyUpdatePeriod": 4,
+        "NotifySelectHero": 10,
+        "NotifyConfirmSelectHero": 10,
+        "NotifyStartLoading": 1,
+        "NotifyLoadingPercent": 13,
+        "NotifyTickTimeSync": 43,
+        "NotifyCreateActor": 10,
+        "NotifyCreateUnit": 55,
+        "NotifySetMainUnit": 1,
+        "NotifyBuildingStartDelayShow": 1,
+        "NotifyCreateGrass": 100,
+        "NotifyInitMapVisual": 1,
+        "NotifyUpdateSpawnEventStatus": 3,
+        "NotifyAddBossUnbornHead": 3,
+        "NotifyStartGameGo": 1,
+        "NotifyStartCombatVX": 1,
+        "NotifyPosToAllList": 95,
+        "NotifyQuanshuiStatus": 2,
+        "NotifyCombineUnitMod": 144,
+        "NotifyPong": 373,
+        "NotifySetParentTile": 23
+      },
+      "both_human_models_observed": null,
+      "pong_age_ms": {
+        "p95": 135,
+        "maximum": 138
+      },
+      "event_sha256": "ca92250470cfc0e7ba8d64d47ac6cb7e507b6afe75dd46f9038f8c0d6bf91b47"
+    }
+  ],
+  "complete_footprint_crossed_after_removal": true,
+  "restore_blocks_again": true,
+  "no_repeated_snapback_observed": true,
+  "damage_or_destruction_gameplay": false,
+  "mutation_route": "explicit development RemoveBuilding/AddBuilding, no new gameplay opcode",
+  "relocation_route": "original NotifySetParentTile with explicit development test positions"
+}

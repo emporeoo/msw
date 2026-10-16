@@ -1,0 +1,819 @@
+{
+  "online_attempt_count": 8,
+  "attempts": [
+    {
+      "attempt": "f1-pair-01",
+      "status": "REJECTED_SETUP",
+      "conclusion": "Privacy overlay covered primary Accept; secondary SDK reload required relaunch.",
+      "enabled_behavior": "F1 early movement",
+      "native_source_assumptions": "exact ARM64 native, explicit trace reset, known radius2 placement",
+      "obstacle": null,
+      "expected": "current peer position",
+      "movement_route": "original joystick489; planned relocations excluded",
+      "private_evidence": "private/f1-pair-01",
+      "clients": [
+        {
+          "client": "client0",
+          "events_sha256": "3741d639d9904bd2406cf37f0c6f0f491d2aced386a24fea36d45623b18d05bf",
+          "responses": {},
+          "controls": [],
+          "errors": {},
+          "disconnected": false
+        },
+        {
+          "client": "client1",
+          "events_sha256": "2246c3a2c361822c24cd741855fdf7c18c7614336a99251cc855181afef3d33f",
+          "responses": {},
+          "controls": [],
+          "errors": {},
+          "disconnected": false
+        }
+      ]
+    },
+    {
+      "attempt": "f1-pair-02",
+      "status": "PASSED",
+      "conclusion": "Early human12 movement precedes 7s layer transition; authoritative tile fanout and peer isolation passed.",
+      "enabled_behavior": "F1 early movement",
+      "native_source_assumptions": "exact ARM64 native, explicit trace reset, known radius2 placement",
+      "obstacle": null,
+      "expected": "current peer position",
+      "movement_route": "original joystick489; planned relocations excluded",
+      "private_evidence": "private/f1-pair-02",
+      "clients": [
+        {
+          "client": "client0",
+          "events_sha256": "d7f7687874bbe77f26724426206600e31698553b4413ba945b9687696a5bf0a3",
+          "responses": {
+            "connect_reply": 1,
+            "ConnectCombatSuccCb": 1,
+            "NotifyInitCombatGame": 1,
+            "NotifyStartHeroSelect": 1,
+            "NotifyUpdatePeriod": 4,
+            "NotifySelectHero": 10,
+            "NotifyConfirmSelectHero": 10,
+            "NotifyStartLoading": 1,
+            "NotifyLoadingPercent": 27,
+            "NotifyTickTimeSync": 116,
+            "NotifyCreateActor": 10,
+            "NotifyCreateUnit": 55,
+            "NotifySetMainUnit": 1,
+            "NotifyBuildingStartDelayShow": 1,
+            "NotifyCreateGrass": 100,
+            "NotifyInitMapVisual": 1,
+            "NotifyUpdateSpawnEventStatus": 3,
+            "NotifyAddBossUnbornHead": 3,
+            "NotifyStartGameGo": 1,
+            "NotifyStartCombatVX": 1,
+            "NotifyPosToAllList": 135,
+            "NotifyQuanshuiStatus": 4,
+            "NotifyCombineUnitMod": 860,
+            "NotifySetParentTile": 20,
+            "NotifyPong": 1022
+          },
+          "controls": [],
+          "errors": {},
+          "disconnected": true
+        },
+        {
+          "client": "client1",
+          "events_sha256": "da7b77310c9d1789f49975acbbad173922332900a9d613b9ab222cd9f24744c6",
+          "responses": {
+            "connect_reply": 1,
+            "ConnectCombatSuccCb": 1,
+            "NotifyInitCombatGame": 1,
+            "NotifyStartHeroSelect": 1,
+            "NotifyUpdatePeriod": 4,
+            "NotifySelectHero": 10,
+            "NotifyConfirmSelectHero": 10,
+            "NotifyStartLoading": 1,
+            "NotifyLoadingPercent": 27,
+            "NotifyTickTimeSync": 73,
+            "NotifyCreateActor": 10,
+            "NotifyCreateUnit": 55,
+            "NotifySetMainUnit": 1,
+            "NotifyBuildingStartDelayShow": 1,
+            "NotifyCreateGrass": 100,
+            "NotifyInitMapVisual": 1,
+            "NotifyUpdateSpawnEventStatus": 3,
+            "NotifyAddBossUnbornHead": 3,
+            "NotifyStartGameGo": 1,
+            "NotifyStartCombatVX": 1,
+            "NotifyPosToAllList": 119,
+            "NotifyQuanshuiStatus": 4,
+            "NotifyCombineUnitMod": 860,
+            "NotifyPong": 601,
+            "NotifySetParentTile": 20
+          },
+          "controls": [],
+          "errors": {},
+          "disconnected": true
+        }
+      ]
+    },
+    {
+      "attempt": "dynamic-one-03",
+      "status": "REJECTED_RESTORE",
+      "conclusion": "Remove passed; JSON Unicode keys did not restore the intended native building. Added byte-string conversion and native state assertion.",
+      "enabled_behavior": "dev present/remove/restore",
+      "native_source_assumptions": "exact ARM64 native, explicit trace reset, known radius2 placement",
+      "obstacle": 27,
+      "expected": "blocked, full crossing, blocked",
+      "movement_route": "original joystick489; planned relocations excluded",
+      "private_evidence": "private/dynamic-one-03",
+      "clients": [
+        {
+          "client": "client0",
+          "events_sha256": "b8c1c4f516636f7ff1aa35a114dde80def302845cf2d4c6d26895e6e6d47e846",
+          "responses": {
+            "connect_reply": 1,
+            "ConnectCombatSuccCb": 1,
+            "NotifyInitCombatGame": 1,
+            "NotifyStartHeroSelect": 1,
+            "NotifyUpdatePeriod": 4,
+            "NotifySelectHero": 10,
+            "NotifyConfirmSelectHero": 10,
+            "NotifyStartLoading": 1,
+            "NotifyLoadingPercent": 12,
+            "NotifyTickTimeSync": 37,
+            "NotifyCreateActor": 10,
+            "NotifyCreateUnit": 55,
+            "NotifySetMainUnit": 1,
+            "NotifyBuildingStartDelayShow": 1,
+            "NotifyCreateGrass": 100,
+            "NotifyInitMapVisual": 1,
+            "NotifyUpdateSpawnEventStatus": 3,
+            "NotifyAddBossUnbornHead": 3,
+            "NotifyStartGameGo": 1,
+            "NotifyStartCombatVX": 1,
+            "NotifyPosToAllList": 74,
+            "NotifyQuanshuiStatus": 2,
+            "NotifyCombineUnitMod": 142,
+            "NotifyPong": 323,
+            "NotifySetParentTile": 23
+          },
+          "controls": [
+            {
+              "operation": "position",
+              "sequence": 1,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 42,
+              "obstacle_present": true
+            },
+            {
+              "operation": "remove",
+              "sequence": 2,
+              "unit_guid": 11,
+              "position": [
+                -406.8766784667969,
+                -348.9186706542969
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "position",
+              "sequence": 3,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "restore",
+              "sequence": 4,
+              "unit_guid": 11,
+              "position": [
+                -372.5445556640625,
+                -386.0
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            },
+            {
+              "operation": "position",
+              "sequence": 5,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            }
+          ],
+          "errors": {},
+          "disconnected": true
+        }
+      ]
+    },
+    {
+      "attempt": "dynamic-one-04",
+      "status": "PARTIAL",
+      "conclusion": "Restore/native agreement passed; removed gesture stopped inside the final footprint cells. Bounded Windows file-sharing retry fixed; resumed in the same run.",
+      "enabled_behavior": "dev present/remove/restore",
+      "native_source_assumptions": "exact ARM64 native, explicit trace reset, known radius2 placement",
+      "obstacle": 27,
+      "expected": "blocked, full crossing, blocked",
+      "movement_route": "original joystick489; planned relocations excluded",
+      "private_evidence": "private/dynamic-one-04",
+      "clients": [
+        {
+          "client": "client0",
+          "events_sha256": "466e1f65272438429a0ae6c933252e3d3498b02863e6bb0eb880d78b11b3e1bf",
+          "responses": {
+            "connect_reply": 1,
+            "ConnectCombatSuccCb": 1,
+            "NotifyInitCombatGame": 1,
+            "NotifyStartHeroSelect": 1,
+            "NotifyUpdatePeriod": 4,
+            "NotifySelectHero": 10,
+            "NotifyConfirmSelectHero": 10,
+            "NotifyStartLoading": 1,
+            "NotifyLoadingPercent": 12,
+            "NotifyTickTimeSync": 136,
+            "NotifyCreateActor": 10,
+            "NotifyCreateUnit": 55,
+            "NotifySetMainUnit": 1,
+            "NotifyBuildingStartDelayShow": 1,
+            "NotifyCreateGrass": 100,
+            "NotifyInitMapVisual": 1,
+            "NotifyUpdateSpawnEventStatus": 3,
+            "NotifyAddBossUnbornHead": 3,
+            "NotifyStartGameGo": 1,
+            "NotifyStartCombatVX": 1,
+            "NotifyPosToAllList": 84,
+            "NotifyQuanshuiStatus": 2,
+            "NotifyCombineUnitMod": 144,
+            "NotifyPong": 1221,
+            "NotifySetParentTile": 23
+          },
+          "controls": [
+            {
+              "operation": "position",
+              "sequence": 1,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 42,
+              "obstacle_present": true
+            },
+            {
+              "operation": "sample",
+              "sequence": 2,
+              "unit_guid": 11,
+              "position": [
+                -408.9477844238281,
+                -350.12725830078125
+              ],
+              "revision": 42,
+              "obstacle_present": true
+            },
+            {
+              "operation": "remove",
+              "sequence": 3,
+              "unit_guid": 11,
+              "position": [
+                -408.9477844238281,
+                -350.12725830078125
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "position",
+              "sequence": 4,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "sample",
+              "sequence": 5,
+              "unit_guid": 11,
+              "position": [
+                -348.2896728515625,
+                -386.0
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "restore",
+              "sequence": 6,
+              "unit_guid": 11,
+              "position": [
+                -348.2896728515625,
+                -386.0
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            },
+            {
+              "operation": "position",
+              "sequence": 7,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            },
+            {
+              "operation": "sample",
+              "sequence": 8,
+              "unit_guid": 11,
+              "position": [
+                -406.8531188964844,
+                -348.8829345703125
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            }
+          ],
+          "errors": {},
+          "disconnected": true
+        }
+      ]
+    },
+    {
+      "attempt": "dynamic-one-05",
+      "status": "PASSED",
+      "conclusion": "Complete native footprint crossing after removal; restoration blocks again.",
+      "enabled_behavior": "dev present/remove/restore",
+      "native_source_assumptions": "exact ARM64 native, explicit trace reset, known radius2 placement",
+      "obstacle": 27,
+      "expected": "blocked, full crossing, blocked",
+      "movement_route": "original joystick489; planned relocations excluded",
+      "private_evidence": "private/dynamic-one-05",
+      "clients": [
+        {
+          "client": "client0",
+          "events_sha256": "ca92250470cfc0e7ba8d64d47ac6cb7e507b6afe75dd46f9038f8c0d6bf91b47",
+          "responses": {
+            "connect_reply": 1,
+            "ConnectCombatSuccCb": 1,
+            "NotifyInitCombatGame": 1,
+            "NotifyStartHeroSelect": 1,
+            "NotifyUpdatePeriod": 4,
+            "NotifySelectHero": 10,
+            "NotifyConfirmSelectHero": 10,
+            "NotifyStartLoading": 1,
+            "NotifyLoadingPercent": 13,
+            "NotifyTickTimeSync": 43,
+            "NotifyCreateActor": 10,
+            "NotifyCreateUnit": 55,
+            "NotifySetMainUnit": 1,
+            "NotifyBuildingStartDelayShow": 1,
+            "NotifyCreateGrass": 100,
+            "NotifyInitMapVisual": 1,
+            "NotifyUpdateSpawnEventStatus": 3,
+            "NotifyAddBossUnbornHead": 3,
+            "NotifyStartGameGo": 1,
+            "NotifyStartCombatVX": 1,
+            "NotifyPosToAllList": 95,
+            "NotifyQuanshuiStatus": 2,
+            "NotifyCombineUnitMod": 144,
+            "NotifyPong": 373,
+            "NotifySetParentTile": 23
+          },
+          "controls": [
+            {
+              "operation": "position",
+              "sequence": 1,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 42,
+              "obstacle_present": true
+            },
+            {
+              "operation": "sample",
+              "sequence": 2,
+              "unit_guid": 11,
+              "position": [
+                -408.9449157714844,
+                -350.1311950683594
+              ],
+              "revision": 42,
+              "obstacle_present": true
+            },
+            {
+              "operation": "remove",
+              "sequence": 3,
+              "unit_guid": 11,
+              "position": [
+                -408.9449157714844,
+                -350.1311950683594
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "position",
+              "sequence": 4,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "sample",
+              "sequence": 5,
+              "unit_guid": 11,
+              "position": [
+                -319.2347412109375,
+                -386.0
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "restore",
+              "sequence": 6,
+              "unit_guid": 11,
+              "position": [
+                -319.2347412109375,
+                -386.0
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            },
+            {
+              "operation": "position",
+              "sequence": 7,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            },
+            {
+              "operation": "sample",
+              "sequence": 8,
+              "unit_guid": 11,
+              "position": [
+                -408.9449157714844,
+                -350.1311950683594
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            }
+          ],
+          "errors": {},
+          "disconnected": true
+        }
+      ]
+    },
+    {
+      "attempt": "dynamic-pair-06",
+      "status": "REJECTED_SETUP",
+      "conclusion": "Secondary SDK flow returned to launcher; no combat. Setup exceeded capture window.",
+      "enabled_behavior": "dev present/remove/restore",
+      "native_source_assumptions": "exact ARM64 native, explicit trace reset, known radius2 placement",
+      "obstacle": 27,
+      "expected": "blocked, full crossing, blocked",
+      "movement_route": "original joystick489; planned relocations excluded",
+      "private_evidence": "private/dynamic-pair-06",
+      "clients": [
+        {
+          "client": "client0",
+          "events_sha256": "02c1c81470b48249f9775b7b767cce216539b467776eaaddf0d30c4ba48ff247",
+          "responses": {},
+          "controls": [],
+          "errors": {},
+          "disconnected": false
+        },
+        {
+          "client": "client1",
+          "events_sha256": "39875b6f9e9c8e4bc1885c54ab32e80a186c38fdbb3e44413751677874c6a7c0",
+          "responses": {},
+          "controls": [],
+          "errors": {},
+          "disconnected": false
+        }
+      ]
+    },
+    {
+      "attempt": "dynamic-pair-07",
+      "status": "REJECTED_SETUP",
+      "conclusion": "Late privacy overlays blocked Match; no combat. Added bounded original-control helper.",
+      "enabled_behavior": "dev present/remove/restore",
+      "native_source_assumptions": "exact ARM64 native, explicit trace reset, known radius2 placement",
+      "obstacle": 27,
+      "expected": "blocked, full crossing, blocked",
+      "movement_route": "original joystick489; planned relocations excluded",
+      "private_evidence": "private/dynamic-pair-07",
+      "clients": [
+        {
+          "client": "client0",
+          "events_sha256": "1308c7846a80b2a5c4828c64d25e60e09a4536de8996e8746906be0dc1d1a3c7",
+          "responses": {},
+          "controls": [],
+          "errors": {},
+          "disconnected": false
+        },
+        {
+          "client": "client1",
+          "events_sha256": "f8d1b9059f17d9f560e35651b06fdda92951440c27451ac1d756b10c8c2c8666",
+          "responses": {},
+          "controls": [],
+          "errors": {},
+          "disconnected": false
+        }
+      ]
+    },
+    {
+      "attempt": "dynamic-pair-08",
+      "status": "PASSED",
+      "conclusion": "Both real humans cross after removal and are blocked after restore; survivor remains healthy.",
+      "enabled_behavior": "dev present/remove/restore",
+      "native_source_assumptions": "exact ARM64 native, explicit trace reset, known radius2 placement",
+      "obstacle": 27,
+      "expected": "blocked, full crossing, blocked",
+      "movement_route": "original joystick489; planned relocations excluded",
+      "private_evidence": "private/dynamic-pair-08",
+      "clients": [
+        {
+          "client": "client0",
+          "events_sha256": "8afe9c4110915c07d2782193f714107d67cb31b0c3a684c139b8956c61af9974",
+          "responses": {
+            "connect_reply": 1,
+            "ConnectCombatSuccCb": 1,
+            "NotifyInitCombatGame": 1,
+            "NotifyStartHeroSelect": 1,
+            "NotifyUpdatePeriod": 4,
+            "NotifySelectHero": 10,
+            "NotifyConfirmSelectHero": 10,
+            "NotifyStartLoading": 1,
+            "NotifyLoadingPercent": 28,
+            "NotifyTickTimeSync": 55,
+            "NotifyCreateActor": 10,
+            "NotifyCreateUnit": 55,
+            "NotifySetMainUnit": 1,
+            "NotifyBuildingStartDelayShow": 1,
+            "NotifyCreateGrass": 100,
+            "NotifyInitMapVisual": 1,
+            "NotifyUpdateSpawnEventStatus": 3,
+            "NotifyAddBossUnbornHead": 3,
+            "NotifyStartGameGo": 1,
+            "NotifyStartCombatVX": 1,
+            "NotifyPosToAllList": 200,
+            "NotifyQuanshuiStatus": 4,
+            "NotifyCombineUnitMod": 288,
+            "NotifySetParentTile": 26,
+            "NotifyPong": 474
+          },
+          "controls": [
+            {
+              "operation": "position",
+              "sequence": 1,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 42,
+              "obstacle_present": true
+            },
+            {
+              "operation": "sample",
+              "sequence": 2,
+              "unit_guid": 11,
+              "position": [
+                -408.9449157714844,
+                -350.1311950683594
+              ],
+              "revision": 42,
+              "obstacle_present": true
+            },
+            {
+              "operation": "remove",
+              "sequence": 3,
+              "unit_guid": 11,
+              "position": [
+                -408.9449157714844,
+                -350.1311950683594
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "position",
+              "sequence": 4,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "sample",
+              "sequence": 5,
+              "unit_guid": 11,
+              "position": [
+                -321.634765625,
+                -386.0
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "restore",
+              "sequence": 6,
+              "unit_guid": 11,
+              "position": [
+                -321.634765625,
+                -386.0
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            },
+            {
+              "operation": "position",
+              "sequence": 7,
+              "unit_guid": 11,
+              "position": [
+                -438.0,
+                -386.0
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            },
+            {
+              "operation": "sample",
+              "sequence": 8,
+              "unit_guid": 11,
+              "position": [
+                -408.9671936035156,
+                -350.16986083984375
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            },
+            {
+              "operation": "sample",
+              "sequence": 9,
+              "unit_guid": 11,
+              "position": [
+                -389.0779724121094,
+                -343.62554931640625
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            }
+          ],
+          "errors": {},
+          "disconnected": true
+        },
+        {
+          "client": "client1",
+          "events_sha256": "35bd7bb87a031bae6054128fbd7554d631950ccae110956128b0495c8be08163",
+          "responses": {
+            "connect_reply": 1,
+            "ConnectCombatSuccCb": 1,
+            "NotifyInitCombatGame": 1,
+            "NotifyStartHeroSelect": 1,
+            "NotifyUpdatePeriod": 4,
+            "NotifySelectHero": 10,
+            "NotifyConfirmSelectHero": 10,
+            "NotifyStartLoading": 1,
+            "NotifyLoadingPercent": 28,
+            "NotifyTickTimeSync": 48,
+            "NotifyCreateActor": 10,
+            "NotifyCreateUnit": 55,
+            "NotifySetMainUnit": 1,
+            "NotifyBuildingStartDelayShow": 1,
+            "NotifyCreateGrass": 100,
+            "NotifyInitMapVisual": 1,
+            "NotifyUpdateSpawnEventStatus": 3,
+            "NotifyAddBossUnbornHead": 3,
+            "NotifyStartGameGo": 1,
+            "NotifyStartCombatVX": 1,
+            "NotifyPosToAllList": 189,
+            "NotifyQuanshuiStatus": 4,
+            "NotifyCombineUnitMod": 288,
+            "NotifyPong": 391,
+            "NotifySetParentTile": 26
+          },
+          "controls": [
+            {
+              "operation": "position",
+              "sequence": 1,
+              "unit_guid": 12,
+              "position": [
+                -438.0,
+                -382.0
+              ],
+              "revision": 42,
+              "obstacle_present": true
+            },
+            {
+              "operation": "sample",
+              "sequence": 2,
+              "unit_guid": 12,
+              "position": [
+                -407.43310546875,
+                -349.5578308105469
+              ],
+              "revision": 42,
+              "obstacle_present": true
+            },
+            {
+              "operation": "remove",
+              "sequence": 3,
+              "unit_guid": 12,
+              "position": [
+                -407.43310546875,
+                -349.5578308105469
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "position",
+              "sequence": 4,
+              "unit_guid": 12,
+              "position": [
+                -438.0,
+                -382.0
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "sample",
+              "sequence": 5,
+              "unit_guid": 12,
+              "position": [
+                -324.18536376953125,
+                -382.0
+              ],
+              "revision": 43,
+              "obstacle_present": false
+            },
+            {
+              "operation": "restore",
+              "sequence": 6,
+              "unit_guid": 12,
+              "position": [
+                -324.18536376953125,
+                -382.0
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            },
+            {
+              "operation": "position",
+              "sequence": 7,
+              "unit_guid": 12,
+              "position": [
+                -438.0,
+                -382.0
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            },
+            {
+              "operation": "sample",
+              "sequence": 8,
+              "unit_guid": 12,
+              "position": [
+                -407.43310546875,
+                -349.5578308105469
+              ],
+              "revision": 44,
+              "obstacle_present": true
+            }
+          ],
+          "errors": {},
+          "disconnected": true
+        }
+      ]
+    }
+  ],
+  "native_probe_launches_counted_separately": true
+}

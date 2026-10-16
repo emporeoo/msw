@@ -1,0 +1,2707 @@
+{
+  "cases": 168,
+  "positions": 10800,
+  "maximum_error": 0.0,
+  "failed_cases": 0,
+  "tolerance": 0,
+  "obstacle": 27,
+  "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "oracle_sha256": "343899251c861eeb3ad60295c4f8d1e4ea10576d825102502bcd0d99ac2551f6",
+  "mutation_boundary": "RemoveBuilding/AddBuilding plus explicit InitUnitTrace on mutation",
+  "states": [
+    "present",
+    "removed",
+    "restored",
+    "midrun remove/restore"
+  ],
+  "results": [
+    {
+      "name": "base27-present-d0-f1-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -447.4918212890625,
+        -426.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d0-f1-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -473.8565368652344,
+        -384.3999938964844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d0-f1-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -447.4918212890625,
+        -426.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d1-f1-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -392.89013671875,
+        -456.89013671875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d1-f1-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -447.6560363769531,
+        -447.6560363769531
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d1-f1-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -392.89013671875,
+        -456.89013671875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d2-f1-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -443.85540771484375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d2-f1-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -384.3999938964844,
+        -473.8565368652344
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d2-f1-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -443.85540771484375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d3-f1-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -369.69873046875,
+        -458.30126953125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d3-f1-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -321.14398193359375,
+        -447.6560363769531
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d3-f1-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -369.69873046875,
+        -458.30126953125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d4-f1-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -325.3446044921875,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d4-f1-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -294.9434509277344,
+        -384.3999938964844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d4-f1-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -325.3446044921875,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d5-f1-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -374.2613220214844,
+        -310.2613220214844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d5-f1-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -321.14398193359375,
+        -321.14398193359375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d5-f1-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -374.2613220214844,
+        -310.2613220214844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d6-f1-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -324.03533935546875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d6-f1-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -384.3999938964844,
+        -294.9434509277344
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d6-f1-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -324.03533935546875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d7-f1-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -400.0240783691406,
+        -311.9759216308594
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d7-f1-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -447.6560363769531,
+        -321.14398193359375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d7-f1-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -400.0240783691406,
+        -311.9759216308594
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d0-f1-s36.0",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -518.054443359375,
+        -452.70294189453125
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-midrun-d1-f1-s36.0",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -447.6424865722656,
+        -513.2849731445312
+      ],
+      "final_trace_length": 2
+    },
+    {
+      "name": "base27-midrun-d2-f1-s36.0",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -235.66624450683594,
+        -348.4590759277344
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d3-f1-s36.0",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 36.0,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -422.2760009765625,
+        -239.4608917236328
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d0-f1-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -443.5769958496094,
+        -426.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d0-f1-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -467.7933044433594,
+        -384.3999938964844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d0-f1-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -443.5769958496094,
+        -426.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d1-f1-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -387.7999267578125,
+        -451.7999267578125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d1-f1-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -443.3677062988281,
+        -443.3677062988281
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d1-f1-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -387.7999267578125,
+        -451.7999267578125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d2-f1-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -437.79217529296875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d2-f1-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -384.3999938964844,
+        -467.7933044433594
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d2-f1-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -437.79217529296875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d3-f1-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -374.343505859375,
+        -453.656494140625
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d3-f1-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -325.43231201171875,
+        -443.3677062988281
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d3-f1-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -374.343505859375,
+        -453.656494140625
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d4-f1-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -329.0578308105469,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d4-f1-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -301.0066833496094,
+        -384.3999938964844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d4-f1-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -329.0578308105469,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d5-f1-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -378.5491027832031,
+        -314.5491027832031
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d5-f1-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -325.43231201171875,
+        -325.43231201171875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d5-f1-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -378.5491027832031,
+        -314.5491027832031
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d6-f1-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -330.60333251953125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d6-f1-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -384.3999938964844,
+        -301.0066833496094
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d6-f1-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -330.60333251953125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d7-f1-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -396.1206359863281,
+        -315.8793640136719
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d7-f1-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -443.3677062988281,
+        -325.43231201171875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d7-f1-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -396.1206359863281,
+        -315.8793640136719
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d0-f1-s34.5",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -508.6449890136719,
+        -448.2149963378906
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-midrun-d1-f1-s34.5",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -446.0,
+        -504.6090087890625
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-midrun-d2-f1-s34.5",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -244.056884765625,
+        -348.89801025390625
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d3-f1-s34.5",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 34.5,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -421.4848327636719,
+        -247.36285400390625
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d0-f1-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -511.0577392578125,
+        -449.01922607421875
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-removed-d0-f1-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -492.9364013671875,
+        -446.9787902832031
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-restored-d0-f1-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -511.0577392578125,
+        -449.01922607421875
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-present-d1-f1-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -452.919677734375,
+        -508.919677734375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d1-f1-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -506.5085754394531,
+        -506.5085754394531
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d1-f1-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -452.919677734375,
+        -508.919677734375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d2-f1-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -446.0,
+        -508.9256896972656
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-removed-d2-f1-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -394.0,
+        -490.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d2-f1-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -446.0,
+        -508.9256896972656
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-present-d3-f1-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -304.452392578125,
+        -490.0
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-removed-d3-f1-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -254.7352294921875,
+        -490.0
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-restored-d3-f1-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -304.452392578125,
+        -490.0
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-present-d4-f1-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -243.01437377929688,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d4-f1-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -212.85260009765625,
+        -387.1487731933594
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-restored-d4-f1-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -243.01437377929688,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d5-f1-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -313.58203125,
+        -254.9712371826172
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-removed-d5-f1-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -257.7035827636719,
+        -281.7035827636719
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d5-f1-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -313.58203125,
+        -254.9712371826172
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-present-d6-f1-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -239.80674743652344
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d6-f1-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -390.7074890136719,
+        -215.02713012695312
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-restored-d6-f1-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -239.80674743652344
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d7-f1-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -459.2350158691406,
+        -252.7650146484375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d7-f1-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -486.0,
+        -256.0561828613281
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-restored-d7-f1-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -459.2350158691406,
+        -252.7650146484375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d0-f1-s56.6",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -550.0,
+        -502.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d1-f1-s56.6",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -506.0,
+        -550.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d2-f1-s56.6",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -188.05615234375,
+        -418.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d3-f1-s56.6",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 1,
+      "speed": 56.6,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -115.91522979736328
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d0-f2-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -447.4918212890625,
+        -426.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d0-f2-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -473.8565368652344,
+        -384.3999938964844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d0-f2-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -447.4918212890625,
+        -426.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d1-f2-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -392.89013671875,
+        -456.89013671875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d1-f2-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -447.66644287109375,
+        -447.626220703125
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-restored-d1-f2-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -392.89013671875,
+        -456.89013671875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d2-f2-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -443.85540771484375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d2-f2-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -384.3999938964844,
+        -473.8565368652344
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d2-f2-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -443.85540771484375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d3-f2-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -369.69873046875,
+        -458.30126953125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d3-f2-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -321.14398193359375,
+        -447.6560363769531
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d3-f2-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -369.69873046875,
+        -458.30126953125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d4-f2-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -325.3446044921875,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d4-f2-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -294.9434509277344,
+        -384.3999938964844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d4-f2-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -325.3446044921875,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d5-f2-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -374.2613220214844,
+        -310.2613220214844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d5-f2-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -321.14398193359375,
+        -321.14398193359375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d5-f2-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -374.2613220214844,
+        -310.2613220214844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d6-f2-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -324.03533935546875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d6-f2-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -384.3999938964844,
+        -294.9434509277344
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d6-f2-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -324.03533935546875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d7-f2-s36.0",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -400.0240783691406,
+        -311.9759216308594
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d7-f2-s36.0",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -447.6560363769531,
+        -321.14398193359375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d7-f2-s36.0",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -400.0240783691406,
+        -311.9759216308594
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d0-f2-s36.0",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -490.0,
+        -430.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d1-f2-s36.0",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -430.0,
+        -490.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d2-f2-s36.0",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -235.66624450683594,
+        -348.4590759277344
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d3-f2-s36.0",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 36.0,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -422.2760009765625,
+        -239.4608917236328
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d0-f2-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -443.5769958496094,
+        -426.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d0-f2-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -467.7933044433594,
+        -384.3999938964844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d0-f2-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -443.5769958496094,
+        -426.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d1-f2-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -387.7999267578125,
+        -451.7999267578125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d1-f2-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -443.3677062988281,
+        -443.3677062988281
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d1-f2-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -387.7999267578125,
+        -451.7999267578125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d2-f2-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -437.79217529296875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d2-f2-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -384.3999938964844,
+        -467.7933044433594
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d2-f2-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -437.79217529296875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d3-f2-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -374.343505859375,
+        -453.656494140625
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d3-f2-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -325.43231201171875,
+        -443.3677062988281
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d3-f2-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -374.343505859375,
+        -453.656494140625
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d4-f2-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -329.0578308105469,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d4-f2-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -301.0066833496094,
+        -384.3999938964844
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d4-f2-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -329.0578308105469,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d5-f2-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -378.5491027832031,
+        -314.5491027832031
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d5-f2-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -325.43231201171875,
+        -325.43231201171875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d5-f2-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -378.5491027832031,
+        -314.5491027832031
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d6-f2-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -330.60333251953125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d6-f2-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -384.3999938964844,
+        -301.0066833496094
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d6-f2-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -330.60333251953125
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d7-f2-s34.5",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -396.1206359863281,
+        -315.8793640136719
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d7-f2-s34.5",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -443.3677062988281,
+        -325.43231201171875
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d7-f2-s34.5",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -396.1206359863281,
+        -315.8793640136719
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d0-f2-s34.5",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -490.0,
+        -434.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d1-f2-s34.5",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -430.0,
+        -490.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d2-f2-s34.5",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -244.056884765625,
+        -348.89801025390625
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d3-f2-s34.5",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 34.5,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -421.4848327636719,
+        -247.36285400390625
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d0-f2-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -490.0,
+        -430.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d0-f2-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -490.0,
+        -430.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d0-f2-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -490.0,
+        -430.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d1-f2-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -430.0,
+        -490.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d1-f2-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -490.0,
+        -434.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d1-f2-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -430.0,
+        -490.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d2-f2-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -422.0,
+        -490.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d2-f2-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -394.0,
+        -490.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d2-f2-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -422.0,
+        -490.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d3-f2-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -304.452392578125,
+        -490.0
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-removed-d3-f2-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -254.7352294921875,
+        -490.0
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-restored-d3-f2-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -304.452392578125,
+        -490.0
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-present-d4-f2-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -243.01437377929688,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d4-f2-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -212.85260009765625,
+        -387.1487731933594
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-restored-d4-f2-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -243.01437377929688,
+        -342.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d5-f2-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -313.58203125,
+        -254.9712371826172
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-removed-d5-f2-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -257.7035827636719,
+        -281.7035827636719
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-restored-d5-f2-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -313.58203125,
+        -254.9712371826172
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-present-d6-f2-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -239.80674743652344
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d6-f2-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -390.7074890136719,
+        -215.02713012695312
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-restored-d6-f2-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -239.80674743652344
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-present-d7-f2-s56.6",
+      "state": "present",
+      "kind": "present",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -459.2350158691406,
+        -252.7650146484375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-removed-d7-f2-s56.6",
+      "state": "removed",
+      "kind": "removed",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -486.0,
+        -256.0561828613281
+      ],
+      "final_trace_length": 1
+    },
+    {
+      "name": "base27-restored-d7-f2-s56.6",
+      "state": "restored",
+      "kind": "restored",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 60,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -459.2350158691406,
+        -252.7650146484375
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d0-f2-s56.6",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -490.0,
+        -434.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d1-f2-s56.6",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -422.0,
+        -490.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d2-f2-s56.6",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -188.05615234375,
+        -418.0
+      ],
+      "final_trace_length": 0
+    },
+    {
+      "name": "base27-midrun-d3-f2-s56.6",
+      "state": "present",
+      "kind": "midrun",
+      "faction": 2,
+      "speed": 56.6,
+      "positions": 90,
+      "maximum_error": 0.0,
+      "first_mismatch": null,
+      "failed": false,
+      "final": [
+        -426.0,
+        -115.91522979736328
+      ],
+      "final_trace_length": 0
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "isolated_buildings": 42,
+  "faction_layer_combinations": 4,
+  "isolated_sampled_cells": 13336428,
+  "all_removals_restore_base": true,
+  "terrain_preserved": true,
+  "grids": [
+    {
+      "faction": 1,
+      "layer": 0,
+      "cells": 78961,
+      "union_matches_accepted_mask_exactly": true,
+      "attributable_building_cells": 1966,
+      "overlapping_cells": 424,
+      "maximum_overlap": 2
+    },
+    {
+      "faction": 1,
+      "layer": 3,
+      "cells": 79806,
+      "union_matches_accepted_mask_exactly": true,
+      "attributable_building_cells": 0,
+      "overlapping_cells": 0,
+      "maximum_overlap": 0
+    },
+    {
+      "faction": 2,
+      "layer": 0,
+      "cells": 78961,
+      "union_matches_accepted_mask_exactly": true,
+      "attributable_building_cells": 1893,
+      "overlapping_cells": 424,
+      "maximum_overlap": 2
+    },
+    {
+      "faction": 2,
+      "layer": 3,
+      "cells": 79806,
+      "union_matches_accepted_mask_exactly": true,
+      "attributable_building_cells": 0,
+      "overlapping_cells": 0,
+      "maximum_overlap": 0
+    }
+  ],
+  "direct_mutation_checks": [
+    {
+      "enable_return": false,
+      "disable_changed_cells": 0,
+      "remove_changed_cells": 8,
+      "disable_return": false,
+      "id": 21,
+      "enable_restores": true,
+      "restore_exact": true
+    }
+  ],
+  "source_deviation": "Dev-controlled RemoveBuilding/add restore; normal tower SetDisableQuery is not obstacle removal"
+}

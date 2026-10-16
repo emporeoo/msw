@@ -1,5 +1,6 @@
 """Bounded static-grid reconstruction of the matched ARM64 mapper."""
 from dataclasses import dataclass
+from contextlib import nullcontext
 import math
 from pathlib import Path
 import struct
@@ -7,6 +8,22 @@ import struct
 
 def f32(value):
     return struct.unpack('<f', struct.pack('<f', value))[0]
+
+
+def native_sincos(angle):
+    # The client libm's float polynomial can differ by one ulp from rounded double trig.
+    angle = f32(angle)
+    quadrant = round(angle * 0.6366197723675814)
+    x = math.fma(-quadrant, 1.5707963267948966, angle)
+    z = x * x
+    sine = math.fma(z * z * x,
+        math.fma(z, -0.00019517298981385725, 0.008332178146138854),
+        math.fma(z * x, -0.16666654943701084, x))
+    cosine = math.fma(z * z * z,
+        math.fma(z, 2.4390450703564542e-05, -0.001388676379437604),
+        math.fma(z * z, 0.041666623324344516, math.fma(z, -0.49999999725108224, 1.)))
+    return tuple(f32(value) for value in
+                 ((cosine, sine), (-sine, cosine), (-cosine, -sine), (sine, -cosine))[quadrant % 4])
 
 
 @dataclass
@@ -19,6 +36,8 @@ class MapGrid:
     cells: bytes
     search_limit: int = 32
     layer: int = 0
+    revision: int = 0
+    lock: object = None
 
     @classmethod
     def load(cls, path, layer=0):
@@ -117,7 +136,7 @@ class MapGrid:
         if start is None or not self.clear(x, z):
             raise ValueError('mapper unit must start on walkable terrain')
         nz, nx = divmod(start, self.width)
-        co, si = f32(math.cos(angle)), f32(math.sin(angle))
+        co, si = native_sincos(angle)
         def heuristic(index):
             iz, ix = divmod(index, self.width)
             projection = f32(f32((ix - nx) * co) + f32((iz - nz) * si))
@@ -226,13 +245,19 @@ class StaticMapper:
         self.grid, self.x, self.z, self.speed = grid, f32(x), f32(z), speed
         self.path = []
         self.path_angle = None
+        self.grid_revision = grid.revision
 
     def reset_trace(self):
         self.path.clear()
         self.path_angle = None
 
     def set_grid(self, grid):
+        with grid.lock or nullcontext():
+            self._set_grid(grid)
+
+    def _set_grid(self, grid):
         self.grid = grid
+        self.grid_revision = grid.revision
         self.reset_trace()
         xmin, zmin = grid.x_min + grid.cell_size * 1.5, grid.z_min + grid.cell_size * 1.5
         xmax = grid.x_min + (grid.width - 2.5) * grid.cell_size
@@ -268,12 +293,19 @@ class StaticMapper:
                 index = iz * grid.width + ix
                 if not grid.cells[index] & 0xf0:
                     self.x, self.z = grid.center(index)
-                    return
-        raise ValueError('no source-bounded walkable reparenting point')
+                    return True
+        return False
 
     def step(self, angle, delta_ms):
         if type(delta_ms) is not int or delta_ms < 0:
             raise ValueError('invalid mapper delta')
+        with self.grid.lock or nullcontext():
+            return self._advance(angle, delta_ms)
+
+    def _advance(self, angle, delta_ms):
+        if self.grid_revision != self.grid.revision:
+            self.reset_trace()
+            self.grid_revision = self.grid.revision
         angle = f32(angle)
         full, remainder = divmod(delta_ms, 33)
         for scale in [1.] * full + ([f32(remainder / 33)] if remainder else []):
@@ -285,8 +317,9 @@ class StaticMapper:
             return
         grid = self.grid
         if not grid.clear(self.x, self.z):
-            self._correct_position(1000)
-        co, si = f32(math.cos(angle)), f32(math.sin(angle))
+            if not self._correct_position(1000):
+                raise ValueError('no source-bounded walkable movement point')
+        co, si = native_sincos(angle)
         if self.path_angle is None or abs(math.remainder(angle - self.path_angle, 2 * math.pi)) > math.radians(5):
             self.reset_trace()
             self.path_angle = angle
@@ -309,6 +342,8 @@ class StaticMapper:
                 if len(self.path) == 1:
                     self.reset_trace()
                     break
+                x, z = tx, tz
+                distance = max(0, f32(distance - length))
                 self.path.pop(0)
                 continue
             if length < distance:

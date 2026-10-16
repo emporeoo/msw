@@ -24,11 +24,12 @@ def main():
     args = cli.parse_args()
     address = ipaddress.IPv4Address(args.bind)
     out = args.out.resolve()
-    private = ROOT/'analysis/phase7c9-collision-replication/private'
+    private_roots = [ROOT / 'analysis' / phase / 'private' for phase in
+                     ('phase7c9-collision-replication', 'phase7d1-dynamic-collision')]
     if not address.is_private or len(set(args.devices)) != 2:
         cli.error('two distinct development devices and a private bind address are required')
-    if not out.is_relative_to(private) or out == private or out.exists():
-        cli.error('out must be a fresh Phase 7C-9 private attempt directory')
+    if not any(out.is_relative_to(root) and out != root for root in private_roots) or out.exists():
+        cli.error('out must be a fresh collision-phase private attempt directory')
     assets = MapperAssets(args.mapper_assets)
     shared = PairedMatch()
     dsn = database_url()

@@ -2,7 +2,41 @@
 
 This roadmap describes work in stages. A stage is complete when its exit criteria are met and the result is recorded. Order may change as evidence arrives.
 
-## Bounded Phase 7C-9 complete: collision and two-client replication
+## Bounded Phase 7D-1 closed: dynamic building collision
+
+- [x] Fix F1 current peer layer positions, idle12 interaction and AI fanout; live early-movement recheck.
+- [x] Expand exact ARM64 oracle to438 cases/26,640 positions, both factions/three speeds/turns/re-press/correction.
+- [x] Trace native add/remove/replace, query-disable distinction, source death/release and trace reset.
+- [x] Extract42 actual footprints; preserve terrain, overlap, faction doors and layers without per-frame rebuild.
+- [x] Match168 recorded mutation cases (120 distinct setups; mid-run with explicit InitUnitTrace)/10,800 positions and1,905,204 replacement/overlap cell queries exactly.
+- [x] Prove one-human and two-real-human full crossing after dev removal of building 27 (`BUILDING_BASE` sub_type 61, mechanism proof) and blocking after restoration.
+- [x] Verify shared state, both peer rendered positions, ownership and survivor continuation.
+- [x] Pass331 tests with314 accepted/252 historical sources unchanged; retain DB2/2 and guests; restore/clean/audit.
+- [x] Independent review and closure: 332 run, 331 pass plus 1 intentional expected failure (N1 early-disconnect F1 boundary).
+
+Review: [CLOSURE](analysis/phase7d1-dynamic-collision/CLOSURE.md),
+[OPUS_REVIEW](analysis/phase7d1-dynamic-collision/OPUS_REVIEW.md),
+[REPORT](analysis/phase7d1-dynamic-collision/REPORT.md),
+[REVIEW_PACKAGE](analysis/phase7d1-dynamic-collision/REVIEW_PACKAGE.md).
+The accepted transition is explicit development native add/remove on the faction-1
+base, a mechanism proof, not damage or original destruction gameplay. The dynamic
+registry is process-scoped in the analysis runner; bind it per match before
+non-analysis wiring. Radius2/known placements only. F2/F4/UDP-KCP gates and the N1
+early-disconnect boundary remain.
+
+## Next: Phase 7D-2 lifecycle of removable obstacles (re-scoped)
+
+Do not assume "tower death -> RemoveBuilding". See [7D-2 readiness](analysis/phase7d1-dynamic-collision/phase7d2_readiness.md).
+
+- [ ] Cross-reference all native callers of the remove path/destructor beyond the Python binding.
+- [ ] Determine whether any catalogued tower/base/static footprint is removed in normal gameplay.
+- [ ] If none are, record that their collision persists after death/release.
+- [ ] Only if still needed, pick a removable runtime subtype (summon door 68, summon building 35, map cure 73).
+- [ ] Trace its spawn, AddBuilding, lifetime, release and RemoveBuilding.
+- [ ] Determine whether native InitUnitTrace or an equivalent path reset follows.
+- [ ] Stay without damage unless lifecycle tracing requires a minimal source-backed trigger.
+
+## Historical Phase 7C-9 complete: collision and two-client replication
 
 - [x] Verify the exact installed ARM64 build and matching read-only Ghidra program.
 - [x] Trace mapper stepping, collision,32-node rocker search, layers and correction.

@@ -15,7 +15,8 @@ from .roster import fill_roster
 class PairedMatch:
     entity_ids = (b'MSWLOGIN0001', b'MSWLOGIN0002')
     replicated = {'NotifySelectHero','NotifyConfirmSelectHero','NotifyLoadingPercent',
-                  'NotifyPosToAllList','NotifyCombineUnitMod','NotifyQuanshuiStatus'}
+                  'NotifyPosToAllList','NotifyCombineUnitMod','NotifyQuanshuiStatus',
+                  'NotifySetParentTile'}
 
     def __init__(self):
         self.lock = RLock()
@@ -140,6 +141,12 @@ class PairedMatch:
     def sent(self, gateway, name, frame):
         if name not in self.replicated:
             return
+        if name == 'NotifySetParentTile':
+            movement = gateway.sessions.current.gameplay.movement
+            values = msgpack.unpackb(decode(frame.payload, 'NotifyMessage')['message'],
+                                     raw=False, strict_map_key=False)
+            if values[0] != msgpack.ExtType(43, str(movement.unit_guid).encode()):
+                return
         entity = gateway.hall.player_entity_id
         with self.lock:
             for peer,queue in self.pending.items():
