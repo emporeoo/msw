@@ -1,0 +1,45 @@
+{
+  "timestamp_utc": "2026-10-17T07:56:17.044740+00:00",
+  "status": "PASSED",
+  "baseline_commit": "43610220b134c4ef8682dc51fe90df3385257960",
+  "manifests_verified": {
+    "source_hashes.json": 80,
+    "data_hashes.json": 6,
+    "inherited_test_hashes.json": 55,
+    "baseline_evidence_hashes.json": 44,
+    "tool_hashes.json": 16,
+    "implementation_hashes.json": 8
+  },
+  "inherited_evidence_tests_tolerances_unchanged": true,
+  "preexisting_handoff_snapshot_preserved": true,
+  "device_documents_config_packages_identical": true,
+  "retained_guest_unchanged": true,
+  "device_client_stopped": true,
+  "generated_staging_removed": true,
+  "database_initial_state_restored": true,
+  "database_data_retained": true,
+  "database_reset": false,
+  "relevant_tcp_ports_free": [
+    22104,
+    22105,
+    22114,
+    22115,
+    55432
+  ],
+  "phase_processes_stopped": [
+    "gateway1.pid",
+    "gateway2.pid",
+    "gateway3.pid",
+    "gateway4.pid",
+    "watcher1.pid",
+    "watcher2.pid",
+    "watcher3.pid",
+    "watcher4.pid"
+  ],
+  "phase_processes_checked_by_command": true,
+  "private_evidence_ignored": true,
+  "secret_audit_passed": true,
+  "native_probe_rerun": false,
+  "capture_fault_recorded": true,
+  "committed_or_pushed": false
+}

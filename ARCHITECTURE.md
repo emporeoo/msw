@@ -36,10 +36,11 @@ canonical documents:
 - **Persistence:** a local project PostgreSQL cluster ([server/persistence](server/persistence/README.md)).
 - **Combat service:** [server/combat_gateway](server/combat_gateway/README.md). It covers
   bootstrap, TCP movement sync, native-exact static collision, a match-owned transient
-  building/cure lifecycle, bounded direct damage and soldier rewards, and a
+  building/cure lifecycle, bounded direct damage, one organic melee attack and soldier rewards, and a
   development-only dynamic-obstacle registry. Runtime entities share one match GUID
   allocator. Mutable HP, damage/death queues, rewards and event journals belong to
-  the match, including the bounded paired path; sync reads its authoritative gold.
+  the match, including the bounded paired path. Cast/repeat state shares that ownership,
+  and faction-scoped vision uses independent journal cursors; sync reads authoritative gold.
   This state is collision-neutral and adds no SQL persistence.
 - **Status and next milestone:** [HANDOFF.md](HANDOFF.md) and [ROADMAP.md](ROADMAP.md).
 
@@ -51,7 +52,7 @@ Resolved items are marked; see HANDOFF.md for the evidence.
   installed Android ARM64 build.*
 - What is the first playable slice? *In progress: login → hall → vs-computer PvE match
   with movement, collision, bounded building/cure lifecycle and controlled direct
-  damage. Organic attack initiation and broader combat systems remain deferred;
+  damage plus one source-timed organic 100101 attack. Broader combat remains deferred;
   current scope and review state are in ROADMAP.md and the phase report.*
 - Does the client permit a configurable local endpoint, or will local patching / runtime
   instrumentation be required? *Resolved for development: reversible device overlays.*

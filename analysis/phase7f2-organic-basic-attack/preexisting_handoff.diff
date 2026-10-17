@@ -1,0 +1,28 @@
+diff --git a/HANDOFF.md b/HANDOFF.md
+index b3a3474..0227f52 100644
+--- a/HANDOFF.md
++++ b/HANDOFF.md
+@@ -12,11 +12,11 @@ Milestones: [ROADMAP.md](ROADMAP.md). Detailed evidence belongs in `analysis/<ph
+ stationary 4039 soldier: HP 1226/1126/1026/0, ordinary death and next-tick deletion, and
+ +38 gold/+52 EXP once, retained by later 235s. Production code needed no review change.
+ [FINAL_REVIEW](analysis/phase7f1-direct-damage/FINAL_REVIEW.md). 7E-1 is committed as
+-`20fa26e`; 7F-1 is uncommitted.
++`20fa26e`; 7F-1 is committed as `4361022`.
+ 
+-**Next action:** owner decides on committing 7F-1, after confirming the unrelated
+-`.gitignore` edit (review NB-5), then scopes the next bounded milestone. No later
+-implementation milestone has started.
++**Next action:** owner chooses the next bounded implementation milestone. The
++[basic-attack scoping proposal](analysis/next-basic-attack-scope/SCOPING.md) is planning
++only; no later implementation milestone has started. This corrects stale commit status.
+ 
+ 7F-1: [REPORT](analysis/phase7f1-direct-damage/REPORT.md),
+ [packets](analysis/phase7f1-direct-damage/notification_order.md),
+@@ -128,5 +128,5 @@ its layer-3 positive control was non-discriminating. No new native probe was run
+ - 7F-1 hardening (review NB-1): make the drain-time reward recheck fail closed without
+   dropping the death, before any non-scheduler damage caller is added.
+ 
+-7F-1 review is done; the next milestone awaits owner scoping. Detailed older history
+-stays in each phase report and git.
++7F-1 review is done; the next implementation milestone awaits owner authorization.
++Detailed older history stays in each phase report and git.

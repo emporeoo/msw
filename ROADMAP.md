@@ -9,6 +9,7 @@ longer versions of this file are in git history (up to commit `e416173`).
 
 | Milestone | Status |
 |---|---|
+| 7F-2 one organic melee basic-attack path | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 | 7F-1 authoritative direct damage and one non-hero death | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 | 7D-2 building removal lifecycle | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 | 7E-1 combat-entity lifecycle without collision mutation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
@@ -28,11 +29,20 @@ and [REVIEW_PACKAGE](analysis/phase7e1-combat-entity-lifecycle/REVIEW_PACKAGE.md
 
 7F-1 adds one controlled stationary 4039 fixture, authoritative direct damage,
 ordinary soldier death and one-recipient gold/EXP retained by later syncs. The original
-client confirms the HP/bar and reward sequence. Organic attacks, configured skills,
-waves/AI, towers and hero death remain deferred. See the
+client confirms the HP/bar and reward sequence. That milestone deferred organic attacks,
+configured skills, waves/AI, towers and hero death. See the
 [REPORT](analysis/phase7f1-direct-damage/REPORT.md) and
 [REVIEW_PACKAGE](analysis/phase7f1-direct-damage/REVIEW_PACKAGE.md) and
 [FINAL_REVIEW](analysis/phase7f1-direct-damage/FINAL_REVIEW.md). Production code needed
+no change. Its scoped successor is 7F-2 below.
+
+7F-2 adds original attack-control 489, source-timed 100101 melee physical attacks,
+repeat/297/movement recovery, the low-health execution and retained death-drain work.
+One original client confirms selection, timed hits, stop/resume, one kill/reward and
+later reward retention. The capture writer failed after the minimum observations;
+that limitation is explicit. See [REPORT](analysis/phase7f2-organic-basic-attack/REPORT.md)
+and [REVIEW_PACKAGE](analysis/phase7f2-organic-basic-attack/REVIEW_PACKAGE.md) and
+[FINAL_REVIEW](analysis/phase7f2-organic-basic-attack/FINAL_REVIEW.md). Production code needed
 no change. The next milestone awaits owner scoping.
 
 ## Completed milestones
@@ -70,7 +80,7 @@ with no collision mutation or broad damage engine:
 
 Early-trigger/opposite-faction delivery remains source/test-only; exact native trigger
 boundary and external scheduler tie order are UNKNOWN. Its scoped successor is the
-bounded 7F-1 direct-damage milestone above. Work after 7F-1 awaits owner scoping.
+bounded 7F-1 direct-damage milestone above. Its successor 7F-2 is complete within the scope above and independently reviewed.
 
 Before any authentic collision-changing runtime object (hero-skill summon door 68, OBB): align D1/D2/D3,
 add OBB native differentials, bind a fresh registry per match.

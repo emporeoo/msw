@@ -1,6 +1,6 @@
 """Bounded source reconstruction: direct damage and one bare soldier death."""
 from copy import deepcopy
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 import json
 import math
 from pathlib import Path
@@ -42,6 +42,16 @@ class HeroState:
     damage_made: int = 0
     kill_soldier_cnt: int = 0
     kill_any_unit_cnt: int = 0
+    health: float = 0
+    mana: float = 0
+    resource: float = 0
+    orientation: float = 0
+    current_atk1: int = 0
+    attack_damage: float = 0
+    attack_speed: float = 0
+    attack_enabled: bool = True
+    active_combat_effects: bool = False
+    modifiers: dict = field(default_factory=dict)
 
 
 @dataclass
@@ -77,6 +87,18 @@ class SoldierState:
     immediate_source: int | None = None
     exclusive_owner: int | None = None
     credited_killer: int | None = None
+    model_radius: float = 2.5
+    armor: float = 0
+    selectable: bool = True
+    visible: bool = True
+    in_grass: bool = False
+    no_select: bool = False
+    immune_attack_select: bool = False
+    immune_special_attack_select: bool = False
+    immune_spell_select: bool = False
+    immune_physical: bool = False
+    active_combat_effects: bool = False
+    modifiers: dict = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -87,10 +109,13 @@ class ActionContext:
     is_normal_attack: bool
     is_passive: bool
     origin: str = 'controlled direct action; source spell metadata only'
+    cast_guid: int | None = None
+    hit_event: str | None = None
 
 
 class CombatDamage:
     def __init__(self, heroes, human_guids, guids):
+        from .basic_attack import BasicAttack, DATA as ATTACK
         from .static_world import DATA as STARTUP
         self.lock = RLock()
         self.guids = guids
@@ -99,7 +124,13 @@ class CombatDamage:
             base = STARTUP['unit_templates'][str(hero['unit_id'])]['base']
             state = HeroState(**{k: hero[k] for k in ('guid', 'unit_id', 'actor_guid', 'faction', 'x', 'z')},
                 human=hero['guid'] in human_guids, level=base['0'], exp=base['1'],
-                gold=base['4'], total_gold=base['5'])
+                gold=base['4'], total_gold=base['5'], health=base['2'] / 100,
+                mana=base['3'], resource=base['13'], orientation=hero.get('yaw', 0))
+            if state.unit_id == ATTACK['hero_id']:
+                state.current_atk1 = ATTACK['spell_id']
+                state.attack_damage = ATTACK['attack_damage']
+                state.attack_speed = ATTACK['attack_speed']
+                state.modifiers = dict(ATTACK['defaults'])
             self.heroes[state.guid] = state
         self.hero_identities = {h.guid: (h.unit_id, h.actor_guid, h.faction) for h in self.heroes.values()}
         self.target = None
@@ -107,10 +138,12 @@ class CombatDamage:
         self.mapper_units = {}
         self.contexts = {}
         self.events = []
+        self.event_factions = {}
         self.scheduled = []
         self.submitted = set()
         self.damage_batch = []
         self.death_queue = []
+        self.death_drain_blocked = None
         self.pending_delete = []
         self.results = []
         self.deaths = []
@@ -120,6 +153,7 @@ class CombatDamage:
         self.is_no_die = False
         self.exp_soldier_pool = {1: 0, 2: 0}
         self.settlement_salary = True
+        self.attacks = BasicAttack(self)
 
     def _open(self):
         if self.closed:
@@ -151,6 +185,8 @@ class CombatDamage:
             guid = self.guids.allocate()
             target = SoldierState(guid, 3 - context.caster.faction, round(float(x), 2),
                                   round(float(z), 2), round(float(yaw), 2), layer=layer)
+            from .basic_attack import DATA as ATTACK
+            target.modifiers = dict(ATTACK['defaults'])
             from .static_world import unit_frame
             record = dict(guid=guid, unit_id=4039, faction=target.faction, actor_guid=0,
                           x=target.x, z=target.z, yaw=target.yaw)
@@ -221,32 +257,51 @@ class CombatDamage:
                     or not math.isfinite(victim.immune_health_pct) or not 0 <= victim.immune_health_pct <= 1):
                 raise UnsupportedCombat('invalid immune_health_pct')
             self._reward_state(attacker, victim)
-            reduction = base
-            if victim.immune_health_pct and victim.health - base < victim.max_health * victim.immune_health_pct:
-                reduction = max(victim.health - victim.max_health * victim.immune_health_pct, 0)
-            if not make_death and reduction >= victim.health:
-                reduction = victim.health - 1
-            before = victim.health
-            real_reduce = 0
-            if reduction > 0:
-                victim.health = before - reduction
-                real_reduce = max(0, max(before, 0) - max(victim.health, 0))
-                args = (7, reduction, False, False, False, True)
-                if victim.health == 0:
-                    self.events.append(('NotifyDamage', notify_frame(unit_ref(attacker.guid),
-                        unit_ref(victim.guid), 0, *args, 253)))
-                else:
-                    self.damage_batch.append((attacker.guid, victim.guid, 0, *args))
-            attacker.damage_made += real_reduce
-            victim.last_damage_spell = context.spell_id
-            victim.immediate_source = attacker.guid
-            victim.exclusive_owner = attacker.guid
-            if victim.health <= 0:
-                self.death_queue.append((attacker, victim, context))
-            result = dict(applied=reduction > 0, health_before=before, health=victim.health,
-                          requested=base, reduction=reduction, real_reduce=real_reduce,
-                          spell_id=context.spell_id, tick=self.tick)
-            return result
+            return self._apply_health(context, victim, base, 7, False, make_death)
+
+    def apply_physical_damage(self, cast):
+        from .basic_attack import physical_damage
+        with self.lock:
+            self._open()
+            if (self.attacks.casts.get(cast.context.caster.guid) is not cast
+                    or 'hit' not in cast.fired or cast.hit_consumed):
+                raise UnsupportedCombat('stale physical cast')
+            cast.hit_consumed = True
+            self.attacks.validate(cast.context.caster, cast.target, at_hit=True)
+            amount = physical_damage(cast.context.caster, cast.target)
+            return self._apply_health(cast.context, cast.target, amount, 1, True, True)
+
+    def _apply_health(self, context, victim, base, damage_type, hit_flash, make_death):
+        attacker = context.caster
+        reduction = base
+        if victim.immune_health_pct and victim.health - base < victim.max_health * victim.immune_health_pct:
+            reduction = max(victim.health - victim.max_health * victim.immune_health_pct, 0)
+        if not make_death and reduction >= victim.health:
+            reduction = victim.health - 1
+        before = victim.health
+        real_reduce = 0
+        if reduction > 0:
+            victim.health = before - reduction
+            real_reduce = max(0, max(before, 0) - max(victim.health, 0))
+            args = (damage_type, reduction, False, hit_flash, False, True)
+            if victim.health == 0:
+                self.events.append(('NotifyDamage', notify_frame(unit_ref(attacker.guid),
+                    unit_ref(victim.guid), 0, *args, 253)))
+            else:
+                self.damage_batch.append((attacker.guid, victim.guid, 0, *args))
+        attacker.damage_made += real_reduce
+        victim.last_damage_spell = context.spell_id
+        victim.immediate_source = attacker.guid
+        victim.exclusive_owner = attacker.guid
+        if victim.health <= 0:
+            self.death_queue.append((attacker, victim, context))
+        result = dict(applied=reduction > 0, health_before=before, health=victim.health,
+                      requested=base, reduction=reduction, real_reduce=real_reduce,
+                      spell_id=context.spell_id, tick=self.tick)
+        if context.cast_guid is not None:
+            result.update(cast_guid=context.cast_guid, hit_event=context.hit_event,
+                          origin=context.origin, damage_type=damage_type)
+        return result
 
     def schedule_damage(self, event_id, due, context, victim, base, **options):
         with self.lock:
@@ -270,10 +325,22 @@ class CombatDamage:
 
     def _drain_deaths(self):
         queue, self.death_queue = self.death_queue, []
-        for attacker, victim, context in queue:
+        for index, (attacker, victim, context) in enumerate(queue):
             if self.game_over or victim.is_dead or victim.health > 0 or self.units.get(victim.guid) is not victim:
                 continue
-            self._reward_state(attacker, victim)
+            try:
+                if (self.heroes.get(attacker.guid) is not attacker
+                        or self.hero_identities.get(attacker.guid) != (
+                            attacker.unit_id, attacker.actor_guid, attacker.faction)):
+                    raise UnsupportedCombat('death attacker identity changed')
+                self._reward_state(attacker, victim)
+            except UnsupportedCombat as error:
+                self.death_queue = queue[index:]
+                if self.death_drain_blocked is None or self.death_drain_blocked['reason'] != str(error):
+                    self.death_drain_blocked = dict(victim=victim.guid, reason=str(error), tick=self.tick,
+                                                   rejected=True, retained=True)
+                return
+            self.death_drain_blocked = None
             attacker.gold += DATA['gold']
             attacker.total_gold += DATA['gold']
             attacker.cur_shangjin_gold += DATA['gold']
@@ -301,14 +368,18 @@ class CombatDamage:
             self.events.append(('NotifyUnitDie', notify_frame(unit_ref(attacker.guid), unit_ref(victim.guid),
                 False, gold, exp, True, False, False, False, 248)))
             self.pending_delete.append(victim.guid)
+        self.death_drain_blocked = None
 
-    def advance(self, now, positions=()):
+    def advance(self, now, positions=(), *, delta_ms=None):
         with self.lock:
             self._open()
             if type(now) is not int or now < 0:
                 raise UnsupportedCombat('invalid combat clock')
             if now <= self.tick:
                 return
+            delta_ms = now - self.tick if delta_ms is None else delta_ms
+            if type(delta_ms) is not int or not 0 < delta_ms <= now - self.tick:
+                raise UnsupportedCombat('invalid movement delta')
             self.tick = now
             for record in positions:
                 hero = self.heroes.get(record['guid'])
@@ -329,14 +400,17 @@ class CombatDamage:
                 except UnsupportedCombat as error:
                     result = dict(applied=False, reason=str(error), rejected=True)
                 self.results.append(dict(event_id=event_id, **result))
+            self.attacks.advance(delta_ms)
             self._flush_damage()
+            self.attacks.flush_fx()
             self._drain_deaths()
 
-    def frames_since(self, cursor):
+    def frames_since(self, cursor, faction=None):
         with self.lock:
             if type(cursor) is not int or not 0 <= cursor <= len(self.events):
                 raise UnsupportedCombat('invalid combat event cursor')
-            return len(self.events), list(self.events[cursor:])
+            return len(self.events), [event for index, event in enumerate(self.events[cursor:], cursor)
+                                     if faction is None or self.event_factions.get(index) in (None, faction)]
 
     def gold_rows(self):
         with self.lock:
@@ -351,6 +425,8 @@ class CombatDamage:
                 mapper_units=deepcopy(self.mapper_units), unit_guids=list(self.units),
                 results=deepcopy(self.results), deaths=deepcopy(self.deaths),
                 event_count=len(self.events), pending_delete=list(self.pending_delete),
+                pending_deaths=len(self.death_queue), death_drain_blocked=deepcopy(self.death_drain_blocked),
+                attacks=self.attacks.snapshot(),
                 closed=self.closed, persisted=False)
 
     def close(self):
@@ -362,10 +438,13 @@ class CombatDamage:
             self.mapper_units.clear()
             self.contexts.clear()
             self.events.clear()
+            self.event_factions.clear()
+            self.attacks.close()
             self.scheduled.clear()
             self.submitted.clear()
             self.damage_batch.clear()
             self.death_queue.clear()
+            self.death_drain_blocked = None
             self.pending_delete.clear()
             self.results.clear()
             self.deaths.clear()

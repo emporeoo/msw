@@ -7,25 +7,25 @@ Milestones: [ROADMAP.md](ROADMAP.md). Detailed evidence belongs in `analysis/<ph
 
 ## 1. Current status
 
-**Phase 7F-1 is complete and independently reviewed: SOUND WITH REQUIRED FIXES
-(documentation-only, applied).** It adds controlled authoritative direct damage to one
-stationary 4039 soldier: HP 1226/1126/1026/0, ordinary death and next-tick deletion, and
-+38 gold/+52 EXP once, retained by later 235s. Production code needed no review change.
-[FINAL_REVIEW](analysis/phase7f1-direct-damage/FINAL_REVIEW.md). 7E-1 is committed as
-`20fa26e`; 7F-1 is uncommitted.
+**Phase 7F-2 is complete and independently reviewed (SOUND WITH REQUIRED FIXES,
+documentation-only, applied; [FINAL_REVIEW](analysis/phase7f2-organic-basic-attack/FINAL_REVIEW.md)).** The
+original attack UI selects one stationary enemy 4039 and sends genuine 489 for the
+retained level-1 Captain America 1001/current 100101. Source-timed physical attacks,
+repeat, real movement/297 stop and resume, ten 100 hits plus 226 execution, one death,
++38 gold/+52 EXP and three later reward-retaining 235s are confirmed in one client.
+[REPORT](analysis/phase7f2-organic-basic-attack/REPORT.md),
+[REVIEW_PACKAGE](analysis/phase7f2-organic-basic-attack/REVIEW_PACKAGE.md),
+[limits](analysis/phase7f2-organic-basic-attack/unresolved.md).
 
-**Next action:** owner decides on committing 7F-1, after confirming the unrelated
-`.gitignore` edit (review NB-5), then scopes the next bounded milestone. No later
-implementation milestone has started.
+**Next action:** owner decision on committing 7F-2, then owner scoping of the next
+milestone. No later milestone is started.
+Baseline HEAD remains 7F-1 `4361022`; 7F-2 is uncommitted. The pre-existing HANDOFF
+correction/scoping folder are recorded in the new phase's preflight evidence.
 
-7F-1: [REPORT](analysis/phase7f1-direct-damage/REPORT.md),
-[packets](analysis/phase7f1-direct-damage/notification_order.md),
-[live proof](analysis/phase7f1-direct-damage/live_proof.json),
-[unresolved](analysis/phase7f1-direct-damage/unresolved.md).
-
-Latest full suite: **418 run, 417 pass, one intentional N1 expected failure**;
-298 combat, 101 dev, 19 real PostgreSQL. 44 new tests; 53 inherited test, 54
-recovered-source and four data/reader locks.
+Latest full suite: **465 run, 464 pass, one intentional N1 expected failure**;
+345 combat, 101 dev, 19 real PostgreSQL. 47 new tests. Accepted earlier tests/evidence
+are unchanged; 80 recovered-source, six data/reader, 55 inherited-test and 44 prior
+phase-evidence locks verify.
 
 ## 2. What works in the bounded development flow
 
@@ -42,8 +42,12 @@ recovered-source and four data/reader locks.
   guards, signed overkill, 252/253 flush, one 258/248, a next-tick 249, and rewards read
   by 235. Only the opt-in analysis driver creates the fixture.
 
-There is no organic attack input, attack formula, healing, skill, minion AI or wave,
-tower targeting, hero death or respawn, objective, game-over or results engine.
+- **7F-2 organic melee:** match-owned cast/repeat state, original 489/297, source
+  animation crossings, physical type 1 and shared HP/death/rewards. NB-1 now retains
+  blocked death candidates and retries without partial payout/release or lost work.
+
+There is no general skill, healing, minion AI/wave, chase, tower targeting, hero
+death/respawn, objective, game-over or results engine.
 
 ## 3. Current lifecycle contract
 
@@ -71,33 +75,40 @@ tower targeting, hero death or respawn, objective, game-over or results engine.
 
 ## 4. Evidence limits and latest live result
 
-**7F-1 CONFIRMED:** attempt 3 with one retained client. The original client shows
-target 72 with HP 1226/1126/1026/0, a visibly shrinking bar, the death animation, +38
-and HUD gold 338. The client observer shows EXP 52/52, 249 after 248, and reward
-retention in later 235s. **UNKNOWN:** native radius 4 vs input 3; the attempt-2-only
-initial-position offset; organic attacks; dedicated-server parity. See the 7F-1
-[unresolved](analysis/phase7f1-direct-damage/unresolved.md).
+**7F-2 CONFIRMED:** final attempt 4, one original retained client, real attack/joystick
+UI gestures. Hero GUID11, target 72, casts 73..93 at odd GUIDs are observed runtime
+values. Actual 489: `[EXT43(11),3,[1,72],false,null,true,null,489]`.
+Installed animation rows/stats match pinned source; first hit crosses at 267ms on
+this 15 Hz frame sequence, full rate 0.9099172802472503, cooldown 999, wire rate 90.
+No damage precedes the hit. Real 297 stops repeats at 826 HP, movement resumes and a
+later attack press completes the source execution sequence. No 516 was sent. Live, rocker-downs followed the 297 and also stop repeats; a
+pending hit surviving 297 is source/test-confirmed only.
 
-**7E-1 CONFIRMED:** two attempts with one retained client. The corrected second observer
-captured 50 snapshots, six cure models/radius-zero native registrations, cure removal
-with tower-37 spell and retention without tower-38 spell. Both released tower mapper
-objects remained. The 361-cell client window (98 blocked samples) and all four server
-mask hashes were unchanged; tower center stayed blocked. No receiver traceback,
-observer error or malformed/protocol error. First attempt's overwritten observer is
-recorded, not treated as mapper evidence.
+Eleven 85/183/84 and hit FX 58, ten 252, one 253/258/248/249; one 38/52 settlement.
+Client HP 1226..226..0, visible airborne swing/100, final 226/death/+38/HUD338.
+Three later 235s retain 338 gold and 52 EXP. Final client receiver/observer/protocol/
+reference errors are zero. Six cures and all four server masks remain; client
+361-cell/98-blocked window is unchanged. Previous tower-release live evidence is
+reused. Paired/concurrent attacks are server-tested, not a new two-client live run.
 
-**Source/test-only:** early hero-trigger and opposite-faction 351 delivery, autocard,
-orientation-zero behavior. **UNKNOWN:** exact native proximity boundary and external
-scheduler ties, full enemy fog/AOI, authentic damage and original dedicated-server parity.
-No live hero traversal across cures is claimed. Existing 7D-2 native evidence is reused;
-its layer-3 positive control was non-discriminating. No new native probe was run.
+**Capture limit:** after those checks the private writer failed with WinError 5
+replacing gameplay.json; its optional six-second aggregate is absent. Raw journal,
+immutable state files and client log prove the minimum checks. A held-reader probe
+reproduces this failure mode; collision with the poller in the original run is
+INFERRED. See `capture_fault.json`. Attempts 1/3 are setup-only; attempt 2's broken
+level observer is excluded from installed-state claims.
+
+**UNKNOWN:** original dedicated-server parity, external scheduler ties, native
+radius 3 input versus observed 4, full fog/AOI and moving-minion geometry. Immediate
+target HUD briefly showed 1000/1000 before refresh; initial 1226 is observer-confirmed.
+Detailed limits stay in the phase report and unresolved.md. No new native probe.
 
 ## 5. Retained environment and operations
 
-- **Client ARM64:** `libclient.so`
+- **Client ARM 64:** `libclient.so`
   `63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f`.
   Native evidence is this client in RUN_ENV_SERVER, not the original dedicated server.
-  ARM64 analysis uses read-only headless `arm64-final`; interactive Ghidra holds ARMv7.
+  ARM 64 analysis uses read-only headless `arm64-final`; interactive Ghidra holds ARMv 7.
 - **MuMu:** primary `adb connect 127.0.0.1:16384`, secondary `16416`. Reversible
   [overrides](dev-overrides/README.md) only. Latest cleanup: 113 documents, neox and
   package/NPK hashes identical, guest unchanged, generated staging removed, client stopped.
@@ -106,7 +117,7 @@ its layer-3 positive control was non-discriminating. No new native probe was run
   data retained. Never reset. [Operations](server/persistence/README.md).
 - **Gateways:** hall 22104, combat 22105. Client/proof/gateway processes stopped;
   22104/22105/22114/22115/55432 free. Secret audit clean. Masters unmodified.
-- **Tests:** `.venv\Scripts\python.exe analysis/phase7f1-direct-damage/run_tests.py review`.
+- **Tests:** `.venv\Scripts\python.exe analysis/phase7f2-organic-basic-attack/run_tests.py review`.
   Start PostgreSQL first, retain its initial running/stopped state afterwards. Use a
   label for reruns. Do not run an older phase runner.
 - [Hall operations](server/dev_gateway/README.md), [combat operations](server/combat_gateway/README.md).
@@ -125,8 +136,5 @@ its layer-3 positive control was non-discriminating. No new native probe was run
   are also required then. No such object is introduced in 7E-1.
 - Full fog/AOI, arbitrary geometry/radii and concurrent production matches remain unproven.
 
-- 7F-1 hardening (review NB-1): make the drain-time reward recheck fail closed without
-  dropping the death, before any non-scheduler damage caller is added.
-
-7F-1 review is done; the next milestone awaits owner scoping. Detailed older history
-stays in each phase report and git.
+NB-1 is resolved in 7F-2 (review-confirmed). No later implementation milestone is
+authorized. Detailed evidence stays in each phase folder.

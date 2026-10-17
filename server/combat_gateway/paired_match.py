@@ -37,6 +37,7 @@ class PairedMatch:
         with self.lock:
             if self.combat is None:
                 self.combat = CombatDamage(heroes, human_guids, self.building_entities.guids)
+                self.combat.attacks.world = self.building_entities
             elif [(h['guid'], h['unit_id'], h['actor_guid'], h['faction']) for h in heroes] != [
                     (h.guid, h.unit_id, h.actor_guid, h.faction) for h in self.combat.heroes.values()]:
                 raise ValueError('peer hero startup differs from match combat state')
@@ -52,7 +53,7 @@ class PairedMatch:
                 raise ValueError('peer building startup differs from match lifecycle')
             return self.building_entities
 
-    def update_lifecycle(self, tick, heroes):
+    def update_lifecycle(self, tick, heroes, *, delta_ms=None):
         with self.lock:
             positions = {h.guid: (h.x, h.z, h.layer) for h in self.combat.heroes.values()} if self.combat else {}
             for gateway in self.gateways.values():
@@ -66,7 +67,7 @@ class PairedMatch:
                     hero['x'], hero['z'], hero['layer'] = positions[hero['guid']]
             self.building_entities.advance(tick, heroes)
             if self.combat is not None:
-                self.combat.advance(tick, heroes)
+                self.combat.advance(tick, heroes, delta_ms=delta_ms)
 
     @property
     def member_guids(self):
@@ -242,6 +243,13 @@ class PairedMatch:
             self.gateways.pop(entity)
             self.pending.pop(entity,None)
             self.failed.discard(entity)
+            if self.combat is not None:
+                movement = session.gameplay.movement if session and session.gameplay else None
+                if movement is None:
+                    peer_session = gateway.sessions.current
+                    movement = peer_session.gameplay.movement if peer_session and peer_session.gameplay else None
+                if movement is not None:
+                    self.combat.attacks.disconnect(movement.unit_guid)
             if not self.gateways and self.building_entities is not None:
                 if self.combat is not None:
                     self.combat.close()

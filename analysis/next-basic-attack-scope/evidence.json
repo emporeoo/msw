@@ -1,0 +1,190 @@
+{
+  "timestamp_utc": "2026-10-17T06:59:43.759403+00:00",
+  "baseline_commit": "43610220b134c4ef8682dc51fe90df3385257960",
+  "initial_git_status": "clean, including non-ignored untracked files",
+  "baseline_manifests_verified": {
+    "source_hashes.json": 54,
+    "data_hashes.json": 4,
+    "tool_hashes.json": 14,
+    "implementation_hashes.json": 9,
+    "inherited_test_hashes.json": 53
+  },
+  "observer_hashes_verified": 2,
+  "baseline_mismatches": [],
+  "source_files_pinned": 47,
+  "new_source_files": 26,
+  "attacker": {
+    "unit_id": 1001,
+    "unit_guid_in_accepted_proof": 11,
+    "level": 1,
+    "atk1": 100101,
+    "model_id": 1100101,
+    "base_attack": 100.0,
+    "attack_speed_org": 0.65,
+    "attack_speed_pct": 0.54,
+    "attack_speed": 1.0010000000000001,
+    "cooldown_ms": 999,
+    "animation_rate": 0.9099172802472503,
+    "animation_rate_wire": 90
+  },
+  "attack": {
+    "damage_type": 1,
+    "bonus_source": 20,
+    "bonus_power_source": "lambda level: 1",
+    "code": "common_close_atk",
+    "spell_distance": 25.0,
+    "ai_distance_source": "lambda distance: 77.5",
+    "animations": [
+      {
+        "name": "attack1",
+        "len": 1000,
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            4,
+            "hit",
+            201,
+            ""
+          ],
+          [
+            5,
+            "turn",
+            270,
+            ""
+          ],
+          [
+            6,
+            "pturn",
+            250,
+            ""
+          ],
+          [
+            7,
+            "break",
+            300,
+            ""
+          ],
+          [
+            8,
+            "end",
+            1000,
+            ""
+          ]
+        ]
+      },
+      {
+        "name": "attack2",
+        "len": 1000,
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            3,
+            "hit",
+            202,
+            ""
+          ],
+          [
+            4,
+            "pturn",
+            251,
+            ""
+          ],
+          [
+            5,
+            "break",
+            301,
+            ""
+          ],
+          [
+            6,
+            "end",
+            1000,
+            ""
+          ]
+        ]
+      },
+      {
+        "name": "attack3",
+        "len": 1000,
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            4,
+            "hit",
+            195,
+            ""
+          ],
+          [
+            5,
+            "pturn",
+            200,
+            ""
+          ],
+          [
+            6,
+            "break",
+            300,
+            ""
+          ],
+          [
+            7,
+            "end",
+            1000,
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  "target": {
+    "unit_id": 4039,
+    "level": 0,
+    "health": 1226,
+    "armor": 0,
+    "model_radius": 2.5,
+    "radius_input": 3.0
+  },
+  "recovered_python_executed": false,
+  "tests_rerun": false,
+  "live_client_run": false,
+  "native_work": false,
+  "database_operations": false,
+  "source_derived_hp_sequence": [
+    1226,
+    1126,
+    1026,
+    926,
+    826,
+    726,
+    626,
+    526,
+    426,
+    326,
+    226,
+    0
+  ],
+  "validation": {
+    "source_pins_match": true,
+    "all_inherited_manifest_locks_match": true,
+    "accepted_tests_review_and_audit_unchanged_from_head": true,
+    "tracked_diff_only_handoff": true,
+    "whitespace_check_passed": true,
+    "implementation_performed": false,
+    "commit_or_push_performed": false
+  }
+}

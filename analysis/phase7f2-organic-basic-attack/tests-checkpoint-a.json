@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-10-17T07:22:58.274704+00:00",
+  "label": "checkpoint-a",
+  "tests_run": 458,
+  "passed": true,
+  "suite_counts": {
+    "dev_gateway": 101,
+    "persistence": 19,
+    "combat_gateway": 338
+  },
+  "source_pins": {
+    "inherited_test_hashes.json": 55,
+    "source_hashes.json": 80,
+    "data_hashes.json": 5,
+    "baseline_evidence_hashes.json": 44
+  },
+  "successful_tests": 457,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit (server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit)"
+  ],
+  "unexpected_successes": [],
+  "real_postgresql_integration": true
+}

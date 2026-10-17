@@ -1,4 +1,33 @@
-# Bounded combat startup, movement and direct damage
+# Bounded combat startup, movement and melee attack
+
+## Phase 7F-2: one organic melee basic attack
+
+The move stage accepts the original owned 489/BTN_SPELL two-item atk1 request for
+human Captain America 1001, level 1, current 100101, against one opted-in stationary
+enemy 4039. It drives source cast/animation timing, physical damage, cooldown/repeat,
+real 297 stop and movement recovery through the shared HP/death/reward state. Active
+unsupported modifiers, other heroes/spells/targets, non-root layers and chase reject.
+No 516 occurred in the supported flow, so it remains unimplemented. Null-unit resend
+is inert. The ordinary CLI still creates no target.
+
+The explicitly opted-in analysis driver only places and observes the fixture:
+
+```powershell
+.\.venv\Scripts\python.exe analysis/phase7f2-organic-basic-attack/run_live.py --prove-organic-attack --out analysis/phase7f2-organic-basic-attack/private/new-attempt
+```
+
+Use fresh reversible backups, the phase observer and the retained-account proof
+watcher, then original attack/joystick controls. The watcher takes the attempt's
+directory name, not its full path. Restore all device/config/package bytes after
+the run. Read immutable attack-state files when monitoring; polling gameplay.json
+can block Windows atomic replacement by the private evidence writer. The final
+proof's capture limitation is recorded in the [report](../../analysis/phase7f2-organic-basic-attack/REPORT.md).
+
+Attack state is transient and match-owned, including the bounded paired path.
+NB-1 retains blocked death candidates with bounded diagnostics until current
+supported reward state becomes valid. There is no SQL or collision-mask mutation.
+General skills, chase, waves/AI and broader combat remain deferred. Independently
+reviewed; see the [final review](../../analysis/phase7f2-organic-basic-attack/FINAL_REVIEW.md).
 
 ## Phase 7F-1: controlled direct damage
 
@@ -10,8 +39,8 @@ one-recipient gold/EXP state used by later sync packets. Unsupported active guar
 interceptors, reward branches and cross-layer use fail explicitly. State is transient
 and shared by the bounded paired match; no SQL state is added.
 
-Organic attack input, attack formulas, skill execution, lane waves, AI, towers and
-hero death remain deferred. The ordinary CLI spawns no proof target. The opted-in
+This controlled type-7 API remains separate from the organic path above. General
+skills, lane waves, AI, towers and hero death remain deferred. The opted-in
 analysis driver queues controlled damage into the production scheduler:
 
 ```powershell
@@ -73,7 +102,7 @@ Current full suite, with retained PostgreSQL data:
 
 ```powershell
 .\.venv\Scripts\python.exe -m server.persistence.dev_db start
-.\.venv\Scripts\python.exe analysis/phase7f1-direct-damage/run_tests.py review
+.\.venv\Scripts\python.exe analysis/phase7f2-organic-basic-attack/run_tests.py review
 .\.venv\Scripts\python.exe -m server.persistence.dev_db stop
 ```
 
@@ -156,7 +185,8 @@ movement is implemented; dynamic buildings, flight and arbitrary radii need new 
 |move|Owned489, native-derived collision, intro layers, fountain speed, full12 idle policy|180s|
 |paired runner|Exactly two independent real guests, same map, owned11/12 and bidirectional fanout|180s primary; deliberate peer closure at135.5s in accepted proof|
 
-Opcode489 is direction/release intent; the server owns position. Opcode12 sends
+Movement uses owned489 direction/release intent; the bounded attack forms are above.
+The server owns position. Opcode12 sends
 first full, all moving frames including held walls, one stop, then silence while
 stopped. Catch-up executes at most five recent frames, drops older movement time,
 advances the logical clock and emits at most one overdue235. The15Hz combined

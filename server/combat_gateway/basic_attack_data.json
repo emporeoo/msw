@@ -1,0 +1,59 @@
+{
+  "hero_id": 1001,
+  "level": 1,
+  "faction": 1,
+  "model_id": 1100101,
+  "spell_id": 100101,
+  "spell_type": 1,
+  "atk_type": 0,
+  "attack_damage": 100.0,
+  "attack_speed": 1.0010000000000001,
+  "distance": 25.0,
+  "damage_type": 1,
+  "bonus_source": 20,
+  "power": 1,
+  "animations": {
+    "attack1": {
+      "start": 0,
+      "hit": 201,
+      "turn": 270,
+      "pturn": 250,
+      "break": 300,
+      "end": 1000
+    },
+    "attack2": {
+      "start": 0,
+      "hit": 202,
+      "pturn": 251,
+      "break": 301,
+      "end": 1000
+    },
+    "attack3": {
+      "start": 0,
+      "hit": 195,
+      "pturn": 200,
+      "break": 300,
+      "end": 1000
+    }
+  },
+  "hit_fx_count": 2,
+  "model_radius": 2.5,
+  "armor": 0,
+  "defaults": {
+    "atk_damage_ratio": 0.0,
+    "phy_damage_ratio": 0.0,
+    "all_damage_ratio": 1.0,
+    "pene_phy": 0,
+    "pene_phy_percent": 1.0,
+    "pene_extra_phy_percent": 0.0,
+    "crit": 0,
+    "atk_vamp": 0,
+    "damage_reduce": 1.0,
+    "atk_damage_reduce": 1.0,
+    "phy_damage_reduce": 1.0,
+    "atk_block": 0,
+    "phy_damage_enhance": 0,
+    "all_damage_enhance": 0
+  },
+  "secondary_exclusion_radius": 85.0
+}

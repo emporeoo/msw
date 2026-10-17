@@ -126,6 +126,7 @@ class StaticWorld:
         elif self.combat is None:
             from .combat_damage import CombatDamage
             self.combat = CombatDamage(self.heroes, humans, self.lifecycle.guids)
+        self.combat.attacks.world = self.lifecycle
         return self.combat
 
     def snapshot(self):

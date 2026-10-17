@@ -74,6 +74,7 @@ class GameplayStart:
         self.sync = Sync.create(session)
         if movement:
             self.movement = Movement.create(session, mapper_assets)
+            session.startup.world.combat.attacks.bind_owner(self.movement)
             if mapper_assets is not None:
                 self.mapper_assets = mapper_assets
                 self.intro_layers = IntroLayers()
@@ -113,7 +114,14 @@ class GameplayStart:
                             msgpack.ExtType(43,str(hero['guid']).encode()), layer, x, z, 4)))
             if self.movement is not None:
                 frame_ms = self.loop.start_ms + startup.total_tick
-                frame = self.movement.update(delta_ms, frame_ms, self.wall_start_ms + startup.total_tick)
+                shared = getattr(hall, 'shared_match', None)
+                if shared is None:
+                    frame = startup.world.combat.attacks.update_movement(
+                        self.movement, delta_ms, frame_ms, self.wall_start_ms + startup.total_tick)
+                else:
+                    with shared.lock:
+                        frame = startup.world.combat.attacks.update_movement(
+                            self.movement, delta_ms, frame_ms, self.wall_start_ms + startup.total_tick)
                 if frame is not None:
                     frames.append(('NotifyPosToAllList', frame))
                 if self.fountain is not None:
@@ -126,20 +134,20 @@ class GameplayStart:
                         hero['layer'] = self.intro_layers.layer
                 shared = getattr(hall, 'shared_match', None)
                 if shared is not None:
-                    shared.update_lifecycle(startup.total_tick, heroes)
+                    shared.update_lifecycle(startup.total_tick, heroes, delta_ms=delta_ms)
                 else:
                     if self.movement is not None:
                         hero = next(h for h in heroes if h['guid'] == self.movement.unit_guid)
                         hero.update(x=self.movement.x, z=self.movement.z)
                     lifecycle.advance(startup.total_tick, heroes)
                     if startup.world.combat is not None:
-                        startup.world.combat.advance(startup.total_tick, heroes)
+                        startup.world.combat.advance(startup.total_tick, heroes, delta_ms=delta_ms)
                 faction = next(a.faction for a in startup.actors.values() if a.member_guid == session.member_guid)
                 self.lifecycle_cursor, events = lifecycle.frames_since(self.lifecycle_cursor, faction)
                 frames.extend(events)
                 combat = startup.world.combat
                 if combat is not None:
-                    self.combat_cursor, events = combat.frames_since(self.combat_cursor)
+                    self.combat_cursor, events = combat.frames_since(self.combat_cursor, faction)
                     frames.extend(events)
             frame = self.sync.update(delta_ms, startup.total_tick, startup.multi_tick_times)
             if frame is not None:
@@ -152,7 +160,13 @@ class GameplayStart:
             raise ValueError('gameplay requests require an active loop')
         request, response = self.sync.receive(frame, session)
         if request is None and self.movement is not None:
+            from .attack_input import receive
+            combat = session.startup.world.combat
+            request = receive(frame, self.movement, combat)
+        if request is None and self.movement is not None:
             request = self.movement.receive(frame, time.monotonic_ns() // 1000000)
+            if request and request.get('applied') and request.get('action') == 1:
+                combat.attacks.enqueue(self.movement, 'move')
         return request, response
 
     def snapshot(self, session):
