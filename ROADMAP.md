@@ -10,7 +10,7 @@ longer versions of this file are in git history (up to commit `e416173`).
 | Milestone | Status |
 |---|---|
 | 7D-2 building removal lifecycle | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
-| 7E-1 combat-entity lifecycle without collision mutation | **Next, proposed** |
+| 7E-1 combat-entity lifecycle without collision mutation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 
 7D-2 outcome (Success A): tower/base/static footprints persist through death/release and are
 removed only at match teardown; building release is sight-only at the mapper (`SetDisableQuery`
@@ -18,6 +18,12 @@ is called by Python but is a native no-op on buildings); the only authentic runt
 tower cure 4999 (`MAP_CURE` 73, r0), is collision-neutral. See
 [REPORT](analysis/phase7d2-removal-lifecycle/REPORT.md) and
 [FINAL_REVIEW](analysis/phase7d2-removal-lifecycle/FINAL_REVIEW.md).
+
+7E-1 adds all 36 delay-show placements, six ordinary cure-4999 spawns, spell-conditional
+cure clearing and sight-only static release. Two one-client mechanism attempts are
+recorded; the second verifies client mapper effects without collision change. It does
+not add damage or healing. See [REPORT](analysis/phase7e1-combat-entity-lifecycle/REPORT.md)
+and [REVIEW_PACKAGE](analysis/phase7e1-combat-entity-lifecycle/REVIEW_PACKAGE.md).
 
 ## Completed milestones
 
@@ -35,19 +41,25 @@ tower cure 4999 (`MAP_CURE` 73, r0), is collision-neutral. See
 | 7C-9 | Complete | Native-exact static collision; two real clients in one match | `analysis/phase7c9-collision-replication/` |
 | 7D-1 | Closed (`e416173`) | Development-only dynamic obstacle mechanism (building 27 remove/restore) | `analysis/phase7d1-dynamic-collision/` |
 | 7D-2 | Complete/reviewed | Real removal lifecycle: static persistence, collision-neutral cure | `analysis/phase7d2-removal-lifecycle/` |
+| 7E-1 | Complete/reviewed | Delay-show, six cures, conditional clear, collision-neutral release | `analysis/phase7e1-combat-entity-lifecycle/` |
 
-## Next proposed milestone: 7E-1
+## 7E-1 scope (complete, reviewed)
 
-Bounded, with no collision mutation and no broad damage engine:
+[FINAL_REVIEW](analysis/phase7e1-combat-entity-lifecycle/FINAL_REVIEW.md). Implemented scope,
+with no collision mutation or broad damage engine:
 
-- [ ] Delay-show for all 36 placements with `delay_show_time` (skipped in autocard mode): 350 to all,
+- [x] Delay-show for all 36 placements with `delay_show_time` (skipped in autocard mode): 350 to all,
       351 per faction (an early enemy-hero trigger informs only that faction).
-- [ ] Six cure-4999 spawns (245), only for the six tier-1 631 towers. Collision-neutral.
-- [ ] Sight-only building release under `building_lifecycle` (footprints kept; targetability from
+- [x] Six cure-4999 spawns (245), only for the six tier-1 631 towers. Collision-neutral.
+- [x] Sight-only building release under `building_lifecycle` (footprints kept; targetability from
       Python/unit state), wired only with an explicitly scoped, source-backed death trigger.
-- [ ] Cure clear only via the source path (`OnBuildingDie` with a tower spell, then `ClearTowerCure`).
-- [ ] Handle tower orientation 0 explicitly and fail closed.
-- [ ] Carry the N1, F2, F4 and UDP/KCP gates.
+- [x] Cure clear only via the source path (`OnBuildingDie` with a tower spell, then `ClearTowerCure`).
+- [x] Handle tower orientation 0 explicitly and fail closed.
+- [x] Carry the N1, F2, F4 and UDP/KCP gates.
+
+Early-trigger/opposite-faction delivery remains source/test-only; exact native trigger
+boundary and external scheduler tie order are UNKNOWN. The next milestone is not yet
+scoped; the owner defines it. No later phase is started.
 
 Before any authentic collision-changing runtime object (hero-skill summon door 68, OBB): align D1/D2/D3,
 add OBB native differentials, bind a fresh registry per match.

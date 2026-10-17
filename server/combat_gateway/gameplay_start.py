@@ -25,6 +25,7 @@ class GameplayStart:
     mapper_assets: object = None
     intro_layers: object = None
     fountain: object = None
+    lifecycle_cursor: int = 0
 
     def check_owner(self, session, hall):
         session.startup.check_playing(session, hall)
@@ -114,6 +115,20 @@ class GameplayStart:
                     frames.append(('NotifyPosToAllList', frame))
                 if self.fountain is not None:
                     frames.extend(self.fountain.update(self.movement, startup.total_tick))
+            lifecycle = startup.world.lifecycle if self.movement is not None else None
+            if lifecycle is not None:
+                heroes = [dict(h) for h in startup.world.heroes]
+                shared = getattr(hall, 'shared_match', None)
+                if shared is not None:
+                    shared.update_lifecycle(startup.total_tick, heroes)
+                else:
+                    if self.movement is not None:
+                        hero = next(h for h in heroes if h['guid'] == self.movement.unit_guid)
+                        hero.update(x=self.movement.x, z=self.movement.z)
+                    lifecycle.advance(startup.total_tick, heroes)
+                faction = next(a.faction for a in startup.actors.values() if a.member_guid == session.member_guid)
+                self.lifecycle_cursor, events = lifecycle.frames_since(self.lifecycle_cursor, faction)
+                frames.extend(events)
             frame = self.sync.update(delta_ms, startup.total_tick, startup.multi_tick_times)
             if frame is not None:
                 frames.append(('NotifyTickTimeSync', frame))
@@ -136,7 +151,9 @@ class GameplayStart:
                     in_well=self.fountain.in_well if self.fountain else None,
                     current_tick=session.startup.current_tick, total_tick=session.startup.total_tick,
                     sync=self.sync.snapshot() if self.sync else None,
-                    movement=self.movement.snapshot() if self.movement else None, persisted=False)
+                    movement=self.movement.snapshot() if self.movement else None,
+                    building_lifecycle=session.startup.world.lifecycle.snapshot()
+                        if session.startup.world.lifecycle else None, persisted=False)
 
     def close(self):
         self.sent = self.post_start_sent = False
@@ -148,3 +165,4 @@ class GameplayStart:
         self.loop = self.sync = None
         self.mapper_assets = self.intro_layers = None
         self.fountain = None
+        self.lifecycle_cursor = 0

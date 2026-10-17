@@ -1,0 +1,83 @@
+{
+  "source_inventory": {
+    "placements": 42,
+    "delayed": 36,
+    "delayed_subtypes": {
+      "633": 6,
+      "632": 6,
+      "631": 6,
+      "66": 18
+    },
+    "distances": [
+      800
+    ],
+    "cure_towers": [
+      3,
+      4,
+      10,
+      11,
+      17,
+      18
+    ],
+    "zero_facing_delayed": [
+      8,
+      9,
+      35,
+      36
+    ]
+  },
+  "same_tick": {
+    "audience": [
+      1,
+      2
+    ],
+    "f1": [
+      351,
+      245
+    ],
+    "f2": [
+      351,
+      245
+    ]
+  },
+  "trigger_then_timer": {
+    "audience": [
+      2,
+      1
+    ],
+    "f1": [
+      245,
+      351
+    ],
+    "f2": [
+      351,
+      245
+    ]
+  },
+  "delayed_cursor_identical": true,
+  "faction_isolation": {
+    "f1_351": 36,
+    "f2_351": 36,
+    "broadcast_351": 0
+  },
+  "death_before_delay": {
+    "cure_created": false,
+    "stop_351_after_death": 2,
+    "spell_entry_left": false
+  },
+  "spell_hook": {
+    "first_kill": true,
+    "repeat_kill": false,
+    "reregister_dead": "rejected",
+    "spells_after_close": 0
+  },
+  "paired": {
+    "peer_position_trigger_audience": [
+      2
+    ],
+    "survivor_open": true,
+    "survivor_cures": 6,
+    "closed_after_last": true,
+    "match_cleared": true
+  }
+}

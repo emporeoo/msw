@@ -1,47 +1,65 @@
-# Bounded collision-aware movement and two-client replication
+# Bounded combat startup, movement and entity lifecycle
 
-## Phase 7D-2 complete and reviewed: building removal lifecycle (Success A)
+## Phase 7E-1: complete, independently reviewed
 
-Read the [report](../../analysis/phase7d2-removal-lifecycle/REPORT.md), the
-[review package](../../analysis/phase7d2-removal-lifecycle/REVIEW_PACKAGE.md) and the
-[final review](../../analysis/phase7d2-removal-lifecycle/FINAL_REVIEW.md). Current status
-lives in [HANDOFF.md](../../HANDOFF.md).
+Read the [report](../../analysis/phase7e1-combat-entity-lifecycle/REPORT.md),
+[review package](../../analysis/phase7e1-combat-entity-lifecycle/REVIEW_PACKAGE.md) and
+[ordering contract](../../analysis/phase7e1-combat-entity-lifecycle/notification_order.md).
+Current state and test totals live in [HANDOFF.md](../../HANDOFF.md).
 
-**Towers, bases, doors, flags and wells keep their collision through death.** Release is
-sight-only at the mapper (`SetDisableQuery` is called by Python but is a native no-op on
-buildings), on the server and in the client's `NotifyUnitDie` PostNotify mirror.
-Dead-building targetability is Python/unit state. Only `mapper.Terminate` at match teardown removes footprints.
+The ordinary **move** stage now drives the source-backed building lifecycle:
 
-The exact ARM64 caller cross-reference finds no native-only gameplay remover. A
-`game::Building` is deleted only by `RemoveBuilding`, whose only caller is Python
-`unitReleaseForMapper` for 68/35/74/73, or by global teardown.
+- 350 metadata for all 36 delayed placements, followed by **per-faction 351**. An early
+  hostile hero informs only its faction; timer completion informs the remaining factions
+  plus the owner. Autocard skips the source construction/delay path.
+- Ordinary 245 creates cure 4999 only for the six subtype-631 towers, 20 units behind
+  each tower. Radius is zero. Zero orientation is rejected without a source-backed
+  visual hero fallback; all six current towers have nonzero orientation.
+- A tower-spell ownership entry is required for cure clearing. The nested sequence is
+  248(cure), 362, 248(tower), then the 249 list removals next scheduler tick. Death
+  without a spell leaves the cure; in source a tower's started attack spell normally
+  holds the entry (INFERRED), so a future damage caller must populate this hook.
+  No ClearAllTowerCure runtime call is added.
+- Building release zeroes sight in the transient mapper registry. Python SetDisableQuery
+  is a native building no-op; targetability is unit state. There is no mapper
+  query-disabled building field. Static registrations and footprints remain until
+  teardown. Cure removal deletes its radius-zero registration without changing grids.
 
-The only authentic runtime add/remove in this map is the tower cure: unit 4999,
-`MAP_CURE` 73, radius 0, spawned behind each tier-1 delay-show tower. The native probe
-proves it collision-neutral: 0 cells in either faction, and identical movement.
+The lifecycle is match-owned, including one shared instance for the bounded paired
+match, with independent faction-filtered cursors. It adds no SQL state. The existing
+**sync** diagnostic remains clock-only. Native trigger boundary/tie ordering and full
+fog/AOI are not claimed; see [unresolved](../../analysis/phase7e1-combat-entity-lifecycle/unresolved.md).
 
-Native removal never resets unit traces. The current server's reset on every revision
-(D1), its lazy stopped-unit correction (D2) and unmodelled target-bound movement end (D3)
-differ from native only under the development mutation mechanism.
-
-`building_lifecycle.py` is the source/native release contract: a world is mutated only
-for a listed subtype with radius > 0. It has no runtime caller yet. No existing
-production file changed.
-
-Final suite: 343 run, 342 pass plus 1 intentional expected failure.
+Normal play still has no damage, attacks, healing, tower targeting or skill engine.
+`BuildingEntities.kill_tower` is the common lifecycle entry point for a future damage
+caller. Only the explicitly opted-in analysis gateway invokes it in this phase:
 
 ```powershell
-.\.venv\Scripts\python.exe analysis/phase7d2-removal-lifecycle/run_tests.py review
+.\.venv\Scripts\python.exe analysis/phase7e1-combat-entity-lifecycle/run_live.py --prove-lifecycle --out analysis/phase7e1-combat-entity-lifecycle/private/new-attempt
 ```
 
-Start PostgreSQL first (see [persistence](../persistence/README.md)). Without a label the
-runner writes the accepted `tests.json`; use a label such as `review` for reruns.
+This is a **mechanism proof**, using the retained client and normal reversible backup,
+observer staging and restoration. It is not a general gameplay/death command. The
+[review package](../../analysis/phase7e1-combat-entity-lifecycle/REVIEW_PACKAGE.md) describes
+its exact tower/spell/time bounds and evidence limits. Raw attempts must stay private.
 
-**Next:** Phase 7E-1, a bounded combat-entity lifecycle without collision mutation
-(delay-show for the 36 placements, six tier-1 cure spawns, sight-only building release);
-scope is in [ROADMAP.md](../../ROADMAP.md). Before any hero-skill summon door (68, OBB)
-mutates collision, align D1, D2 and D3, add OBB native differentials, and bind a
-per-match registry.
+Current full suite, with retained PostgreSQL data:
+
+```powershell
+.\.venv\Scripts\python.exe -m server.persistence.dev_db start
+.\.venv\Scripts\python.exe analysis/phase7e1-combat-entity-lifecycle/run_tests.py review
+.\.venv\Scripts\python.exe -m server.persistence.dev_db stop
+```
+
+Stop the cluster only if it was stopped before your work. Never reset it. A label writes
+an independent rerun record; no label writes this phase's accepted tests.json. Do not
+run an older phase runner. Native probes and live runs are separate evidence tiers.
+
+Static persistence and radius-zero collision neutrality retain the accepted
+[7D-2 evidence](../../analysis/phase7d2-removal-lifecycle/REPORT.md). Collision/movement
+implementations and D1/D2/D3 are unchanged. Before any authentic collision-changing
+summon door 68: align those deviations, add native OBB differentials and bind a fresh
+per-match dynamic registry. No later milestone is started here.
 
 ## Historical Phase 7D-1: dynamic building collision
 

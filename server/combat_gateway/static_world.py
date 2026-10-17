@@ -35,6 +35,8 @@ class StaticWorld:
     grasses: list = field(default_factory=list)
     buildings_initialized: bool = False
     grasses_initialized: bool = False
+    lifecycle: object = None
+    shared_lifecycle: bool = False
 
     @classmethod
     def create(cls, session, hall):
@@ -75,20 +77,28 @@ class StaticWorld:
         self.heroes = records
         return frames
 
-    def create_buildings(self, session, hall):
+    def create_buildings(self, session, hall, *, is_autocard=False):
         self.check_owner(session, hall)
         if len(self.heroes) != 10 or self.buildings_initialized:
             raise ValueError('building construction must follow ten heroes exactly once')
-        frames, delays = [], []
+        if is_autocard:
+            self.buildings_initialized = True
+            return []
+        frames = []
         for i, proto in enumerate(DATA['buildings']):
             record = dict(guid=21 + i, unit_id=proto['unit_id'], faction=proto['faction'], actor_guid=0,
                           x=round(float(proto['pos'][0]), 2), z=round(float(proto['pos'][2]), 2),
                           yaw=round(-math.radians(proto.get('facing', 0)), 2), map_building_id=proto['id'])
             self.buildings.append(record)
             frames.append(('NotifyCreateUnit', unit_frame(record)))
-            if proto.get('delay_show_time'):
-                delays.append((record['guid'], proto['delay_show_time'] * 1000))
-        frames.append(('NotifyBuildingStartDelayShow', notify_frame(delays, 350)))
+        from .building_entities import BuildingEntities
+        shared = getattr(hall, 'shared_match', None)
+        if shared is None:
+            self.lifecycle = BuildingEntities(self.buildings, DATA['buildings'], now=session.startup.total_tick)
+        else:
+            self.lifecycle = shared.bind_building_entities(self.buildings, DATA['buildings'])
+            self.shared_lifecycle = True
+        frames.append(('NotifyBuildingStartDelayShow', self.lifecycle.start_frame()))
         self.buildings_initialized = True
         return frames
 
@@ -106,9 +116,13 @@ class StaticWorld:
     def snapshot(self):
         return dict(heroes=self.heroes, buildings=self.buildings, system_grass_count=len(self.grasses),
                     buildings_initialized=self.buildings_initialized, grasses_initialized=self.grasses_initialized,
-                    static_grass_source='client installed mapper; no server notification', persisted=False)
+                    static_grass_source='client installed mapper; no server notification',
+                    lifecycle=self.lifecycle.snapshot() if self.lifecycle else None, persisted=False)
 
     def close(self):
+        if self.lifecycle is not None and not self.shared_lifecycle:
+            self.lifecycle.close()
+        self.lifecycle = None
         self.heroes.clear()
         self.buildings.clear()
         self.grasses.clear()

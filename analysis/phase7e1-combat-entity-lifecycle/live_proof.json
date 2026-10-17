@@ -1,0 +1,178 @@
+{
+  "verdict": "bounded-complete",
+  "attempts": [
+    {
+      "attempt": "attempt1",
+      "traffic_origin": "live-client",
+      "client_count": 1,
+      "damage_gameplay": false,
+      "mechanism_only": true,
+      "metadata_350_count": 36,
+      "received_351_count": 36,
+      "ordinary_245_cures": [
+        {
+          "guid": 66,
+          "unit_id": 4999,
+          "faction": 1,
+          "x": -125.13999938964844,
+          "z": -95.13999938964844,
+          "yaw": -5.5
+        },
+        {
+          "guid": 67,
+          "unit_id": 4999,
+          "faction": 2,
+          "x": 125.13999938964844,
+          "z": 95.13999938964844,
+          "yaw": -2.359999895095825
+        },
+        {
+          "guid": 68,
+          "unit_id": 4999,
+          "faction": 1,
+          "x": -469.1400146484375,
+          "z": 225.55999755859375,
+          "yaw": -5.5
+        },
+        {
+          "guid": 69,
+          "unit_id": 4999,
+          "faction": 2,
+          "x": -225.55999755859375,
+          "z": 469.1400146484375,
+          "yaw": -2.359999895095825
+        },
+        {
+          "guid": 70,
+          "unit_id": 4999,
+          "faction": 1,
+          "x": 225.55999755859375,
+          "z": -469.1400146484375,
+          "yaw": -5.5
+        },
+        {
+          "guid": 71,
+          "unit_id": 4999,
+          "faction": 2,
+          "x": 469.1400146484375,
+          "z": -225.55999755859375,
+          "yaw": -2.359999895095825
+        }
+      ],
+      "death_notification_order": [
+        248,
+        362,
+        248,
+        249,
+        249,
+        248,
+        249
+      ],
+      "receiver_tracebacks": 0,
+      "malformed_or_protocol_errors": 0,
+      "custom_observer_samples": 0,
+      "server_masks_identical": true,
+      "tower37_spell_present": true,
+      "tower38_spell_absent": true,
+      "limitation": "custom observer replaced during connection fallback; standard receiver only"
+    },
+    {
+      "attempt": "attempt2",
+      "traffic_origin": "live-client",
+      "client_count": 1,
+      "damage_gameplay": false,
+      "mechanism_only": true,
+      "metadata_350_count": 36,
+      "received_351_count": 36,
+      "ordinary_245_cures": [
+        {
+          "guid": 66,
+          "unit_id": 4999,
+          "faction": 1,
+          "x": -125.13999938964844,
+          "z": -95.13999938964844,
+          "yaw": -5.5
+        },
+        {
+          "guid": 67,
+          "unit_id": 4999,
+          "faction": 2,
+          "x": 125.13999938964844,
+          "z": 95.13999938964844,
+          "yaw": -2.359999895095825
+        },
+        {
+          "guid": 68,
+          "unit_id": 4999,
+          "faction": 1,
+          "x": -469.1400146484375,
+          "z": 225.55999755859375,
+          "yaw": -5.5
+        },
+        {
+          "guid": 69,
+          "unit_id": 4999,
+          "faction": 2,
+          "x": -225.55999755859375,
+          "z": 469.1400146484375,
+          "yaw": -2.359999895095825
+        },
+        {
+          "guid": 70,
+          "unit_id": 4999,
+          "faction": 1,
+          "x": 225.55999755859375,
+          "z": -469.1400146484375,
+          "yaw": -5.5
+        },
+        {
+          "guid": 71,
+          "unit_id": 4999,
+          "faction": 2,
+          "x": 469.1400146484375,
+          "z": -225.55999755859375,
+          "yaw": -2.359999895095825
+        }
+      ],
+      "death_notification_order": [
+        248,
+        362,
+        248,
+        249,
+        249,
+        248,
+        249
+      ],
+      "receiver_tracebacks": 0,
+      "malformed_or_protocol_errors": 0,
+      "custom_observer_samples": 50,
+      "server_masks_identical": true,
+      "tower37_spell_present": true,
+      "tower38_spell_absent": true,
+      "client_peak_cures": 6,
+      "six_cures_registered_radius_zero": true,
+      "six_cure_models_created": true,
+      "final_client_cure_count": 5,
+      "cure37_mapper_and_unit_removed": true,
+      "cure38_retained_without_spell": true,
+      "released_tower_mapper_objects_retained": true,
+      "client_collision_window_cells": 361,
+      "client_blocked_cells": 98,
+      "client_collision_window_identical": true,
+      "tower37_center_blocked_after_release": true,
+      "custom_observer_errors": 0
+    }
+  ],
+  "source_and_test_only": [
+    "early enemy-hero trigger audience",
+    "opposite-faction 351 routing",
+    "autocard skip",
+    "orientation-zero rejection/fallback"
+  ],
+  "not_live_proven": [
+    "authentic damage",
+    "hero movement crossing the cure positions",
+    "native proximity boundary and same-deadline scheduler order",
+    "original dedicated server"
+  ]
+}

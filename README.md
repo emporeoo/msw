@@ -21,13 +21,14 @@ Established so far, at a high level:
   a PvE map, synchronizes movement over TCP, reproduces native static collision exactly,
   and has a development-only dynamic-obstacle mechanism. Two real clients have been shown
   in one match.
-- **Building lifecycle (Phase 7D-2).** Tower and base collision persists through death;
-  the only authentic runtime add/remove in the current map (tower cure) is
-  collision-neutral.
+- **Building/entity lifecycle.** Tower and base collision persists through death.
+  The runtime models delayed building visibility and six collision-neutral tower cures;
+  an opt-in development lifecycle trigger exercises conditional cure clearing and
+  sight-only building release through the original client's ordinary unit notifications.
 
 There is still no damage, skill or full match engine. The original dedicated server is
 unavailable, so server behaviour is reconstructed from the client and its native library.
-The current technical state and the next milestone (Phase 7E-1) are in HANDOFF.md and
+The current technical state and the next bounded action are in HANDOFF.md and
 ROADMAP.md.
 
 This repository contains research notes, original tooling, and replacement-server work. Proprietary game binaries, assets, and bulk recovered game source are not distributed here.

@@ -35,8 +35,9 @@ canonical documents:
 - **Login/hall service:** [server/dev_gateway](server/dev_gateway/README.md).
 - **Persistence:** a local project PostgreSQL cluster ([server/persistence](server/persistence/README.md)).
 - **Combat service:** [server/combat_gateway](server/combat_gateway/README.md). It covers
-  bootstrap, TCP movement sync, native-exact static collision and a development-only
-  dynamic-obstacle registry.
+  bootstrap, TCP movement sync, native-exact static collision, a match-owned transient
+  building/cure lifecycle and a development-only dynamic-obstacle registry. The entity
+  lifecycle is collision-neutral and adds no SQL state.
 - **Status and next milestone:** [HANDOFF.md](HANDOFF.md) and [ROADMAP.md](ROADMAP.md).
 
 ## Decisions still open
@@ -46,7 +47,8 @@ Resolved items are marked; see HANDOFF.md for the evidence.
 - Which client build and platform are the initial compatibility target? *Resolved: the
   installed Android ARM64 build.*
 - What is the first playable slice? *In progress: login → hall → vs-computer PvE match
-  with movement and collision; combat entities are next (Phase 7E-1).*
+  with movement, collision and bounded building/cure lifecycle. Combat systems remain
+  unimplemented; current scope and review state are in HANDOFF.md.*
 - Does the client permit a configurable local endpoint, or will local patching / runtime
   instrumentation be required? *Resolved for development: reversible device overlays.*
 - Which services are required for the selected slice? *Partly resolved: login/hall and

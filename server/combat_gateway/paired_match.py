@@ -29,6 +29,30 @@ class PairedMatch:
         self.finished_loading = set()
         self.roster = None
         self.select_ms = self.prepare_ms = self.gameplay_ms = self.wall_ms = None
+        self.building_entities = None
+
+    def bind_building_entities(self, buildings, placements):
+        from .building_entities import BuildingEntities
+        with self.lock:
+            if self.building_entities is None:
+                self.building_entities = BuildingEntities(buildings, placements)
+            elif buildings != [dict((k, v) for k, v in b.items() if k != 'is_dead')
+                               for b in self.building_entities.units.values()]:
+                raise ValueError('peer building startup differs from match lifecycle')
+            return self.building_entities
+
+    def update_lifecycle(self, tick, heroes):
+        with self.lock:
+            positions = {}
+            for gateway in self.gateways.values():
+                session = gateway.sessions.current
+                movement = session.gameplay.movement if session and session.gameplay else None
+                if movement is not None:
+                    positions[movement.unit_guid] = (movement.x, movement.z)
+            for hero in heroes:
+                if hero['guid'] in positions:
+                    hero['x'], hero['z'] = positions[hero['guid']]
+            self.building_entities.advance(tick, heroes)
 
     @property
     def member_guids(self):
@@ -204,6 +228,9 @@ class PairedMatch:
             self.gateways.pop(entity)
             self.pending.pop(entity,None)
             self.failed.discard(entity)
+            if not self.gateways and self.building_entities is not None:
+                self.building_entities.close()
+                self.building_entities = None
             if session is not None and session.gameplay is not None and session.gameplay.movement is not None:
                 movement = session.gameplay.movement
                 wall = self.wall_ms + time.monotonic_ns()//1000000-self.gameplay_ms
