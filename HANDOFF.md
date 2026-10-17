@@ -7,23 +7,25 @@ Milestones: [ROADMAP.md](ROADMAP.md). Detailed evidence belongs in `analysis/<ph
 
 ## 1. Current status
 
-**Phase 7E-1 is complete and independently reviewed: SOUND WITH REQUIRED FIXES
-(documentation-only, applied).** It adds combat-entity lifecycle without collision
-mutation. Production code needed no change. [FINAL_REVIEW](analysis/phase7e1-combat-entity-lifecycle/FINAL_REVIEW.md).
-Phase 7D-2 is complete/reviewed in baseline commit `64b6525`.
+**Phase 7F-1 is complete and independently reviewed: SOUND WITH REQUIRED FIXES
+(documentation-only, applied).** It adds controlled authoritative direct damage to one
+stationary 4039 soldier: HP 1226/1126/1026/0, ordinary death and next-tick deletion, and
++38 gold/+52 EXP once, retained by later 235s. Production code needed no review change.
+[FINAL_REVIEW](analysis/phase7f1-direct-damage/FINAL_REVIEW.md). 7E-1 is committed as
+`20fa26e`; 7F-1 is uncommitted.
 
-**Next action:** owner decides on committing 7E-1, then scopes the next bounded milestone.
-No later implementation milestone is scoped. No commit or push was performed.
+**Next action:** owner decides on committing 7F-1, after confirming the unrelated
+`.gitignore` edit (review NB-5), then scopes the next bounded milestone. No later
+implementation milestone has started.
 
-7E-1: [REPORT](analysis/phase7e1-combat-entity-lifecycle/REPORT.md),
-[ordering](analysis/phase7e1-combat-entity-lifecycle/notification_order.md),
-[live proof](analysis/phase7e1-combat-entity-lifecycle/live_proof.json),
-[unresolved](analysis/phase7e1-combat-entity-lifecycle/unresolved.md).
+7F-1: [REPORT](analysis/phase7f1-direct-damage/REPORT.md),
+[packets](analysis/phase7f1-direct-damage/notification_order.md),
+[live proof](analysis/phase7f1-direct-damage/live_proof.json),
+[unresolved](analysis/phase7f1-direct-damage/unresolved.md).
 
-Latest full suite: **374 run, 373 pass, one intentional N1 expected failure**;
-254 combat, 101 dev, 19 real PostgreSQL. All 37 earlier test/fixture files and the
-historical 29/22/36 source pin sets are unchanged. 31 new tests; 17 recovered-source
-and seven data/reader locks.
+Latest full suite: **418 run, 417 pass, one intentional N1 expected failure**;
+298 combat, 101 dev, 19 real PostgreSQL. 44 new tests; 53 inherited test, 54
+recovered-source and four data/reader locks.
 
 ## 2. What works in the bounded development flow
 
@@ -35,9 +37,13 @@ and seven data/reader locks.
 - **7E-1 entity lifecycle in the move path:** all 36 delay-show placements, six tier-1
   cure spawns, conditional cure clear and sight-only static building release.
 - Development-only dynamic-obstacle mechanism from 7D-1 remains separate.
+- **7F-1 controlled direct damage:** match-owned `CombatDamage` and one shared runtime GUID
+  allocator (cures 66–71, then the target). Source-backed type-7 actions with fail-closed
+  guards, signed overkill, 252/253 flush, one 258/248, a next-tick 249, and rewards read
+  by 235. Only the opt-in analysis driver creates the fixture.
 
-There is no attack/damage, healing, skill, minion/jungle combat, tower targeting,
-respawn, objective, game-over or results engine.
+There is no organic attack input, attack formula, healing, skill, minion AI or wave,
+tower targeting, hero death or respawn, objective, game-over or results engine.
 
 ## 3. Current lifecycle contract
 
@@ -65,7 +71,14 @@ respawn, objective, game-over or results engine.
 
 ## 4. Evidence limits and latest live result
 
-**CONFIRMED:** two attempts with one retained client. The corrected second observer
+**7F-1 CONFIRMED:** attempt 3 with one retained client. The original client shows
+target 72 with HP 1226/1126/1026/0, a visibly shrinking bar, the death animation, +38
+and HUD gold 338. The client observer shows EXP 52/52, 249 after 248, and reward
+retention in later 235s. **UNKNOWN:** native radius 4 vs input 3; the attempt-2-only
+initial-position offset; organic attacks; dedicated-server parity. See the 7F-1
+[unresolved](analysis/phase7f1-direct-damage/unresolved.md).
+
+**7E-1 CONFIRMED:** two attempts with one retained client. The corrected second observer
 captured 50 snapshots, six cure models/radius-zero native registrations, cure removal
 with tower-37 spell and retention without tower-38 spell. Both released tower mapper
 objects remained. The 361-cell client window (98 blocked samples) and all four server
@@ -93,7 +106,7 @@ its layer-3 positive control was non-discriminating. No new native probe was run
   data retained. Never reset. [Operations](server/persistence/README.md).
 - **Gateways:** hall 22104, combat 22105. Client/proof/gateway processes stopped;
   22104/22105/22114/22115/55432 free. Secret audit clean. Masters unmodified.
-- **Tests:** `.venv\Scripts\python.exe analysis/phase7e1-combat-entity-lifecycle/run_tests.py review`.
+- **Tests:** `.venv\Scripts\python.exe analysis/phase7f1-direct-damage/run_tests.py review`.
   Start PostgreSQL first, retain its initial running/stopped state afterwards. Use a
   label for reruns. Do not run an older phase runner.
 - [Hall operations](server/dev_gateway/README.md), [combat operations](server/combat_gateway/README.md).
@@ -112,5 +125,8 @@ its layer-3 positive control was non-discriminating. No new native probe was run
   are also required then. No such object is introduced in 7E-1.
 - Full fog/AOI, arbitrary geometry/radii and concurrent production matches remain unproven.
 
-7E-1 review is done; the next milestone awaits owner scoping. Detailed older history
+- 7F-1 hardening (review NB-1): make the drain-time reward recheck fail closed without
+  dropping the death, before any non-scheduler damage caller is added.
+
+7F-1 review is done; the next milestone awaits owner scoping. Detailed older history
 stays in each phase report and git.

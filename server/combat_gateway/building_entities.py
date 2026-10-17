@@ -10,6 +10,7 @@ import msgpack
 
 from .building_lifecycle import BUILDING, cure_position, match_placements, release, tower_cure_positions
 from .hero_select import notify_frame
+from .runtime_guids import RuntimeGuids
 
 DATA = json.loads(Path(__file__).with_name('lifecycle_data.json').read_text())
 TOWERS = frozenset((631, 632, 633))
@@ -20,7 +21,7 @@ def unit_ref(guid):
 
 
 class BuildingEntities:
-    def __init__(self, buildings, placements, *, now=0, is_autocard=False):
+    def __init__(self, buildings, placements, *, now=0, is_autocard=False, guids=None):
         catalog = DATA['buildings']
         matched = match_placements(catalog, placements)
         tower_cure_positions(catalog, placements)
@@ -50,8 +51,7 @@ class BuildingEntities:
         self.events = []
         self.pending_delete = []
         self.effects = []
-        # 1..65 belong to the accepted actor/hero/building/helper startup namespace.
-        self.next_guid = 66
+        self.guids = guids if guids is not None else RuntimeGuids()
         self.tick = now
         self.closed = False
 
@@ -69,7 +69,7 @@ class BuildingEntities:
             return
         position = cure_position(self.mapper_buildings[tower_id])
         from .static_world import unit_frame
-        guid = self.next_guid
+        guid = self.guids.allocate()
         record = dict(guid=guid, unit_id=4999, faction=position['faction'], actor_guid=0,
                       x=round(position['x'], 2), z=round(position['z'], 2),
                       yaw=round(position['o'], 2), is_dead=False)
@@ -80,7 +80,6 @@ class BuildingEntities:
             sight_day=m['sight'], sight_night=m['sight'], model_radius=m['model_radius'],
             tile_id=0, shape='circle', obstacle_class=10 if position['faction'] == 1 else 11,
             unobstructed_sight=False)
-        self.next_guid += 1
         self.units[guid] = record
         self.cures[tower_id] = guid
         self._emit('NotifyCreateUnit', frame)

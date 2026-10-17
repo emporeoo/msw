@@ -30,6 +30,17 @@ class PairedMatch:
         self.roster = None
         self.select_ms = self.prepare_ms = self.gameplay_ms = self.wall_ms = None
         self.building_entities = None
+        self.combat = None
+
+    def bind_combat(self, heroes, human_guids):
+        from .combat_damage import CombatDamage
+        with self.lock:
+            if self.combat is None:
+                self.combat = CombatDamage(heroes, human_guids, self.building_entities.guids)
+            elif [(h['guid'], h['unit_id'], h['actor_guid'], h['faction']) for h in heroes] != [
+                    (h.guid, h.unit_id, h.actor_guid, h.faction) for h in self.combat.heroes.values()]:
+                raise ValueError('peer hero startup differs from match combat state')
+            return self.combat
 
     def bind_building_entities(self, buildings, placements):
         from .building_entities import BuildingEntities
@@ -43,16 +54,19 @@ class PairedMatch:
 
     def update_lifecycle(self, tick, heroes):
         with self.lock:
-            positions = {}
+            positions = {h.guid: (h.x, h.z, h.layer) for h in self.combat.heroes.values()} if self.combat else {}
             for gateway in self.gateways.values():
                 session = gateway.sessions.current
                 movement = session.gameplay.movement if session and session.gameplay else None
                 if movement is not None:
-                    positions[movement.unit_guid] = (movement.x, movement.z)
+                    layers = getattr(session.gameplay, 'intro_layers', None)
+                    positions[movement.unit_guid] = (movement.x, movement.z, layers.layer if layers else 0)
             for hero in heroes:
                 if hero['guid'] in positions:
-                    hero['x'], hero['z'] = positions[hero['guid']]
+                    hero['x'], hero['z'], hero['layer'] = positions[hero['guid']]
             self.building_entities.advance(tick, heroes)
+            if self.combat is not None:
+                self.combat.advance(tick, heroes)
 
     @property
     def member_guids(self):
@@ -229,6 +243,9 @@ class PairedMatch:
             self.pending.pop(entity,None)
             self.failed.discard(entity)
             if not self.gateways and self.building_entities is not None:
+                if self.combat is not None:
+                    self.combat.close()
+                    self.combat = None
                 self.building_entities.close()
                 self.building_entities = None
             if session is not None and session.gameplay is not None and session.gameplay.movement is not None:

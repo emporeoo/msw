@@ -9,6 +9,7 @@ longer versions of this file are in git history (up to commit `e416173`).
 
 | Milestone | Status |
 |---|---|
+| 7F-1 authoritative direct damage and one non-hero death | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 | 7D-2 building removal lifecycle | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 | 7E-1 combat-entity lifecycle without collision mutation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 
@@ -24,6 +25,15 @@ cure clearing and sight-only static release. Two one-client mechanism attempts a
 recorded; the second verifies client mapper effects without collision change. It does
 not add damage or healing. See [REPORT](analysis/phase7e1-combat-entity-lifecycle/REPORT.md)
 and [REVIEW_PACKAGE](analysis/phase7e1-combat-entity-lifecycle/REVIEW_PACKAGE.md).
+
+7F-1 adds one controlled stationary 4039 fixture, authoritative direct damage,
+ordinary soldier death and one-recipient gold/EXP retained by later syncs. The original
+client confirms the HP/bar and reward sequence. Organic attacks, configured skills,
+waves/AI, towers and hero death remain deferred. See the
+[REPORT](analysis/phase7f1-direct-damage/REPORT.md) and
+[REVIEW_PACKAGE](analysis/phase7f1-direct-damage/REVIEW_PACKAGE.md) and
+[FINAL_REVIEW](analysis/phase7f1-direct-damage/FINAL_REVIEW.md). Production code needed
+no change. The next milestone awaits owner scoping.
 
 ## Completed milestones
 
@@ -42,6 +52,7 @@ and [REVIEW_PACKAGE](analysis/phase7e1-combat-entity-lifecycle/REVIEW_PACKAGE.md
 | 7D-1 | Closed (`e416173`) | Development-only dynamic obstacle mechanism (building 27 remove/restore) | `analysis/phase7d1-dynamic-collision/` |
 | 7D-2 | Complete/reviewed | Real removal lifecycle: static persistence, collision-neutral cure | `analysis/phase7d2-removal-lifecycle/` |
 | 7E-1 | Complete/reviewed | Delay-show, six cures, conditional clear, collision-neutral release | `analysis/phase7e1-combat-entity-lifecycle/` |
+| 7F-1 | Complete/reviewed | Controlled direct damage, soldier HP/death, once-only rewards retained by sync | `analysis/phase7f1-direct-damage/` |
 
 ## 7E-1 scope (complete, reviewed)
 
@@ -58,8 +69,8 @@ with no collision mutation or broad damage engine:
 - [x] Carry the N1, F2, F4 and UDP/KCP gates.
 
 Early-trigger/opposite-faction delivery remains source/test-only; exact native trigger
-boundary and external scheduler tie order are UNKNOWN. The next milestone is not yet
-scoped; the owner defines it. No later phase is started.
+boundary and external scheduler tie order are UNKNOWN. Its scoped successor is the
+bounded 7F-1 direct-damage milestone above. Work after 7F-1 awaits owner scoping.
 
 Before any authentic collision-changing runtime object (hero-skill summon door 68, OBB): align D1/D2/D3,
 add OBB native differentials, bind a fresh registry per match.

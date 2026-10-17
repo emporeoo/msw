@@ -1,0 +1,29 @@
+{
+  "timestamp_utc": "2026-10-17T02:29:13.769267+00:00",
+  "baseline_commit": "20fa26e829a6946b6977dbc38dac73acdfb25622",
+  "phase7e1_committed": true,
+  "accepted_evidence_files_unchanged": 44,
+  "verified_manifests": {
+    "phase7d1-dynamic-collision/baseline_test_hashes.json": 29,
+    "phase7c8-sync/historical_test_hashes.json": 22,
+    "phase7d2-removal-lifecycle/closure7d1_test_hashes.json": 36,
+    "phase7e1-combat-entity-lifecycle/closure7d2_test_hashes.json": 37,
+    "phase7e1-combat-entity-lifecycle/source_hashes.json": 17,
+    "phase7e1-combat-entity-lifecycle/data_hashes.json": 7,
+    "next-combat-scope/source_hashes.json": 61
+  },
+  "commit_comparison": "Git clean filters account for the existing LF-index/CRLF-worktree checkout; inherited manifest hashes also checked against actual working bytes.",
+  "tracked_changes": [
+    "HANDOFF.md"
+  ],
+  "clean_tracked_tree": false,
+  "exception_authorized_by_owner": true,
+  "exception": "Proceed despite HANDOFF.md documentation-only committed-status correction. Preserve its existing modification exactly; distinguish all implementation changes.",
+  "handoff_preexisting_sha256": "85a8469656eeaa43c96fd9f6c9590d4489f194c73ac2d9b9bdbf18489ef9c8ad",
+  "handoff_head_sha256": "a63099ceaa38d1142392a3e129c52ec6af0dd71cd40a6a7343fa8dd24ac111ca",
+  "preexisting_diff_sha256": "eaaf3a41554be0e651586f0a5530a20487f5af2966aba450af17b7f6b5447454",
+  "recovered_python_executed": false,
+  "tests_rerun": false,
+  "device_touched": false,
+  "database_touched": false
+}

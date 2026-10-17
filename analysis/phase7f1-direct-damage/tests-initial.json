@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-10-17T02:36:21.893242+00:00",
+  "label": "initial",
+  "tests_run": 417,
+  "passed": false,
+  "suite_counts": {
+    "dev_gateway": 101,
+    "persistence": 19,
+    "combat_gateway": 297
+  },
+  "source_pins": {
+    "inherited_test_hashes.json": 53,
+    "source_hashes.json": 54,
+    "data_hashes.json": 4
+  },
+  "successful_tests": 415,
+  "failures": [
+    "test_full_state_frames_progress_monotonically_and_do_not_simulate_other_units (server.combat_gateway.tests.test_movement.MovementTests.test_full_state_frames_progress_monotonically_and_do_not_simulate_other_units)"
+  ],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit (server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit)"
+  ],
+  "unexpected_successes": [],
+  "real_postgresql_integration": true
+}

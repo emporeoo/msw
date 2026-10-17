@@ -12,6 +12,7 @@ class Sync:
     accumulator: int = 0
     sent: int = 0
     pongs: int = 0
+    combat: object = None
 
     @classmethod
     def create(cls, session):
@@ -19,7 +20,7 @@ class Sync:
         for hero in session.startup.world.heroes:
             template = DATA['unit_templates'][str(hero['unit_id'])]['base']
             gold.append([hero['guid'], int(template['4'] * 100), int(template['5'] * 100), 0, 0])
-        return cls(gold)
+        return cls(gold, combat=session.startup.world.combat)
 
     def update(self, delta_ms, total_tick, multi_tick_times):
         if type(delta_ms) is not int or delta_ms <= 0 or multi_tick_times != 1:
@@ -29,6 +30,8 @@ class Sync:
             return None
         self.accumulator = 0
         self.sent += 1
+        if self.combat is not None:
+            self.gold = self.combat.gold_rows()
         return notify_frame(total_tick, self.gold, False, multi_tick_times, 235)
 
     def receive(self, frame, session):

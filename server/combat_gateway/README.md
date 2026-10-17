@@ -1,6 +1,32 @@
-# Bounded combat startup, movement and entity lifecycle
+# Bounded combat startup, movement and direct damage
 
-## Phase 7E-1: complete, independently reviewed
+## Phase 7F-1: controlled direct damage
+
+The move-stage match now owns a bounded combat state and one GUID allocator shared
+with tower cures. `CombatDamage` supports one opted-in, stationary 4039 fixture and
+source-backed type-7 direct actions from an existing human hero. It owns mutable HP,
+frame damage batches, ordinary soldier death/release, deferred deletion, and the
+one-recipient gold/EXP state used by later sync packets. Unsupported active guards,
+interceptors, reward branches and cross-layer use fail explicitly. State is transient
+and shared by the bounded paired match; no SQL state is added.
+
+Organic attack input, attack formulas, skill execution, lane waves, AI, towers and
+hero death remain deferred. The ordinary CLI spawns no proof target. The opted-in
+analysis driver queues controlled damage into the production scheduler:
+
+```powershell
+.\.venv\Scripts\python.exe analysis/phase7f1-direct-damage/run_live.py --prove-direct-damage --out analysis/phase7f1-direct-damage/private/new-attempt
+```
+
+Use fresh reversible device backups and the phase observer, run the established
+account proof watcher, and restore device/config/package bytes afterwards. The driver
+waits for ordinary joystick movement into isolated space and a stopped hero before
+creating the fixture. Its source spell metadata identifies provenance; it does not
+execute the hero's configured attack. See the [7F-1 report](../../analysis/phase7f1-direct-damage/REPORT.md),
+[review package](../../analysis/phase7f1-direct-damage/REVIEW_PACKAGE.md) and
+[packet contract](../../analysis/phase7f1-direct-damage/notification_order.md).
+
+## Phase 7E-1 lifecycle: complete, independently reviewed
 
 Read the [report](../../analysis/phase7e1-combat-entity-lifecycle/REPORT.md),
 [review package](../../analysis/phase7e1-combat-entity-lifecycle/REVIEW_PACKAGE.md) and
@@ -30,7 +56,7 @@ match, with independent faction-filtered cursors. It adds no SQL state. The exis
 **sync** diagnostic remains clock-only. Native trigger boundary/tie ordering and full
 fog/AOI are not claimed; see [unresolved](../../analysis/phase7e1-combat-entity-lifecycle/unresolved.md).
 
-Normal play still has no damage, attacks, healing, tower targeting or skill engine.
+7E-1 added no damage, attacks, healing, tower targeting or skill engine.
 `BuildingEntities.kill_tower` is the common lifecycle entry point for a future damage
 caller. Only the explicitly opted-in analysis gateway invokes it in this phase:
 
@@ -47,7 +73,7 @@ Current full suite, with retained PostgreSQL data:
 
 ```powershell
 .\.venv\Scripts\python.exe -m server.persistence.dev_db start
-.\.venv\Scripts\python.exe analysis/phase7e1-combat-entity-lifecycle/run_tests.py review
+.\.venv\Scripts\python.exe analysis/phase7f1-direct-damage/run_tests.py review
 .\.venv\Scripts\python.exe -m server.persistence.dev_db stop
 ```
 

@@ -1,0 +1,124 @@
+{
+  "health_formula": "lambda level: min(4346, int(1226 + 19.5 * int(level / 2) * 2))",
+  "level": 0,
+  "max_health": 1226,
+  "constructor_health": 122600,
+  "gold_table_key": "4039/time_diff_0",
+  "exp_table_key": "4039/time_diff_0",
+  "gold": 38,
+  "exp": 52,
+  "share_exp": {
+    "kill_ratio": 1.0,
+    "reward_type": "exp",
+    "share_ratio": 1.0,
+    "unit_type": 4,
+    "hero_num": 1
+  },
+  "share_gold": {
+    "hero_num": 1,
+    "kill_ratio": 1.0,
+    "reward_type": "gold",
+    "share_ratio": 0.65,
+    "unit_type": 4
+  },
+  "level_bonus": {
+    "enemy_avg_lv": 0,
+    "lv_max": [
+      {
+        "diff": 0,
+        "ratio": 1.0
+      },
+      {
+        "diff": 1,
+        "ratio": 1.0
+      },
+      {
+        "diff": 2,
+        "ratio": 1.0
+      },
+      {
+        "diff": 3,
+        "ratio": 1.0
+      },
+      {
+        "diff": 4,
+        "ratio": 1.0
+      },
+      {
+        "diff": 5,
+        "ratio": 1.0
+      }
+    ],
+    "unit_type": 4
+  },
+  "level_up_threshold": 180,
+  "learn_spell": false,
+  "omitted_soldier_passives": [
+    204303
+  ],
+  "action_context": "Source atk1 metadata only; explicit type-7 proof action is not the configured attack.",
+  "contexts": {
+    "1001": {
+      "spell_id": 100101,
+      "spell_type": 1,
+      "is_normal_attack": true,
+      "is_passive": false,
+      "code": "common_close_atk",
+      "source_table": "csSpellProto",
+      "slot": "atk1",
+      "configured_damage_types": [
+        1
+      ]
+    },
+    "1013": {
+      "spell_id": 101301,
+      "spell_type": 1,
+      "is_normal_attack": true,
+      "is_passive": false,
+      "code": "common_close_atk",
+      "source_table": "csSpellProto",
+      "slot": "atk1",
+      "configured_damage_types": [
+        1
+      ]
+    },
+    "1018": {
+      "spell_id": 101801,
+      "spell_type": 1,
+      "is_normal_attack": true,
+      "is_passive": false,
+      "code": "doupengyubishou_atk",
+      "source_table": "czzSpellProto",
+      "slot": "atk1",
+      "configured_damage_types": [
+        1
+      ]
+    },
+    "1004": {
+      "spell_id": 100401,
+      "spell_type": 1,
+      "is_normal_attack": true,
+      "is_passive": false,
+      "code": "yingyan_atk",
+      "source_table": "lzySpellProto",
+      "slot": "atk1",
+      "configured_damage_types": [
+        1,
+        1
+      ]
+    },
+    "1002": {
+      "spell_id": 1002101,
+      "spell_type": 1,
+      "is_normal_attack": true,
+      "is_passive": false,
+      "code": "new_gangtiexia_atk_0",
+      "source_table": "kxrSpellProto",
+      "slot": "atk1",
+      "configured_damage_types": [
+        1
+      ]
+    }
+  },
+  "recovered_python_executed": false
+}

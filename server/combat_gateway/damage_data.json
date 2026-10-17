@@ -1,0 +1,105 @@
+{
+  "unit_id": 4039,
+  "unit_type": 4,
+  "sub_type": 42,
+  "level": 0,
+  "max_health": 1226,
+  "radius": 3.0,
+  "model_radius": 2.5,
+  "sight": 100.0,
+  "gold": 38,
+  "exp": 52,
+  "level_up_exp": 180,
+  "damage_type": 7,
+  "sub_damage_type": 5,
+  "reward_distance": 103,
+  "unit_templates": {
+    "4039": {
+      "base": {
+        "2": 122600,
+        "7": 2,
+        "10": 4,
+        "8": 42,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "6": {
+          "0": false,
+          "1": 0
+        }
+      },
+      "mods": {
+        "6": 1226000,
+        "14": 22000,
+        "1": 24000,
+        "8": 0,
+        "9": 0,
+        "15": 0
+      },
+      "summoner_spells": []
+    }
+  },
+  "contexts": {
+    "1001": {
+      "spell_id": 100101,
+      "spell_type": 1,
+      "is_normal_attack": true,
+      "is_passive": false,
+      "code": "common_close_atk",
+      "source_table": "csSpellProto",
+      "slot": "atk1",
+      "configured_damage_types": [
+        1
+      ]
+    },
+    "1013": {
+      "spell_id": 101301,
+      "spell_type": 1,
+      "is_normal_attack": true,
+      "is_passive": false,
+      "code": "common_close_atk",
+      "source_table": "csSpellProto",
+      "slot": "atk1",
+      "configured_damage_types": [
+        1
+      ]
+    },
+    "1018": {
+      "spell_id": 101801,
+      "spell_type": 1,
+      "is_normal_attack": true,
+      "is_passive": false,
+      "code": "doupengyubishou_atk",
+      "source_table": "czzSpellProto",
+      "slot": "atk1",
+      "configured_damage_types": [
+        1
+      ]
+    },
+    "1004": {
+      "spell_id": 100401,
+      "spell_type": 1,
+      "is_normal_attack": true,
+      "is_passive": false,
+      "code": "yingyan_atk",
+      "source_table": "lzySpellProto",
+      "slot": "atk1",
+      "configured_damage_types": [
+        1,
+        1
+      ]
+    },
+    "1002": {
+      "spell_id": 1002101,
+      "spell_type": 1,
+      "is_normal_attack": true,
+      "is_passive": false,
+      "code": "new_gangtiexia_atk_0",
+      "source_table": "kxrSpellProto",
+      "slot": "atk1",
+      "configured_damage_types": [
+        1
+      ]
+    }
+  }
+}

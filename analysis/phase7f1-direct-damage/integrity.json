@@ -1,0 +1,41 @@
+{
+  "timestamp_utc": "2026-10-17T06:24:10.000192+00:00",
+  "status": "PASSED",
+  "manifests_verified": {
+    "source_hashes.json": 54,
+    "inherited_test_hashes.json": 53,
+    "data_hashes.json": 4,
+    "tool_hashes.json": 14,
+    "implementation_hashes.json": 9,
+    "collision_source_hashes.json": 6
+  },
+  "inherited_evidence_unchanged": true,
+  "preexisting_handoff_bytes_preserved": true,
+  "database_stopped_data_retained": true,
+  "database_reset": false,
+  "device_documents_config_packages_identical": true,
+  "retained_guest_unchanged": true,
+  "native_host_and_installed_hashes_match": true,
+  "proprietary_master_writes_performed": false,
+  "client_stopped": true,
+  "proof_processes_stopped": [
+    "attempt1-server.pid",
+    "attempt2-damage-watcher.pid",
+    "attempt2-server.pid",
+    "attempt2-watcher-retry.pid",
+    "attempt2-watcher.pid",
+    "attempt3-damage-watcher.pid",
+    "attempt3-server.pid",
+    "attempt3-watcher.pid"
+  ],
+  "relevant_tcp_ports_free": [
+    22104,
+    22105,
+    22114,
+    22115,
+    55432
+  ],
+  "generated_staging_removed": true,
+  "private_evidence_ignored": true,
+  "committed_or_pushed": false
+}

@@ -17,15 +17,16 @@ def vector(position):
     return msgpack.ExtType(44, msgpack.packb(values, use_bin_type=True))
 
 
-def unit_frame(record, templates=None):
+def unit_frame(record, templates=None, *, tile_id=0):
     template = (templates or DATA['unit_templates'])[str(record['unit_id'])]
     base = {int(k): v for k, v in template['base'].items()}
     base[6] = {int(k): v for k, v in base[6].items()}
+    base[17] = base[18] = tile_id
     mods = {int(k): v for k, v in template['mods'].items()}
     return notify_frame(record['guid'], record['unit_id'], record['faction'],
         record['x'], record['z'], record['yaw'], [True, True], base, mods, False,
         record['actor_guid'], True, template['summoner_spells'], None, None, 0, None,
-        0, True, 0, True, 245)
+        0, True, tile_id, True, 245)
 
 
 @dataclass
@@ -37,6 +38,7 @@ class StaticWorld:
     grasses_initialized: bool = False
     lifecycle: object = None
     shared_lifecycle: bool = False
+    combat: object = None
 
     @classmethod
     def create(cls, session, hall):
@@ -113,6 +115,19 @@ class StaticWorld:
         self.grasses_initialized = True
         return frames
 
+    def init_combat(self, session, hall):
+        self.check_owner(session, hall)
+        if self.lifecycle is None:
+            raise ValueError('combat state requires the ordinary world lifecycle')
+        humans = {10 + a.position for a in session.startup.actors.values() if not a.is_computer}
+        shared = getattr(hall, 'shared_match', None)
+        if shared is not None:
+            self.combat = shared.bind_combat(self.heroes, humans)
+        elif self.combat is None:
+            from .combat_damage import CombatDamage
+            self.combat = CombatDamage(self.heroes, humans, self.lifecycle.guids)
+        return self.combat
+
     def snapshot(self):
         return dict(heroes=self.heroes, buildings=self.buildings, system_grass_count=len(self.grasses),
                     buildings_initialized=self.buildings_initialized, grasses_initialized=self.grasses_initialized,
@@ -120,6 +135,9 @@ class StaticWorld:
                     lifecycle=self.lifecycle.snapshot() if self.lifecycle else None, persisted=False)
 
     def close(self):
+        if self.combat is not None and not self.shared_lifecycle:
+            self.combat.close()
+        self.combat = None
         if self.lifecycle is not None and not self.shared_lifecycle:
             self.lifecycle.close()
         self.lifecycle = None

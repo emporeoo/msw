@@ -26,6 +26,7 @@ class GameplayStart:
     intro_layers: object = None
     fountain: object = None
     lifecycle_cursor: int = 0
+    combat_cursor: int = 0
 
     def check_owner(self, session, hall):
         session.startup.check_playing(session, hall)
@@ -68,6 +69,8 @@ class GameplayStart:
         if shared is not None:
             now_ms,self.wall_start_ms = shared.gameplay_clock(now_ms)
         self.loop = FrameLoop(now_ms)
+        if movement:
+            session.startup.world.init_combat(session, hall)
         self.sync = Sync.create(session)
         if movement:
             self.movement = Movement.create(session, mapper_assets)
@@ -118,6 +121,9 @@ class GameplayStart:
             lifecycle = startup.world.lifecycle if self.movement is not None else None
             if lifecycle is not None:
                 heroes = [dict(h) for h in startup.world.heroes]
+                if self.intro_layers is not None:
+                    for hero in heroes:
+                        hero['layer'] = self.intro_layers.layer
                 shared = getattr(hall, 'shared_match', None)
                 if shared is not None:
                     shared.update_lifecycle(startup.total_tick, heroes)
@@ -126,9 +132,15 @@ class GameplayStart:
                         hero = next(h for h in heroes if h['guid'] == self.movement.unit_guid)
                         hero.update(x=self.movement.x, z=self.movement.z)
                     lifecycle.advance(startup.total_tick, heroes)
+                    if startup.world.combat is not None:
+                        startup.world.combat.advance(startup.total_tick, heroes)
                 faction = next(a.faction for a in startup.actors.values() if a.member_guid == session.member_guid)
                 self.lifecycle_cursor, events = lifecycle.frames_since(self.lifecycle_cursor, faction)
                 frames.extend(events)
+                combat = startup.world.combat
+                if combat is not None:
+                    self.combat_cursor, events = combat.frames_since(self.combat_cursor)
+                    frames.extend(events)
             frame = self.sync.update(delta_ms, startup.total_tick, startup.multi_tick_times)
             if frame is not None:
                 frames.append(('NotifyTickTimeSync', frame))
@@ -153,7 +165,9 @@ class GameplayStart:
                     sync=self.sync.snapshot() if self.sync else None,
                     movement=self.movement.snapshot() if self.movement else None,
                     building_lifecycle=session.startup.world.lifecycle.snapshot()
-                        if session.startup.world.lifecycle else None, persisted=False)
+                        if session.startup.world.lifecycle else None,
+                    combat=session.startup.world.combat.snapshot() if session.startup.world.combat else None,
+                    persisted=False)
 
     def close(self):
         self.sent = self.post_start_sent = False
@@ -166,3 +180,4 @@ class GameplayStart:
         self.mapper_assets = self.intro_layers = None
         self.fountain = None
         self.lifecycle_cursor = 0
+        self.combat_cursor = 0
