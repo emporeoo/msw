@@ -1,0 +1,12 @@
+{
+  "timestamp_utc": "2026-10-17T13:37:52.653665+00:00",
+  "evidence_tier": "CONFIRMED tooling regression; not surrender gameplay",
+  "attempt_3": "Inherited move capture boundary closed combat after three minutes, before surrender eligibility",
+  "production_changed": false,
+  "fix": "Phase-local proof driver extends each gameplay capture deadline to 1800 seconds; outer hall proof remains bounded",
+  "regression": "test_live_driver.py: delayed poll beyond 428 seconds retains the same client",
+  "tests_run": 1,
+  "passed": true,
+  "clean_repeat_attempt": 4,
+  "prior_device_restored": "device_integrity-continuation.json"
+}

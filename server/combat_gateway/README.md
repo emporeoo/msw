@@ -1,5 +1,30 @@
 # Bounded combat startup, movement and melee attack
 
+## Phase 7G-1: bounded match end
+
+The move stage accepts owned original surrender 511/512 notifications. Match 6
+enables surrender at 428000 ms, uses a 120000 ms cooldown and source vote thresholds.
+Success sends 236, then 237 after resolution plus 1000 ms, then 230 after 5000 ms.
+OVER stops simulation; shutdown follows after 3000 ms. A small match-end timer
+survives socket close. The paired match shares one vote/end state and posts teardown
+to each connection's owner thread. A peer whose hall loop has exited gets no
+callbacks; teardown waits only on live owner threads and releases once.
+
+The hall keeps transient loaded/billing/results/return state. Its result handler
+echoes callback IDs; allocation release waits for shutdown and LeaveCombatGame.
+No SQL settlement, history, rank/MMR or progression was added. Normal client results
+consume 230's payload; the separate hall results query is a recovery/detail flow.
+
+One original client confirms authentic surrender, results rendering, normal hall
+return and fresh second combat without gateway restart. Paired voting and recovery
+queries remain source/test tier. The phase-local live driver extends the inherited
+three-minute capture boundary to its bounded 1800-second proof duration. That
+180 s `entry`/`sync`/`move` boundary is a production gateway limit (table below), so
+the stock gateway closes combat before surrender unlocks at 428 s; it is unchanged.
+See the [7G-1 report](../../analysis/phase7g1-match-end/REPORT.md), including the
+legacy cosmetic percentile/badge limitation. Independently reviewed (SOUND WITH
+REQUIRED FIXES, all applied).
+
 ## Phase 7F-2: one organic melee basic attack
 
 The move stage accepts the original owned 489/BTN_SPELL two-item atk1 request for

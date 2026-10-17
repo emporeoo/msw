@@ -9,6 +9,7 @@ longer versions of this file are in git history (up to commit `e416173`).
 
 | Milestone | Status |
 |---|---|
+| 7G-1 match-end skeleton | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; R1 paired teardown production fix and R2-R5 label corrections applied)** |
 | 7F-2 one organic melee basic-attack path | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 | 7F-1 authoritative direct damage and one non-hero death | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 | 7D-2 building removal lifecycle | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
@@ -43,7 +44,7 @@ later reward retention. The capture writer failed after the minimum observations
 that limitation is explicit. See [REPORT](analysis/phase7f2-organic-basic-attack/REPORT.md)
 and [REVIEW_PACKAGE](analysis/phase7f2-organic-basic-attack/REVIEW_PACKAGE.md) and
 [FINAL_REVIEW](analysis/phase7f2-organic-basic-attack/FINAL_REVIEW.md). Production code needed
-no change. The next milestone awaits owner scoping.
+no change. Its authorized successor is 7G-1 below.
 
 ## Completed milestones
 
@@ -85,16 +86,26 @@ bounded 7F-1 direct-damage milestone above. Its successor 7F-2 is complete withi
 Before any authentic collision-changing runtime object (hero-skill summon door 68, OBB): align D1/D2/D3,
 add OBB native differentials, bind a fresh registry per match.
 
-## Later work
+## Accepted Phase 7 direction
 
-Later phases are **intentionally provisional**. Each next mini-phase is defined from the evidence
-the previous one produced; exact numbering and scope are not locked. Likely future domains:
+The owner accepted [the Phase 7 master scope](analysis/phase7-master-scope/SCOPING.md)
+and D-1's bounded computer-hero subset: lane follow, nearest valid target/basic
+attack, retreat to well at low HP, and respawn. That bot work is future scope.
 
-- broader entity lifecycle (minions, monsters, summons);
-- combat systems (damage, skills, death/respawn, objectives);
-- networking, reconnect and hardening (WAN backpressure, UDP/KCP, early disconnect);
-- match ending and results;
-- live-service systems (shop, social, progression, official identity).
+**7G-1** is complete: authentic surrender, game over, transient results, hall return
+and a fresh second match without gateway restart pass in one client. The independent
+review ([FINAL_REVIEW](analysis/phase7g1-match-end/FINAL_REVIEW.md)) found SOUND WITH
+REQUIRED FIXES; the paired lost-hall teardown fix and evidence-label corrections are
+applied. Paired voting/teardown remain source/test tier; no progression or settlement
+was added. The production 180 s combat capture boundary is carried. See its
+[report](analysis/phase7g1-match-end/REPORT.md) and
+[source-path correction](analysis/phase7g1-match-end/notification_order.md).
+**7G-2 is next**, after the owner's 7G-1 commit decision, as a new milestone.
+
+The master scope sequences later runtime/economy, hero lifecycle, shared attacks
+and towers, base victory, waves/native movement, hero kit, jungle, bounded bots
+and integration hardening. Those milestones have not started. Phase 8 settlement,
+progression, history and live-service systems remain separate.
 
 The original dedicated server is unavailable, so server behaviour remains reconstructed from the
 client and its native library, and is labelled as such.

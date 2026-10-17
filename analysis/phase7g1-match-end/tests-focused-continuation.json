@@ -1,0 +1,24 @@
+{
+  "recorded_utc": "2026-10-17T13:59:42.607465+00:00",
+  "evidence": "Observed successful post-live command results in this continuation",
+  "focused": {
+    "command": ".venv/Scripts/python.exe -m unittest server.combat_gateway.tests.test_phase7g1_match_end server.combat_gateway.tests.test_phase7g1_paired_end server.dev_gateway.tests.test_match_end",
+    "tests_run": 30,
+    "passed": 30,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0
+  },
+  "tool_regression": {
+    "command": ".venv/Scripts/python.exe analysis/phase7g1-match-end/test_live_driver.py",
+    "tests_run": 1,
+    "passed": 1,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0
+  },
+  "full_suite": "tests-continuation.json",
+  "production_unchanged_after_full_suite": true,
+  "older_phase_runners_rerun": false,
+  "native_probes_rerun": false
+}

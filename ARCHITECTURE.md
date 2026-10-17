@@ -42,6 +42,14 @@ canonical documents:
   the match, including the bounded paired path. Cast/repeat state shares that ownership,
   and faction-scoped vision uses independent journal cursors; sync reads authoritative gold.
   This state is collision-neutral and adds no SQL persistence.
+- **Match end ownership:** surrender, OVER, the end journal and shutdown deadline
+  belong to the match under its combat lock. Static result metadata survives any
+  one session closing; live counters remain in shared combat state. A pending
+  shutdown clock survives socket close. Paired update exclusion prevents simulation
+  after OVER, and each live connection drains notifications and closes on its owner
+  thread; a peer whose hall loop has exited receives no callbacks and is excluded
+  from the teardown barrier, which releases shared state once. Hall results are a separate frozen transient copy; allocation release
+  waits for shutdown and hall return. Retained accounts/players outlive the match.
 - **Status and next milestone:** [HANDOFF.md](HANDOFF.md) and [ROADMAP.md](ROADMAP.md).
 
 ## Decisions still open

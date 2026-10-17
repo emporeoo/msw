@@ -22,6 +22,7 @@ class PairedMatch:
         self.lock = RLock()
         self.halls = {}
         self.gateways = {}
+        self.retired_gateways = {}
         self.pending = {}
         self.failed = set()
         self.requests = {}
@@ -31,6 +32,10 @@ class PairedMatch:
         self.select_ms = self.prepare_ms = self.gameplay_ms = self.wall_ms = None
         self.building_entities = None
         self.combat = None
+        self.shutdown_peers = set()
+        self.shutdown_map_guid = None
+        # Entities whose hall loop has exited; their owner thread can no longer run callbacks.
+        self.departed = set()
 
     def bind_combat(self, heroes, human_guids):
         from .combat_damage import CombatDamage
@@ -80,6 +85,7 @@ class PairedMatch:
                 raise ValueError('paired hall identity is not unique')
             hall.teams.generation = self.entity_ids.index(entity)
             self.halls[entity] = (hall,post)
+            self.departed.discard(entity)
 
     def register_gateway(self, gateway):
         entity = gateway.hall.player_entity_id
@@ -241,6 +247,7 @@ class PairedMatch:
             if self.gateways.get(entity) is not gateway:
                 return
             self.gateways.pop(entity)
+            self.retired_gateways[entity] = gateway
             self.pending.pop(entity,None)
             self.failed.discard(entity)
             if self.combat is not None:
@@ -249,6 +256,8 @@ class PairedMatch:
                     peer_session = gateway.sessions.current
                     movement = peer_session.gameplay.movement if peer_session and peer_session.gameplay else None
                 if movement is not None:
+                    if self.combat.match_end is not None:
+                        self.combat.match_end.offline(movement.unit_guid)
                     self.combat.attacks.disconnect(movement.unit_guid)
             if not self.gateways and self.building_entities is not None:
                 if self.combat is not None:
@@ -265,5 +274,73 @@ class PairedMatch:
                     queue.append(('NotifyPosToAllList',frame))
 
     def disconnect_hall(self, hall):
+        entity = hall.player_entity_id
         with self.lock:
-            self.halls.pop(hall.player_entity_id,None)
+            if self.halls.get(entity, (None,))[0] is not hall:
+                return
+            self.halls.pop(entity)
+            self.departed.add(entity)
+            # A shutdown callback may have been lost in the departed inbox; re-check the barrier.
+            posts = self._complete_shutdown() if self.shutdown_peers else []
+        for post, callback in posts:
+            post(callback)
+
+    def post(self, entity, callback):
+        """Post to a live owner thread; False when that peer's hall loop has departed."""
+        with self.lock:
+            entry = self.halls.get(entity)
+            if entry is None:
+                return False
+            entry[1](callback)
+            return True
+
+    def release_ended_match(self):
+        with self.lock:
+            if any(g.sessions.current is not None for e, g in self.gateways.items() if e not in self.departed):
+                raise ValueError('paired teardown requires both combat sessions released')
+            if self.combat is not None:
+                self.combat.close()
+            if self.building_entities is not None:
+                self.building_entities.close()
+            self.combat = self.building_entities = self.roster = None
+            self.select_ms = self.prepare_ms = self.gameplay_ms = self.wall_ms = None
+            self.requests.clear()
+            self.confirmed.clear()
+            self.finished_loading.clear()
+            self.failed.clear()
+            self.gateways.update(self.retired_gateways)
+            self.retired_gateways.clear()
+            # Departed gateways have no owner thread left to reuse their listener.
+            for entity in self.departed:
+                gateway = self.gateways.pop(entity, None)
+                if gateway is not None:
+                    gateway.ending = gateway.ending_clock = None
+                self.pending.pop(entity, None)
+            for entity in self.gateways:
+                self.pending.setdefault(entity, deque())
+            for queue in self.pending.values():
+                queue.clear()
+
+    def _complete_shutdown(self):
+        # Caller holds the lock; wait only on peers whose owner thread can still shut down.
+        barrier = (set(self.gateways) | set(self.retired_gateways)) - self.departed
+        if not self.shutdown_peers >= barrier:
+            return []
+        map_guid = self.shutdown_map_guid
+        posts = [(post, lambda hall=hall: hall.match_results.combat_shutdown(map_guid))
+                 for hall, post in self.halls.values()]
+        self.release_ended_match()
+        self.shutdown_peers.clear()
+        self.shutdown_map_guid = None
+        return posts
+
+    def peer_shutdown(self, gateway, map_guid):
+        with self.lock:
+            if not self.shutdown_peers:
+                self.shutdown_map_guid = map_guid
+            elif map_guid != self.shutdown_map_guid:
+                raise ValueError('paired shutdown map mismatch')
+            self.shutdown_peers.add(gateway.hall.player_entity_id)
+            posts = self._complete_shutdown()
+        for post, callback in posts:
+            post(callback)

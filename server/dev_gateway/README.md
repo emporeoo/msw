@@ -1,5 +1,14 @@
 # Bounded development gateway
 
+Phase 7G-1 adds transient match results through `match_results.py`:
+project loaded/billing/finished state, CombatServiceCombatGameOver,
+GetCombatGameOverInfo/GetCombatInfoResult callback echo, LeaveCombatGame and old
+allocation release. No SQL settlement or progression is added. The original-client
+results/return/re-queue path is live-confirmed in one client; the separate recovery
+query remains source/test tier. Independently reviewed with required fixes applied; see the
+[7G-1 report](../../analysis/phase7g1-match-end/REPORT.md). With the active combat
+gateway, shutdown and hall return must both complete before a new match allocation.
+
 Phase 7B adds a separate [combat gateway](../combat_gateway/README.md), hosted through
 an injected listener factory. It preserves this hall CLI and Phase 7A passive mode.
 The combat CLI serves only compressed connect_reply and ConnectCombatSuccCb, then
@@ -7,7 +16,7 @@ captures PlayerLoginCombat (1790729274) unanswered. Shared protobuf now also dec
 native ServiceMessage/ServiceId/int32 routing. No battle bootstrap is implemented.
 At Phase 7B the full suite was analysis/phase7b-combat-login/run_tests.py, 148 passing.
 The current full suite is the latest phase runner (now
-`analysis/phase7d2-removal-lifecycle/run_tests.py`; see [CLAUDE.md](../../CLAUDE.md) and
+`analysis/phase7g1-match-end/run_tests.py`; see [CLAUDE.md](../../CLAUDE.md) and
 [HANDOFF.md](../../HANDOFF.md)). Database/profile remain unchanged.
 
 Phase 7A is complete for the original online **vs-computer match handoff** (HallUI -> MATCH ->

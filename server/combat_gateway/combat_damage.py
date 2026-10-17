@@ -149,7 +149,8 @@ class CombatDamage:
         self.deaths = []
         self.tick = 0
         self.closed = False
-        self.game_over = False
+        self.match_end = None
+        self._game_over = False
         self.is_no_die = False
         self.exp_soldier_pool = {1: 0, 2: 0}
         self.settlement_salary = True
@@ -158,6 +159,17 @@ class CombatDamage:
     def _open(self):
         if self.closed:
             raise UnsupportedCombat('combat state is closed')
+
+    @property
+    def game_over(self):
+        return self.match_end.is_gameover if self.match_end is not None else self._game_over
+
+    @game_over.setter
+    def game_over(self, value):
+        if self.match_end is not None:
+            self.match_end.is_gameover = value
+        else:
+            self._game_over = value
 
     def context(self, hero_guid):
         with self.lock:
@@ -373,6 +385,8 @@ class CombatDamage:
     def advance(self, now, positions=(), *, delta_ms=None):
         with self.lock:
             self._open()
+            if self.game_over:
+                return
             if type(now) is not int or now < 0:
                 raise UnsupportedCombat('invalid combat clock')
             if now <= self.tick:
@@ -432,6 +446,9 @@ class CombatDamage:
     def close(self):
         with self.lock:
             self.closed = True
+            if self.match_end is not None and (not self.match_end.is_gameover or self.match_end.shutdown):
+                self.match_end.close()
+            self.match_end = None
             self.heroes.clear()
             self.hero_identities.clear()
             self.units.clear()

@@ -1,0 +1,114 @@
+# MSW Revival Roadmap
+
+A short milestone index. Current technical state is in [HANDOFF.md](HANDOFF.md); detailed
+history, acceptance criteria and evidence for every phase are in `analysis/<phase>/`
+(`REPORT.md`, `REVIEW_PACKAGE.md`); agent rules are in [CLAUDE.md](CLAUDE.md). Earlier,
+longer versions of this file are in git history (up to commit `e416173`).
+
+## Current
+
+| Milestone | Status |
+|---|---|
+| 7G-1 match-end skeleton | **BOUNDED-COMPLETE, independent review pending** |
+| 7F-2 one organic melee basic-attack path | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
+| 7F-1 authoritative direct damage and one non-hero death | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
+| 7D-2 building removal lifecycle | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
+| 7E-1 combat-entity lifecycle without collision mutation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
+
+7D-2 outcome (Success A): tower/base/static footprints persist through death/release and are
+removed only at match teardown; building release is sight-only at the mapper (`SetDisableQuery`
+is called by Python but is a native no-op on buildings); the only authentic runtime add/remove,
+tower cure 4999 (`MAP_CURE` 73, r0), is collision-neutral. See
+[REPORT](analysis/phase7d2-removal-lifecycle/REPORT.md) and
+[FINAL_REVIEW](analysis/phase7d2-removal-lifecycle/FINAL_REVIEW.md).
+
+7E-1 adds all 36 delay-show placements, six ordinary cure-4999 spawns, spell-conditional
+cure clearing and sight-only static release. Two one-client mechanism attempts are
+recorded; the second verifies client mapper effects without collision change. It does
+not add damage or healing. See [REPORT](analysis/phase7e1-combat-entity-lifecycle/REPORT.md)
+and [REVIEW_PACKAGE](analysis/phase7e1-combat-entity-lifecycle/REVIEW_PACKAGE.md).
+
+7F-1 adds one controlled stationary 4039 fixture, authoritative direct damage,
+ordinary soldier death and one-recipient gold/EXP retained by later syncs. The original
+client confirms the HP/bar and reward sequence. That milestone deferred organic attacks,
+configured skills, waves/AI, towers and hero death. See the
+[REPORT](analysis/phase7f1-direct-damage/REPORT.md) and
+[REVIEW_PACKAGE](analysis/phase7f1-direct-damage/REVIEW_PACKAGE.md) and
+[FINAL_REVIEW](analysis/phase7f1-direct-damage/FINAL_REVIEW.md). Production code needed
+no change. Its scoped successor is 7F-2 below.
+
+7F-2 adds original attack-control 489, source-timed 100101 melee physical attacks,
+repeat/297/movement recovery, the low-health execution and retained death-drain work.
+One original client confirms selection, timed hits, stop/resume, one kill/reward and
+later reward retention. The capture writer failed after the minimum observations;
+that limitation is explicit. See [REPORT](analysis/phase7f2-organic-basic-attack/REPORT.md)
+and [REVIEW_PACKAGE](analysis/phase7f2-organic-basic-attack/REVIEW_PACKAGE.md) and
+[FINAL_REVIEW](analysis/phase7f2-organic-basic-attack/FINAL_REVIEW.md). Production code needed
+no change. Its authorized successor is 7G-1 below.
+
+## Completed milestones
+
+| Milestone | Status | Result | Evidence |
+|---|---|---|---|
+| 1-3 | Complete | Preservation, script-archive recovery, revival-vs-original diff | `analysis/revival-diff/`, `tools/MSW_SCRIPT_DECODER.md` |
+| 4-5 | Complete enough | Transport/protocol observation, first server response, account creation/promotion, login success to lobby | `analysis/phase5*`, `protocol-login/`, `login-completion/` |
+| 6A | Complete | Stable minimal hall | `analysis/phase6a-hall-bootstrap/` |
+| 6B | Complete | Persistent project guest/account/player (PostgreSQL) | `analysis/phase6b-persistence/` |
+| 6C | Complete | Original Hero Training setup | `analysis/phase6c-practice/` |
+| 7A | Complete | Online vs-computer match allocation and combat handoff | `analysis/phase7a-match-handoff/` |
+| 7B | Complete | Combat gate handshake and session login | `analysis/phase7b-combat-login/` |
+| 7C-1 to 7C-7 | Complete | Battle bootstrap, roster/selection/confirmation, loading, map init, startup to the pre-228 boundary | `analysis/phase7c1-*` to `phase7c7-*` |
+| 7C-8 | Complete | Gameplay start, clock/sync, healthy online movement | `analysis/phase7c8-sync/` |
+| 7C-9 | Complete | Native-exact static collision; two real clients in one match | `analysis/phase7c9-collision-replication/` |
+| 7D-1 | Closed (`e416173`) | Development-only dynamic obstacle mechanism (building 27 remove/restore) | `analysis/phase7d1-dynamic-collision/` |
+| 7D-2 | Complete/reviewed | Real removal lifecycle: static persistence, collision-neutral cure | `analysis/phase7d2-removal-lifecycle/` |
+| 7E-1 | Complete/reviewed | Delay-show, six cures, conditional clear, collision-neutral release | `analysis/phase7e1-combat-entity-lifecycle/` |
+| 7F-1 | Complete/reviewed | Controlled direct damage, soldier HP/death, once-only rewards retained by sync | `analysis/phase7f1-direct-damage/` |
+
+## 7E-1 scope (complete, reviewed)
+
+[FINAL_REVIEW](analysis/phase7e1-combat-entity-lifecycle/FINAL_REVIEW.md). Implemented scope,
+with no collision mutation or broad damage engine:
+
+- [x] Delay-show for all 36 placements with `delay_show_time` (skipped in autocard mode): 350 to all,
+      351 per faction (an early enemy-hero trigger informs only that faction).
+- [x] Six cure-4999 spawns (245), only for the six tier-1 631 towers. Collision-neutral.
+- [x] Sight-only building release under `building_lifecycle` (footprints kept; targetability from
+      Python/unit state), wired only with an explicitly scoped, source-backed death trigger.
+- [x] Cure clear only via the source path (`OnBuildingDie` with a tower spell, then `ClearTowerCure`).
+- [x] Handle tower orientation 0 explicitly and fail closed.
+- [x] Carry the N1, F2, F4 and UDP/KCP gates.
+
+Early-trigger/opposite-faction delivery remains source/test-only; exact native trigger
+boundary and external scheduler tie order are UNKNOWN. Its scoped successor is the
+bounded 7F-1 direct-damage milestone above. Its successor 7F-2 is complete within the scope above and independently reviewed.
+
+Before any authentic collision-changing runtime object (hero-skill summon door 68, OBB): align D1/D2/D3,
+add OBB native differentials, bind a fresh registry per match.
+
+## Accepted Phase 7 direction
+
+The owner accepted [the Phase 7 master scope](analysis/phase7-master-scope/SCOPING.md)
+and D-1's bounded computer-hero subset: lane follow, nearest valid target/basic
+attack, retreat to well at low HP, and respawn. That bot work is future scope.
+
+Only **7G-1** is authorized: authentic surrender, game over, transient results,
+hall return and a fresh second match without gateway restart. These one-client
+live gates pass, and independent review is next. Paired voting remains source/test
+tier; no progression or settlement was added. See its
+[report](analysis/phase7g1-match-end/REPORT.md) and
+[source-path correction](analysis/phase7g1-match-end/notification_order.md).
+
+The master scope sequences later runtime/economy, hero lifecycle, shared attacks
+and towers, base victory, waves/native movement, hero kit, jungle, bounded bots
+and integration hardening. Those milestones have not started. Phase 8 settlement,
+progression, history and live-service systems remain separate.
+
+The original dedicated server is unavailable, so server behaviour remains reconstructed from the
+client and its native library, and is labelled as such.
+
+## References
+
+- [HANDOFF.md](HANDOFF.md): current technical state and gates.
+- `analysis/<phase>/`: phase reports and review packages.
+- [CLAUDE.md](CLAUDE.md): agent operating rules.

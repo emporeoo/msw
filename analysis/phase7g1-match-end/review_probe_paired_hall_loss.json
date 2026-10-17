@@ -1,0 +1,22 @@
+{
+  "helper": "review_probe_paired_hall_loss.py",
+  "tier": "review probe, synthetic paired harness",
+  "game_over_report": "raised KeyError: b'MSWLOGIN0001'",
+  "caught_by_gateway_poll": false,
+  "traceback_tail": [
+    "    self.shared_match.halls[peer.hall.player_entity_id][1](callback)",
+    "    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "KeyError: b'MSWLOGIN0001'"
+  ],
+  "is_gameover": true,
+  "hall_reported": true,
+  "survivor_hall_state": "BILLING",
+  "survivor_ending_set": true,
+  "shutdown_step": "raised KeyError: b'MSWLOGIN0001'",
+  "shutdown": true,
+  "shutdown_claimed": true,
+  "shutdown_peers": [],
+  "shared_combat_released": false,
+  "survivor_hall_state_after": "BILLING",
+  "survivor_session_closed": false
+}

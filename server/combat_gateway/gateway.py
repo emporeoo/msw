@@ -38,6 +38,8 @@ class CombatGateway:
         self.capture_at = None
         self.gameplay_snapshot_at = None
         self.mapper_assets = mapper_assets
+        self.ending = None
+        self.ending_clock = None
         self.shared_match = getattr(hall,'shared_match',None)
         if self.shared_match is not None:
             self.shared_match.register_gateway(self)
@@ -109,7 +111,10 @@ class CombatGateway:
                 if self.stop_reason == 'gameplay_active':
                     session = self.sessions.current
                     self.update_gameplay()
-                    request = session.startup.pregame.receive(frame, session, self.hall)
+                    if self.sessions.current is not session:
+                        break
+                    request = (None if session.gameplay.match_end is not None and session.gameplay.match_end.is_gameover
+                               else session.startup.pregame.receive(frame, session, self.hall))
                     response = None
                     if request is None:
                         request, response = session.gameplay.receive(frame, session, self.hall)
@@ -268,6 +273,9 @@ class CombatGateway:
         return False
 
     def poll(self):
+        if self.ending is not None and self.sessions.current is None:
+            self.ending.advance(time.monotonic_ns() // 1000000 - self.ending_clock)
+            self.finish_match_end()
         if self.shared_match is not None:
             try:
                 self.shared_match.flush(self)
@@ -404,12 +412,76 @@ class CombatGateway:
         frames = session.gameplay.update(session, self.hall, time.monotonic_ns() // 1000000)
         for name, frame in frames:
             self.send(name, frame)
+        end = session.gameplay.match_end
+        if end is not None and end.is_gameover:
+            self.ending, self.ending_clock = end, session.gameplay.loop.start_ms
+            self.report_match_end()
+            if end.shutdown:
+                self.finish_match_end()
+                return
         now = time.monotonic()
         if frames and (self.gameplay_snapshot_at is None or now - self.gameplay_snapshot_at >= 1):
             snapshot = session.gameplay.snapshot(session)
             self.save('gameplay.json', snapshot)
             self.event('gameplay_frame_progress', **snapshot)
             self.gameplay_snapshot_at = now
+
+    def match_end_peers(self):
+        if self.shared_match is None:
+            return [self]
+        with self.shared_match.lock:
+            return list(self.shared_match.gateways.values()) + list(self.shared_match.retired_gateways.values())
+
+    def report_match_end(self):
+        end = self.ending
+        with end.lock:
+            if end.hall_reported:
+                return
+            end.hall_reported = True
+            result = end.result
+        for peer in self.match_end_peers():
+            callback = lambda peer=peer: peer.hall.match_results.game_over(end.map_guid, result)
+            if self.shared_match is None:
+                peer.ending, peer.ending_clock = end, self.ending_clock
+                callback()
+            elif self.shared_match.post(peer.hall.player_entity_id, callback):
+                peer.ending, peer.ending_clock = end, self.ending_clock
+            # A departed peer's hall loop is gone; it has no results to bill.
+        self.event('match_game_over', **end.snapshot())
+
+    def finish_match_end(self):
+        end = self.ending
+        with end.lock:
+            if not end.shutdown or end.shutdown_claimed:
+                return
+            end.shutdown_claimed = True
+        final = end.snapshot()
+        for peer in self.match_end_peers():
+            callback = lambda peer=peer: peer.shutdown_ended_match(end, final)
+            if self.shared_match is None:
+                callback()
+            else:
+                # Departed peers are excluded from the teardown barrier instead.
+                self.shared_match.post(peer.hall.player_entity_id, callback)
+
+    def shutdown_ended_match(self, end, final):
+        session = self.sessions.current
+        if session is not None and session.gameplay is not None and session.gameplay.match_end is end:
+            gameplay = session.gameplay
+            faction = session.startup.actors[gameplay.movement.actor_guid].faction
+            gameplay.match_end_cursor, frames = end.frames_since(gameplay.match_end_cursor, faction)
+            for name, frame in frames:
+                self.send_local(name, frame)
+        self.event('match_shutdown', **final)
+        self.disconnect('match_shutdown')
+        self.ending = self.ending_clock = None
+        self.stop_reason = self.stop_at = self.first_frame = None
+        self.gameplay_snapshot_at = None
+        if self.shared_match is None:
+            self.hall.match_results.combat_shutdown(final['map_guid'])
+            end.close()
+        else:
+            self.shared_match.peer_shutdown(self, final['map_guid'])
 
     def disconnect(self, reason):
         session = self.sessions.current
@@ -424,7 +496,7 @@ class CombatGateway:
             if had_client:
                 self.event('combat_disconnected', reason=reason, state=session.state if session else None)
         finally:
-            if self.shared_match is not None:
+            if (self.shared_match is not None and self.ending is None):
                 self.shared_match.disconnect_gateway(self,session)
             self.sessions.close()
 

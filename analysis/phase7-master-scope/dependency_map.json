@@ -1,0 +1,40 @@
+{
+  "baseline_head": "9ee3b3430dca3b349f6b2b2e48a699117e3c89b4",
+  "status": "planning proposal; no milestone authorized",
+  "foundations": {
+    "F0": {"name": "match-owned scheduler in source CoreGameUpdateFrame phase order, timers, typed hooks, statistics, teardown", "milestone": "7G-2", "evidence": "CONFIRMED order (gcore/combat_update.py)"},
+    "ME": {"name": "match-end pipeline: game over, 3000 ms shutdown, hall results/return, re-queue", "milestone": "7G-1", "evidence": "CONFIRMED source chain; hall side reconstruction"},
+    "EC": {"name": "salary, regen, EXP/level-up, unit-level timer", "milestone": "7G-2", "depends_on": ["F0"]},
+    "UR": {"name": "unit registry generalization (many victims/attackers/types)", "milestone": "7H-1..7I-1", "depends_on": ["F0"]},
+    "AC": {"name": "caster-agnostic cast + anim events + Action_DealDamage(proto entry) + chase", "milestone": "7I-1", "depends_on": ["UR", "F0"]},
+    "GB": {"name": "guided (tracking) bullet", "milestone": "7I-1", "depends_on": ["AC"], "native": "possibly needed (arrival timing)"},
+    "BF": {"name": "minimal buff service (NO_SELECT_INVINCIBLE, tower stack, later shield/CC)", "milestone": "7I-1", "depends_on": ["F0"]},
+    "TS": {"name": "radius trigger service + faction sight query", "milestone": "7I-1", "depends_on": ["F0"], "native": "possibly needed (edges, occlusion)"},
+    "AM": {"name": "AI movement producer (path follow, per-faction NotifyAIMovement)", "milestone": "7J-0/7J-1", "depends_on": ["F0", "TS"], "native": "known blocker"}
+  },
+  "systems": {
+    "HL": {"name": "hero damage/death/assist/reborn", "milestone": "7H-1", "depends_on": ["EC", "UR"]},
+    "TW": {"name": "tower/well combat", "milestone": "7I-1", "depends_on": ["AC", "GB", "BF", "TS", "HL"]},
+    "OB": {"name": "structure chain + base kill -> KILL_BASE", "milestone": "7I-2", "depends_on": ["TW", "ME"]},
+    "WV": {"name": "lane waves + soldier BT + soldier attacks + rewards + DirectKill cutoff", "milestone": "7J-1/7J-2", "depends_on": ["AM", "AC", "GB", "TS", "TW", "EC"]},
+    "SK": {"name": "human kit 1001 (skills, passive, recall) on primitive library", "milestone": "7K", "depends_on": ["AC", "GB", "BF", "TS"], "soft_depends_on": ["WV"]},
+    "JG": {"name": "jungle camps + monster BT + leash", "milestone": "7L", "depends_on": ["AM", "AC", "TS", "EC"]},
+    "BOT": {"name": "computer-hero bounded behaviour (owner decision D-1)", "milestone": "7M", "depends_on": ["AM", "AC", "HL", "WV"]},
+    "HD": {"name": "two-client end-to-end, F2, N1, ALL_FLEE, two-match isolation", "milestone": "7N", "depends_on": ["ME", "F0", "WV"]}
+  },
+  "milestones": [
+    {"id": "7G-1", "confidence": "NEXT/LOCKED", "requires": ["7F-2"], "difficulty": "medium-high", "size": "medium", "live": "1 client"},
+    {"id": "7G-2", "confidence": "LIKELY", "requires": ["7G-1"], "difficulty": "high", "size": "medium-large", "live": "1 client"},
+    {"id": "7H-1", "confidence": "LIKELY", "requires": ["7G-2"], "difficulty": "medium", "size": "medium", "live": "1 client"},
+    {"id": "7I-1", "confidence": "LIKELY", "requires": ["7H-1"], "difficulty": "high", "size": "large", "live": "1 client (+possible native differential)"},
+    {"id": "7I-2", "confidence": "LIKELY->PROVISIONAL", "requires": ["7I-1", "7G-1"], "difficulty": "medium", "size": "medium", "live": "1 client"},
+    {"id": "7J-0", "confidence": "PROVISIONAL (gate)", "requires": ["7I-1"], "difficulty": "high", "size": "small", "live": "none (native only)"},
+    {"id": "7J-1", "confidence": "PROVISIONAL", "requires": ["7J-0", "7I-1"], "difficulty": "very high", "size": "large", "live": "1 client, early"},
+    {"id": "7J-2", "confidence": "PROVISIONAL", "requires": ["7J-1"], "difficulty": "high", "size": "medium", "live": "1-2 clients"},
+    {"id": "7K", "confidence": "PROVISIONAL", "requires": ["7I-1"], "difficulty": "high", "size": "large", "live": "1 client per skill"},
+    {"id": "7L", "confidence": "PROVISIONAL", "requires": ["7J-1"], "difficulty": "high", "size": "medium", "live": "1 client"},
+    {"id": "7M", "confidence": "PROVISIONAL", "requires": ["7J-1", "7H-1"], "difficulty": "very high", "size": "large", "live": "1 client"},
+    {"id": "7N", "confidence": "PROVISIONAL", "requires": ["all"], "difficulty": "high", "size": "medium-large", "live": "2 clients"}
+  ],
+  "phase7_complete_gate": ["M1 surrender+KILL_BASE end, results, hall, re-queue", "M2 scheduler/teardown", "M3 economy", "M4 human attack+chase+1001 kit+recall", "M5 hero death/respawn", "M6 towers/well/base", "M7 waves", "M8 computer heroes per D-1", "M9 two-client match end"]
+}

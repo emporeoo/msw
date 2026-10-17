@@ -1,0 +1,45 @@
+{
+  "tier": "CONFIRMED source/server tests",
+  "execution_record": "tests-closure.json",
+  "new_case_count": 30,
+  "cases": {
+    "server/combat_gateway/tests/test_phase7g1_match_end.py": [
+      "MatchEndSourceTests.test_pinned_derivation",
+      "MatchEndSourceTests.test_accepted_tests_and_evidence_unchanged",
+      "SurrenderTests.test_enable_before_exact_after_and_duplicate",
+      "SurrenderTests.test_authentic_shape_and_ownership",
+      "SurrenderTests.test_one_human_exact_timing_order_and_shutdown",
+      "SurrenderTests.test_large_delta_equal_lagging_no_duplicate_timers",
+      "SurrenderTests.test_two_yes_uses_poll_then_resolution_delay",
+      "SurrenderTests.test_yes_no_failure_reset_and_cooldown_boundaries",
+      "SurrenderTests.test_offline_voter_excluded_at_suggestion",
+      "SurrenderTests.test_disconnect_during_vote_keeps_source_frozen_electorate",
+      "SurrenderTests.test_repeated_yes_and_foreign_faction_do_not_change_tally",
+      "SurrenderTests.test_suggest_during_open_vote_is_yes_and_faction_scoped",
+      "SurrenderTests.test_concurrent_duplicate_inputs_and_advancement",
+      "SurrenderTests.test_repeated_game_over_inert",
+      "SurrenderTests.test_closed_state_and_cursors",
+      "SurrenderTests.test_never_bound_participant_is_not_online",
+      "GameOverIntegrationTests.test_owned_runtime_stops_movement_attack_lifecycle_and_sync",
+      "GameOverIntegrationTests.test_queued_journals_drain_after_over",
+      "GameOverIntegrationTests.test_result_schema_actual_gold_damage_and_no_progression",
+      "GameOverIntegrationTests.test_fresh_objects_after_teardown"
+    ],
+    "server/combat_gateway/tests/test_phase7g1_paired_end.py": [
+      "PairedEndTests.test_game_over_racing_two_real_loops_stops_every_later_simulation_step",
+      "PairedEndTests.test_first_session_disconnect_does_not_destroy_result_builder_or_teardown",
+      "PairedEndTests.test_two_real_gameplay_loops_shared_vote_and_single_shutdown",
+      "PairedEndTests.test_second_peer_cannot_vote_as_first",
+      "PairedEndTests.test_shutdown_deadline_survives_single_socket_close"
+    ],
+    "server/dev_gateway/tests/test_match_end.py": [
+      "HallMatchEndTests.test_billing_once_callback_and_repeated_query_echo",
+      "HallMatchEndTests.test_foreign_and_malformed_results_do_not_release",
+      "HallMatchEndTests.test_back_to_hall_before_shutdown_waits_and_repeated_leave_is_inert",
+      "HallMatchEndTests.test_shutdown_then_return_and_normal_second_combat_login",
+      "HallMatchEndTests.test_stale_game_over_cannot_bill_new_allocation"
+    ]
+  },
+  "live_adversarial_inputs_run": false,
+  "external_scheduler_ties": "UNKNOWN"
+}

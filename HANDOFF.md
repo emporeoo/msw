@@ -17,15 +17,27 @@ repeat, real movement/297 stop and resume, ten 100 hits plus 226 execution, one 
 [REVIEW_PACKAGE](analysis/phase7f2-organic-basic-attack/REVIEW_PACKAGE.md),
 [limits](analysis/phase7f2-organic-basic-attack/unresolved.md).
 
-**Next action:** owner decision on committing 7F-2, then owner scoping of the next
-milestone. No later milestone is started.
-Baseline HEAD remains 7F-1 `4361022`; 7F-2 is uncommitted. The pre-existing HANDOFF
-correction/scoping folder are recorded in the new phase's preflight evidence.
+7F-2 is committed and pushed at `9ee3b34`.
 
-Latest full suite: **465 run, 464 pass, one intentional N1 expected failure**;
-345 combat, 101 dev, 19 real PostgreSQL. 47 new tests. Accepted earlier tests/evidence
-are unchanged; 80 recovered-source, six data/reader, 55 inherited-test and 44 prior
-phase-evidence locks verify.
+**Phase 7G-1 is independently reviewed: SOUND WITH REQUIRED FIXES, all required fixes
+(R1-R5) applied; BOUNDED-COMPLETE and ready to close**
+([FINAL_REVIEW](analysis/phase7g1-match-end/FINAL_REVIEW.md)). One original client
+confirms authentic surrender, 236/237/230, OVER/shutdown, direct-230 results,
+normal hall return and fresh second combat without gateway restart. The owner
+manually accepted the policy prompts. See the
+[7G-1 report](analysis/phase7g1-match-end/REPORT.md). The accepted master roadmap is
+[SCOPING](analysis/phase7-master-scope/SCOPING.md); D-1 is the future bounded bot
+subset. R1 repaired paired match-end teardown when one peer's hall loop has exited
+(source/tests tier). 7G-2 has not started.
+
+**Next action:** owner decision on committing and pushing 7G-1, then 7G-2 scoping and
+implementation as a new milestone. Nothing is staged, committed or pushed.
+
+Latest full suite: **499 run, 498 pass, one intentional N1 expected failure**;
+374 combat, 106 dev, 19 real PostgreSQL (`tests-r1-closure.json`). 34 new server tests
+since 7F-2, including four R1 regressions. Accepted earlier
+tests/evidence are unchanged; 27 source, 56 inherited-test, 51 accepted 7F-2 file
+and five master-planning file locks verify. Live/native probes are separate tiers.
 
 ## 2. What works in the bounded development flow
 
@@ -46,8 +58,10 @@ phase-evidence locks verify.
   animation crossings, physical type 1 and shared HP/death/rewards. NB-1 now retains
   blocked death candidates and retries without partial payout/release or lost work.
 
-There is no general skill, healing, minion AI/wave, chase, tower targeting, hero
-death/respawn, objective, game-over or results engine.
+7G-1 adds live-confirmed one-client surrender/OVER/shutdown and transient hall results,
+normal hall return and a fresh second match. Paired voting remains source/test tier.
+There is no general skill, healing, minion
+AI/wave, chase, tower targeting, hero death/respawn or objective engine.
 
 ## 3. Current lifecycle contract
 
@@ -74,6 +88,24 @@ death/respawn, objective, game-over or results engine.
   `run_live.py --prove-lifecycle` is a mechanism trigger, not authentic damage gameplay.
 
 ## 4. Evidence limits and latest live result
+
+**7G-1 CONFIRMED live:** attempt 4, authentic original surrender control, one 511,
+one bound human voter, enable 428000/cooldown 120000. Logical 236 at 478200,
+237 at 479200, 230/OVER at 484200, one shutdown at 487200. Wall deltas are
+984.524/5004.139/2992.520 ms. Original LOSE/award/overview rendered, then Leave
+returned to hall queue UI and released the old allocation. Fresh generation 2
+ran with new combat/end/GUID objects, closed old state and empty initial transients.
+No natural GetCombatGameOverInfo query, client traceback or protocol error occurred.
+
+The client closed combat TCP 48.6 ms after the OVER report; no combat output was sent
+in that window, and the only post-OVER input was a non-gameplay opcode 1800 notify
+(recorded unapplied). Gameplay-input rejection after OVER and the freeze guards are
+source/test tier. Shutdown completed live through the socket-closed pending timer.
+The second-match screenshot proves combat entry only; server health is the recorded
+6000 ms. The award UI's randomized percentile and `SetBattleAch` badge are legacy
+cosmetics, not authoritative rank, progression or settlement. The live proof used
+the phase-local 1800 s driver because the production gateway closes combat at 180 s
+(carried below). Prior Terms/setup failures remain documented in the phase.
 
 **7F-2 CONFIRMED:** final attempt 4, one original retained client, real attack/joystick
 UI gestures. Hero GUID11, target 72, casts 73..93 at odd GUIDs are observed runtime
@@ -117,7 +149,7 @@ Detailed limits stay in the phase report and unresolved.md. No new native probe.
   data retained. Never reset. [Operations](server/persistence/README.md).
 - **Gateways:** hall 22104, combat 22105. Client/proof/gateway processes stopped;
   22104/22105/22114/22115/55432 free. Secret audit clean. Masters unmodified.
-- **Tests:** `.venv\Scripts\python.exe analysis/phase7f2-organic-basic-attack/run_tests.py review`.
+- **Tests:** `.venv\Scripts\python.exe analysis/phase7g1-match-end/run_tests.py review`.
   Start PostgreSQL first, retain its initial running/stopped state afterwards. Use a
   label for reruns. Do not run an older phase runner.
 - [Hall operations](server/dev_gateway/README.md), [combat operations](server/combat_gateway/README.md).
@@ -129,12 +161,16 @@ Detailed limits stay in the phase report and unresolved.md. No new native probe.
 - **F4:** simultaneous duplicate hero selection, before arbitrary selection.
 - **UDP/KCP:** lost-stop/redundancy/loss/reorder; current movement remains TCP.
 - **Reconnect:** dead-building footprint rebuild and state reconstruction UNKNOWN.
-- **SendGameLoaded:** external callback unimplemented; re-gate dependent results,
-  game-over, reconnect and hall-return lifecycle.
+- **SendGameLoaded:** the original external callback remains unrecovered. The project
+  callback and results/return state machine have bounded one-client live closure
+  in 7G-1; original external-service parity is unknown. Reconnect is deferred.
 - **D1/D2/D3:** trace reset, push-out timing and target-bound movement before authentic
   collision mutation. Door-68 OBB parity and fresh per-match dynamic-registry ownership
   are also required then. No such object is introduced in 7E-1.
+- **Production capture boundary:** the stock gateway closes `entry`/`sync`/`move` combat
+  after 180 s, before surrender unlocks at 428 s; 7G-1's live proof used its phase-local
+  driver. Unchanged.
 - Full fog/AOI, arbitrary geometry/radii and concurrent production matches remain unproven.
 
-NB-1 is resolved in 7F-2 (review-confirmed). No later implementation milestone is
-authorized. Detailed evidence stays in each phase folder.
+NB-1 is resolved in 7F-2 (review-confirmed). 7G-1 review fixes R1-R5 are applied.
+Detailed evidence stays in each phase folder.

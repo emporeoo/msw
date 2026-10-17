@@ -1,0 +1,65 @@
+{
+  "timestamp_utc": "2026-10-17T14:31:41.812890+00:00",
+  "status": "R1_REPAIRED_R2_R5_APPLIED",
+  "review_verdict": "SOUND WITH REQUIRED FIXES",
+  "required_fixes_applied": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+  ],
+  "bounded_complete": true,
+  "ready_to_close": true,
+  "head": "9ee3b3430dca3b349f6b2b2e48a699117e3c89b4",
+  "branch": "main",
+  "staged_files": [],
+  "committed": false,
+  "pushed": false,
+  "r1_production_files": [
+    "server/combat_gateway/gateway.py",
+    "server/combat_gateway/paired_match.py"
+  ],
+  "r1_previous_hashes": {
+    "server/combat_gateway/gateway.py": "2f6a7faa6923929609ea0fa5b864ff84318f936ca2b2a506267ec6ac783af6a1",
+    "server/combat_gateway/paired_match.py": "cf2c8a92e1ead9e5b41813c6d7140b517a7c4dbb0f722e6e03912baf53f7df8e"
+  },
+  "r1_regression_tests": "server/combat_gateway/tests/test_phase7g1_paired_hall_loss.py",
+  "r1_regressions_fail_on_previous_bytes": true,
+  "one_client_branches_changed": false,
+  "review_probe_preserved": "review_probe_paired_hall_loss.json",
+  "closure_probe": "closure_probe_paired_hall_loss.json",
+  "regenerated_by_tooling": [
+    "live_proof.json",
+    "visual_qa.json",
+    "db_integrity-continuation.json"
+  ],
+  "db_integrity_record_bytes_unchanged": true,
+  "pre_closure_copies": "checkpoints/r1-closure-before",
+  "current_full_suite": "tests-r1-closure.json",
+  "full_tests_run": 499,
+  "full_passed": 498,
+  "expected_failures": 1,
+  "postgres_initially_stopped": true,
+  "postgres_returned_to_stopped": true,
+  "postgres_reset": false,
+  "db_accounts_players_observed": [
+    2,
+    2
+  ],
+  "new_live_run": false,
+  "native_probe_run": false,
+  "device_touched": false,
+  "device_integrity": "device_integrity-continuation-2.json (unchanged; no device run)",
+  "ports_checked": [
+    22104,
+    22105,
+    22114,
+    22115,
+    55432
+  ],
+  "port_listeners": 0,
+  "earlier_environment_record": "environment-continuation.json",
+  "production_capture_boundary_180s_carried": true,
+  "phase_7g2_started": false
+}

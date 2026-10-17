@@ -11,6 +11,7 @@ from .matchmaking import SUCC, MatchRequests, decode_match_request
 from .player import PLAYER_ENTITY_ID
 from .practice import PracticeExperiment
 from .room import TEAM_OK, Teams
+from .match_results import MatchResults
 
 PLAYER_GUID = PLAYER_ENTITY_ID.hex()
 # Ordered response stages; each enables one more source-traced callback group.
@@ -69,6 +70,7 @@ class MatchExperiment(PracticeExperiment):
         self.match_requests = MatchRequests()
         self.allocations = Allocations(self.endpoint)
         self.match_log = []
+        self.match_results = MatchResults(self)
 
     def enabled(self, stage):
         return STAGES.index(self.stage) >= STAGES.index(stage)
@@ -94,6 +96,8 @@ class MatchExperiment(PracticeExperiment):
             return super().request(frame)
         match = decode_match_request(frame,self.player_entity_id)
         result = super().request(frame)
+        if self.match_results.request(frame):
+            return result
         if match is None:
             return result
         name, parameters = match
@@ -111,6 +115,8 @@ class MatchExperiment(PracticeExperiment):
             self.allocations.close()
             self.reply('team_LeaveTeamResult', team_leave_result(team.guid), order)
         elif name == 'RequestMatch' and self.enabled('request'):
+            if self.match_results.state in ('BILLING', 'FINISHED'):
+                raise ValueError('previous combat must finish shutdown and hall return before re-queue')
             request, new = self.match_requests.request(self.teams.current, player_guid,
                                                  parameters['match_id'], parameters['match_args'])
             self.reply('RequestMatchResult', request_match_result(request), order, duplicate=not new)

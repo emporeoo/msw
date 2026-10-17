@@ -27,9 +27,16 @@ class GameplayStart:
     fountain: object = None
     lifecycle_cursor: int = 0
     combat_cursor: int = 0
+    match_end: object = None
+    match_end_cursor: int = 0
 
     def check_owner(self, session, hall):
-        session.startup.check_playing(session, hall)
+        if self.match_end is not None and self.match_end.is_gameover:
+            if (session.allocation is not hall.allocations.current or hall.player is not session.player
+                    or session.startup is None or session.startup.world.combat.match_end is not self.match_end):
+                raise ValueError('detached OVER session')
+        else:
+            session.startup.check_playing(session, hall)
         if session.gameplay is not self:
             raise ValueError('detached gameplay session')
 
@@ -58,6 +65,9 @@ class GameplayStart:
         # The original server supplies this callback; its external implementation is absent.
         self.game_loaded = dict(map_guid=session.allocation.map_guid, is_game_start_go=True,
                                 external_callback_implemented=False, persisted=False)
+        if hasattr(hall, 'match_results'):
+            hall.match_results.loaded(session.allocation)
+            self.game_loaded['project_callback_implemented'] = True
         return dict(self.game_loaded)
 
     def start_loop(self, session, hall, now_ms, movement=False, mapper_assets=None):
@@ -75,6 +85,15 @@ class GameplayStart:
         if movement:
             self.movement = Movement.create(session, mapper_assets)
             session.startup.world.combat.attacks.bind_owner(self.movement)
+            from .match_end import bind_match_end
+            shared = getattr(hall, 'shared_match', None)
+            if shared is not None:
+                with shared.lock:
+                    self.match_end = bind_match_end(session, hall)
+                    self.match_end.bind(self.movement)
+            else:
+                self.match_end = bind_match_end(session, hall)
+                self.match_end.bind(self.movement)
             if mapper_assets is not None:
                 self.mapper_assets = mapper_assets
                 self.intro_layers = IntroLayers()
@@ -82,19 +101,39 @@ class GameplayStart:
                 self.fountain = Fountain(faction, self.movement.speed)
 
     def update(self, session, hall, now_ms):
+        shared = getattr(hall, 'shared_match', None)
+        if shared is not None:
+            with shared.lock:
+                return self._update(session, hall, now_ms)
+        return self._update(session, hall, now_ms)
+
+    def _update(self, session, hall, now_ms):
         self.check_owner(session, hall)
         if self.loop is None:
             raise ValueError('frame loop has not started')
         frames = []
         deltas = self.loop.advance(now_ms)
-        skipped_ms = self.loop.total_tick - sum(deltas) - session.startup.total_tick
-        session.startup.current_tick += skipped_ms
-        session.startup.total_tick += skipped_ms
+        before_frames = self.loop.total_tick - sum(deltas)
+        skipped_ms = max(0, before_frames - session.startup.current_tick)
+        if self.match_end is not None:
+            self.match_end.advance(before_frames)
+        session.startup.current_tick = before_frames
+        if self.match_end is not None and self.match_end.is_gameover:
+            session.startup.total_tick = self.match_end.over_tick
+        else:
+            session.startup.total_tick += skipped_ms
         # Keep the clock aligned after a stall without replaying missed economy syncs.
         self.sync.accumulator = min(1000, self.sync.accumulator + skipped_ms)
         for delta_ms in deltas:
             startup = session.startup
             startup.current_tick += delta_ms
+            if self.match_end is not None:
+                self.match_end.advance(startup.current_tick)
+                if self.match_end.is_gameover:
+                    startup.total_tick = self.match_end.over_tick
+                    session.state = 'OVER'
+                    session.bootstrap.game_info[b'stat'] = self.match_end.status
+                    continue
             startup.total_tick += delta_ms
             if self.intro_layers is not None:
                 for layer in self.intro_layers.advance(startup.total_tick):
@@ -152,12 +191,28 @@ class GameplayStart:
             frame = self.sync.update(delta_ms, startup.total_tick, startup.multi_tick_times)
             if frame is not None:
                 frames.append(('NotifyTickTimeSync', frame))
+        if self.match_end is not None:
+            faction = session.startup.actors[self.movement.actor_guid].faction
+            if self.match_end.is_gameover:
+                lifecycle = session.startup.world.lifecycle
+                self.lifecycle_cursor, events = lifecycle.frames_since(self.lifecycle_cursor, faction)
+                frames.extend(events)
+                self.combat_cursor, events = session.startup.world.combat.frames_since(self.combat_cursor, faction)
+                frames.extend(events)
+            self.match_end_cursor, events = self.match_end.frames_since(self.match_end_cursor, faction)
+            frames.extend(events)
         return frames
 
     def receive(self, frame, session, hall):
         self.check_owner(session, hall)
         if self.sync is None:
             raise ValueError('gameplay requests require an active loop')
+        if self.match_end is not None:
+            request = self.match_end.receive(frame, self.movement)
+            if request is not None:
+                return request, None
+            if self.match_end.is_gameover:
+                return dict(method='OVER', applied=False, persisted=False), None
         request, response = self.sync.receive(frame, session)
         if request is None and self.movement is not None:
             from .attack_input import receive
@@ -181,6 +236,7 @@ class GameplayStart:
                     building_lifecycle=session.startup.world.lifecycle.snapshot()
                         if session.startup.world.lifecycle else None,
                     combat=session.startup.world.combat.snapshot() if session.startup.world.combat else None,
+                    match_end=self.match_end.snapshot() if self.match_end else None,
                     persisted=False)
 
     def close(self):
@@ -195,3 +251,5 @@ class GameplayStart:
         self.fountain = None
         self.lifecycle_cursor = 0
         self.combat_cursor = 0
+        self.match_end = None
+        self.match_end_cursor = 0
