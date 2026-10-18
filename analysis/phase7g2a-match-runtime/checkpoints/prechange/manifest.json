@@ -1,0 +1,42 @@
+{
+ "branch": "main",
+ "clock": "injected integer milliseconds; wall clock pinned to 1700000000000 ms, epoch 1700000000 s",
+ "coverage_gaps": [
+  "No original-client capture: the oracle is the accepted project implementation.",
+  "The peer-departure stop frame stamps the real monotonic clock; the harness pins it.",
+  "Fountain and lifecycle scenarios run on the real mapper assets but a synthetic rocker path."
+ ],
+ "determinism": "two independent runs compared equal (label field excluded)",
+ "head": "f37b86d038f79f400da2a277358be33733ffd650",
+ "invocation": ".venv\\Scripts\\python.exe analysis/phase7g2a-match-runtime/golden_replay.py --out analysis/phase7g2a-match-runtime/checkpoints/prechange/traces.json --label prechange",
+ "kind": "prechange golden replay (accepted implementation, before any production edit)",
+ "origin_main": "f37b86d038f79f400da2a277358be33733ffd650",
+ "phase": "7G-2A",
+ "production_hashes": {
+  "server/combat_gateway/attack_input.py": "e490b9367d3028f00cb501f19f2d41bd50f1ea1f225de0ec27ce7377be711ef6",
+  "server/combat_gateway/basic_attack.py": "47bccbb62a0cb46a90e24b3996ca7da55e0f29967ae3c908cdd9493d6539cf11",
+  "server/combat_gateway/building_entities.py": "36182fc2312dcfd4e579beaecb03a21b86c15c485b7ad8cdfe8aef12269dd680",
+  "server/combat_gateway/combat_damage.py": "7d789e0aee33c9d52993dcff8100558367e93f6ed5a9a51569b3f96b40ef69c0",
+  "server/combat_gateway/fountain.py": "5a6ffad17fb8f50bf11e091c0ace8171642c6436f962baccdd631c0b1e39fdb5",
+  "server/combat_gateway/frame_loop.py": "0dd5c60fd24333f59351cfa5dd2fda7740712331801d5942817be1bbef70af89",
+  "server/combat_gateway/gameplay_start.py": "f78ad1ec0eda783fbed4bbeeb0ab9403c2b88d47c16469ddd8b0dd049ad75182",
+  "server/combat_gateway/gateway.py": "66cc9f5dae0054279bd9ad39ffddaec3141119cfff87d9677ed0d913d361f62a",
+  "server/combat_gateway/mapper.py": "bbe830b23e6ef4186d1519482012ca41fbb2bc2be06d82bb5e26d7df4331846f",
+  "server/combat_gateway/match_end.py": "caf02ba25f762a5e0190bb6511576640e36e506eced47921af2f7fc61f1d7c97",
+  "server/combat_gateway/movement.py": "9647f67faf452583c8b8a68221922cffc4f35b5781b240208a351a8be65f7fb4",
+  "server/combat_gateway/paired_match.py": "4799e00a7e74f3831c8092b0f5ccb2812763233bf6da32a9989c510d4301ba15",
+  "server/combat_gateway/static_world.py": "c0de9c0bd204569859d60a259d6425fd1af26cf4f736e432b3e526bfe2282db6",
+  "server/combat_gateway/sync.py": "2c2e3698f6b392cba71b1dbf19a40fd93251c7478104b10a5b71c81bdcbfd430"
+ },
+ "roster_ids": "secrets.token_hex patched to a deterministic counter (ai_fill_* only)",
+ "seeds": "no RNG beyond the pinned roster ids; mapper assets hashed by MapperAssets",
+ "tool_hashes": {
+  "analysis/phase7g2a-match-runtime/golden_replay.py": "c76d6701a68c2e66cab193c411d54512ac55e143e1cec5ce884850b67841f758",
+  "analysis/phase7g2a-match-runtime/seal_prechange.py": "6032dcea2b258b0d78e290375a904f4751a9665f0a6ca6b5b7a7c7fb7bf0bc2a"
+ },
+ "traces_bytes": 2694533,
+ "traces_sha256": "a7b6c4e06c0d3b2317b6e866dd6dbbe9d934bd1e27a3ba5062b6a4641f60218c",
+ "worktree": [
+  "?? analysis/phase7g2a-match-runtime/"
+ ]
+}

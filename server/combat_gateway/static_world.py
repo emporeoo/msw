@@ -115,17 +115,25 @@ class StaticWorld:
         self.grasses_initialized = True
         return frames
 
-    def init_combat(self, session, hall):
+    def init_combat(self, session, hall, *, origin_ms=0):
         self.check_owner(session, hall)
         if self.lifecycle is None:
             raise ValueError('combat state requires the ordinary world lifecycle')
         humans = {10 + a.position for a in session.startup.actors.values() if not a.is_computer}
         shared = getattr(hall, 'shared_match', None)
         if shared is not None:
-            self.combat = shared.bind_combat(self.heroes, humans)
+            self.combat = shared.bind_combat(
+                self.heroes, humans, origin_ms=origin_ms,
+                multi_tick_times=session.startup.multi_tick_times)
         elif self.combat is None:
             from .combat_damage import CombatDamage
+            from .match_runtime import MatchRuntime
             self.combat = CombatDamage(self.heroes, humans, self.lifecycle.guids)
+            self.combat.attacks.world = self.lifecycle
+            self.combat.runtime = MatchRuntime(
+                self.combat, origin_ms, lifecycle=self.lifecycle,
+                gold_rows=self.combat.gold_rows(),
+                multi_tick_times=session.startup.multi_tick_times)
         self.combat.attacks.world = self.lifecycle
         return self.combat
 

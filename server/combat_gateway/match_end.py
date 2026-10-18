@@ -290,6 +290,13 @@ class MatchEnd:
             return len(self.events), [(name, frame) for scope, name, frame in self.events[cursor:]
                                       if scope is None or scope == faction]
 
+    def events_since(self, cursor):
+        """Unfiltered copy for the match journal: (audience faction or None, name, frame)."""
+        with self.lock:
+            if type(cursor) is not int or not 0 <= cursor <= len(self.events):
+                raise ValueError('invalid match-end event cursor')
+            return len(self.events), list(self.events[cursor:])
+
     def snapshot(self):
         with self.lock:
             return dict(map_guid=self.map_guid, tick=self.tick, is_gameover=self.is_gameover,

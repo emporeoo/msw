@@ -440,13 +440,17 @@ class CombatGateway:
             end.hall_reported = True
             result = end.result
         for peer in self.match_end_peers():
-            callback = lambda peer=peer: peer.hall.match_results.game_over(end.map_guid, result)
             if self.shared_match is None:
                 peer.ending, peer.ending_clock = end, self.ending_clock
-                callback()
-            elif self.shared_match.post(peer.hall.player_entity_id, callback):
+                peer.hall.match_results.game_over(end.map_guid, result)
+                continue
+
+            def deliver(peer=peer):
+                # S5: the peer's own owner thread writes its ending state.
                 peer.ending, peer.ending_clock = end, self.ending_clock
+                peer.hall.match_results.game_over(end.map_guid, result)
             # A departed peer's hall loop is gone; it has no results to bill.
+            self.shared_match.post(peer.hall.player_entity_id, deliver)
         self.event('match_game_over', **end.snapshot())
 
     def finish_match_end(self):

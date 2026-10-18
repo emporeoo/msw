@@ -9,6 +9,7 @@ longer versions of this file are in git history (up to commit `e416173`).
 
 | Milestone | Status |
 |---|---|
+| 7G-2A authoritative match runtime and send isolation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; F1/F2 production and F6 runner fixes applied; F5 accepted historical-seal exception); awaiting owner commit** |
 | 7G-1 match-end skeleton | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; R1 paired teardown production fix and R2-R5 label corrections applied)** |
 | 7F-2 one organic melee basic-attack path | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 | 7F-1 authoritative direct damage and one non-hero death | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
@@ -36,6 +37,19 @@ configured skills, waves/AI, towers and hero death. See the
 [REVIEW_PACKAGE](analysis/phase7f1-direct-damage/REVIEW_PACKAGE.md) and
 [FINAL_REVIEW](analysis/phase7f1-direct-damage/FINAL_REVIEW.md). Production code needed
 no change. Its scoped successor is 7F-2 below.
+
+7G-2A replaces per-session clocks with one `MatchRuntime` per match: a single 15 Hz
+clock, ordered phases, one lane per bound human unit and an ordered `ALL`/`FACTION`/
+`RECIPIENT` journal that each session drains through its own cursor. It also repairs the
+scoped send/lock violations (S1-S6). It adds no economy; frame output is preserved (paired computer-hero layer *state* now
+follows the intro layer, as in single sessions; see FINAL_REVIEW F3).
+Golden replay over 15 scenarios is byte-identical against the sealed pre-change baseline.
+One accepted paired test encoded the old per-session layer premise; it was corrected under
+an explicit owner-approved supersession with the original bytes and hash preserved, and no
+production change. 7G-2B remains future. See
+[REPORT](analysis/phase7g2a-match-runtime/REPORT.md) and
+[REVIEW_PACKAGE](analysis/phase7g2a-match-runtime/REVIEW_PACKAGE.md) and
+[FINAL_REVIEW](analysis/phase7g2a-match-runtime/FINAL_REVIEW.md).
 
 7F-2 adds original attack-control 489, source-timed 100101 melee physical attacks,
 repeat/297/movement recovery, the low-health execution and retained death-drain work.
@@ -102,12 +116,12 @@ was added. The production 180 s combat capture boundary is carried. See its
 [source-path correction](analysis/phase7g1-match-end/notification_order.md).
 7G-1 is committed and pushed at `4e78ff3`.
 
-**7G-2 is next and has not started.** Its
-[scoping](analysis/phase7g2-scheduler-economy/SCOPING.md) proposes a split, which
-needs an owner decision:
+**7G-2 is split and 7G-2A is implemented**
+([scoping](analysis/phase7g2-scheduler-economy/SCOPING.md)):
 
 - **7G-2A:** a match-owned scheduler that changes no behaviour, plus send isolation.
-- **7G-2B:** passive gold/EXP, level-up and regen.
+  Complete and closure-verified (source/test tier); awaiting the owner's commit.
+- **7G-2B:** passive gold/EXP, level-up and regen. Not started; next in this line.
 
 The unit-level timer moves to 7I-1/7L. The hook registry moves to its first consumer.
 

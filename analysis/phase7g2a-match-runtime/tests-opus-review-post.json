@@ -1,0 +1,34 @@
+{
+  "timestamp_utc": "2026-10-18T04:17:15.451434+00:00",
+  "label": "opus-review-post",
+  "tests_run": 531,
+  "successful_tests": 530,
+  "passed": true,
+  "suite_counts": {
+    "dev_gateway": 106,
+    "persistence": 19,
+    "combat_gateway": 406
+  },
+  "source_pins": {
+    "preserved_hashes": 152,
+    "implementation_hashes": 17
+  },
+  "owner_approved_supersessions": [
+    "analysis/phase7d2-removal-lifecycle/closure7d1_test_hashes.json",
+    "analysis/phase7e1-combat-entity-lifecycle/closure7d2_test_hashes.json",
+    "analysis/phase7f1-direct-damage/inherited_test_hashes.json",
+    "analysis/phase7f2-organic-basic-attack/baseline_evidence_hashes.json",
+    "analysis/phase7f2-organic-basic-attack/inherited_test_hashes.json",
+    "analysis/phase7g1-match-end/baseline_evidence_hashes.json",
+    "analysis/phase7g1-match-end/inherited_test_hashes.json",
+    "server/combat_gateway/tests/test_peer_layers.py"
+  ],
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit (server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit)"
+  ],
+  "unexpected_successes": [],
+  "real_postgresql_integration": true
+}

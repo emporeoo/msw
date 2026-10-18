@@ -132,6 +132,13 @@ class BuildingEntities:
             return len(self.events), [(name, frame) for audience, name, frame in self.events[cursor:]
                                      if audience is None or audience == faction]
 
+    def events_since(self, cursor):
+        """Unfiltered copy for the match journal: (audience faction or None, name, frame)."""
+        with self.lock:
+            if type(cursor) is not int or not 0 <= cursor <= len(self.events):
+                raise ValueError('invalid lifecycle event cursor')
+            return len(self.events), list(self.events[cursor:])
+
     def register_tower_spell(self, tower_id, spell_id):
         """Accept the tower-spell ownership hook without running targeting or attacks."""
         with self.lock:

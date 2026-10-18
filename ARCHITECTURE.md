@@ -50,6 +50,26 @@ canonical documents:
   thread; a peer whose hall loop has exited receives no callbacks and is excluded
   from the teardown barrier, which releases shared state once. Hall results are a separate frozen transient copy; allocation release
   waits for shutdown and hall return. Retained accounts/players outlive the match.
+- **One match, one clock:** `MatchRuntime` (`server/combat_gateway/match_runtime.py`)
+  is created with the match's `CombatDamage` and owns the only `FrameLoop`, the
+  15 Hz frame index, the total tick, the 500/1000 ms accumulators and the ordered
+  phase list. It reuses `CombatDamage.lock` as its simulation lock, so no second
+  competing simulation lock exists. One *lane* per bound human unit (keyed by unit
+  GUID) carries that unit's movement, intro layers and fountain; lanes are stepped
+  in GUID order by whichever session polls. Sessions own only their socket, input
+  decoding and a journal cursor: they call `advance_to(now)` (idempotent, exactly
+  once per due frame, stale time is a no-op) and then drain their own cursor.
+  The runtime keeps an append-only journal scoped `ALL`, `FACTION` or `RECIPIENT`,
+  copied from the existing `CombatDamage`/`BuildingEntities`/`MatchEnd` journals in
+  generation order. Sends happen on the owner thread after the simulation returns,
+  outside every match/paired lock. Per-destination send order depends on every send
+  to a gateway (frame drain, replication `flush`, inbox callbacks) running on that
+  gateway's single hall-loop thread; `flush` takes frames under the paired lock and
+  sends after it, so a second concurrent flusher to one destination would reorder.
+  A session's mirrored subsystem cursors are read atomically with its drain. Lane positions, not other gateways' `Movement`
+  objects, feed the lifecycle phase. `PairedMatch.lock` keeps hall/peer bookkeeping,
+  replication and the teardown barrier only; `PairedMatch.update_lifecycle` remains
+  only as a direct-call compatibility shim and is unreachable from frame advancement.
 - **Status and next milestone:** [HANDOFF.md](HANDOFF.md) and [ROADMAP.md](ROADMAP.md).
 
 ## Decisions still open

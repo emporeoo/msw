@@ -150,6 +150,7 @@ class CombatDamage:
         self.tick = 0
         self.closed = False
         self.match_end = None
+        self.runtime = None
         self._game_over = False
         self.is_no_die = False
         self.exp_soldier_pool = {1: 0, 2: 0}
@@ -426,6 +427,14 @@ class CombatDamage:
             return len(self.events), [event for index, event in enumerate(self.events[cursor:], cursor)
                                      if faction is None or self.event_factions.get(index) in (None, faction)]
 
+    def events_since(self, cursor):
+        """Unfiltered copy for the match journal: (audience faction or None, name, frame)."""
+        with self.lock:
+            if type(cursor) is not int or not 0 <= cursor <= len(self.events):
+                raise UnsupportedCombat('invalid combat event cursor')
+            return len(self.events), [(self.event_factions.get(index), name, frame)
+                                      for index, (name, frame) in enumerate(self.events[cursor:], cursor)]
+
     def gold_rows(self):
         with self.lock:
             return [[h.guid, int(h.gold * 100), int(h.total_gold * 100),
@@ -446,6 +455,9 @@ class CombatDamage:
     def close(self):
         with self.lock:
             self.closed = True
+            if self.runtime is not None:
+                self.runtime.close()
+            self.runtime = None
             if self.match_end is not None and (not self.match_end.is_gameover or self.match_end.shutdown):
                 self.match_end.close()
             self.match_end = None

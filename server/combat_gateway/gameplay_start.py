@@ -1,13 +1,18 @@
-"""One-shot gameplay entry after the proven pre-228 startup boundary."""
+"""One-shot gameplay entry after the proven pre-228 startup boundary.
+
+Phase 7G-2A: this object owns no simulation clock. It registers its human unit
+as a *lane* on the match's single :class:`MatchRuntime`, drives that runtime by
+supplying wall time, and drains its own journal cursor after the runtime
+returns. Sends happen on the owner thread, outside every simulation lock.
+"""
+from contextlib import nullcontext
 from dataclasses import dataclass
 import time
 
-import msgpack
-
-from .frame_loop import FrameLoop
 from .fountain import Fountain
 from .hero_select import notify_frame
 from .mapper import IntroLayers
+from .match_runtime import MatchRuntime
 from .movement import Movement
 from .pregame import start_game_go_frame
 from .sync import Sync
@@ -21,7 +26,6 @@ class GameplayStart:
     loop: object = None
     sync: object = None
     movement: object = None
-    wall_start_ms: int | None = None
     mapper_assets: object = None
     intro_layers: object = None
     fountain: object = None
@@ -29,6 +33,21 @@ class GameplayStart:
     combat_cursor: int = 0
     match_end: object = None
     match_end_cursor: int = 0
+    runtime: object = None
+    journal_cursor: int = 0
+    faction: int | None = None
+    _wall_start_ms: int | None = None
+    _lane: object = None
+
+    @property
+    def wall_start_ms(self):
+        return self._wall_start_ms
+
+    @wall_start_ms.setter
+    def wall_start_ms(self, value):
+        self._wall_start_ms = value
+        if self._lane is not None:
+            self._lane.wall_origin = value if value is not None else 0
 
     def check_owner(self, session, hall):
         if self.match_end is not None and self.match_end.is_gameover:
@@ -74,17 +93,17 @@ class GameplayStart:
         self.check_owner(session, hall)
         if self.game_loaded is None or self.loop is not None:
             raise ValueError('frame loop must follow post-start bookkeeping exactly once')
-        self.wall_start_ms = time.time_ns() // 1000000
-        shared = getattr(hall,'shared_match',None)
+        self._wall_start_ms = time.time_ns() // 1000000
+        shared = getattr(hall, 'shared_match', None)
         if shared is not None:
-            now_ms,self.wall_start_ms = shared.gameplay_clock(now_ms)
-        self.loop = FrameLoop(now_ms)
+            now_ms, self._wall_start_ms = shared.gameplay_clock(now_ms)
+        combat = None
         if movement:
-            session.startup.world.init_combat(session, hall)
+            combat = session.startup.world.init_combat(session, hall, origin_ms=now_ms)
         self.sync = Sync.create(session)
         if movement:
             self.movement = Movement.create(session, mapper_assets)
-            session.startup.world.combat.attacks.bind_owner(self.movement)
+            combat.attacks.bind_owner(self.movement)
             from .match_end import bind_match_end
             shared = getattr(hall, 'shared_match', None)
             if shared is not None:
@@ -94,113 +113,50 @@ class GameplayStart:
             else:
                 self.match_end = bind_match_end(session, hall)
                 self.match_end.bind(self.movement)
+            self.faction = session.startup.actors[self.movement.actor_guid].faction
             if mapper_assets is not None:
                 self.mapper_assets = mapper_assets
                 self.intro_layers = IntroLayers()
-                faction = session.startup.actors[self.movement.actor_guid].faction
-                self.fountain = Fountain(faction, self.movement.speed)
+                self.fountain = Fountain(self.faction, self.movement.speed)
+        runtime = combat.runtime if combat is not None else None
+        if runtime is None:
+            # Clock-only entry (no combat state): still one runtime per entry point.
+            runtime = MatchRuntime(None, now_ms, gold_rows=self.sync.gold,
+                                   multi_tick_times=session.startup.multi_tick_times)
+        self.runtime = runtime
+        self.loop = runtime.loop
+        if self.movement is not None:
+            self._lane = runtime.register_lane(
+                self.movement, self.faction, intro_layers=self.intro_layers,
+                fountain=self.fountain, wall_origin=self._wall_start_ms,
+                assets=self.mapper_assets)
 
     def update(self, session, hall, now_ms):
-        shared = getattr(hall, 'shared_match', None)
-        if shared is not None:
-            with shared.lock:
-                return self._update(session, hall, now_ms)
-        return self._update(session, hall, now_ms)
-
-    def _update(self, session, hall, now_ms):
         self.check_owner(session, hall)
-        if self.loop is None:
+        if self.loop is None or self.runtime is None:
             raise ValueError('frame loop has not started')
-        frames = []
-        deltas = self.loop.advance(now_ms)
-        before_frames = self.loop.total_tick - sum(deltas)
-        skipped_ms = max(0, before_frames - session.startup.current_tick)
-        if self.match_end is not None:
-            self.match_end.advance(before_frames)
-        session.startup.current_tick = before_frames
-        if self.match_end is not None and self.match_end.is_gameover:
-            session.startup.total_tick = self.match_end.over_tick
-        else:
-            session.startup.total_tick += skipped_ms
-        # Keep the clock aligned after a stall without replaying missed economy syncs.
-        self.sync.accumulator = min(1000, self.sync.accumulator + skipped_ms)
-        for delta_ms in deltas:
+        runtime = self.runtime
+        # The mirrored cursors must describe exactly what this drain returns: a peer
+        # advancing between them would let shutdown_ended_match resend drained frames.
+        with runtime.lock:
+            runtime.advance_to(now_ms)
             startup = session.startup
-            startup.current_tick += delta_ms
-            if self.match_end is not None:
-                self.match_end.advance(startup.current_tick)
-                if self.match_end.is_gameover:
-                    startup.total_tick = self.match_end.over_tick
+            startup.current_tick = runtime.current_tick
+            startup.total_tick = runtime.over_tick if runtime.over_tick is not None else runtime.total_tick
+            if runtime.over_tick is not None:
+                end = runtime.match_end
+                if end is not None:
                     session.state = 'OVER'
-                    session.bootstrap.game_info[b'stat'] = self.match_end.status
-                    continue
-            startup.total_tick += delta_ms
-            if self.intro_layers is not None:
-                for layer in self.intro_layers.advance(startup.total_tick):
-                    movement = self.movement
-                    previous_position = movement.x, movement.z
-                    faction = startup.actors[movement.actor_guid].faction
-                    movement.mapper.set_grid(self.mapper_assets.grid(faction, layer))
-                    movement.x, movement.z = movement.mapper.x, movement.mapper.z
-                    for hero in startup.world.heroes:
-                        if (getattr(hall, 'shared_match', None) is not None
-                                and hero['guid'] != movement.unit_guid
-                                and not startup.actors[hero['actor_guid']].is_computer):
-                            continue
-                        x, z = (previous_position if hero['guid'] == movement.unit_guid
-                                else (hero['x'], hero['z']))
-                        frames.append(('NotifySetParentTile', notify_frame(
-                            msgpack.ExtType(43,str(hero['guid']).encode()), layer, x, z, 4)))
-            if self.movement is not None:
-                frame_ms = self.loop.start_ms + startup.total_tick
-                shared = getattr(hall, 'shared_match', None)
-                if shared is None:
-                    frame = startup.world.combat.attacks.update_movement(
-                        self.movement, delta_ms, frame_ms, self.wall_start_ms + startup.total_tick)
-                else:
-                    with shared.lock:
-                        frame = startup.world.combat.attacks.update_movement(
-                            self.movement, delta_ms, frame_ms, self.wall_start_ms + startup.total_tick)
-                if frame is not None:
-                    frames.append(('NotifyPosToAllList', frame))
-                if self.fountain is not None:
-                    frames.extend(self.fountain.update(self.movement, startup.total_tick))
-            lifecycle = startup.world.lifecycle if self.movement is not None else None
-            if lifecycle is not None:
-                heroes = [dict(h) for h in startup.world.heroes]
-                if self.intro_layers is not None:
-                    for hero in heroes:
-                        hero['layer'] = self.intro_layers.layer
-                shared = getattr(hall, 'shared_match', None)
-                if shared is not None:
-                    shared.update_lifecycle(startup.total_tick, heroes, delta_ms=delta_ms)
-                else:
-                    if self.movement is not None:
-                        hero = next(h for h in heroes if h['guid'] == self.movement.unit_guid)
-                        hero.update(x=self.movement.x, z=self.movement.z)
-                    lifecycle.advance(startup.total_tick, heroes)
-                    if startup.world.combat is not None:
-                        startup.world.combat.advance(startup.total_tick, heroes, delta_ms=delta_ms)
-                faction = next(a.faction for a in startup.actors.values() if a.member_guid == session.member_guid)
-                self.lifecycle_cursor, events = lifecycle.frames_since(self.lifecycle_cursor, faction)
-                frames.extend(events)
-                combat = startup.world.combat
-                if combat is not None:
-                    self.combat_cursor, events = combat.frames_since(self.combat_cursor, faction)
-                    frames.extend(events)
-            frame = self.sync.update(delta_ms, startup.total_tick, startup.multi_tick_times)
-            if frame is not None:
-                frames.append(('NotifyTickTimeSync', frame))
-        if self.match_end is not None:
-            faction = session.startup.actors[self.movement.actor_guid].faction
-            if self.match_end.is_gameover:
-                lifecycle = session.startup.world.lifecycle
-                self.lifecycle_cursor, events = lifecycle.frames_since(self.lifecycle_cursor, faction)
-                frames.extend(events)
-                self.combat_cursor, events = session.startup.world.combat.frames_since(self.combat_cursor, faction)
-                frames.extend(events)
-            self.match_end_cursor, events = self.match_end.frames_since(self.match_end_cursor, faction)
-            frames.extend(events)
+                    session.bootstrap.game_info[b'stat'] = end.status
+            self.lifecycle_cursor = runtime.lifecycle_cursor
+            self.combat_cursor = runtime.combat_cursor
+            self.match_end_cursor = runtime.match_end_cursor
+            self.journal_cursor, frames = runtime.drain(self.journal_cursor, self.faction,
+                                                        self.movement.unit_guid if self.movement else None)
+            if self.sync is not None:
+                self.sync.accumulator = runtime.phase_1000
+                self.sync.sent = runtime.sync_sent
+                self.sync.gold = runtime.gold_rows()
         return frames
 
     def receive(self, frame, session, hall):
@@ -214,12 +170,14 @@ class GameplayStart:
             if self.match_end.is_gameover:
                 return dict(method='OVER', applied=False, persisted=False), None
         request, response = self.sync.receive(frame, session)
+        combat = session.startup.world.combat
         if request is None and self.movement is not None:
             from .attack_input import receive
-            combat = session.startup.world.combat
             request = receive(frame, self.movement, combat)
         if request is None and self.movement is not None:
-            request = self.movement.receive(frame, time.monotonic_ns() // 1000000)
+            # S6: steering intent is match state, so apply it under the match lock.
+            with (combat.lock if combat is not None else nullcontext()):
+                request = self.movement.receive(frame, time.monotonic_ns() // 1000000)
             if request and request.get('applied') and request.get('action') == 1:
                 combat.attacks.enqueue(self.movement, 'move')
         return request, response
@@ -237,15 +195,19 @@ class GameplayStart:
                         if session.startup.world.lifecycle else None,
                     combat=session.startup.world.combat.snapshot() if session.startup.world.combat else None,
                     match_end=self.match_end.snapshot() if self.match_end else None,
+                    runtime=self.runtime.snapshot() if self.runtime else None,
                     persisted=False)
 
     def close(self):
         self.sent = self.post_start_sent = False
         self.game_loaded = None
+        if self.runtime is not None and self._lane is not None:
+            self.runtime.unregister_lane(self._lane.unit_guid)
+        self._lane = None
         if self.movement is not None:
             self.movement.close()
         self.movement = None
-        self.wall_start_ms = None
+        self._wall_start_ms = None
         self.loop = self.sync = None
         self.mapper_assets = self.intro_layers = None
         self.fountain = None
@@ -253,3 +215,6 @@ class GameplayStart:
         self.combat_cursor = 0
         self.match_end = None
         self.match_end_cursor = 0
+        self.runtime = None
+        self.journal_cursor = 0
+        self.faction = None

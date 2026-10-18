@@ -56,14 +56,23 @@ def playing_pair():
 
 class PeerLayerTests(unittest.TestCase):
     def test_moved_peer_layer_uses_own_authoritative_position_on_both_deadlines(self):
+        # 7G-2A owner-approved supersession: one match clock makes the intro-layer
+        # transition a match event, so every lane's position must already be current
+        # when the first session poll advances the shared frame. The pre-7G-2A body
+        # is preserved at analysis/phase7g2a-match-runtime/historical/.
         shared, gateways = playing_pair()
         for deadline in (1000, 7000):
+            positions = []
             for index, gateway in enumerate(gateways):
                 session = gateway.sessions.current
                 movement = session.gameplay.movement
                 movement.x = movement.mapper.x = -470. + index * 10 + deadline / 1000
                 movement.z = movement.mapper.z = -490. + index * 5
-                before = movement.x, movement.z
+                positions.append((movement.x, movement.z))
+            for index, gateway in enumerate(gateways):
+                session = gateway.sessions.current
+                movement = session.gameplay.movement
+                before = positions[index]
                 frames = session.gameplay.update(session, gateway.hall, deadline)
                 tiles = [(name, frame) for name, frame in frames if name == 'NotifySetParentTile']
                 self.assertEqual(len(tiles), 9)

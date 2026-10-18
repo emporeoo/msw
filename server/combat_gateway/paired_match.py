@@ -37,12 +37,19 @@ class PairedMatch:
         # Entities whose hall loop has exited; their owner thread can no longer run callbacks.
         self.departed = set()
 
-    def bind_combat(self, heroes, human_guids):
+    def bind_combat(self, heroes, human_guids, *, origin_ms=None, multi_tick_times=1):
         from .combat_damage import CombatDamage
+        from .match_runtime import MatchRuntime
         with self.lock:
             if self.combat is None:
                 self.combat = CombatDamage(heroes, human_guids, self.building_entities.guids)
                 self.combat.attacks.world = self.building_entities
+                origin = self.gameplay_ms if origin_ms is None else origin_ms
+                if origin is None:
+                    origin = 0
+                self.combat.runtime = MatchRuntime(
+                    self.combat, origin, lifecycle=self.building_entities,
+                    gold_rows=self.combat.gold_rows(), multi_tick_times=multi_tick_times)
             elif [(h['guid'], h['unit_id'], h['actor_guid'], h['faction']) for h in heroes] != [
                     (h.guid, h.unit_id, h.actor_guid, h.faction) for h in self.combat.heroes.values()]:
                 raise ValueError('peer hero startup differs from match combat state')
@@ -59,6 +66,13 @@ class PairedMatch:
             return self.building_entities
 
     def update_lifecycle(self, tick, heroes, *, delta_ms=None):
+        """Legacy direct-call compatibility; the match runtime no longer uses it.
+
+        Phase 7G-2A moved lifecycle and combat advancement into the runtime phase
+        list, where positions come from runtime-owned lanes. This method is kept
+        only for accepted direct callers that build a shared match without a
+        runtime; it is unreachable from production frame advancement.
+        """
         with self.lock:
             positions = {h.guid: (h.x, h.z, h.layer) for h in self.combat.heroes.values()} if self.combat else {}
             for gateway in self.gateways.values():
@@ -205,14 +219,21 @@ class PairedMatch:
                     queue.append((name,frame))
 
     def flush(self, gateway):
+        """Send this recipient's replicated backlog outside the paired lock (S1).
+
+        The deliverable frames are taken out under the lock, in order; the
+        blocking socket writes happen after it is released. The 256-frame
+        failure policy and the readiness gates are unchanged.
+        """
         entity = gateway.hall.player_entity_id
         session = gateway.sessions.current
         if session is None:
             return
+        deliverable = []
         with self.lock:
             if entity in self.failed:
                 raise ValueError('paired recipient replication backlog exceeded bounded observation')
-            queue = self.pending.get(entity,())
+            queue = self.pending.get(entity, ())
             while queue:
                 name,frame = queue[0]
                 values = msgpack.unpackb(decode(frame.payload,'NotifyMessage')['message'],
@@ -233,13 +254,15 @@ class PairedMatch:
                 elif session.gameplay is None or session.gameplay.loop is None:
                     break
                 queue.popleft()
-                gateway.send_local(name,frame)
+                deliverable.append((name,frame))
             loading = session.loading
             if loading is not None and session.state == 'LOADING':
                 for guid in self.finished_loading:
                     loading.progress[guid] = 100
                 if loading.completion is not None and loading.completion['acknowledged'] and loading.all_loaded(session,gateway.hall):
                     gateway.stop_reason = 'startup_pending'
+        for name,frame in deliverable:
+            gateway.send_local(name,frame)
 
     def disconnect_gateway(self, gateway, session):
         entity = gateway.hall.player_entity_id
@@ -256,6 +279,9 @@ class PairedMatch:
                     peer_session = gateway.sessions.current
                     movement = peer_session.gameplay.movement if peer_session and peer_session.gameplay else None
                 if movement is not None:
+                    runtime = getattr(self.combat, 'runtime', None)
+                    if runtime is not None:
+                        runtime.unregister_lane(movement.unit_guid)
                     if self.combat.match_end is not None:
                         self.combat.match_end.offline(movement.unit_guid)
                     self.combat.attacks.disconnect(movement.unit_guid)

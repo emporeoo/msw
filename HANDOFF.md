@@ -1,6 +1,6 @@
 # MSW revival analysis handoff
 
-Updated: 2026-10-17. Workspace: `D:\projects\superwar`.
+Updated: 2026-10-18. Workspace: `D:\projects\superwar`.
 
 Current technical state and immediate next action only. Rules: [CLAUDE.md](CLAUDE.md).
 Milestones: [ROADMAP.md](ROADMAP.md). Detailed evidence belongs in `analysis/<phase>/`.
@@ -32,24 +32,39 @@ subset. R1 repaired paired match-end teardown when one peer's hall loop has exit
 
 7G-1 is committed and pushed at `4e78ff3`.
 
-**7G-2 scoping is written, and 7G-2 has not started**
-([SCOPING](analysis/phase7g2-scheduler-economy/SCOPING.md)). It recommends a split:
+**Phase 7G-2A is complete (source/test tier) and closure-verified, awaiting the owner's
+commit.** Implementation: DeepSeek. Independent review: Opus, pre-repair verdict
+**SOUND WITH REQUIRED FIXES**, repairs applied and verified
+([FINAL_REVIEW](analysis/phase7g2a-match-runtime/FINAL_REVIEW.md),
+[REPORT](analysis/phase7g2a-match-runtime/REPORT.md)). Each match now owns a single
+`MatchRuntime` clock, GUID-keyed lanes and an ordered journal; sessions only drive and
+drain, and the S1-S6 send/lock violations are repaired. All 15 golden scenarios replay
+byte-identically against the sealed pre-change baseline. The one conflict found in the
+first pass — a paired layer frame expected to carry a peer position written after the
+match frame — was closed by an **owner-approved supersession** of that single accepted
+test (original bytes and hash preserved; no production change). The review fixed a
+paired duplicate-236/237/230 race at shutdown (F1), a late-lane duplicate computer-tile
+fan-out (F2) and pinned the supersession record in the runner (F6). It also disclosed
+that the 7G-1 `final_manifest.json` still pins the original hashes of two rewritten 7G-1
+manifests (F5); the owner accepted that as a documented historical exception, and the
+7G-1 seal is left unmodified (it does not verify against the current manifests).
 
-- **7G-2A:** one match-owned `MatchRuntime` scheduler, behaviour-preserving,
-  plus F2 send isolation;
-- **7G-2B:** passive gold/EXP, level-up and regen.
+**7G-2B (passive gold/EXP, level-up, regen, spell points) remains unimplemented.** The
+accepted split is in [SCOPING](analysis/phase7g2-scheduler-economy/SCOPING.md).
 
-Salary starts at 39 s and reaches level 2 at 89 s, so 7G-2B must generalize the
-7F level-1 attack/reward guards.
+**Next action (owner):** stage only the 7G-2A paths listed in the 7G-2A
+[FINAL_REVIEW](analysis/phase7g2a-match-runtime/FINAL_REVIEW.md) Part III, then commit and
+push. The owner's own `.gitignore` edit and five `.codex-remote-attachments/**`
+deletions are intentional, unrelated to 7G-2A and excluded from that commit (F8), so the
+tree stays dirty afterwards by design. Nothing is staged, committed or pushed.
 
-**Next action:** the owner decides on the 7G-2 scoping and the split. Nothing is staged,
-committed or pushed.
-
-Latest full suite: **499 run, 498 pass, one intentional N1 expected failure**;
-374 combat, 106 dev, 19 real PostgreSQL (`tests-r1-closure.json`). 34 new server tests
-since 7F-2, including four R1 regressions. Accepted earlier
-tests/evidence are unchanged; 27 source, 56 inherited-test, 51 accepted 7F-2 file
-and five master-planning file locks verify. Live/native probes are separate tiers.
+Latest full suite (canonical `tests.json`, post-repair): **531 run, 530 pass, one
+intentional N1 expected failure**, no errors, skips or unexpected successes; 406 combat
+(374 accepted + 29 implementation + 3 review), 106 dev, 19 real PostgreSQL. The
+DeepSeek-era 528-test record is archived at `review/tests_deepseek_pre_opus.json`. Apart from the eight declared supersession paths (one test plus the seven
+manifests that pin it), accepted tests/evidence, the 7G-2 scoping artifacts and the
+sealed pre-change golden baseline verify byte-identical. Live/native probes are separate
+tiers and none ran.
 
 ## 2. What works in the bounded development flow
 
@@ -161,7 +176,7 @@ Detailed limits stay in the phase report and unresolved.md. No new native probe.
   data retained. Never reset. [Operations](server/persistence/README.md).
 - **Gateways:** hall 22104, combat 22105. Client/proof/gateway processes stopped;
   22104/22105/22114/22115/55432 free. Secret audit clean. Masters unmodified.
-- **Tests:** `.venv\Scripts\python.exe analysis/phase7g1-match-end/run_tests.py review`.
+- **Tests:** `.venv\Scripts\python.exe analysis/phase7g2a-match-runtime/run_tests.py review`.
   Start PostgreSQL first, retain its initial running/stopped state afterwards. Use a
   label for reruns. Do not run an older phase runner.
 - [Hall operations](server/dev_gateway/README.md), [combat operations](server/combat_gateway/README.md).
@@ -169,7 +184,9 @@ Detailed limits stay in the phase report and unresolved.md. No new native probe.
 ## 6. Carried gates
 
 - **N1:** peer leaves before 1 s/7 s intro transitions, intentional expected failure.
-- **F2:** coordinator socket-send locking/WAN backpressure, before WAN or more than two peers.
+- **F2:** 7G-2A removed socket I/O from the paired and match locks and quarantined the
+  cross-thread `ending` write. The remaining F2 item is WAN send backpressure/queue policy,
+  still required before WAN or more than two peers.
 - **F4:** simultaneous duplicate hero selection, before arbitrary selection.
 - **UDP/KCP:** lost-stop/redundancy/loss/reorder; current movement remains TCP.
 - **Reconnect:** dead-building footprint rebuild and state reconstruction UNKNOWN.

@@ -1,0 +1,160 @@
+{
+ "gate": "A1 golden replay",
+ "paired_rule": "per-session multiset identical and frame-name order identical; inter-session interleaving may differ only where the old code depended on poll order",
+ "passed": true,
+ "phase": "7G-2A",
+ "postchange": {
+  "bytes": 2694534,
+  "sha256": "573460ed2b81488edf410f73df9603af7c91655f2cf92c974c299b5ca3491d05"
+ },
+ "prechange": {
+  "bytes": 2694533,
+  "sha256": "a7b6c4e06c0d3b2317b6e866dd6dbbe9d934bd1e27a3ba5062b6a4641f60218c"
+ },
+ "scenarios": {
+  "clock_only": {
+   "differences": [],
+   "frames": [
+    3
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  },
+  "paired_concurrent_drivers": {
+   "differences": [],
+   "frames": [
+    59,
+    59
+   ],
+   "mode": "paired",
+   "session_0": "identical",
+   "session_1": "identical",
+   "sessions": 2
+  },
+  "paired_lost_hall_shutdown": {
+   "differences": [],
+   "frames": [
+    44,
+    50
+   ],
+   "mode": "paired",
+   "session_0": "identical",
+   "session_1": "identical",
+   "sessions": 2
+  },
+  "paired_movement_order_forward": {
+   "differences": [],
+   "frames": [
+    58,
+    59
+   ],
+   "mode": "paired",
+   "session_0": "identical",
+   "session_1": "identical",
+   "sessions": 2
+  },
+  "paired_movement_order_reverse": {
+   "differences": [],
+   "frames": [
+    59,
+    58
+   ],
+   "mode": "paired",
+   "session_0": "identical",
+   "session_1": "identical",
+   "sessions": 2
+  },
+  "single_attack_kill": {
+   "differences": [],
+   "frames": [
+    133
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  },
+  "single_damage": {
+   "differences": [],
+   "frames": [
+    10
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  },
+  "single_fountain": {
+   "differences": [],
+   "frames": [
+    113
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  },
+  "single_intro": {
+   "differences": [],
+   "frames": [
+    28
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  },
+  "single_lifecycle": {
+   "differences": [],
+   "frames": [
+    56
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  },
+  "single_movement_collision": {
+   "differences": [],
+   "frames": [
+    72
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  },
+  "single_requeue_fresh_match": {
+   "differences": [],
+   "frames": [
+    50
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  },
+  "single_stall_catchup": {
+   "differences": [],
+   "frames": [
+    46
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  },
+  "single_surrender_shutdown": {
+   "differences": [],
+   "frames": [
+    48
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  },
+  "single_timer_boundaries": {
+   "differences": [],
+   "frames": [
+    4
+   ],
+   "mode": "single",
+   "session_0": "identical",
+   "sessions": 1
+  }
+ },
+ "single_rule": "byte-for-byte identical outbound frames in sequence"
+}
