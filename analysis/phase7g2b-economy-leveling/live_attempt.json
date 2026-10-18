@@ -1,0 +1,107 @@
+{
+  "phase": "7G-2B",
+  "outcome": "blocked at the client account/SDK boundary; no match entered",
+  "device_restored": true,
+  "device_integrity": "device_integrity.json",
+  "attempts": [
+    {
+      "attempt": "live1",
+      "exit": 1,
+      "wall_seconds": 37.9,
+      "milestones": [],
+      "stop_reason": null,
+      "last_events": [
+        "connect_reply_sent",
+        "gateway_state",
+        "client_closed",
+        "stopped"
+      ],
+      "saw_connect": true,
+      "saw_login_frame": false
+    },
+    {
+      "attempt": "live2",
+      "exit": 1,
+      "wall_seconds": 68.5,
+      "milestones": [],
+      "stop_reason": null,
+      "last_events": [
+        "connect_reply_sent",
+        "gateway_state",
+        "client_closed",
+        "stopped"
+      ],
+      "saw_connect": true,
+      "saw_login_frame": false
+    },
+    {
+      "attempt": "live3",
+      "exit": 1,
+      "wall_seconds": 109.7,
+      "milestones": [],
+      "stop_reason": null,
+      "last_events": [
+        "connect_reply_sent",
+        "gateway_state",
+        "client_closed",
+        "stopped"
+      ],
+      "saw_connect": true,
+      "saw_login_frame": false
+    },
+    {
+      "attempt": "live4",
+      "exit": 1,
+      "wall_seconds": 122.1,
+      "milestones": [],
+      "stop_reason": null,
+      "last_events": [
+        "connect_reply_sent",
+        "gateway_state",
+        "client_closed",
+        "stopped"
+      ],
+      "saw_connect": true,
+      "saw_login_frame": false
+    }
+  ],
+  "blocker": "After the gate connect reply (method 2, type 1) the client performs an HTTPS account lookup against g104na.update.easebar.com (server.list, account_control.list), receives a real 773-entry account list, refreshes the server entry and returns to the title screen with auth_uid_present=false and account=None. It never sends a gate login frame, so no hall, hero selection or match is reached. The project overlay hooks are demonstrably active (PHASE5A/5B/5C/5D, LOGIN_COMPLETION, PHASE5_LOGIN_SUCCESS, PHASE6A/6C, PHASE7A/7B are all logged).",
+  "not_done": "Dismissing the Play Games account picker with BACK was deliberate: choosing the real Google account would inject an identity the project explicitly does not use. Supplying that identity is an owner decision, not an agent action.",
+  "evidence": {
+    "screenshots": [
+      "private/s01.png",
+      "private/s02.png",
+      "private/s03.png",
+      "private/s04.png",
+      "private/s05.png",
+      "private/s06.png",
+      "private/s07.png",
+      "private/s08.png",
+      "private/s09.png",
+      "private/s10.png",
+      "private/s11.png",
+      "private/s12.png",
+      "private/s13.png",
+      "private/s14.png"
+    ],
+    "runtime_logs": [
+      "private/s01-runtime.txt",
+      "private/s02-runtime.txt",
+      "private/s03-runtime.txt",
+      "private/s04-runtime.txt",
+      "private/s05-runtime.txt",
+      "private/s06-runtime.txt",
+      "private/s07-runtime.txt",
+      "private/s08-runtime.txt",
+      "private/s09-runtime.txt",
+      "private/s10-runtime.txt",
+      "private/s11-runtime.txt",
+      "private/s12-runtime.txt",
+      "private/s13-runtime.txt",
+      "private/s14-runtime.txt"
+    ],
+    "ui_actions": "private/ui-actions.jsonl",
+    "observer": "observer_hashes.json",
+    "backup": "private/client0/documents-before.json"
+  }
+}

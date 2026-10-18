@@ -1,5 +1,44 @@
 # Bounded combat startup, movement and melee attack
 
+## Phase 7G-2B: passive economy, level-up, regeneration and spell points
+
+The match runtime now owns the source 1000 ms salary and 500_3 regeneration phases.
+Salary pays every hero (computer, dead or disconnected alike) from match time 39 000 ms:
+gold starts at 300, gains 3/s and 4/s after 481 000 ms; EXP gains 3/4/5/6/7 per second
+from 39/61/241/361/601 s. EXP drives the shared `AddUnitExp`, so a salary payout sends one
+366 per phase and no 258, and a soldier kill keeps its 258 unless it levels the hero up.
+Level 2 lands at 89 000 ms and level 3 at 161 000 ms in an undisturbed match.
+
+Each hero carries an authoritative attribute model built from `HeroUnitProto` `attr` and
+`lv`. Level-up applies the single accepted growth shape and updates attack damage, attack
+speed, attack cooldown, max HP, max mana and the regeneration rates; `BasicAttack` derives
+its cooldown and animation rate per cast from the current attack speed. Notifications:
+262 per level-up, 255/256 when max HP or mana grows, one combined 261 per frame, and 92
+only to the owning human. Regeneration uses `delta/5000` and never notifies.
+
+Data is project-owned and re-derivable: `server/combat_gateway/economy_data.json` is
+written by `analysis/phase7g2b-economy-leveling/extract_economy_data.py` from the recovered
+tables with the constrained AST literal reader, and the phase runner pins both.
+
+The owner-approved continuation retains legacy combat-before-salary ordering as
+an explicit reconstruction policy. A stalled phase pays its accumulated delta;
+subsequent sub-period time remains pending for the next firing. This is not a
+claim of original dedicated-server timing or source phase-order equivalence.
+
+Current full regression command, with the retained PostgreSQL cluster running:
+
+```powershell
+.\.venv\Scripts\python.exe analysis/phase7g2b-economy-leveling/run_tests_closure.py review-new-label
+```
+
+Use a fresh label for every run. Historical runners and seals stay unchanged;
+`run_tests_rescoped.py` is superseded and fails its pin after the publication redaction.
+The full run needs local-only inputs (DB, private map assets, recovered client data,
+the private entry snapshot); see
+[closure/DEPENDENCIES.md](../../analysis/phase7g2b-economy-leveling/closure/DEPENDENCIES.md).
+7G-2B is bounded-complete after independent review; see the
+[final review](../../analysis/phase7g2b-economy-leveling/FINAL_REVIEW.md).
+
 ## Phase 7G-1: bounded match end
 
 The move stage accepts owned original surrender 511/512 notifications. Match 6

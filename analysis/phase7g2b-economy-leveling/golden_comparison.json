@@ -1,0 +1,354 @@
+{
+ "gate": "B1 golden replay split at the passive salary threshold",
+ "passed": true,
+ "phase": "7G-2B",
+ "rule": "every frame generated before the salary threshold is byte-identical to the sealed 7G-2A baseline; the first difference, if any, is at or after the first frame generated at total_tick >= 39000; a scenario that never reaches the threshold is fully identical",
+ "salary_threshold_ms": 39000,
+ "scenarios": {
+  "clock_only": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 3,
+     "prefix_identical": true,
+     "salary_boundary_index": 2,
+     "sealed_frames": 3,
+     "session": 0
+    }
+   ],
+   "frames": [
+    3
+   ]
+  },
+  "paired_concurrent_drivers": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 59,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 59,
+     "session": 0
+    },
+    {
+     "first_difference": null,
+     "frames": 59,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 59,
+     "session": 1
+    }
+   ],
+   "frames": [
+    59,
+    59
+   ]
+  },
+  "paired_lost_hall_shutdown": {
+   "checks": [
+    {
+     "after_at_difference": [
+      "NotifyUnitHealth",
+      "1000000008000a0c93d52b3131ca45112e14ccff"
+     ],
+     "first_difference": 43,
+     "frames": 139,
+     "opcodes_only_after_boundary": [
+      "NotifyAllUnitSalaryExp",
+      "NotifyCombineUnitMod",
+      "NotifySpellLvState",
+      "NotifyUnitHealth",
+      "NotifyUnitLevel",
+      "NotifyUnitMana"
+     ],
+     "prefix_identical": true,
+     "salary_boundary_index": 0,
+     "sealed_at_difference": [
+      "NotifyTickTimeSync",
+      "7300000008000a6f95ce000686d59a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+     ],
+     "sealed_frames": 44,
+     "session": 0
+    },
+    {
+     "after_at_difference": [
+      "NotifyUnitHealth",
+      "1000000008000a0c93d52b3131ca45112e14ccff"
+     ],
+     "first_difference": 43,
+     "frames": 147,
+     "opcodes_only_after_boundary": [
+      "NotifyAllUnitSalaryExp",
+      "NotifyCombineUnitMod",
+      "NotifySpellLvState",
+      "NotifyUnitHealth",
+      "NotifyUnitLevel",
+      "NotifyUnitMana"
+     ],
+     "prefix_identical": true,
+     "salary_boundary_index": 0,
+     "sealed_at_difference": [
+      "NotifyTickTimeSync",
+      "7300000008000a6f95ce000686d59a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+     ],
+     "sealed_frames": 50,
+     "session": 1
+    }
+   ],
+   "frames": [
+    139,
+    147
+   ]
+  },
+  "paired_movement_order_forward": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 58,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 58,
+     "session": 0
+    },
+    {
+     "first_difference": null,
+     "frames": 59,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 59,
+     "session": 1
+    }
+   ],
+   "frames": [
+    58,
+    59
+   ]
+  },
+  "paired_movement_order_reverse": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 59,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 59,
+     "session": 0
+    },
+    {
+     "first_difference": null,
+     "frames": 58,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 58,
+     "session": 1
+    }
+   ],
+   "frames": [
+    59,
+    58
+   ]
+  },
+  "single_attack_kill": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 133,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 133,
+     "session": 0
+    }
+   ],
+   "frames": [
+    133
+   ]
+  },
+  "single_damage": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 10,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 10,
+     "session": 0
+    }
+   ],
+   "frames": [
+    10
+   ]
+  },
+  "single_fountain": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 113,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 113,
+     "session": 0
+    }
+   ],
+   "frames": [
+    113
+   ]
+  },
+  "single_intro": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 28,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 28,
+     "session": 0
+    }
+   ],
+   "frames": [
+    28
+   ]
+  },
+  "single_lifecycle": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 56,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 56,
+     "session": 0
+    }
+   ],
+   "frames": [
+    56
+   ]
+  },
+  "single_movement_collision": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 72,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 72,
+     "session": 0
+    }
+   ],
+   "frames": [
+    72
+   ]
+  },
+  "single_requeue_fresh_match": {
+   "checks": [
+    {
+     "after_at_difference": [
+      "NotifyUnitHealth",
+      "1000000008000a0c93d52b3131ca45112e14ccff"
+     ],
+     "first_difference": 43,
+     "frames": 146,
+     "opcodes_only_after_boundary": [
+      "NotifyAllUnitSalaryExp",
+      "NotifyCombineUnitMod",
+      "NotifySpellLvState",
+      "NotifyUnitHealth",
+      "NotifyUnitLevel",
+      "NotifyUnitMana"
+     ],
+     "prefix_identical": true,
+     "salary_boundary_index": 0,
+     "sealed_at_difference": [
+      "NotifyTickTimeSync",
+      "7300000008000a6f95ce000686d59a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+     ],
+     "sealed_frames": 50,
+     "session": 0
+    }
+   ],
+   "frames": [
+    146
+   ]
+  },
+  "single_stall_catchup": {
+   "checks": [
+    {
+     "after_at_difference": [
+      "NotifyAllUnitSalaryExp",
+      "9800000008000a9301949ad52b3131d52b3132d52b3133d52b3134d52b3135d52b3136d52b3137d52b3138d52b3139d52b32309aca433332f2ca433332f2ca433332f2ca433332f2ca433332f2ca433332f2ca433332f2ca433332f2ca433332f2ca433332f29aca433332f2ca433332f2ca433332f2ca433332f2ca433332f2ca433332f2ca433332f2ca433332f2ca433332f2ca433332f2cd016e"
+     ],
+     "first_difference": 44,
+     "frames": 80,
+     "opcodes_only_after_boundary": [
+      "NotifyAllUnitSalaryExp",
+      "NotifyCombineUnitMod",
+      "NotifySpellLvState",
+      "NotifyUnitHealth",
+      "NotifyUnitLevel",
+      "NotifyUnitMana"
+     ],
+     "prefix_identical": true,
+     "salary_boundary_index": 1,
+     "sealed_at_difference": [
+      "NotifyTickTimeSync",
+      "7100000008000a6d95cde9559a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+     ],
+     "sealed_frames": 46,
+     "session": 0
+    }
+   ],
+   "frames": [
+    80
+   ]
+  },
+  "single_surrender_shutdown": {
+   "checks": [
+    {
+     "after_at_difference": [
+      "NotifyUnitHealth",
+      "1000000008000a0c93d52b3131ca45112e14ccff"
+     ],
+     "first_difference": 43,
+     "frames": 144,
+     "opcodes_only_after_boundary": [
+      "NotifyAllUnitSalaryExp",
+      "NotifyCombineUnitMod",
+      "NotifySpellLvState",
+      "NotifyUnitHealth",
+      "NotifyUnitLevel",
+      "NotifyUnitMana"
+     ],
+     "prefix_identical": true,
+     "salary_boundary_index": 0,
+     "sealed_at_difference": [
+      "NotifyTickTimeSync",
+      "7300000008000a6f95ce000686d59a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+     ],
+     "sealed_frames": 48,
+     "session": 0
+    }
+   ],
+   "frames": [
+    144
+   ]
+  },
+  "single_timer_boundaries": {
+   "checks": [
+    {
+     "first_difference": null,
+     "frames": 4,
+     "prefix_identical": true,
+     "salary_boundary_index": null,
+     "sealed_frames": 4,
+     "session": 0
+    }
+   ],
+   "frames": [
+    4
+   ]
+  }
+ },
+ "seal": {
+  "path": "analysis/phase7g2a-match-runtime/checkpoints/prechange/traces.json",
+  "sha256": "a7b6c4e06c0d3b2317b6e866dd6dbbe9d934bd1e27a3ba5062b6a4641f60218c"
+ }
+}

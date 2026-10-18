@@ -8,9 +8,25 @@ from .building_entities import unit_ref
 from .hero_select import notify_frame
 
 DATA = json.loads(Path(__file__).with_name('basic_attack_data.json').read_text())
+# Level-1 reference values for the pinned template (attack speed 1.001). Phase
+# 7G-2B derives the same three values per cast from the caster's authoritative
+# attribute model, so a level 2 or 3 hero keeps the source timing formulas.
 INTERVAL = 1000 / DATA['attack_speed']
 COOLDOWN = int(INTERVAL)
 RATE = DATA['animations']['attack1']['end'] / (INTERVAL + 100)
+
+
+def timing(attack_speed, index=0):
+    """Per-cast ``(cooldown, rate)`` from the caster's current attack speed.
+
+    The source formulas are unchanged from phase 7F-2: ``cooldown`` is the
+    truncated attack interval in milliseconds and ``rate`` is the animation
+    row's end over the interval plus 100 ms.
+    """
+    interval = 1000 / attack_speed
+    cooldown = int(interval)
+    rate = DATA['animations']['attack%d' % (index + 1)]['end'] / (interval + 100)
+    return cooldown, rate
 
 
 def physical_damage(attacker, target):
@@ -35,6 +51,8 @@ class Cast:
     post_cast: bool = False
     fired: set = field(default_factory=set)
     hit_consumed: bool = False
+    rate: float = RATE
+    cooldown: int = COOLDOWN
 
 
 class BasicAttack:
@@ -66,7 +84,8 @@ class BasicAttack:
         engine = self.combat
         if (engine.heroes.get(hero.guid) is not hero or not hero.human
                 or engine.hero_identities[hero.guid] != (hero.unit_id, hero.actor_guid, hero.faction)
-                or (hero.unit_id, hero.level, hero.faction, hero.current_atk1) != (1001, 1, 1, 100101)
+                or (hero.unit_id, hero.faction, hero.current_atk1) != (1001, 1, 100101)
+                or not hero.attributes.matches(hero)
                 or hero.is_dead or hero.health <= 0 or not hero.attack_enabled or hero.exclusive_owner is not None):
             raise UnsupportedCombat('unsupported attack caster')
         if (target is None or target is not engine.target or engine.units.get(target.guid) is not target
@@ -77,8 +96,7 @@ class BasicAttack:
         if (engine.game_over or engine.is_no_die or hero.layer or target.layer
                 or hero.in_different_space or target.in_different_space):
             raise UnsupportedCombat('unsupported attack space or game state')
-        if (hero.attack_damage != DATA['attack_damage'] or hero.attack_speed != DATA['attack_speed']
-                or target.model_radius != DATA['model_radius'] or target.armor != DATA['armor']
+        if (target.model_radius != DATA['model_radius'] or target.armor != DATA['armor']
                 or hero.modifiers != DATA['defaults'] or target.modifiers != DATA['defaults']
                 or hero.active_combat_effects or target.active_combat_effects
                 or target.shield or target.health_callbacks or target.fatal_proxy or target.before_kill_proxy
@@ -91,7 +109,7 @@ class BasicAttack:
         if any(type(v) not in (int, float) or not math.isfinite(v) for v in (
                 hero.x, hero.z, target.x, target.z, target.health, hero.health, hero.mana, hero.resource)):
             raise UnsupportedCombat('invalid attack numeric state')
-        engine._reward_state(hero, target)
+        engine._reward_state(hero, target, level_transition=True)
         self._isolation(hero, target)
         distance = max(0, math.hypot(hero.x - target.x, hero.z - target.z) - target.model_radius)
         outside = distance > 2 * DATA['distance'] if at_hit else distance >= DATA['distance']
@@ -146,6 +164,7 @@ class BasicAttack:
         last, index = self.combo.get(guid, (-3001, -1))
         index = 0 if engine.tick - last > 3000 else (index + 1) % 3
         self.combo[guid] = (engine.tick, index)
+        cooldown, rate = timing(hero.attack_speed, index)
         hero.orientation = math.atan2(target.z - hero.z, target.x - hero.x)
         engine.events.append(('NotifyFacingTarget', notify_frame(unit_ref(guid),
             (int(target.x * 10), 0, int(target.z * 10)), {1: unit_ref(target.guid)}, 16)))
@@ -156,20 +175,21 @@ class BasicAttack:
         cast_guid = engine.guids.allocate()
         context = ActionContext(hero, 100101, 1, True, False,
                                 'organic physical melee animation event', cast_guid, 'hit')
-        cast = Cast(context, target, index, engine.tick, self.movement_tick)
+        cast = Cast(context, target, index, engine.tick, self.movement_tick,
+                    rate=rate, cooldown=cooldown)
         self.casts[guid] = cast
-        self.cooldowns[guid] = engine.tick + COOLDOWN
+        self.cooldowns[guid] = engine.tick + cooldown
         engine.events.append(('NotifySpellStart', notify_frame(unit_ref(guid), cast_guid, 100101, 0,
             int(hero.health * 100), int(hero.mana * 100), int(hero.resource * 100),
             {1: True, 5: target.guid}, hero.orientation, 85)))
-        param = {4: int(RATE * 100)}
+        param = {4: int(rate * 100)}
         if index:
             param[1] = ('attack%d' % (index + 1)).encode()
         engine.events.append(('NotifyPlaySpellImpl', notify_frame(unit_ref(guid), cast_guid, 100101,
-                                                               COOLDOWN, param, 183)))
+                                                               cooldown, param, 183)))
         self.results.append(dict(event='start', caster=guid, target=target.guid, cast_guid=cast_guid,
-            tick=engine.tick, movement_tick=self.movement_tick, index=index, rate=RATE,
-            cooldown=COOLDOWN, health=target.health))
+            tick=engine.tick, movement_tick=self.movement_tick, index=index, rate=rate,
+            cooldown=cooldown, health=target.health))
         return 'started'
 
     def advance(self, delta_ms):
@@ -218,7 +238,7 @@ class BasicAttack:
             previous = cast.anim_time
             delta = self.movement_tick - cast.movement_tick
             cast.movement_tick = self.movement_tick
-            cast.anim_time = int(previous + delta * RATE)
+            cast.anim_time = int(previous + delta * cast.rate)
             if previous == cast.anim_time:
                 cast.anim_time += 1
             row = DATA['animations']['attack%d' % (cast.index + 1)]
@@ -263,6 +283,17 @@ class BasicAttack:
             movement.direction = direction if (movement.last_input_ms is not None
                 and now_ms - movement.last_input_ms <= 2000) else None
             return frame
+
+    def left_cooldown(self, guid):
+        """Remaining atk1 cooldown in milliseconds, or 0 when none is pending."""
+        deadline = self.cooldowns.get(guid, 0)
+        left = deadline - self.combat.tick
+        return left if left > 0 else 0
+
+    def rescale_cooldown(self, guid, left):
+        """Source ``_ModUnitAttr_AtkSpeed`` rescale of a pending atk1 cooldown."""
+        if guid in self.cooldowns:
+            self.cooldowns[guid] = self.combat.tick + left
 
     def disconnect(self, guid):
         with self.combat.lock:

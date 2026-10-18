@@ -1,0 +1,36 @@
+{
+  "implementer": "Codex approved continuation; Opus review pending",
+  "timestamp_utc": "2026-10-18T07:22:52.472111+00:00",
+  "label": "codex-final-2",
+  "tests_run": 603,
+  "successful_tests": 602,
+  "passed": true,
+  "suite_counts": {
+    "dev_gateway": 106,
+    "persistence": 19,
+    "combat_gateway": 478
+  },
+  "source_pins": {
+    "preserved_hashes.json": 152,
+    "implementation_hashes.json": 17,
+    "current": 52,
+    "superseded_tests": [
+      "server/combat_gateway/tests/test_phase7g1_match_end.py",
+      "server/combat_gateway/tests/test_phase7g2a_runtime.py"
+    ]
+  },
+  "approval_sha256": "36c9f6aad7fff006cfffeafd7665347204c2560e392118f7b1343f1997a6ce70",
+  "supersession_sha256": "6aa307990d5c40c65ec22973db96e0d1da5ec7c034fe38abf12d45429f20e72e",
+  "runner_sha256": "2e744660bc05e318f6d519c2ff2209ece7de4e80a8833558c0bff95304cb55d3",
+  "golden_sha256": "2df0c2dbc059ae731c0ca0e8482d99383d0d601522a09dcfaecd6ecdec497689",
+  "golden_error": null,
+  "fixture_clock_cleanup": [],
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit (server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit)"
+  ],
+  "unexpected_successes": [],
+  "real_postgresql_integration": true
+}

@@ -1,0 +1,846 @@
+{
+ "constants": {
+  "attr_codes": {
+   "atk_damage": 1,
+   "atk_speed": 3,
+   "health_regen": 10,
+   "mana_regen": 11,
+   "max_health": 6,
+   "max_mana": 7,
+   "max_res": 15,
+   "mgc_resist": 9,
+   "phy_armor": 8,
+   "res_regen": 16,
+   "speed": 14
+  },
+  "max_atk_speed": 6,
+  "res_types": {
+   "ENERGY": 2,
+   "MANA": 1,
+   "NONE": 0
+  },
+  "unit_max_level": 18
+ },
+ "exp": {
+  "exp_per_lv": {
+   "1": 180,
+   "10": 1170,
+   "11": 1280,
+   "12": 1390,
+   "13": 1500,
+   "14": 1610,
+   "15": 1720,
+   "16": 1830,
+   "17": 1940,
+   "18": 2050,
+   "2": 290,
+   "3": 400,
+   "4": 510,
+   "5": 620,
+   "6": 730,
+   "7": 840,
+   "8": 950,
+   "9": 1060
+  },
+  "level_diff": {
+   "rows": [
+    {
+     "enemy_avg_lv": -5,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    },
+    {
+     "enemy_avg_lv": -4,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    },
+    {
+     "enemy_avg_lv": -3,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    },
+    {
+     "enemy_avg_lv": -2,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    },
+    {
+     "enemy_avg_lv": -1,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    },
+    {
+     "enemy_avg_lv": 0,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    },
+    {
+     "enemy_avg_lv": 1,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    },
+    {
+     "enemy_avg_lv": 2,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    },
+    {
+     "enemy_avg_lv": 3,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    },
+    {
+     "enemy_avg_lv": 4,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    },
+    {
+     "enemy_avg_lv": 5,
+     "lv_max": [
+      {
+       "diff": 0,
+       "ratio": 1.0
+      },
+      {
+       "diff": 1,
+       "ratio": 1.0
+      },
+      {
+       "diff": 2,
+       "ratio": 1.0
+      },
+      {
+       "diff": 3,
+       "ratio": 1.0
+      },
+      {
+       "diff": 4,
+       "ratio": 1.0
+      },
+      {
+       "diff": 5,
+       "ratio": 1.0
+      }
+     ]
+    }
+   ],
+   "unit_type": 4
+  },
+  "lv_exp_key": "exp_per_lv",
+  "unit_max_level": 18
+ },
+ "heroes": {
+  "1001": {
+   "attr": {
+    "org": {
+     "atk_after": 21.0,
+     "atk_damage": 100.0,
+     "atk_speed": 0.65,
+     "health_regen": 27.0,
+     "mana_regen": 18.0,
+     "max_health": 2140.0,
+     "max_mana": 330.0,
+     "mgc_resist": 79.0,
+     "phy_armor": 79.0,
+     "scale": 1.0,
+     "speed": 36.0,
+     "turn_speed": 21.0
+    },
+    "pct": {
+     "atk_speed": 0.54
+    }
+   },
+   "growth": {
+    "atk_damage": 9,
+    "atk_speed_pct": 0.01,
+    "health_regen": 2.4,
+    "mana_regen": 0.6,
+    "max_health": 254,
+    "max_mana": 45,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "name": "\u7f8e\u56fd\u961f\u957f",
+   "res_type": 0,
+   "spell_max_lv": [
+    7,
+    7,
+    0,
+    4
+   ],
+   "spell_table": "csSpellProto",
+   "spells": {
+    "atk1": {
+     "need_lv": null,
+     "next_learn_spell": null,
+     "next_need_lv": null,
+     "spell_id": 100101,
+     "spell_type": 1
+    },
+    "spl1": {
+     "need_lv": 1,
+     "next_learn_spell": 100112,
+     "next_need_lv": 3,
+     "spell_id": 100111,
+     "spell_type": 2
+    },
+    "spl2": {
+     "need_lv": 1,
+     "next_learn_spell": 100122,
+     "next_need_lv": 3,
+     "spell_id": 100121,
+     "spell_type": 2
+    },
+    "spl4": {
+     "need_lv": 4,
+     "next_learn_spell": 100132,
+     "next_need_lv": 8,
+     "spell_id": 100131,
+     "spell_type": 2
+    },
+    "splp": {
+     "need_lv": null,
+     "next_learn_spell": null,
+     "next_need_lv": null,
+     "spell_id": 100151,
+     "spell_type": 2
+    }
+   },
+   "unit_type": 1
+  },
+  "1002": {
+   "attr": {
+    "org": {
+     "atk_after": 21.0,
+     "atk_damage": 103.0,
+     "atk_speed": 0.6,
+     "health_regen": 26.0,
+     "mana_regen": 20.0,
+     "max_health": 2058.0,
+     "max_mana": 360.0,
+     "mgc_resist": 75.0,
+     "phy_armor": 70.0,
+     "scale": 1.0,
+     "speed": 34.5,
+     "turn_speed": 21.0
+    },
+    "pct": {
+     "atk_speed": 0.67
+    }
+   },
+   "growth": {
+    "atk_damage": 9,
+    "atk_speed_pct": 0.003,
+    "health_regen": 2.2,
+    "mana_regen": 0.8,
+    "max_health": 212,
+    "max_mana": 50,
+    "mgc_resist": 6,
+    "phy_armor": 10.75
+   },
+   "name": "\u94a2\u94c1\u4fa0",
+   "res_type": 1,
+   "spell_max_lv": [
+    7,
+    7,
+    0,
+    4
+   ],
+   "spell_table": "kxrSpellProto",
+   "spells": {
+    "atk1": {
+     "need_lv": null,
+     "next_learn_spell": null,
+     "next_need_lv": null,
+     "spell_id": 1002101,
+     "spell_type": 1
+    },
+    "spl1": {
+     "need_lv": 1,
+     "next_learn_spell": 1002112,
+     "next_need_lv": 3,
+     "spell_id": 1002111,
+     "spell_type": 2
+    },
+    "spl2": {
+     "need_lv": 1,
+     "next_learn_spell": 1002132,
+     "next_need_lv": 3,
+     "spell_id": 1002131,
+     "spell_type": 2
+    },
+    "spl4": {
+     "need_lv": 4,
+     "next_learn_spell": 1002142,
+     "next_need_lv": 8,
+     "spell_id": 1002141,
+     "spell_type": 2
+    },
+    "splp": {
+     "need_lv": null,
+     "next_learn_spell": null,
+     "next_need_lv": null,
+     "spell_id": 1002151,
+     "spell_type": 2
+    }
+   },
+   "unit_type": 1
+  },
+  "1004": {
+   "attr": {
+    "org": {
+     "atk_after": 21.0,
+     "atk_damage": 93.0,
+     "atk_speed": 0.8,
+     "health_regen": 26.0,
+     "mana_regen": 15.0,
+     "max_health": 2056.0,
+     "max_mana": 300.0,
+     "mgc_resist": 75.0,
+     "phy_armor": 66.0,
+     "scale": 1.0,
+     "speed": 34.0,
+     "turn_speed": 21.0
+    },
+    "pct": {
+     "atk_speed": 0.25
+    }
+   },
+   "growth": {
+    "atk_damage": 10.5,
+    "atk_speed_pct": 0.018,
+    "health_regen": 2.4,
+    "mana_regen": 0.6,
+    "max_health": 222,
+    "max_mana": 36,
+    "mgc_resist": 6,
+    "phy_armor": 11.5
+   },
+   "name": "\u9e70\u773c",
+   "res_type": 1,
+   "spell_max_lv": [
+    7,
+    7,
+    0,
+    4
+   ],
+   "spell_table": "lzySpellProto",
+   "spells": {
+    "atk1": {
+     "need_lv": null,
+     "next_learn_spell": null,
+     "next_need_lv": null,
+     "spell_id": 100401,
+     "spell_type": 1
+    },
+    "spl1": {
+     "need_lv": 1,
+     "next_learn_spell": 100412,
+     "next_need_lv": 3,
+     "spell_id": 100411,
+     "spell_type": 2
+    },
+    "spl2": {
+     "need_lv": 1,
+     "next_learn_spell": 100432,
+     "next_need_lv": 3,
+     "spell_id": 100431,
+     "spell_type": 2
+    },
+    "spl4": {
+     "need_lv": 4,
+     "next_learn_spell": 100442,
+     "next_need_lv": 8,
+     "spell_id": 100441,
+     "spell_type": 2
+    },
+    "splp": {
+     "need_lv": null,
+     "next_learn_spell": null,
+     "next_need_lv": null,
+     "spell_id": 100451,
+     "spell_type": 2
+    }
+   },
+   "unit_type": 1
+  },
+  "1013": {
+   "attr": {
+    "org": {
+     "atk_after": 21.0,
+     "atk_damage": 110.0,
+     "atk_speed": 0.72,
+     "health_regen": 27.0,
+     "mana_regen": 18.0,
+     "max_health": 2089.0,
+     "max_mana": 330.0,
+     "max_res": 200.0,
+     "mgc_resist": 81.0,
+     "phy_armor": 79.0,
+     "res_regen": 50.0,
+     "scale": 1.0,
+     "speed": 36.0,
+     "turn_speed": 21.0
+    },
+    "pct": {
+     "atk_speed": 0.54
+    }
+   },
+   "growth": {
+    "atk_damage": 10,
+    "atk_speed_pct": 0.01,
+    "health_regen": 2.6,
+    "mana_regen": 0.6,
+    "max_health": 238,
+    "max_mana": 45,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "name": "\u5feb\u94f6",
+   "res_type": 2,
+   "spell_max_lv": [
+    7,
+    7,
+    0,
+    4
+   ],
+   "spell_table": "csSpellProto",
+   "spells": {
+    "atk1": {
+     "need_lv": null,
+     "next_learn_spell": null,
+     "next_need_lv": null,
+     "spell_id": 101301,
+     "spell_type": 1
+    },
+    "spl1": {
+     "need_lv": 1,
+     "next_learn_spell": 101362,
+     "next_need_lv": 3,
+     "spell_id": 101361,
+     "spell_type": 2
+    },
+    "spl2": {
+     "need_lv": 1,
+     "next_learn_spell": 101322,
+     "next_need_lv": 3,
+     "spell_id": 101321,
+     "spell_type": 2
+    },
+    "spl4": {
+     "need_lv": 4,
+     "next_learn_spell": 101342,
+     "next_need_lv": 8,
+     "spell_id": 101341,
+     "spell_type": 2
+    },
+    "splp": {
+     "need_lv": null,
+     "next_learn_spell": null,
+     "next_need_lv": null,
+     "spell_id": 101351,
+     "spell_type": 2
+    }
+   },
+   "unit_type": 1
+  },
+  "1018": {
+   "attr": {
+    "org": {
+     "atk_after": 21.0,
+     "atk_damage": 101.0,
+     "atk_speed": 0.6,
+     "health_regen": 26.0,
+     "mana_regen": 20.0,
+     "max_health": 2148.0,
+     "max_mana": 360.0,
+     "mgc_resist": 75.0,
+     "phy_armor": 73.0,
+     "scale": 1.0,
+     "speed": 35.0,
+     "turn_speed": 21.0
+    },
+    "pct": {
+     "atk_speed": 0.67
+    }
+   },
+   "growth": {
+    "atk_damage": 7,
+    "atk_speed_pct": 0.003,
+    "health_regen": 2.2,
+    "mana_regen": 0.8,
+    "max_health": 236,
+    "max_mana": 50,
+    "mgc_resist": 6,
+    "phy_armor": 9.25
+   },
+   "name": "\u6597\u7bf7\u4e0e\u5315\u9996",
+   "res_type": 1,
+   "spell_max_lv": [
+    5,
+    5,
+    5,
+    3
+   ],
+   "spell_table": "czzSpellProto",
+   "spells": {
+    "atk1": {
+     "need_lv": null,
+     "next_learn_spell": null,
+     "next_need_lv": null,
+     "spell_id": 101801,
+     "spell_type": 1
+    },
+    "spl1": {
+     "need_lv": 1,
+     "next_learn_spell": 101812,
+     "next_need_lv": 3,
+     "spell_id": 101811,
+     "spell_type": 2
+    },
+    "spl2": {
+     "need_lv": 1,
+     "next_learn_spell": 101822,
+     "next_need_lv": 3,
+     "spell_id": 101821,
+     "spell_type": 2
+    },
+    "spl3": {
+     "need_lv": 1,
+     "next_learn_spell": 101832,
+     "next_need_lv": 3,
+     "spell_id": 101831,
+     "spell_type": 2
+    },
+    "spl4": {
+     "need_lv": 6,
+     "next_learn_spell": 101842,
+     "next_need_lv": 11,
+     "spell_id": 101841,
+     "spell_type": 2
+    },
+    "splp": {
+     "need_lv": null,
+     "next_learn_spell": null,
+     "next_need_lv": null,
+     "spell_id": 101851,
+     "spell_type": 2
+    }
+   },
+   "unit_type": 1
+  }
+ },
+ "level_growth": {
+  "offset": 0.7025,
+  "shape": "c * (0.7025 + 0.0175 * (2 * level - 3))",
+  "slope": 0.0175
+ },
+ "map": {
+  "name": "pvp_5v5_match_pre_com",
+  "rule_id": "sync_5v5_basic_com"
+ },
+ "opcodes": {
+  "NotifyAllUnitSalaryExp": 366,
+  "NotifyCombineUnitMod": 261,
+  "NotifySpellLvState": 92,
+  "NotifyTickTimeSync": 235,
+  "NotifyUnitExp": 258,
+  "NotifyUnitHealth": 255,
+  "NotifyUnitLevel": 262,
+  "NotifyUnitMana": 256,
+  "NotifyUnitResource": 257,
+  "NotifyUpgradeSpell": 124
+ },
+ "salary": {
+  "combat_vx": 1,
+  "combat_vx_time": 8000,
+  "exp": {
+   "change_points_ms": [
+    38000,
+    60000,
+    240000,
+    360000,
+    600000
+   ],
+   "distance_bonus": false,
+   "init_val": 0,
+   "source_type": "exp",
+   "time_point": [
+    30,
+    60,
+    240,
+    360,
+    600
+   ],
+   "val_per_sec": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "exp_row": 2,
+  "gold": {
+   "change_points_ms": [
+    38000,
+    480000
+   ],
+   "distance_bonus": false,
+   "init_val": 300,
+   "source_type": "gold",
+   "time_point": [
+    30,
+    480
+   ],
+   "val_per_sec": [
+    3,
+    4
+   ]
+  },
+  "gold_row": 1,
+  "init_lv": 1,
+  "newbie_ratio": 1.0
+ },
+ "status": "project-owned derivation; recovered code never imported or executed"
+}

@@ -1,0 +1,40 @@
+{
+  "timestamp_utc": "2026-10-18T06:10:51.718096+00:00",
+  "label": "predecision",
+  "tests_run": 577,
+  "successful_tests": 572,
+  "passed": false,
+  "suite_counts": {
+    "dev_gateway": 106,
+    "persistence": 19,
+    "combat_gateway": 452
+  },
+  "source_pins": {
+    "baseline": 152,
+    "implementation": 11
+  },
+  "owner_approved_supersessions": [
+    "analysis/phase7d2-removal-lifecycle/closure7d1_test_hashes.json",
+    "analysis/phase7e1-combat-entity-lifecycle/closure7d2_test_hashes.json",
+    "analysis/phase7f1-direct-damage/inherited_test_hashes.json",
+    "analysis/phase7f2-organic-basic-attack/baseline_evidence_hashes.json",
+    "analysis/phase7f2-organic-basic-attack/inherited_test_hashes.json",
+    "analysis/phase7g1-match-end/baseline_evidence_hashes.json",
+    "analysis/phase7g1-match-end/inherited_test_hashes.json",
+    "server/combat_gateway/tests/test_peer_layers.py"
+  ],
+  "phase_supersessions": [],
+  "failures": [
+    "test_queued_journals_drain_after_over (server.combat_gateway.tests.test_phase7g1_match_end.GameOverIntegrationTests.test_queued_journals_drain_after_over)",
+    "test_paired_frames_match_the_sealed_prechange_bytes (server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_paired_frames_match_the_sealed_prechange_bytes) (scenario='paired_lost_hall_shutdown')",
+    "test_single_session_frames_match_the_sealed_prechange_bytes (server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_single_session_frames_match_the_sealed_prechange_bytes) (scenario='single_surrender_shutdown')",
+    "test_single_session_frames_match_the_sealed_prechange_bytes (server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_single_session_frames_match_the_sealed_prechange_bytes) (scenario='single_stall_catchup')"
+  ],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit (server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit)"
+  ],
+  "unexpected_successes": [],
+  "real_postgresql_integration": true
+}

@@ -1,0 +1,138 @@
+{
+  "attempt": 3,
+  "traffic_origin": "live-client",
+  "fresh_epoch_present": true,
+  "fresh_run_root": true,
+  "owner_ui": "Owner explicitly authorized one extra rehearsal with the tested filter; single Enter Game press requested",
+  "epoch_sha256": "e6addee648541202fb1d012d966397a77634d2a38859a936f1032979acd7436d",
+  "observer_sha256": "37bbe40845c51d20c8617d1f7d136f792719219e62a695fae0608233b7ef1f3f",
+  "staged_files": [
+    {
+      "path": "generated\\script\\game_hall\\__init__.nxs",
+      "sha256": "37bbe40845c51d20c8617d1f7d136f792719219e62a695fae0608233b7ef1f3f"
+    },
+    {
+      "path": "generated\\neox.xml",
+      "sha256": "4e8c1263c84495a5adbeb0789a166c8240a9ea57c71b869067adb535b908f0ab"
+    },
+    {
+      "path": "generated\\server_list",
+      "sha256": "d87272eae9c251bf80e4a824afac8802f69061fadc1636f5b2657540db4e3dd5"
+    }
+  ],
+  "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "original_launcher": true,
+  "local_gate_calls": 2,
+  "local_endpoint_match": true,
+  "sdk_empty_guard_observed": true,
+  "region_four_observed": true,
+  "connected_proof_written": true,
+  "created_proof_written": true,
+  "promoted_proof_written": true,
+  "client_account_created": 2,
+  "client_creation_schema_valid": false,
+  "original_callback_completed": 1,
+  "login_enter": 1,
+  "online_proof_written": true,
+  "stop_reason": "guest_prerequisite_ready",
+  "gateway_state": "ACCOUNT_PROMOTED",
+  "observer_errors": 0,
+  "traceback_count": 0,
+  "client_clock_mapping": {
+    "client_connected_clock": "15:38:39.417",
+    "client_utc_offset_hours": 8,
+    "server_reply_utc": "2026-10-18T07:38:41.613851+00:00",
+    "server_minus_client_ms": 2196.851,
+    "limitation": "Single reply anchor includes delivery/handler delay; not synchronized clocks."
+  },
+  "server_events": [
+    {
+      "event": "listeners_bound",
+      "timestamp_utc": "2026-10-18T07:37:58.820261+00:00",
+      "elapsed_ms": 87.2617
+    },
+    {
+      "event": "combat_listener_bound",
+      "timestamp_utc": "2026-10-18T07:37:58.820412+00:00",
+      "elapsed_ms": 87.4046
+    },
+    {
+      "event": "tcp_accept",
+      "timestamp_utc": "2026-10-18T07:38:39.362101+00:00",
+      "elapsed_ms": 40629.1067
+    },
+    {
+      "event": "connect_server",
+      "timestamp_utc": "2026-10-18T07:38:39.989690+00:00",
+      "elapsed_ms": 41256.6918
+    },
+    {
+      "event": "connect_reply_sent",
+      "timestamp_utc": "2026-10-18T07:38:41.613851+00:00",
+      "elapsed_ms": 42880.8593
+    },
+    {
+      "event": "gateway_state",
+      "timestamp_utc": "2026-10-18T07:38:41.614053+00:00",
+      "elapsed_ms": 42881.0487,
+      "state": "CONNECTED"
+    },
+    {
+      "event": "create_entity_sent",
+      "timestamp_utc": "2026-10-18T07:38:41.877713+00:00",
+      "elapsed_ms": 43144.7169
+    },
+    {
+      "event": "gateway_state",
+      "timestamp_utc": "2026-10-18T07:38:41.877817+00:00",
+      "elapsed_ms": 43144.809,
+      "state": "ACCOUNT_CREATE_SENT"
+    },
+    {
+      "event": "gateway_state",
+      "timestamp_utc": "2026-10-18T07:38:42.389809+00:00",
+      "elapsed_ms": 43656.8125,
+      "state": "ACCOUNT_CREATED"
+    },
+    {
+      "event": "become_player_sent",
+      "timestamp_utc": "2026-10-18T07:38:42.390235+00:00",
+      "elapsed_ms": 43657.2334
+    },
+    {
+      "event": "gateway_state",
+      "timestamp_utc": "2026-10-18T07:38:42.390308+00:00",
+      "elapsed_ms": 43657.3021,
+      "state": "PROMOTION_SENT"
+    },
+    {
+      "event": "gateway_state",
+      "timestamp_utc": "2026-10-18T07:38:42.962729+00:00",
+      "elapsed_ms": 44229.7399,
+      "state": "ACCOUNT_PROMOTED"
+    },
+    {
+      "event": "stopped",
+      "timestamp_utc": "2026-10-18T07:38:50.180556+00:00",
+      "elapsed_ms": 51447.5537,
+      "reason": "guest_prerequisite_ready"
+    }
+  ],
+  "restore_record": "continuation/device-integrity-login3.json",
+  "documents_config_packages_restored": true,
+  "raw_evidence_sha256": {
+    "events.jsonl": "9c10ddb9fb5fddf79a5c848f8cce01462b262806bf80569544536fd2bd7488cb",
+    "run.json": "7053dd7b81506ba61d1793af55edf16e01dddd90296c320d0afcacb4c6dee2f7",
+    "final-runtime.txt": "074d9e0c671e5d7489759a49411aa0460df12ad5cfa3d3b2d10cc53a080e0bbd",
+    "build.json": "fb33850c1bfd1156af6e06c18e0dae0030fc71b23c703705bffac7ac56249bca"
+  },
+  "passed": true,
+  "stable_hall_after_proof_ms": 5128.947,
+  "original_login_frame_observed": true,
+  "retained_db_unchanged": true,
+  "original_hall_ui_visually_verified": true,
+  "ui_capture_limit": "Initial asynchronous capture shows loading; follow-up private capture shows original hall after planned gateway stop.",
+  "hall_ui_sha256": "c9c0f5936e69e4afe7817c7ad4369153570e9f00216b337e5445e4189d5957ca",
+  "extension_approval": "additional_guest_approval.json",
+  "evidence_tier": "Separate original-client guest prerequisite; no economy proof"
+}

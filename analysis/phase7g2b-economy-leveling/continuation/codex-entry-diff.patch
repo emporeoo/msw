@@ -1,0 +1,273 @@
+--- entry/HANDOFF.md
++++ codex/HANDOFF.md
+@@ -38,48 +38,55 @@
+ ([FINAL_REVIEW](analysis/phase7g2a-match-runtime/FINAL_REVIEW.md)). F1/F2/F6 were fixed by
+ the review; F5 remains an accepted historical-seal exception.
+ 
+-**Phase 7G-2B (passive gold/EXP, level-up, regeneration, spell points) is implemented and
+-evidenced but NOT BOUNDED-COMPLETE** ([report](analysis/phase7g2b-economy-leveling/REPORT.md)).
+-Salary activates at 39 s (300 → +3 at 39 000 ms, 3/s, 4/s from 481 000 ms), EXP at 3/4/5/6/7
+-per second from 39/61/241/361/601 s, level 2 at **89 000 ms** and level 3 at **161 000 ms**,
+-regeneration in the 500_3 phase from 800 ms, and spell points with an owner-only 92. Hero
+-attributes are now an authoritative per-hero model, so levels 2 and 3 keep correct attack
+-damage, attack speed and cooldown. The recorded 15-scenario comparison has eleven
+-identical scenarios (ten below the salary threshold and one without combat state),
+-with four divergent scenarios. Its prefix check does not validate all post-salary
+-payloads or ordering.
+-
+-**The owner rejected 7G-2B as scoped on 2026-10-18:** salary must not be accepted as
+-activating inside scenarios the sealed 7G-2A traces cover, so the milestone needs
+-re-scoping before further work. Three accepted-test premises are invalidated by design
+-(four failing assertions: two 7G-2A golden scenario names that cross 39 s, one paired
+-scenario, and `combat_cursor == 1` in 7G-1). **Nothing was edited and nothing was
+-reverted**; the failures stand by decision. Options are in
+-[supersession_proposal.md](analysis/phase7g2b-economy-leveling/supersession_proposal.md) §0.
+-
+-**The original-client live proof was attempted with the owner present and is blocked**
+-([live_attempt.json](analysis/phase7g2b-economy-leveling/live_attempt.json)). Four attempts
+-reached the connect reply but never AccountAvatar creation, login or combat. Read-only
+-comparison found missing fresh account proof files/watcher setup; the successful 7G-1
+-guest path had those proofs, also received the 773-entry control list and reached ONLINE
+-without an SDK UID. A personal Google identity is not established as necessary. The
+-recorded device restore is byte-identical (113 documents, config/packages, retained guest).
+-
+-**Next action (owner):** decide the planning-only
+-[RESCOPE proposal](analysis/phase7g2b-economy-leveling/RESCOPE.md): explicit C1-C3
+-test supersession using time-aware, exact economy assertions, immutable historical
+-seals, revised catch-up/ordering gates, and a separate guest-only login prerequisite.
+-A new 7G-2B seal alone cannot fix the four old assertions. Economy stays frozen;
+-no revised scope, test change or live run has been approved by this proposal.
+-
+-Latest full suite (`tests-predecision.json`, this phase's runner): **577 run, 572
+-successful, 4 failures, 1 intentional N1 expected failure**, no errors, skips or
+-unexpected successes; 452 combat (406 accepted + 46 new), 106 dev, 19 real PostgreSQL. The
+-four failures are exactly the declared conflicts above. The later `tests-postdecision.json`
+-has 577 run / 562 pass / 4 failures / 10 socket errors / N1 and is also red. No tests,
+-native probes or live runs were rerun for the planning pass. Pins: reviewed 7G-2A baseline 152,
+-7G-2B implementation 11. PostgreSQL retained 2 accounts / 2 players, never reset. Nothing
+-is staged, committed or pushed.
++**Phase 7G-2B approved continuation has source/test, separate guest prerequisite
++and one-client economy evidence, awaiting Opus implementation/architecture review. NOT
++BOUNDED-COMPLETE.** The owner approved RESCOPE section 10 decisions 1-3 in this
++conversation. [CONTINUATION](analysis/phase7g2b-economy-leveling/CONTINUATION.md)
++owns the detailed current evidence and authorship. DeepSeek authored the six
++production/data files and 46 original tests; Codex left those bytes unchanged,
++revised only the approved C1-C3 assertions, and added the exact economy oracle,
++28 continuation/tooling cases and versioned runner. Preserved test originals,
++entry snapshots, historical seals and failed attempts remain intact.
++
++**CONFIRMED source/test:** normal salary starts at 39 s, level 2 at 89 s and
++level 3 at 161 s; owner-only 92, higher-level attributes/attacks and regen have
++coverage. Approved catch-up retains pending phase time; approved legacy combat
++ordering is reconstruction policy, not source phase-order equivalence. The new
++15-scenario / 1,427-frame candidate is independently checked field by field and
++repeats byte-identically. It awaits Opus review before final seal acceptance.
++
++Latest full suite: [tests-codex-live-fix-1.json](analysis/phase7g2b-economy-leveling/continuation/tests-codex-live-fix-1.json),
++**605 run / 604 pass / N1 only**, no other failures, errors, skips or unexpected
++successes: 106 dev, 19 real PostgreSQL and 480 combat. Earlier two frozen runs
++passed 603/602/N1 before two watcher regression cases were added. The continuation
++socket errors were traced to inherited concurrent mock-clock leakage; the new
++runner contains only the specifically observed test-boundary mutation.
++
++**CONFIRMED live L0/L1:** the owner approved one extra guest rehearsal after the
++original two-attempt limit exposed a Codex watcher class-filter defect. That
++rehearsal reached fresh proofs, original retained-guest login/ONLINE/hall, then
++restored. A separate fresh economy run reached exact 38/39/89/161 s captures:
++300/303/453/669 gold, levels 1/1/2/3 and EXP 0/3/2/0. Original handlers match 346
++independently derived economy packets and two growth flushes; the entire 1,556-send
++prefix through 161 s matches receiver output. All 1,736 tracked handlers completed
++without receiver/observer/protocol/reference errors. Owner confirmed level 2 and
++its effect; level 3/effect are captured. Exact EXP comes from receiver state; the
++HUD has a small ring, not a numeric counter. No attack/grant/time jump or cutoff
++extension; 180,000 ms / 2,700 frames, zero drops. Regen remains source/test-only.
++
++All four device sessions restored 113 documents, config/packages/native/NPK and
++retained guest byte-identically. Retained DB rows/profiles/timestamps/migrations
++match, two accounts/two players; DB initially stopped and now stopped with data
++retained. Raw `hall_exit=1` is preserved: the old runner's success whitelist omits
++the actual planned guest/gameplay stop reasons; detailed checks establish the
++bounded result. No production whitelist was changed.
++
++**Immediate next action: Opus independent implementation AND architecture review.**
++Start at [CONTINUATION](analysis/phase7g2b-economy-leveling/CONTINUATION.md), preserve
++original findings in FINAL_REVIEW.md before bounded repair/verification, and assess
++the new seal candidate. Historical identifying account-picker prose is excluded
++from proposed publication and must be resolved before any future commit. No stage,
++commit or push. No next phase or major architecture change is authorized.
+ 
+ ## 2. What works in the bounded development flow
+ 
+@@ -190,8 +197,9 @@
+   **2 accounts / 2 players**. Profiles/timestamps/migrations unchanged. Stopped with
+   data retained. Never reset. [Operations](server/persistence/README.md).
+ - **Gateways:** hall 22104, combat 22105. Client/proof/gateway processes stopped;
+-  22104/22105/22114/22115/55432 free. Secret audit clean. Masters unmodified.
+-- **Tests:** `.venv\Scripts\python.exe analysis/phase7g2b-economy-leveling/run_tests.py review`.
++  22104/22105/22114/22115/55432 free. Proposed-file secret audit excludes historical
++  identifying prose as documented in CONTINUATION. Masters unmodified.
++- **Tests:** `.venv\Scripts\python.exe analysis/phase7g2b-economy-leveling/run_tests_rescoped.py review-new-label`.
+   Start PostgreSQL first, retain its initial running/stopped state afterwards. Use a
+   label for reruns. Do not run an older phase runner.
+ - [Hall operations](server/dev_gateway/README.md), [combat operations](server/combat_gateway/README.md).
+--- entry/ROADMAP.md
++++ codex/ROADMAP.md
+@@ -9,7 +9,7 @@
+ 
+ | Milestone | Status |
+ |---|---|
+-| 7G-2B passive economy, hero level-up, regeneration and spell points | **Rejected as scoped by the owner (2026-10-18); NOT BOUNDED-COMPLETE. Planning-only [RESCOPE](analysis/phase7g2b-economy-leveling/RESCOPE.md) awaits explicit test-contract and behavior-gate decisions. Guest-only LIVE-UNBLOCK is proposed, not started. Economy remains frozen; no new scope or live run approved** |
++| 7G-2B passive economy, hero level-up, regeneration and spell points | **Approved continuation ready for Opus implementation/architecture review: 605/604/N1, exact 15-scenario candidate, separate retained-guest L0 and one-client 180 s economy proof. Four device restores and retained DB integrity pass. NOT BOUNDED-COMPLETE pending independent review/seal acceptance. [Current evidence](analysis/phase7g2b-economy-leveling/CONTINUATION.md)** |
+ | 7G-2A authoritative match runtime and send isolation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; F1/F2 production and F6 runner fixes applied; F5 accepted historical-seal exception); committed and pushed at `3b92fbd`** |
+ | 7G-1 match-end skeleton | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; R1 paired teardown production fix and R2-R5 label corrections applied)** |
+ | 7F-2 one organic melee basic-attack path | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
+@@ -47,7 +47,7 @@
+ Golden replay over 15 scenarios is byte-identical against the sealed pre-change baseline.
+ One accepted paired test encoded the old per-session layer premise; it was corrected under
+ an explicit owner-approved supersession with the original bytes and hash preserved, and no
+-production change. 7G-2B remains future. See
++production change. 7G-2B continuation is current below. See
+ [REPORT](analysis/phase7g2a-match-runtime/REPORT.md) and
+ [REVIEW_PACKAGE](analysis/phase7g2a-match-runtime/REVIEW_PACKAGE.md) and
+ [FINAL_REVIEW](analysis/phase7g2a-match-runtime/FINAL_REVIEW.md).
+@@ -121,17 +121,19 @@
+ ([scoping](analysis/phase7g2-scheduler-economy/SCOPING.md)):
+ 
+ - **7G-2A:** a match-owned scheduler that changes no behaviour, plus send isolation.
+-  Complete and closure-verified (source/test tier); awaiting the owner's commit.
+-- **7G-2B:** passive gold/EXP, level-up, regeneration and spell points. Uncommitted
+-  implementation and source/test evidence exist; **rejected as scoped by the owner**.
+-  Four accepted assertions remain red; a new golden seal alone cannot resolve them.
+-  The split comparison does not validate all post-salary differences. The planning-only
+-  [RESCOPE](analysis/phase7g2b-economy-leveling/RESCOPE.md) proposes explicit C1-C3
+-  assertion changes and revised gates, plus a separate
+-  [guest-entry prerequisite](analysis/phase7g2b-economy-leveling/LOGIN_UNBLOCK_PLAN.md).
+-  Approval is pending; economy remains frozen and no prerequisite run has started.
+-  The [previous rejection](analysis/phase7g2b-economy-leveling/supersession_proposal.md)
+-  and all historical evidence remain unchanged.
++  Complete, independently reviewed and committed at 3b92fbd.
++- **7G-2B:** owner approved RESCOPE decisions 1-3 and Codex implemented the
++  continuation. DeepSeek production/data and original 46 tests remain unchanged;
++  Codex added narrow C1-C3 assertions, exact independent oracle and 28 cases.
++  Current full suite passes 605/604/N1. Historical rejected records and seals are
++  preserved. After a tested Codex watcher fix and explicit one-attempt extension,
++  separate guest L0 and one-client 180 s economy proof passed. Gold/EXP/levels and
++  exact original receiver completion are correlated at 38/39/89/161 s; all device
++  and retained DB integrity checks pass. Opus implementation/architecture review
++  and candidate-seal acceptance remain open. See
++  [CONTINUATION](analysis/phase7g2b-economy-leveling/CONTINUATION.md),
++  [RESCOPE](analysis/phase7g2b-economy-leveling/RESCOPE.md) and
++  [LOGIN_UNBLOCK_PLAN](analysis/phase7g2b-economy-leveling/LOGIN_UNBLOCK_PLAN.md).
+ 
+ The unit-level timer moves to 7I-1/7L. The hook registry moves to its first consumer.
+ 
+--- entry/analysis/phase7g2b-economy-leveling/REPORT.md
++++ codex/analysis/phase7g2b-economy-leveling/REPORT.md
+@@ -1,4 +1,21 @@
+-# Phase 7G-2B report — passive economy, hero level-up, regeneration and spell points
++# Phase 7G-2B current continuation status
++
++The owner approved all three RESCOPE decisions and explicitly asked **Codex** to
++implement the continuation. Current implementation attribution, evidence, exact
++605/604/N1 test results, full golden validation, fixture diagnosis and the guest
++watcher fix are in [CONTINUATION.md](CONTINUATION.md). Separate guest L0 and one
++original-client 180 s economy proof passed with exact receiver correlation and
++byte-identical restore. Historical attempts remain preserved.
++**NOT BOUNDED-COMPLETE; Opus implementation and architecture review pending.**
++
++The original DeepSeek report below is historical. Its rejected-scope status,
++four-assertion failures and earlier live attempt describe that original pass,
++not the approved continuation. Its original bytes are preserved privately and
++hashed by `continuation/entry_hashes.json`.
++
++---
++
++# Original DeepSeek report: passive economy, hero level-up, regeneration and spell points
+ 
+ 2026-10-18. Workspace `D:\projects\superwar`. Scope:
+ [SCOPING](../phase7g2-scheduler-economy/SCOPING.md) §§5–7, 9–17, 20–23, on top of the
+--- entry/analysis/phase7g2b-economy-leveling/REVIEW_PACKAGE.md
++++ codex/analysis/phase7g2b-economy-leveling/REVIEW_PACKAGE.md
+@@ -1,4 +1,22 @@
+-# Phase 7G-2B review package
++# Current review entry: approved Codex continuation
++
++Read [CONTINUATION.md](CONTINUATION.md) for attribution, exact current validation,
++rerun commands and the implementation **and architecture** review checklist.
++Latest full run is 605/604/N1 with zero other failures/errors after two earlier
++603/602/N1 runs. All 15 golden scenarios pass the exact delta contract. Two fresh
++guest attempts and restores are preserved; the second exposed a Codex watcher
++defect. Its tested fix and an explicitly authorized extra rehearsal established
++L0, then a separate 180 s economy run verified 38/39/89/161 s state, original
++receiver completion and UI. All four device restores and retained DB integrity pass.
++**NOT BOUNDED-COMPLETE; no Opus review yet.**
++
++Preserve original findings before any repair. Do not use the historical commands
++below against the superseded current tests or overwrite old evidence. The
++original package bytes are retained in the private entry snapshot.
++
++---
++
++# Original DeepSeek review package (historical)
+ 
+ Independent review entry point. Read [REPORT.md](REPORT.md) first, then
+ [supersession_proposal.md](supersession_proposal.md) (the open owner decisions), then
+--- entry/analysis/phase7g2b-economy-leveling/unresolved.md
++++ codex/analysis/phase7g2b-economy-leveling/unresolved.md
+@@ -1,4 +1,30 @@
+-# Phase 7G-2B unresolved items
++# Current 7G-2B open gates
++
++The owner approved RESCOPE decisions 1-3. Codex implemented the narrow C1-C3
++supersession and exact golden contract; latest full run passes 605/604/N1 after
++two earlier frozen 603/602/N1 runs and the live watcher fix.
++The ten combined-run fixture errors were traced to a leaked inherited mock
++clock, reproduced with the captured value and contained in the versioned runner.
++See [CONTINUATION.md](CONTINUATION.md) for current evidence and attribution.
++
++- **L0/L1 observed, review pending:** after a tested Codex watcher fix and an
++  explicit one-attempt extension, the separate guest rehearsal and 180 s economy
++  run passed. Exact receiver correlation covers all required milestones; four
++  device restores and final retained DB integrity pass. EXP is a small UI ring;
++  exact remainders come from original receiver state, not a numeric HUD counter.
++- **Independent review pending:** Opus must review implementation and architecture,
++  preserve original findings, repair bounded issues and verify.
++- **Future publication gate:** unchanged historical supersession_proposal.md has
++  pre-existing identifying account-picker prose. It is excluded from the proposed
++  publication set, with a private hash-pinned original. Resolve treatment before
++  any future commit. All carried architecture/transport gates remain.
++
++**NOT BOUNDED-COMPLETE.** Original unresolved text below describes the earlier
++rejected pass and is preserved as history; its original bytes are archived.
++
++---
++
++# Original DeepSeek unresolved items (historical)
+ 
+ Labels: **CONFIRMED** = read in accepted code/tests or recovered source/data;
+ **INFERRED** = reconstruction policy; **UNKNOWN** = unresolved.
+--- entry/server/combat_gateway/README.md
++++ codex/server/combat_gateway/README.md
+@@ -19,6 +19,22 @@
+ Data is project-owned and re-derivable: `server/combat_gateway/economy_data.json` is
+ written by `analysis/phase7g2b-economy-leveling/extract_economy_data.py` from the recovered
+ tables with the constrained AST literal reader, and the phase runner pins both.
++
++The owner-approved continuation retains legacy combat-before-salary ordering as
++an explicit reconstruction policy. A stalled phase pays its accumulated delta;
++subsequent sub-period time remains pending for the next firing. This is not a
++claim of original dedicated-server timing or source phase-order equivalence.
++
++Current full regression command, with the retained PostgreSQL cluster running:
++
++```powershell
++.\.venv\Scripts\python.exe analysis/phase7g2b-economy-leveling/run_tests_rescoped.py review-new-label
++```
++
++Use a fresh label for every run. Historical runners and seals stay unchanged.
++Source/test validation and separate original-client guest/economy proof pass;
++independent implementation/architecture review remains pending. See the
++[continuation handoff](../../analysis/phase7g2b-economy-leveling/CONTINUATION.md).
+ 
+ ## Phase 7G-1: bounded match end
+ 

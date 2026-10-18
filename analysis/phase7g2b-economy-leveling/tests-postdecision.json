@@ -1,0 +1,51 @@
+{
+  "timestamp_utc": "2026-10-18T06:27:07.352791+00:00",
+  "label": "postdecision",
+  "tests_run": 577,
+  "successful_tests": 562,
+  "passed": false,
+  "suite_counts": {
+    "dev_gateway": 106,
+    "persistence": 19,
+    "combat_gateway": 452
+  },
+  "source_pins": {
+    "baseline": 152,
+    "implementation": 11
+  },
+  "owner_approved_supersessions": [
+    "analysis/phase7d2-removal-lifecycle/closure7d1_test_hashes.json",
+    "analysis/phase7e1-combat-entity-lifecycle/closure7d2_test_hashes.json",
+    "analysis/phase7f1-direct-damage/inherited_test_hashes.json",
+    "analysis/phase7f2-organic-basic-attack/baseline_evidence_hashes.json",
+    "analysis/phase7f2-organic-basic-attack/inherited_test_hashes.json",
+    "analysis/phase7g1-match-end/baseline_evidence_hashes.json",
+    "analysis/phase7g1-match-end/inherited_test_hashes.json",
+    "server/combat_gateway/tests/test_peer_layers.py"
+  ],
+  "phase_supersessions": [],
+  "failures": [
+    "test_queued_journals_drain_after_over (server.combat_gateway.tests.test_phase7g1_match_end.GameOverIntegrationTests.test_queued_journals_drain_after_over)",
+    "test_paired_frames_match_the_sealed_prechange_bytes (server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_paired_frames_match_the_sealed_prechange_bytes) (scenario='paired_lost_hall_shutdown')",
+    "test_single_session_frames_match_the_sealed_prechange_bytes (server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_single_session_frames_match_the_sealed_prechange_bytes) (scenario='single_surrender_shutdown')",
+    "test_single_session_frames_match_the_sealed_prechange_bytes (server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_single_session_frames_match_the_sealed_prechange_bytes) (scenario='single_stall_catchup')"
+  ],
+  "errors": [
+    "test_final_prepare_deadline_race_starts_loading_not_expiry (server.combat_gateway.tests.test_pregame.PregameSocketTests.test_final_prepare_deadline_race_starts_loading_not_expiry)",
+    "test_invalid_post_246_request_disconnects_without_reply (server.combat_gateway.tests.test_pregame.PregameSocketTests.test_invalid_post_246_request_disconnects_without_reply)",
+    "test_mapinit_stage_is_unchanged_by_pregame (server.combat_gateway.tests.test_pregame.PregameSocketTests.test_mapinit_stage_is_unchanged_by_pregame)",
+    "test_pregame_stage_runs_post_409_chain_once_and_withholds_228 (server.combat_gateway.tests.test_pregame.PregameSocketTests.test_pregame_stage_runs_post_409_chain_once_and_withholds_228)",
+    "test_hall_and_combat_compression_remain_independent (server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests.test_hall_and_combat_compression_remain_independent)",
+    "test_pick_ack_then_confirmation_freezes_before_loading (server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests.test_pick_ack_then_confirmation_freezes_before_loading)",
+    "test_timer_expiry_cleans_up_without_next_period (server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests.test_timer_expiry_cleans_up_without_next_period)",
+    "test_actor_stage_sends_ten_after_single_tick_and_freezes (server.combat_gateway.tests.test_startup.StartupSocketTests.test_actor_stage_sends_ten_after_single_tick_and_freezes)",
+    "test_mapinit_stage_static_order_one_shot_and_no_simulation (server.combat_gateway.tests.test_startup.StartupSocketTests.test_mapinit_stage_static_order_one_shot_and_no_simulation)",
+    "test_tick_starts_on_later_poll_once_and_stops_before_actors (server.combat_gateway.tests.test_startup.StartupSocketTests.test_tick_starts_on_later_poll_once_and_stops_before_actors)"
+  ],
+  "skipped": [],
+  "expected_failures": [
+    "test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit (server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit)"
+  ],
+  "unexpected_successes": [],
+  "real_postgresql_integration": true
+}

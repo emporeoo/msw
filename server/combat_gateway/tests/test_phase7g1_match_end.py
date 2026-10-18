@@ -247,12 +247,26 @@ class GameOverIntegrationTests(unittest.TestCase):
     def test_queued_journals_drain_after_over(self):
         start, startup, session, hall = moving_session()
         combat = startup.world.combat
-        combat.events.append(('queued', request(999)))
+        queued = request(999)
+        queued_index = len(combat.events)
+        combat.events.append(('queued', queued))
         start.match_end.advance(428000)
         suggest(start.match_end, start.movement)
         frames = start.update(session, hall, 434000)
-        self.assertIn('queued', [name for name, _ in frames])
-        self.assertEqual(start.combat_cursor, 1)
+        self.assertEqual([(name, frame.encode()) for name, frame in frames if name == 'queued'],
+                         [('queued', queued.encode())])
+        runtime = start.runtime
+        with runtime.lock:
+            self.assertTrue(start.match_end.is_gameover)
+            self.assertEqual(start.combat_cursor, len(combat.events))
+            self.assertEqual(start.combat_cursor, runtime.combat_cursor)
+            self.assertGreater(start.combat_cursor, queued_index)
+            self.assertEqual(start.journal_cursor, len(runtime.journal))
+            self.assertEqual(frames, runtime.drain(0, start.faction, start.movement.unit_guid)[1])
+        before = combat.snapshot()
+        for tick in (434000, 436000):
+            self.assertEqual(start.update(session, hall, tick), [])
+            self.assertEqual(combat.snapshot(), before)
 
     def test_result_schema_actual_gold_damage_and_no_progression(self):
         start, startup, session, hall = moving_session()

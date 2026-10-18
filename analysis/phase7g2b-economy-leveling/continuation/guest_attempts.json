@@ -1,0 +1,247 @@
+{
+  "timestamp_utc": "2026-10-18T07:33:49.748735+00:00",
+  "attempts": [
+    {
+      "attempt": 1,
+      "traffic_origin": "live-client",
+      "fresh_epoch_present": true,
+      "fresh_run_root": true,
+      "owner_ui": "Repeated Enter Game presses reported",
+      "epoch_sha256": "beef47dd348f293850512b5fd86d33f0f325e1b1b9ddd778317caabd16a022c5",
+      "observer_sha256": "77a8c0d57179b3b761ca5374e145d5a8baa69ef41a47933c9fef327f1cde02e0",
+      "staged_files": [
+        {
+          "path": "generated\\script\\game_hall\\__init__.nxs",
+          "sha256": "77a8c0d57179b3b761ca5374e145d5a8baa69ef41a47933c9fef327f1cde02e0"
+        },
+        {
+          "path": "generated\\neox.xml",
+          "sha256": "4e8c1263c84495a5adbeb0789a166c8240a9ea57c71b869067adb535b908f0ab"
+        },
+        {
+          "path": "generated\\server_list",
+          "sha256": "d87272eae9c251bf80e4a824afac8802f69061fadc1636f5b2657540db4e3dd5"
+        }
+      ],
+      "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+      "original_launcher": true,
+      "local_gate_calls": 6,
+      "local_endpoint_match": true,
+      "sdk_empty_guard_observed": true,
+      "region_four_observed": true,
+      "connected_proof_written": true,
+      "created_proof_written": false,
+      "promoted_proof_written": false,
+      "client_account_created": 1,
+      "client_creation_schema_valid": true,
+      "original_callback_completed": 0,
+      "login_enter": 0,
+      "online_proof_written": false,
+      "stop_reason": "client_closed",
+      "gateway_state": "ACCOUNT_CREATE_SENT",
+      "observer_errors": 0,
+      "traceback_count": 0,
+      "client_clock_mapping": {
+        "client_connected_clock": "15:28:45.965",
+        "client_utc_offset_hours": 8,
+        "server_reply_utc": "2026-10-18T07:28:48.153817+00:00",
+        "server_minus_client_ms": 2188.817,
+        "limitation": "Single reply anchor includes delivery/handler delay; not synchronized clocks."
+      },
+      "server_events": [
+        {
+          "event": "listeners_bound",
+          "timestamp_utc": "2026-10-18T07:27:35.154271+00:00",
+          "elapsed_ms": 87.8991
+        },
+        {
+          "event": "combat_listener_bound",
+          "timestamp_utc": "2026-10-18T07:27:35.154460+00:00",
+          "elapsed_ms": 88.0783
+        },
+        {
+          "event": "tcp_accept",
+          "timestamp_utc": "2026-10-18T07:28:48.076385+00:00",
+          "elapsed_ms": 73010.0118
+        },
+        {
+          "event": "connect_server",
+          "timestamp_utc": "2026-10-18T07:28:48.149783+00:00",
+          "elapsed_ms": 73083.4075
+        },
+        {
+          "event": "connect_reply_sent",
+          "timestamp_utc": "2026-10-18T07:28:48.153817+00:00",
+          "elapsed_ms": 73087.4435
+        },
+        {
+          "event": "gateway_state",
+          "timestamp_utc": "2026-10-18T07:28:48.153908+00:00",
+          "elapsed_ms": 73087.5268,
+          "state": "CONNECTED"
+        },
+        {
+          "event": "create_entity_sent",
+          "timestamp_utc": "2026-10-18T07:28:48.414444+00:00",
+          "elapsed_ms": 73348.0695
+        },
+        {
+          "event": "gateway_state",
+          "timestamp_utc": "2026-10-18T07:28:48.414546+00:00",
+          "elapsed_ms": 73348.1707,
+          "state": "ACCOUNT_CREATE_SENT"
+        },
+        {
+          "event": "client_closed",
+          "timestamp_utc": "2026-10-18T07:28:48.503482+00:00",
+          "elapsed_ms": 73437.1212
+        },
+        {
+          "event": "stopped",
+          "timestamp_utc": "2026-10-18T07:28:48.503748+00:00",
+          "elapsed_ms": 73437.3719,
+          "reason": "client_closed"
+        }
+      ],
+      "restore_record": "continuation/device-integrity-login1.json",
+      "documents_config_packages_restored": true,
+      "raw_evidence_sha256": {
+        "events.jsonl": "ee24bbd80eba639acb88abea13d09b7bc3cf1951e4ccc4fc81d7c52f4b126f5e",
+        "run.json": "1c265f37f3c584e180d374ca02b0c7b26cbd537a474df50fa69729abfb07d2a9",
+        "final-runtime.txt": "f2e474e2f61f58ea81d6c618d734c712e4ca50c9fcba23ffae5f8d099cca65ff",
+        "build.json": "a11e14a22d814bb159bcbe6e97c8e211afea9efb7e86d56bedfff0b11c1f4d4f"
+      }
+    },
+    {
+      "attempt": 2,
+      "traffic_origin": "live-client",
+      "fresh_epoch_present": true,
+      "fresh_run_root": true,
+      "owner_ui": "One corrected UI-flow retry requested",
+      "epoch_sha256": "f1e7cd3179f5c7449af4688f1bc798f44b740385d38b792c4cb31b8f0746bbaa",
+      "observer_sha256": "9667c11bf05f88369fb0703b0d08beab8086a724ba22061f4979dbc46c83b7ec",
+      "staged_files": [
+        {
+          "path": "generated\\script\\game_hall\\__init__.nxs",
+          "sha256": "9667c11bf05f88369fb0703b0d08beab8086a724ba22061f4979dbc46c83b7ec"
+        },
+        {
+          "path": "generated\\neox.xml",
+          "sha256": "4e8c1263c84495a5adbeb0789a166c8240a9ea57c71b869067adb535b908f0ab"
+        },
+        {
+          "path": "generated\\server_list",
+          "sha256": "d87272eae9c251bf80e4a824afac8802f69061fadc1636f5b2657540db4e3dd5"
+        }
+      ],
+      "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+      "original_launcher": true,
+      "local_gate_calls": 2,
+      "local_endpoint_match": true,
+      "sdk_empty_guard_observed": true,
+      "region_four_observed": true,
+      "connected_proof_written": true,
+      "created_proof_written": true,
+      "promoted_proof_written": true,
+      "client_account_created": 2,
+      "client_creation_schema_valid": false,
+      "original_callback_completed": 1,
+      "login_enter": 1,
+      "online_proof_written": false,
+      "stop_reason": "guest_proof_failed",
+      "gateway_state": "ACCOUNT_PROMOTED",
+      "observer_errors": 0,
+      "traceback_count": 0,
+      "client_clock_mapping": {
+        "client_connected_clock": "15:31:46.122",
+        "client_utc_offset_hours": 8,
+        "server_reply_utc": "2026-10-18T07:31:48.322951+00:00",
+        "server_minus_client_ms": 2200.951,
+        "limitation": "Single reply anchor includes delivery/handler delay; not synchronized clocks."
+      },
+      "server_events": [
+        {
+          "event": "listeners_bound",
+          "timestamp_utc": "2026-10-18T07:31:12.188116+00:00",
+          "elapsed_ms": 99.6454
+        },
+        {
+          "event": "combat_listener_bound",
+          "timestamp_utc": "2026-10-18T07:31:12.188296+00:00",
+          "elapsed_ms": 99.815
+        },
+        {
+          "event": "tcp_accept",
+          "timestamp_utc": "2026-10-18T07:31:48.265742+00:00",
+          "elapsed_ms": 36177.2721
+        },
+        {
+          "event": "connect_server",
+          "timestamp_utc": "2026-10-18T07:31:48.318953+00:00",
+          "elapsed_ms": 36230.4786
+        },
+        {
+          "event": "connect_reply_sent",
+          "timestamp_utc": "2026-10-18T07:31:48.322951+00:00",
+          "elapsed_ms": 36234.4792
+        },
+        {
+          "event": "gateway_state",
+          "timestamp_utc": "2026-10-18T07:31:48.323034+00:00",
+          "elapsed_ms": 36234.5518,
+          "state": "CONNECTED"
+        },
+        {
+          "event": "create_entity_sent",
+          "timestamp_utc": "2026-10-18T07:31:48.581710+00:00",
+          "elapsed_ms": 36493.2382
+        },
+        {
+          "event": "gateway_state",
+          "timestamp_utc": "2026-10-18T07:31:48.581811+00:00",
+          "elapsed_ms": 36493.3287,
+          "state": "ACCOUNT_CREATE_SENT"
+        },
+        {
+          "event": "gateway_state",
+          "timestamp_utc": "2026-10-18T07:31:48.839753+00:00",
+          "elapsed_ms": 36751.2797,
+          "state": "ACCOUNT_CREATED"
+        },
+        {
+          "event": "become_player_sent",
+          "timestamp_utc": "2026-10-18T07:31:48.840048+00:00",
+          "elapsed_ms": 36751.5702
+        },
+        {
+          "event": "gateway_state",
+          "timestamp_utc": "2026-10-18T07:31:48.840134+00:00",
+          "elapsed_ms": 36751.6568,
+          "state": "PROMOTION_SENT"
+        },
+        {
+          "event": "gateway_state",
+          "timestamp_utc": "2026-10-18T07:31:49.274451+00:00",
+          "elapsed_ms": 37185.977,
+          "state": "ACCOUNT_PROMOTED"
+        },
+        {
+          "event": "stopped",
+          "timestamp_utc": "2026-10-18T07:31:49.823524+00:00",
+          "elapsed_ms": 37735.0501,
+          "reason": "guest_proof_failed"
+        }
+      ],
+      "restore_record": "continuation/device-integrity-login2.json",
+      "documents_config_packages_restored": true,
+      "raw_evidence_sha256": {
+        "events.jsonl": "3784bbcdd9585e55927ec8f915d528be6b3e0ba86813c8cae166f0528985d269",
+        "run.json": "4778abe60b3e5bee4ffc59ea42fc902000f48416bf0519cb96f98892b90ec0a0",
+        "final-runtime.txt": "d15eb91da468e400fca628db6b0331047ca2928ff371cae06672fc172e9bbcd2",
+        "build.json": "b267eff691e1601d3ecef6574048e428b3e1a1406deddc451a57b04aec192da8"
+      }
+    }
+  ],
+  "evidence_tier": "guest-entry prerequisite only",
+  "economy_live_executed": false
+}

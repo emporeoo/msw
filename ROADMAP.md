@@ -9,7 +9,8 @@ longer versions of this file are in git history (up to commit `e416173`).
 
 | Milestone | Status |
 |---|---|
-| 7G-2A authoritative match runtime and send isolation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; F1/F2 production and F6 runner fixes applied; F5 accepted historical-seal exception); awaiting owner commit** |
+| 7G-2B passive economy, hero level-up, regeneration and spell points | **BOUNDED-COMPLETE (Opus review plus closure pass): 610/609/N1 twice; 15-scenario / 1,427-frame seal accepted; separate retained-guest L0 and one-client 180 s economy proof. F1 cooldown-UI notify is an owner-accepted limitation (to 7K); F8 identifying prose redacted. Awaiting owner commit. [Review](analysis/phase7g2b-economy-leveling/FINAL_REVIEW.md), [evidence](analysis/phase7g2b-economy-leveling/CONTINUATION.md)** |
+| 7G-2A authoritative match runtime and send isolation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; F1/F2 production and F6 runner fixes applied; F5 accepted historical-seal exception); committed and pushed at `3b92fbd`** |
 | 7G-1 match-end skeleton | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; R1 paired teardown production fix and R2-R5 label corrections applied)** |
 | 7F-2 one organic melee basic-attack path | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
 | 7F-1 authoritative direct damage and one non-hero death | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
@@ -46,7 +47,7 @@ follows the intro layer, as in single sessions; see FINAL_REVIEW F3).
 Golden replay over 15 scenarios is byte-identical against the sealed pre-change baseline.
 One accepted paired test encoded the old per-session layer premise; it was corrected under
 an explicit owner-approved supersession with the original bytes and hash preserved, and no
-production change. 7G-2B remains future. See
+production change. 7G-2B continuation is current below. See
 [REPORT](analysis/phase7g2a-match-runtime/REPORT.md) and
 [REVIEW_PACKAGE](analysis/phase7g2a-match-runtime/REVIEW_PACKAGE.md) and
 [FINAL_REVIEW](analysis/phase7g2a-match-runtime/FINAL_REVIEW.md).
@@ -120,8 +121,20 @@ was added. The production 180 s combat capture boundary is carried. See its
 ([scoping](analysis/phase7g2-scheduler-economy/SCOPING.md)):
 
 - **7G-2A:** a match-owned scheduler that changes no behaviour, plus send isolation.
-  Complete and closure-verified (source/test tier); awaiting the owner's commit.
-- **7G-2B:** passive gold/EXP, level-up and regen. Not started; next in this line.
+  Complete, independently reviewed and committed at 3b92fbd.
+- **7G-2B:** owner approved RESCOPE decisions 1-3 and Codex implemented the
+  continuation. DeepSeek production/data and original 46 tests remain unchanged;
+  Codex added narrow C1-C3 assertions, exact independent oracle and 28 cases.
+  Current full suite passes 605/604/N1. Historical rejected records and seals are
+  preserved. After a tested Codex watcher fix and explicit one-attempt extension,
+  separate guest L0 and one-client 180 s economy proof passed. Gold/EXP/levels and
+  exact original receiver completion are correlated at 38/39/89/161 s; all device
+  and retained DB integrity checks pass. The Opus review is SOUND WITH REQUIRED FIXES
+  and accepts the seal candidate. The owner accepted F1 as a limitation (to 7K) and approved the F8 redaction; BOUNDED-COMPLETE. See
+  [FINAL_REVIEW](analysis/phase7g2b-economy-leveling/FINAL_REVIEW.md),
+  [CONTINUATION](analysis/phase7g2b-economy-leveling/CONTINUATION.md),
+  [RESCOPE](analysis/phase7g2b-economy-leveling/RESCOPE.md) and
+  [LOGIN_UNBLOCK_PLAN](analysis/phase7g2b-economy-leveling/LOGIN_UNBLOCK_PLAN.md).
 
 The unit-level timer moves to 7I-1/7L. The hook registry moves to its first consumer.
 

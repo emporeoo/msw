@@ -1,0 +1,152 @@
+{
+  "passed": true,
+  "evidence_tier": "One original client, ordinary 180 s combat boundary",
+  "source_oracle": "Literal-derived rows and independent SalaryOracle, not production economy methods",
+  "milestones": [
+    {
+      "label": "before-salary",
+      "due_tick": 38000,
+      "actual_tick": 38000,
+      "authoritative": {
+        "level": 1,
+        "gold": 300,
+        "exp": 0,
+        "total_exp": 0,
+        "health": 2140.0,
+        "max_health": 2140.0,
+        "mana": 330.0
+      },
+      "capture_start_delay_ms": 8,
+      "capture_duration_ms": 1429,
+      "original_handler_completed": true,
+      "client_tick_at_handler": 37965,
+      "client_server_tick_field": 38000,
+      "client_main": {
+        "exp": 0,
+        "gold": 300.0,
+        "guid": 11,
+        "health": 2140.0,
+        "level": 1,
+        "mana": 330.0,
+        "max_health": 2140.0,
+        "total_exp": 0,
+        "total_gold": 300.0
+      }
+    },
+    {
+      "label": "first-salary",
+      "due_tick": 39000,
+      "actual_tick": 39000,
+      "authoritative": {
+        "level": 1,
+        "gold": 303.0,
+        "exp": 3.0,
+        "total_exp": 3.0,
+        "health": 2140.0,
+        "max_health": 2140.0,
+        "mana": 330.0
+      },
+      "capture_start_delay_ms": 457,
+      "capture_duration_ms": 1042,
+      "original_handler_completed": true,
+      "client_tick_at_handler": 38971,
+      "client_server_tick_field": 39000,
+      "client_main": {
+        "exp": 3.0,
+        "gold": 303.0,
+        "guid": 11,
+        "health": 2140.0,
+        "level": 1,
+        "mana": 330.0,
+        "max_health": 2140.0,
+        "total_exp": 3.0,
+        "total_gold": 303.0
+      }
+    },
+    {
+      "label": "level-2",
+      "due_tick": 89000,
+      "actual_tick": 89000,
+      "authoritative": {
+        "level": 2,
+        "gold": 453.0,
+        "exp": 2.0,
+        "total_exp": 182.0,
+        "health": 2322.88,
+        "max_health": 2322.88,
+        "mana": 362.4
+      },
+      "capture_start_delay_ms": 13,
+      "capture_duration_ms": 901,
+      "original_handler_completed": true,
+      "client_tick_at_handler": 88981,
+      "client_server_tick_field": 89000,
+      "client_main": {
+        "exp": 2.0,
+        "gold": 453.0,
+        "guid": 11,
+        "health": 2322.8798828125,
+        "level": 2,
+        "mana": 362.3999938964844,
+        "max_health": 2322.8798828125,
+        "total_exp": 182.0,
+        "total_gold": 453.0
+      }
+    },
+    {
+      "label": "level-3",
+      "due_tick": 161000,
+      "actual_tick": 161000,
+      "authoritative": {
+        "level": 3,
+        "gold": 669.0,
+        "exp": 0.0,
+        "total_exp": 470.0,
+        "health": 2514.65,
+        "max_health": 2514.65,
+        "mana": 396.375
+      },
+      "capture_start_delay_ms": 21,
+      "capture_duration_ms": 966,
+      "original_handler_completed": true,
+      "client_tick_at_handler": 160950,
+      "client_server_tick_field": 161000,
+      "client_main": {
+        "exp": 0.0,
+        "gold": 669.0,
+        "guid": 11,
+        "health": 2514.64990234375,
+        "level": 3,
+        "mana": 396.375,
+        "max_health": 2514.64990234375,
+        "total_exp": 470.0,
+        "total_gold": 669.0
+      }
+    }
+  ],
+  "source_exact_economy_packets": 346,
+  "source_exact_growth_flushes": 2,
+  "preexisting_fountain_speed_mods": 1207,
+  "original_receiver_completed": 1736,
+  "correlated_delivered_prefix": 1556,
+  "receiver_observer_protocol_reference_errors": 0,
+  "stop_reason": "gameplay_active",
+  "no_attack_grant_timejump_or_cutoff_extension": true,
+  "tracked_client_opcodes": {
+    "235": 181,
+    "261": 1351,
+    "366": 142,
+    "255": 20,
+    "256": 20,
+    "262": 20,
+    "92": 2
+  },
+  "client_runtime_sha256": "db5fa6cdc50a79d21525c22beea4c5d819b901fad956a6126e1e893ea7d1c9b5",
+  "limitations": [
+    "Regen remains source/test tier.",
+    "Still images do not timestamp transient SFX. Owner observations are recorded separately.",
+    "Client sync_server_tick_time is null in receiver snapshots; 235 payload ticks and original handler completion provide correlation.",
+    "Receiver correlation covers the complete delivered prefix through 161000; later tracked handlers are counted and checked for errors."
+  ],
+  "timestamp_utc": "2026-10-18T07:46:45.501390+00:00"
+}

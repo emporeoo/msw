@@ -28,43 +28,70 @@ manually accepted the policy prompts. See the
 [7G-1 report](analysis/phase7g1-match-end/REPORT.md). The accepted master roadmap is
 [SCOPING](analysis/phase7-master-scope/SCOPING.md); D-1 is the future bounded bot
 subset. R1 repaired paired match-end teardown when one peer's hall loop has exited
-(source/tests tier). 7G-2 has not started.
+(source/tests tier).
 
 7G-1 is committed and pushed at `4e78ff3`.
 
-**Phase 7G-2A is complete (source/test tier) and closure-verified, awaiting the owner's
-commit.** Implementation: DeepSeek. Independent review: Opus, pre-repair verdict
-**SOUND WITH REQUIRED FIXES**, repairs applied and verified
-([FINAL_REVIEW](analysis/phase7g2a-match-runtime/FINAL_REVIEW.md),
-[REPORT](analysis/phase7g2a-match-runtime/REPORT.md)). Each match now owns a single
-`MatchRuntime` clock, GUID-keyed lanes and an ordered journal; sessions only drive and
-drain, and the S1-S6 send/lock violations are repaired. All 15 golden scenarios replay
-byte-identically against the sealed pre-change baseline. The one conflict found in the
-first pass — a paired layer frame expected to carry a peer position written after the
-match frame — was closed by an **owner-approved supersession** of that single accepted
-test (original bytes and hash preserved; no production change). The review fixed a
-paired duplicate-236/237/230 race at shutdown (F1), a late-lane duplicate computer-tile
-fan-out (F2) and pinned the supersession record in the runner (F6). It also disclosed
-that the 7G-1 `final_manifest.json` still pins the original hashes of two rewritten 7G-1
-manifests (F5); the owner accepted that as a documented historical exception, and the
-7G-1 seal is left unmodified (it does not verify against the current manifests).
+**Phase 7G-2A is complete, independently reviewed and committed at `3b92fbd`.** Each
+match owns a single `MatchRuntime` clock, GUID-keyed lanes and an ordered journal;
+sessions only drive and drain, and the S1-S6 send/lock violations are repaired
+([FINAL_REVIEW](analysis/phase7g2a-match-runtime/FINAL_REVIEW.md)). F1/F2/F6 were fixed by
+the review; F5 remains an accepted historical-seal exception.
 
-**7G-2B (passive gold/EXP, level-up, regen, spell points) remains unimplemented.** The
-accepted split is in [SCOPING](analysis/phase7g2-scheduler-economy/SCOPING.md).
+**Phase 7G-2B is independently reviewed: SOUND WITH REQUIRED FIXES
+([FINAL_REVIEW](analysis/phase7g2b-economy-leveling/FINAL_REVIEW.md)).** The 15-scenario
+/ 1,427-frame candidate is accepted as the 7G-2B seal. The documentation/evidence
+fixes are applied. **BOUNDED-COMPLETE after the closure pass (FINAL_REVIEW Part C).**
+The owner accepted F1 (the omitted source owner-only `NotifyUISpellCooldown` on an
+attack-speed rescale) as a documented limitation, carried to 7K, and approved the F8
+redaction of `supersession_proposal.md`; its original is private and never read by the
+active runner. The active runner `run_tests_closure.py` passed **610/609/N1** twice,
+with all 15 goldens candidate-identical. The retained DB is unchanged and stopped.
 
-**Next action (owner):** stage only the 7G-2A paths listed in the 7G-2A
-[FINAL_REVIEW](analysis/phase7g2a-match-runtime/FINAL_REVIEW.md) Part III, then commit and
-push. The owner's own `.gitignore` edit and five `.codex-remote-attachments/**`
-deletions are intentional, unrelated to 7G-2A and excluded from that commit (F8), so the
-tree stays dirty afterwards by design. Nothing is staged, committed or pushed.
+The owner approved RESCOPE section 10 decisions 1-3 in this
+conversation. [CONTINUATION](analysis/phase7g2b-economy-leveling/CONTINUATION.md)
+owns the detailed current evidence and authorship. DeepSeek authored the six
+production/data files and 46 original tests; Codex left those bytes unchanged,
+revised only the approved C1-C3 assertions, and added the exact economy oracle,
+28 continuation/tooling cases and versioned runner. Preserved test originals,
+entry snapshots, historical seals and failed attempts remain intact.
 
-Latest full suite (canonical `tests.json`, post-repair): **531 run, 530 pass, one
-intentional N1 expected failure**, no errors, skips or unexpected successes; 406 combat
-(374 accepted + 29 implementation + 3 review), 106 dev, 19 real PostgreSQL. The
-DeepSeek-era 528-test record is archived at `review/tests_deepseek_pre_opus.json`. Apart from the eight declared supersession paths (one test plus the seven
-manifests that pin it), accepted tests/evidence, the 7G-2 scoping artifacts and the
-sealed pre-change golden baseline verify byte-identical. Live/native probes are separate
-tiers and none ran.
+**CONFIRMED source/test:** normal salary starts at 39 s, level 2 at 89 s and
+level 3 at 161 s; owner-only 92, higher-level attributes/attacks and regen have
+coverage. Approved catch-up retains pending phase time; approved legacy combat
+ordering is reconstruction policy, not source phase-order equivalence. The new
+15-scenario / 1,427-frame candidate is independently checked field by field and
+repeats byte-identically. It awaits Opus review before final seal acceptance.
+
+Latest full suite: [tests-codex-live-fix-1.json](analysis/phase7g2b-economy-leveling/continuation/tests-codex-live-fix-1.json),
+**605 run / 604 pass / N1 only**, no other failures, errors, skips or unexpected
+successes: 106 dev, 19 real PostgreSQL and 480 combat. Earlier two frozen runs
+passed 603/602/N1 before two watcher regression cases were added. The continuation
+socket errors were traced to inherited concurrent mock-clock leakage; the new
+runner contains only the specifically observed test-boundary mutation.
+
+**CONFIRMED live L0/L1:** the owner approved one extra guest rehearsal after the
+original two-attempt limit exposed a Codex watcher class-filter defect. That
+rehearsal reached fresh proofs, original retained-guest login/ONLINE/hall, then
+restored. A separate fresh economy run reached exact 38/39/89/161 s captures:
+300/303/453/669 gold, levels 1/1/2/3 and EXP 0/3/2/0. Original handlers match 346
+independently derived economy packets and two growth flushes; the entire 1,556-send
+prefix through 161 s matches receiver output. All 1,736 tracked handlers completed
+without receiver/observer/protocol/reference errors. Owner confirmed level 2 and
+its effect; level 3/effect are captured. Exact EXP comes from receiver state; the
+HUD has a small ring, not a numeric counter. No attack/grant/time jump or cutoff
+extension; 180,000 ms / 2,700 frames, zero drops. Regen remains source/test-only.
+
+All four device sessions restored 113 documents, config/packages/native/NPK and
+retained guest byte-identically. Retained DB rows/profiles/timestamps/migrations
+match, two accounts/two players; DB initially stopped and now stopped with data
+retained. Raw `hall_exit=1` is preserved: the old runner's success whitelist omits
+the actual planned guest/gameplay stop reasons; detailed checks establish the
+bounded result. No production whitelist was changed.
+
+**Immediate next action: owner commit/push of 7G-2B** using the reviewed path list
+and commands in [closure/COMMIT.md](analysis/phase7g2b-economy-leveling/closure/COMMIT.md).
+No agent stage, commit or push. The next phase is not started until the owner scopes it.
 
 ## 2. What works in the bounded development flow
 
@@ -175,10 +202,12 @@ Detailed limits stay in the phase report and unresolved.md. No new native probe.
   **2 accounts / 2 players**. Profiles/timestamps/migrations unchanged. Stopped with
   data retained. Never reset. [Operations](server/persistence/README.md).
 - **Gateways:** hall 22104, combat 22105. Client/proof/gateway processes stopped;
-  22104/22105/22114/22115/55432 free. Secret audit clean. Masters unmodified.
-- **Tests:** `.venv\Scripts\python.exe analysis/phase7g2a-match-runtime/run_tests.py review`.
+  22104/22105/22114/22115/55432 free. The publication audit covers every proposed
+  commit path, including the redacted proposal. Masters unmodified.
+- **Tests:** `.venv\Scripts\python.exe analysis/phase7g2b-economy-leveling/run_tests_closure.py review-new-label`.
   Start PostgreSQL first, retain its initial running/stopped state afterwards. Use a
-  label for reruns. Do not run an older phase runner.
+  label for reruns. Do not run an older phase runner (including `run_tests_rescoped.py`).
+  Local-only prerequisites: [DEPENDENCIES](analysis/phase7g2b-economy-leveling/closure/DEPENDENCIES.md).
 - [Hall operations](server/dev_gateway/README.md), [combat operations](server/combat_gateway/README.md).
 
 ## 6. Carried gates

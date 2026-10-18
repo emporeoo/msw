@@ -1,0 +1,59 @@
+{
+  "implementer": "Opus closure pass after owner decisions F1/F8",
+  "timestamp_utc": "2026-10-18T08:20:28.908472+00:00",
+  "label": "closure-1",
+  "tests_run": 610,
+  "successful_tests": 609,
+  "passed": true,
+  "suite_counts": {
+    "dev_gateway": 106,
+    "persistence": 19,
+    "combat_gateway": 485
+  },
+  "source_pins": {
+    "preserved_hashes.json": 152,
+    "implementation_hashes.json": 17,
+    "current": 62,
+    "superseded_tests": [
+      "server/combat_gateway/tests/test_phase7g1_match_end.py",
+      "server/combat_gateway/tests/test_phase7g2a_runtime.py"
+    ],
+    "entry_snapshot_verified": 38,
+    "entry_snapshot_exempt": [
+      "analysis/phase7g2b-economy-leveling/supersession_proposal.md"
+    ],
+    "redacted_proposal_sha256": "bf15755255511c7c97c4de9e41ef8ca7738b3a10e90bb03691616921f92c69df"
+  },
+  "runner_sha256": "927efbc65a5611ce0658cfa100afec98f8111cb2f761e5128f89297c9a1a6b76",
+  "golden_sha256": "2df0c2dbc059ae731c0ca0e8482d99383d0d601522a09dcfaecd6ecdec497689",
+  "golden_error": null,
+  "fixture_clock_cleanup": [],
+  "unredacted_proposal_read": false,
+  "ignored_repository_reads": {
+    "files": 388,
+    "groups": {
+      "\".venv/lib": 2,
+      "\"analysis/phase5-login-success": 2,
+      "\"analysis/phase5b-connect-reply": 5,
+      "\"analysis/phase5c-account-avatar": 4,
+      "\"analysis/phase5d-become-player": 8,
+      "\"analysis/phase6a-hall-bootstrap": 2,
+      "\"analysis/phase7c9-collision-replication/private/maps": 6,
+      "\"analysis/phase7d1-dynamic-collision/private/maps": 11,
+      "\"analysis/phase7g2b-economy-leveling/private/closure": 1,
+      "\"analysis/phase7g2b-economy-leveling/private/continuation": 38,
+      "\"recovered-client/original": 101,
+      "\"recovered-client/original_manifest.json\\r\"": 1,
+      "**/__pycache__": 207
+    },
+    "limitation": "In-process audit hook; files read only by child processes are not listed"
+  },
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit (server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit)"
+  ],
+  "unexpected_successes": [],
+  "real_postgresql_integration": true
+}

@@ -7,7 +7,10 @@ from pathlib import Path
 from threading import RLock
 
 from .building_entities import unit_ref
+from .hero_attributes import HeroAttributes
 from .hero_select import notify_frame
+from .match_economy import DATA as ECONOMY
+from .match_economy import MatchEconomy
 
 DATA = json.loads(Path(__file__).with_name('damage_data.json').read_text())
 
@@ -26,12 +29,12 @@ class HeroState:
     z: float
     human: bool
     level: int = 1
-    gold: int = 300
-    total_gold: int = 300
-    exp: int = 0
-    total_exp: int = 0
-    cur_shangjin_gold: int = 0
-    cur_enemy_shangjin_gold: int = 0
+    gold: float = 300
+    total_gold: float = 300
+    exp: float = 0
+    total_exp: float = 0
+    cur_shangjin_gold: float = 0
+    cur_enemy_shangjin_gold: float = 0
     layer: int = 0
     in_different_space: int = 0
     is_dead: bool = False
@@ -43,14 +46,27 @@ class HeroState:
     kill_soldier_cnt: int = 0
     kill_any_unit_cnt: int = 0
     health: float = 0
+    max_health: float = 0
     mana: float = 0
+    max_mana: float = 0
     resource: float = 0
+    max_res: float = 0
+    death_energy: float = 0
+    res_type: int = 0
+    unit_type: int = 1
     orientation: float = 0
     current_atk1: int = 0
     attack_damage: float = 0
     attack_speed: float = 0
     attack_enabled: bool = True
     active_combat_effects: bool = False
+    fake_level: int = 0
+    lock_exp: bool = False
+    attributes: object = None
+    spell_point: int = 0
+    spell_lv_dict: dict = field(default_factory=dict)
+    spell_up_lv: dict = field(default_factory=dict)
+    spell_need_upgrade: list = field(default_factory=list)
     modifiers: dict = field(default_factory=dict)
 
 
@@ -120,25 +136,39 @@ class CombatDamage:
         self.lock = RLock()
         self.guids = guids
         self.heroes = {}
+        codes = ECONOMY['constants']['attr_codes']
         for hero in heroes:
-            base = STARTUP['unit_templates'][str(hero['unit_id'])]['base']
+            template = STARTUP['unit_templates'][str(hero['unit_id'])]
+            base = template['base']
+            row = ECONOMY['heroes'].get(str(hero['unit_id']))
+            if row is None:
+                raise UnsupportedCombat('no source attribute model for hero %s' % hero['unit_id'])
+            attributes = HeroAttributes.from_row(row, base['0'], codes)
             state = HeroState(**{k: hero[k] for k in ('guid', 'unit_id', 'actor_guid', 'faction', 'x', 'z')},
                 human=hero['guid'] in human_guids, level=base['0'], exp=base['1'],
                 gold=base['4'], total_gold=base['5'], health=base['2'] / 100,
-                mana=base['3'], resource=base['13'], orientation=hero.get('yaw', 0))
+                mana=base['3'], resource=base['13'], orientation=hero.get('yaw', 0),
+                max_health=attributes.effective('max_health'),
+                max_mana=attributes.effective('max_mana'),
+                max_res=attributes.effective('max_res'),
+                attack_damage=attributes.effective('atk_damage'),
+                attack_speed=attributes.effective('atk_speed'),
+                res_type=row['res_type'], unit_type=row['unit_type'], attributes=attributes)
             if state.unit_id == ATTACK['hero_id']:
                 state.current_atk1 = ATTACK['spell_id']
-                state.attack_damage = ATTACK['attack_damage']
-                state.attack_speed = ATTACK['attack_speed']
                 state.modifiers = dict(ATTACK['defaults'])
             self.heroes[state.guid] = state
         self.hero_identities = {h.guid: (h.unit_id, h.actor_guid, h.faction) for h in self.heroes.values()}
+        self.economy = MatchEconomy(self)
+        for hero in self.heroes.values():
+            self.economy.init_spells(hero, ECONOMY['heroes'][str(hero.unit_id)])
         self.target = None
         self.units = {}
         self.mapper_units = {}
         self.contexts = {}
         self.events = []
         self.event_factions = {}
+        self.event_recipients = {}
         self.scheduled = []
         self.submitted = set()
         self.damage_batch = []
@@ -222,12 +252,30 @@ class CombatDamage:
         if hero.is_dead or not hero.human or hero.exclusive_owner is not None:
             raise UnsupportedCombat('unsupported attacker state')
 
-    def _reward_state(self, attacker, victim):
+    def _reward_state(self, attacker, victim, *, level_transition=False):
+        """Source reward preconditions shared by every supported reward path.
+
+        The phase 7F all-heroes-level-1 guard is replaced by an authoritative
+        attribute-model check on the attacker: a hero whose cached level, attack
+        or maximum values were changed without going through level-up growth no
+        longer matches its own model and stays rejected, while a genuine level 2
+        or 3 hero from salary growth matches.
+
+        ``level_transition`` is False for the controlled 7F-1 direct-damage
+        fixture, which keeps its accepted level-1 contract: that fixture never
+        grants enough EXP to level up, so a crossing is still refused. Live paths
+        (the organic attack and the soldier death drain) pass True.
+        """
         if (not self.settlement_salary or victim.fake_dead or victim.reward_proxy
                 or any(h.reward_proxy or h.support_equipment or h.chengjie_penalty
-                       or h.level != 1 for h in self.heroes.values())
+                       for h in self.heroes.values())
                 or victim.level != 0 or any(self.exp_soldier_pool.values())):
             raise UnsupportedCombat('unsupported reward state')
+        if not attacker.attributes.matches(attacker):
+            raise UnsupportedCombat('caster attributes do not match the authoritative model')
+        if not level_transition and (attacker.exp < 0
+                                     or attacker.exp + DATA['exp'] >= DATA['level_up_exp']):
+            raise UnsupportedCombat('hero level transition is unsupported')
         recipients = {attacker.guid}
         for hero in self.heroes.values():
             if (hero.faction == attacker.faction and not hero.is_dead
@@ -235,8 +283,6 @@ class CombatDamage:
                 recipients.add(hero.guid)
         if recipients != {attacker.guid}:
             raise UnsupportedCombat('multi-recipient soldier reward is unsupported')
-        if attacker.exp < 0 or attacker.exp + DATA['exp'] >= DATA['level_up_exp']:
-            raise UnsupportedCombat('hero level transition is unsupported')
 
     def apply_direct_damage(self, context, victim, base, *, make_death=True,
                             damage_type=7, bonuses=(), expose_vision=False):
@@ -346,7 +392,7 @@ class CombatDamage:
                         or self.hero_identities.get(attacker.guid) != (
                             attacker.unit_id, attacker.actor_guid, attacker.faction)):
                     raise UnsupportedCombat('death attacker identity changed')
-                self._reward_state(attacker, victim)
+                self._reward_state(attacker, victim, level_transition=True)
             except UnsupportedCombat as error:
                 self.death_queue = queue[index:]
                 if self.death_drain_blocked is None or self.death_drain_blocked['reason'] != str(error):
@@ -360,10 +406,15 @@ class CombatDamage:
             for hero in self.heroes.values():
                 if hero.faction != attacker.faction:
                     hero.cur_enemy_shangjin_gold += DATA['gold']
-            attacker.exp += DATA['exp']
-            attacker.total_exp += DATA['exp']
-            self.events.append(('NotifyUnitExp', notify_frame(unit_ref(attacker.guid), attacker.exp,
-                                                           attacker.total_exp, 258)))
+            # Source `_CalcGoldAndExp`: level-difference ratio, then the empty
+            # soldier EXP pool, then the shared AddUnitExp (258 or level-up).
+            ratio = self.economy.level_diff_exp_ratio(victim, attacker)
+            granted = int(DATA['exp'] * ratio)
+            pool_bonus = self.economy.exp_pool_bonus(attacker, granted)
+            if pool_bonus:
+                self.economy.add_unit_exp(attacker, int(pool_bonus))
+            self.economy.add_unit_exp(attacker, granted)
+            granted += pool_bonus
             gold = {str(attacker.guid).encode(): ((attacker.gold, attacker.total_gold), DATA['gold'])}
             exp = {str(attacker.guid).encode(): attacker.exp}
             victim.health = 0
@@ -376,7 +427,8 @@ class CombatDamage:
             removed = self.mapper_units.pop(victim.guid, None) is not None
             self.deaths.append(dict(attacker=attacker.guid, immediate_source=victim.immediate_source,
                 exclusive_owner=victim.exclusive_owner, victim=victim.guid, assists=[],
-                gold=DATA['gold'], exp=DATA['exp'], spell_id=context.spell_id, tick=self.tick,
+                gold=DATA['gold'], exp=granted, exp_ratio=ratio, exp_pool_bonus=pool_bonus,
+                spell_id=context.spell_id, tick=self.tick,
                 stopped_movement=True, mapper_removed=removed, transient_state_cleared=True))
             self.events.append(('NotifyUnitDie', notify_frame(unit_ref(attacker.guid), unit_ref(victim.guid),
                 False, gold, exp, True, False, False, False, 248)))
@@ -425,15 +477,23 @@ class CombatDamage:
             if type(cursor) is not int or not 0 <= cursor <= len(self.events):
                 raise UnsupportedCombat('invalid combat event cursor')
             return len(self.events), [event for index, event in enumerate(self.events[cursor:], cursor)
-                                     if faction is None or self.event_factions.get(index) in (None, faction)]
+                                     if index not in self.event_recipients
+                                     and (faction is None or self.event_factions.get(index) in (None, faction))]
 
     def events_since(self, cursor):
-        """Unfiltered copy for the match journal: (audience faction or None, name, frame)."""
+        """Unfiltered copy for the match journal: (audience, name, frame).
+
+        ``audience`` is ``None`` for a match-global notification, a faction
+        integer for a faction-scoped one, or ``('RECIPIENT', guid)`` for a
+        single-owner notification such as 92 ``NotifySpellLvState``.
+        """
         with self.lock:
             if type(cursor) is not int or not 0 <= cursor <= len(self.events):
                 raise UnsupportedCombat('invalid combat event cursor')
-            return len(self.events), [(self.event_factions.get(index), name, frame)
-                                      for index, (name, frame) in enumerate(self.events[cursor:], cursor)]
+            return len(self.events), [
+                (('RECIPIENT', self.event_recipients[index]) if index in self.event_recipients
+                 else self.event_factions.get(index), name, frame)
+                for index, (name, frame) in enumerate(self.events[cursor:], cursor)]
 
     def gold_rows(self):
         with self.lock:
@@ -468,6 +528,7 @@ class CombatDamage:
             self.contexts.clear()
             self.events.clear()
             self.event_factions.clear()
+            self.event_recipients.clear()
             self.attacks.close()
             self.scheduled.clear()
             self.submitted.clear()

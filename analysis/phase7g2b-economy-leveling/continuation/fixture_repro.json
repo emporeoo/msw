@@ -1,0 +1,180 @@
+{
+  "trials": [
+    {
+      "trial": 1,
+      "tree": "baseline",
+      "baseline_commit": "3b92fbd1712c646fa88d32ab46ebeaf9e6d4040d",
+      "exit_code": 0,
+      "command": [
+        "D:\\projects\\superwar\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "server.combat_gateway.tests.test_pregame.PregameSocketTests",
+        "server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests",
+        "server.combat_gateway.tests.test_startup.StartupSocketTests",
+        "-v"
+      ],
+      "interpreter": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+      "source_hashes": {
+        "server/combat_gateway/tests/test_pregame.py": "984cedf011f10ae2023ae5417f98c3291b40f4afefffda380a18bac3cb17bce9",
+        "server/combat_gateway/tests/test_selection_accept.py": "1024957c587735153fdf2237531692abf8c8f213d76d86d876e4654a389a4887",
+        "server/combat_gateway/tests/test_startup.py": "c1cad83c9623300996dc88ddb912b602d1f496f4c405bd0626efeba0d144d040"
+      },
+      "log": "analysis/phase7g2b-economy-leveling/private/continuation/fixtures-baseline-1.txt",
+      "stderr_summary": [
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 10 tests in 0.141s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "trial": 1,
+      "tree": "current",
+      "baseline_commit": null,
+      "exit_code": 0,
+      "command": [
+        "D:\\projects\\superwar\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "server.combat_gateway.tests.test_pregame.PregameSocketTests",
+        "server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests",
+        "server.combat_gateway.tests.test_startup.StartupSocketTests",
+        "-v"
+      ],
+      "interpreter": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+      "source_hashes": {
+        "server/combat_gateway/tests/test_pregame.py": "d9bf6a5584fcdfdb0a4d8f4dbcb8bd9ffde04280552850aacdd1e42099c44d7c",
+        "server/combat_gateway/tests/test_selection_accept.py": "962fba4e3194dbc3594800b4d55ab55bbe3cd570c366f06ceb0967f6d08ff20a",
+        "server/combat_gateway/tests/test_startup.py": "c1cad83c9623300996dc88ddb912b602d1f496f4c405bd0626efeba0d144d040"
+      },
+      "log": "analysis/phase7g2b-economy-leveling/private/continuation/fixtures-current-1.txt",
+      "stderr_summary": [
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 10 tests in 0.077s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "trial": 2,
+      "tree": "baseline",
+      "baseline_commit": "3b92fbd1712c646fa88d32ab46ebeaf9e6d4040d",
+      "exit_code": 0,
+      "command": [
+        "D:\\projects\\superwar\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "server.combat_gateway.tests.test_pregame.PregameSocketTests",
+        "server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests",
+        "server.combat_gateway.tests.test_startup.StartupSocketTests",
+        "-v"
+      ],
+      "interpreter": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+      "source_hashes": {
+        "server/combat_gateway/tests/test_pregame.py": "984cedf011f10ae2023ae5417f98c3291b40f4afefffda380a18bac3cb17bce9",
+        "server/combat_gateway/tests/test_selection_accept.py": "1024957c587735153fdf2237531692abf8c8f213d76d86d876e4654a389a4887",
+        "server/combat_gateway/tests/test_startup.py": "c1cad83c9623300996dc88ddb912b602d1f496f4c405bd0626efeba0d144d040"
+      },
+      "log": "analysis/phase7g2b-economy-leveling/private/continuation/fixtures-baseline-2.txt",
+      "stderr_summary": [
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 10 tests in 0.086s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "trial": 2,
+      "tree": "current",
+      "baseline_commit": null,
+      "exit_code": 0,
+      "command": [
+        "D:\\projects\\superwar\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "server.combat_gateway.tests.test_pregame.PregameSocketTests",
+        "server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests",
+        "server.combat_gateway.tests.test_startup.StartupSocketTests",
+        "-v"
+      ],
+      "interpreter": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+      "source_hashes": {
+        "server/combat_gateway/tests/test_pregame.py": "d9bf6a5584fcdfdb0a4d8f4dbcb8bd9ffde04280552850aacdd1e42099c44d7c",
+        "server/combat_gateway/tests/test_selection_accept.py": "962fba4e3194dbc3594800b4d55ab55bbe3cd570c366f06ceb0967f6d08ff20a",
+        "server/combat_gateway/tests/test_startup.py": "c1cad83c9623300996dc88ddb912b602d1f496f4c405bd0626efeba0d144d040"
+      },
+      "log": "analysis/phase7g2b-economy-leveling/private/continuation/fixtures-current-2.txt",
+      "stderr_summary": [
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 10 tests in 0.077s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "trial": 3,
+      "tree": "baseline",
+      "baseline_commit": "3b92fbd1712c646fa88d32ab46ebeaf9e6d4040d",
+      "exit_code": 0,
+      "command": [
+        "D:\\projects\\superwar\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "server.combat_gateway.tests.test_pregame.PregameSocketTests",
+        "server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests",
+        "server.combat_gateway.tests.test_startup.StartupSocketTests",
+        "-v"
+      ],
+      "interpreter": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+      "source_hashes": {
+        "server/combat_gateway/tests/test_pregame.py": "984cedf011f10ae2023ae5417f98c3291b40f4afefffda380a18bac3cb17bce9",
+        "server/combat_gateway/tests/test_selection_accept.py": "1024957c587735153fdf2237531692abf8c8f213d76d86d876e4654a389a4887",
+        "server/combat_gateway/tests/test_startup.py": "c1cad83c9623300996dc88ddb912b602d1f496f4c405bd0626efeba0d144d040"
+      },
+      "log": "analysis/phase7g2b-economy-leveling/private/continuation/fixtures-baseline-3.txt",
+      "stderr_summary": [
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 10 tests in 0.082s",
+        "",
+        "OK"
+      ]
+    },
+    {
+      "trial": 3,
+      "tree": "current",
+      "baseline_commit": null,
+      "exit_code": 0,
+      "command": [
+        "D:\\projects\\superwar\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "server.combat_gateway.tests.test_pregame.PregameSocketTests",
+        "server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests",
+        "server.combat_gateway.tests.test_startup.StartupSocketTests",
+        "-v"
+      ],
+      "interpreter": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+      "source_hashes": {
+        "server/combat_gateway/tests/test_pregame.py": "d9bf6a5584fcdfdb0a4d8f4dbcb8bd9ffde04280552850aacdd1e42099c44d7c",
+        "server/combat_gateway/tests/test_selection_accept.py": "962fba4e3194dbc3594800b4d55ab55bbe3cd570c366f06ceb0967f6d08ff20a",
+        "server/combat_gateway/tests/test_startup.py": "c1cad83c9623300996dc88ddb912b602d1f496f4c405bd0626efeba0d144d040"
+      },
+      "log": "analysis/phase7g2b-economy-leveling/private/continuation/fixtures-current-3.txt",
+      "stderr_summary": [
+        "",
+        "----------------------------------------------------------------------",
+        "Ran 10 tests in 0.079s",
+        "",
+        "OK"
+      ]
+    }
+  ],
+  "all_passed": true,
+  "historical_socket_cause": "UNKNOWN; matched bounded trials do not establish a past cause"
+}

@@ -36,6 +36,19 @@ def RECIPIENT(unit_guid):
     return ('RECIPIENT', unit_guid)
 
 
+def _scope(audience):
+    """Map a subsystem audience to a journal scope.
+
+    ``None`` is match-global, an integer is a faction, and the two-tuple form is
+    a single-owner notification (for example 92 ``NotifySpellLvState``).
+    """
+    if audience is None:
+        return ALL
+    if isinstance(audience, tuple):
+        return RECIPIENT(audience[1])
+    return FACTION(audience)
+
+
 @dataclass
 class Lane:
     """One bound human unit's per-frame state, owned by the match runtime."""
@@ -284,21 +297,39 @@ class MatchRuntime:
         self.phase_1000 += delta
 
     def _phases(self):
-        # 500 ms phases 1-3 are reserved in 7G-2A: no regen, no reborn, no events.
-        for name, counter in (('phase_500_1', 'p500_1'), ('phase_500_2', 'p500_2'),
-                              ('phase_500_3', 'p500_3')):
+        """Source `CoreGameUpdateFrame` phase slots, in source order.
+
+        500_1 and 500_2 stay reserved (reborn and hero combat status are not in
+        this milestone). 500_3 runs regeneration and emits nothing: the source
+        passes ``is_notify=False`` and the sync client predicts regen locally.
+        1000 runs salary gold, salary EXP with level-ups, then 235. The combined
+        261 for queued level-up mods flushes once per frame afterwards.
+        """
+        for name, counter in (('phase_500_1', 'p500_1'), ('phase_500_2', 'p500_2')):
             if getattr(self, name) >= self.PHASE_MS:
                 setattr(self, name, 0)
                 self.phase_counts[counter] += 1
-        if self.phase_1000 < self.SYNC_MS:
-            return
-        self.phase_1000 = 0
-        self.phase_counts['p1000'] += 1
-        self.sync_sent += 1
-        # 7G-2A moves only the 235 here; the salary slot is reserved and unpaid.
-        self._append(ALL, 'NotifyTickTimeSync',
-                     notify_frame(self.total_tick, self.gold_rows(), False,
-                                  self.multi_tick_times, 235))
+        if self.phase_500_3 >= self.PHASE_MS:
+            delta = self.phase_500_3
+            self.phase_500_3 = 0
+            self.phase_counts['p500_3'] += 1
+            if self.combat is not None:
+                self.combat.economy.regen(delta)
+        if self.phase_1000 >= self.SYNC_MS:
+            delta = self.phase_1000
+            self.phase_1000 = 0
+            self.phase_counts['p1000'] += 1
+            self.sync_sent += 1
+            if self.combat is not None:
+                self.combat.economy.salary(delta, self.total_tick)
+                # 366 and the level-up chain are journaled before 235.
+                self._copy_combat()
+            self._append(ALL, 'NotifyTickTimeSync',
+                         notify_frame(self.total_tick, self.gold_rows(), False,
+                                      self.multi_tick_times, 235))
+        if self.combat is not None:
+            self.combat.economy.flush_mods()
+            self._copy_combat()
 
     # -- journal -----------------------------------------------------------
 
@@ -317,7 +348,7 @@ class MatchRuntime:
             return
         self.combat_cursor, events = self.combat.events_since(self.combat_cursor)
         for audience, name, frame in events:
-            self._append(ALL if audience is None else FACTION(audience), name, frame)
+            self._append(_scope(audience), name, frame)
 
     def _copy_match_end(self):
         end = self.match_end

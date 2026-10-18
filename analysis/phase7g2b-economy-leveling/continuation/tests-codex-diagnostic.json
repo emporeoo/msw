@@ -1,0 +1,46 @@
+{
+  "implementer": "Codex approved continuation; Opus review pending",
+  "timestamp_utc": "2026-10-18T07:15:28.313449+00:00",
+  "label": "codex-diagnostic",
+  "tests_run": 599,
+  "successful_tests": 588,
+  "passed": false,
+  "suite_counts": {
+    "dev_gateway": 106,
+    "persistence": 19,
+    "combat_gateway": 474
+  },
+  "source_pins": {
+    "preserved_hashes.json": 152,
+    "implementation_hashes.json": 17,
+    "current": 43,
+    "superseded_tests": [
+      "server/combat_gateway/tests/test_phase7g1_match_end.py",
+      "server/combat_gateway/tests/test_phase7g2a_runtime.py"
+    ]
+  },
+  "approval_sha256": "36c9f6aad7fff006cfffeafd7665347204c2560e392118f7b1343f1997a6ce70",
+  "supersession_sha256": "6aa307990d5c40c65ec22973db96e0d1da5ec7c034fe38abf12d45429f20e72e",
+  "runner_sha256": "d2126d8040ac7ac88490b09baf2fabe7f694fdb262c4c96ff914ad8885889f16",
+  "golden_sha256": "2df0c2dbc059ae731c0ca0e8482d99383d0d601522a09dcfaecd6ecdec497689",
+  "golden_error": null,
+  "failures": [],
+  "errors": [
+    "test_final_prepare_deadline_race_starts_loading_not_expiry (server.combat_gateway.tests.test_pregame.PregameSocketTests.test_final_prepare_deadline_race_starts_loading_not_expiry)",
+    "test_invalid_post_246_request_disconnects_without_reply (server.combat_gateway.tests.test_pregame.PregameSocketTests.test_invalid_post_246_request_disconnects_without_reply)",
+    "test_mapinit_stage_is_unchanged_by_pregame (server.combat_gateway.tests.test_pregame.PregameSocketTests.test_mapinit_stage_is_unchanged_by_pregame)",
+    "test_pregame_stage_runs_post_409_chain_once_and_withholds_228 (server.combat_gateway.tests.test_pregame.PregameSocketTests.test_pregame_stage_runs_post_409_chain_once_and_withholds_228)",
+    "test_hall_and_combat_compression_remain_independent (server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests.test_hall_and_combat_compression_remain_independent)",
+    "test_pick_ack_then_confirmation_freezes_before_loading (server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests.test_pick_ack_then_confirmation_freezes_before_loading)",
+    "test_timer_expiry_cleans_up_without_next_period (server.combat_gateway.tests.test_selection_accept.AcceptanceSocketTests.test_timer_expiry_cleans_up_without_next_period)",
+    "test_actor_stage_sends_ten_after_single_tick_and_freezes (server.combat_gateway.tests.test_startup.StartupSocketTests.test_actor_stage_sends_ten_after_single_tick_and_freezes)",
+    "test_mapinit_stage_static_order_one_shot_and_no_simulation (server.combat_gateway.tests.test_startup.StartupSocketTests.test_mapinit_stage_static_order_one_shot_and_no_simulation)",
+    "test_tick_starts_on_later_poll_once_and_stops_before_actors (server.combat_gateway.tests.test_startup.StartupSocketTests.test_tick_starts_on_later_poll_once_and_stops_before_actors)"
+  ],
+  "skipped": [],
+  "expected_failures": [
+    "test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit (server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit)"
+  ],
+  "unexpected_successes": [],
+  "real_postgresql_integration": true
+}

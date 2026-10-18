@@ -1,0 +1,20 @@
+{
+  "evidence_tier": "Original-client screenshots plus owner observation; no UI assignments",
+  "owner_level_2_response": "The hero is level 2 and yes I did see a level-up effect.",
+  "images_remain_private": true,
+  "observations": [
+    {"label": "before-salary", "logical_tick": 38000, "visible_gold": 300, "visible_level": 1, "hud_clock": "00:30"},
+    {"label": "first-salary", "logical_tick": 39000, "visible_gold": 303, "visible_level": 1, "hud_clock": "00:31"},
+    {"label": "level-2", "logical_tick": 89000, "visible_gold": 453, "level_2_and_effect_owner_confirmed": true, "hud_clock": "01:20", "limit": "Still image catches the level-indicator transition; owner confirms the readable level and effect."},
+    {"label": "level-3", "logical_tick": 161000, "visible_gold": 669, "visible_level": 3, "level_up_light_and_arrow_captured": true, "hud_clock": "02:32"}
+  ],
+  "exp_display": "The original hero blood widget uses an EXP progress ring by the level indicator, without a numeric EXP counter. Images preserve it; exact EXP 0/3/2/0 is established by original completed receiver state, not a numeric reading from the small ring.",
+  "source_correlation": [
+    "gcore notify NotifyAllUnitSalaryExp.RunNotify assigns received EXP then calls original NotifyUnitExpChange for every hero",
+    "blood-bar NotifyUnitExpChange calls HeroBloodUnit.UpdateExpProgress",
+    "HeroBloodUnit.UpdateExpProgress sets the progress percentage from unit.exp / visual_env.GetLvExp(unit.lv)"
+  ],
+  "timing_limit": "Logical ticks come from immutable server states and received 235 payloads. HUD clock and capture start/finish windows are separate observations; no screenshot is asserted to occur at the exact logical tick.",
+  "spell_ui": "Eligible spl1/spl2 and unavailable spl4 remain expected at levels 1-3; no upgrade-button change or opcode 124 is required or claimed.",
+  "regen": "Source/test-only; no authentic supported damage or resource depletion was introduced."
+}
