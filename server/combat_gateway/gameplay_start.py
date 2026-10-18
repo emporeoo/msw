@@ -177,9 +177,14 @@ class GameplayStart:
         if request is None and self.movement is not None:
             # S6: steering intent is match state, so apply it under the match lock.
             with (combat.lock if combat is not None else nullcontext()):
+                if combat is not None and combat.heroes[self.movement.unit_guid].is_dead:
+                    return dict(method='dead_unit', applied=False, persisted=False), None
                 request = self.movement.receive(frame, time.monotonic_ns() // 1000000)
             if request and request.get('applied') and request.get('action') == 1:
                 combat.attacks.enqueue(self.movement, 'move')
+            elif request and request.get('applied') and request.get('action') == 2 and combat is not None:
+                # A rocker release only affects a hero chase; auto-attack repeats keep running.
+                combat.attacks.enqueue(self.movement, 'release')
         return request, response
 
     def snapshot(self, session):

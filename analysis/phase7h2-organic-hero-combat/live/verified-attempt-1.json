@@ -1,0 +1,239 @@
+{
+  "label": "attempt-1",
+  "timestamp_utc": "2026-10-18T12:12:05.993705+00:00",
+  "passed": true,
+  "checks": {
+    "original_owned_hero_commands": true,
+    "physical_animation_hits": true,
+    "secondary_hits": true,
+    "no_controlled_damage": true,
+    "receiver_completions": true,
+    "collision_masks_unchanged": true,
+    "two_kills": true,
+    "respawn_registry_empty": true,
+    "reward_oracle_17": true,
+    "notification_order_17": true,
+    "banner_17": true,
+    "reborn_well_17": true,
+    "reward_oracle_16": true,
+    "notification_order_16": true,
+    "banner_16": true,
+    "reborn_well_16": true,
+    "initial_damage_oracle": true
+  },
+  "errors": {
+    "tracebacks": 0,
+    "observer": 0,
+    "kill_banner": 0
+  },
+  "commands": [
+    {
+      "unit_code": 43,
+      "unit_data": "11",
+      "slot": 1,
+      "target": 17,
+      "auto": false
+    },
+    {
+      "unit_code": 43,
+      "unit_data": "11",
+      "slot": 1,
+      "target": 17,
+      "auto": false
+    },
+    {
+      "unit_code": 43,
+      "unit_data": "11",
+      "slot": 1,
+      "target": 16,
+      "auto": false
+    },
+    {
+      "unit_code": 43,
+      "unit_data": "11",
+      "slot": 1,
+      "target": 16,
+      "auto": false
+    },
+    {
+      "unit_code": 43,
+      "unit_data": "11",
+      "slot": 1,
+      "target": 16,
+      "auto": false
+    },
+    {
+      "unit_code": 43,
+      "unit_data": "11",
+      "slot": 1,
+      "target": 16,
+      "auto": false
+    },
+    {
+      "unit_code": 43,
+      "unit_data": "11",
+      "slot": 1,
+      "target": 16,
+      "auto": false
+    },
+    {
+      "unit_code": 43,
+      "unit_data": "11",
+      "slot": 1,
+      "target": 16,
+      "auto": false
+    },
+    {
+      "unit_code": 43,
+      "unit_data": "11",
+      "slot": 1,
+      "target": 16,
+      "auto": false
+    },
+    {
+      "unit_code": 43,
+      "unit_data": "11",
+      "slot": 1,
+      "target": 16,
+      "auto": false
+    }
+  ],
+  "hits": 27,
+  "receivers": {
+    "entries": 166,
+    "completed": 166
+  },
+  "lifecycle": [
+    {
+      "victim": 17,
+      "death_tick": 81066,
+      "gold": 260,
+      "exp": 9,
+      "events": [
+        16,
+        31,
+        19
+      ],
+      "rewards": {
+        "12": {
+          "gold": 25,
+          "exp": 9
+        },
+        "13": {
+          "gold": 25,
+          "exp": 9
+        },
+        "14": {
+          "gold": 25,
+          "exp": 9
+        },
+        "15": {
+          "gold": 25,
+          "exp": 9
+        },
+        "11": {
+          "gold": 260,
+          "exp": 9
+        }
+      },
+      "receiver_sequence": [
+        {
+          "opcode": 253,
+          "tick": 81033
+        },
+        {
+          "opcode": 461,
+          "tick": 81033
+        },
+        {
+          "opcode": 248,
+          "tick": 81033
+        },
+        {
+          "opcode": 251,
+          "tick": 81033
+        },
+        {
+          "opcode": 249,
+          "tick": 81101
+        },
+        {
+          "opcode": 247,
+          "tick": 88544
+        }
+      ]
+    },
+    {
+      "victim": 16,
+      "death_tick": 82066,
+      "gold": 200,
+      "exp": 9,
+      "events": [
+        2,
+        31
+      ],
+      "rewards": {
+        "12": {
+          "gold": 25,
+          "exp": 9
+        },
+        "13": {
+          "gold": 25,
+          "exp": 9
+        },
+        "14": {
+          "gold": 25,
+          "exp": 9
+        },
+        "15": {
+          "gold": 25,
+          "exp": 9
+        },
+        "11": {
+          "gold": 200,
+          "exp": 9
+        }
+      },
+      "receiver_sequence": [
+        {
+          "opcode": 253,
+          "tick": 82000
+        },
+        {
+          "opcode": 461,
+          "tick": 82000
+        },
+        {
+          "opcode": 248,
+          "tick": 82000
+        },
+        {
+          "opcode": 251,
+          "tick": 82000
+        },
+        {
+          "opcode": 249,
+          "tick": 82068
+        },
+        {
+          "opcode": 247,
+          "tick": 89642
+        }
+      ]
+    }
+  ],
+  "fixture": "two existing enemy heroes, source construction, x/z only",
+  "organic_attack": true,
+  "injected_damage": false,
+  "visual": {
+    "attack_and_hp": "first-attack.png",
+    "defeated_models": "combat-hits.png",
+    "respawn_at_well_seen": false
+  },
+  "evidence_sha256": {
+    "server_final": "a4d10411e525af280c3f406d28fa87b4fa31d3758346924440f32117b26284fb",
+    "client_log": "7268dae7549a189d5b67ac969e6d63bf6b090e23fbd54cf85d85d4e9cf0dc20f",
+    "position_fixture": "9b1899b8571598e6ea42eb4a59de539efa499b6cdb9ea5a48ac967796ad87688"
+  },
+  "persisted": false
+}

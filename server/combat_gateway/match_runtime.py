@@ -300,8 +300,8 @@ class MatchRuntime:
     def _phases(self):
         """Source `CoreGameUpdateFrame` phase slots, in source order.
 
-        500_1 runs the source ``UpdateFrame_UnitReborn`` countdown (Phase 7H-1); the
-        reserved 500_2 slot still runs no hero combat-status work. 500_3 runs
+        500_1 runs the source ``UpdateFrame_UnitReborn`` countdown (Phase 7H-1); 500_2
+        runs the source hero combat-status expiry (Phase 7H-2). 500_3 runs
         regeneration and emits nothing: the source passes ``is_notify=False`` and the
         sync client predicts regen locally. 1000 runs salary gold, salary EXP with
         level-ups, then 235. The combined 261 for queued level-up mods flushes once per
@@ -317,6 +317,8 @@ class MatchRuntime:
         if self.phase_500_2 >= self.PHASE_MS:
             self.phase_500_2 = 0
             self.phase_counts['p500_2'] += 1
+            if self.combat is not None:
+                self.combat.combat_status_phase()
         if self.phase_500_3 >= self.PHASE_MS:
             delta = self.phase_500_3
             self.phase_500_3 = 0

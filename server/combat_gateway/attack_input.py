@@ -42,7 +42,10 @@ def receive(frame, movement, combat):
             or type(data[0]) is bool or type(data[1]) is not int or not 0 < data[1] <= 2147483647):
         reason = 'unsupported_attack_form'
     if reason is None:
-        combat.attacks.enqueue(movement, 'attack', combat.units.get(data[1]))
+        with combat.lock:
+            if not combat.attacks.enqueue(movement, 'attack',
+                    combat.heroes.get(data[1]) or combat.units.get(data[1])):
+                reason = 'dead_unit'
     return dict(method='NotifySetInputAction', opcode=489, unit_guid=movement.unit_guid if values[0] else None,
                 actor_guid=movement.actor_guid, action=3, applied=False, queued=reason is None,
                 ignored_reason=reason, persisted=False)

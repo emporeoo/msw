@@ -1,5 +1,38 @@
 # Bounded combat startup, movement and melee attack
 
+## Phase 7H-2: organic hero combat (independently reviewed; repairs applied)
+
+The move stage accepts original owned 489/atk1 requests for human Captain America
+1001/current 100101 in either registered faction, against genuine opposing heroes.
+The existing lane handles short collision-aware chase; casts retain source animation
+timing, cooldown, repeats and 297. As in the source rocker handling, an original joystick
+press or release more than 200 ms after a chase starts breaks the chase; inside that
+cooldown the rocker input is ignored. Physical primary and secondary hits use each victim's
+armor and shared health/death state. Secondary selection uses the source fan and rear
+rectangle with ARM64 model-radius bounds. Heroes never use the soldier execution rule.
+
+Hero settlement supports repeat kills, bounty/combo/streak state, the existing 500_2
+combat-status phase, damaging assists and separate proximity gold/EXP shares. Human
+death cancels intent and movement; reborn resets the same lane/mapper at the source well.
+Other caster kits, shields/buffs/interceptors, general navigation, towers and bots remain
+unsupported. The ordinary gateway does not create the analysis positioning fixture.
+
+The final one-client proof uses two existing full-health enemies with disclosed initial
+position overrides. It confirms authentic attacks, chase, secondary damage, two kills,
+reward/respawn receivers and returned models at the enemy well through the original
+minimap. Damaging assists and third+ kills remain source/integration evidence. See the
+[report](../../analysis/phase7h2-organic-hero-combat/REPORT.md) for limits and reproduction.
+
+Current full regression command, with the retained PostgreSQL cluster running:
+
+```powershell
+.\.venv\Scripts\python.exe analysis/phase7h2-organic-hero-combat/run_tests_approved.py review-new-label --pins 5
+```
+
+Use a fresh label. Exactly five owner-approved historical contracts use versioned
+replacement assertions; every historical file remains unchanged. Older phase runners
+and the pre-approval diagnostic runner are historical records, not current acceptance.
+
 ## Phase 7G-2B: passive economy, level-up, regeneration and spell points
 
 The match runtime now owns the source 1000 ms salary and 500_3 regeneration phases.
@@ -25,7 +58,7 @@ an explicit reconstruction policy. A stalled phase pays its accumulated delta;
 subsequent sub-period time remains pending for the next firing. This is not a
 claim of original dedicated-server timing or source phase-order equivalence.
 
-Current full regression command, with the retained PostgreSQL cluster running:
+Historical 7G-2B closure command (superseded by the current runner above):
 
 ```powershell
 .\.venv\Scripts\python.exe analysis/phase7g2b-economy-leveling/run_tests_closure.py review-new-label
@@ -65,6 +98,8 @@ legacy cosmetic percentile/badge limitation. Independently reviewed (SOUND WITH
 REQUIRED FIXES, all applied).
 
 ## Phase 7F-2: one organic melee basic attack
+
+This paragraph records the accepted 7F-2 boundary; active hero support is described above.
 
 The move stage accepts the original owned 489/BTN_SPELL two-item atk1 request for
 human Captain America 1001, level 1, current 100101, against one opted-in stationary

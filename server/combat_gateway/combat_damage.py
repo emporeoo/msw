@@ -1,5 +1,6 @@
 """Bounded source reconstruction: direct damage and one bare soldier death."""
 from copy import deepcopy
+from collections import deque
 from dataclasses import asdict, dataclass, field
 import json
 import math
@@ -14,6 +15,7 @@ from .match_economy import DATA as ECONOMY
 from .match_economy import MatchEconomy
 
 DATA = json.loads(Path(__file__).with_name('damage_data.json').read_text())
+HERO_COMBAT = json.loads(Path(__file__).with_name('hero_combat_data.json').read_text())
 
 # Phase 7H-1 hero-death constants, all derived in ``hero_death_data.json``.
 HERO_CONSTANTS = hero_lifecycle.CONSTANTS
@@ -107,6 +109,30 @@ class HeroState:
     immune_damage: bool = False
     immune_health_pct: float = 0
     status: int = 2
+    model_radius: float = 0
+    selectable: bool = True
+    visible: bool = True
+    in_grass: bool = False
+    no_select: bool = False
+    immune_attack_select: bool = False
+    immune_special_attack_select: bool = False
+    immune_spell_select: bool = False
+    immune_physical: bool = False
+    shield: int = 0
+    health_callbacks: bool = False
+    fatal_proxy: bool = False
+    before_kill_proxy: bool = False
+    pos_snapshot: deque = field(default_factory=lambda: deque(maxlen=3))
+    combo_kill_count: int = 0
+    last_kill_tick: int = 0
+    enter_combat_status: bool = False
+    enter_combat_first_kill: bool = False
+    last_make_damage_tick: int = 0
+    last_take_damage_tick: int = 0
+
+    @property
+    def armor(self):
+        return self.attributes.effective('phy_armor')
 
 
 @dataclass
@@ -196,6 +222,9 @@ class CombatDamage:
             if state.unit_id == ATTACK['hero_id']:
                 state.current_atk1 = ATTACK['spell_id']
                 state.modifiers = dict(ATTACK['defaults'])
+            state.model_radius = HERO_COMBAT['heroes'][str(state.unit_id)]['model_radius']
+            state.modifiers = dict(ATTACK['defaults'])
+            state.pos_snapshot.append((state.x, state.z))
             self.heroes[state.guid] = state
         self.hero_identities = {h.guid: (h.unit_id, h.actor_guid, h.faction) for h in self.heroes.values()}
         self.economy = MatchEconomy(self)
@@ -374,8 +403,20 @@ class CombatDamage:
                 raise UnsupportedCombat('stale physical cast')
             cast.hit_consumed = True
             self.attacks.validate(cast.context.caster, cast.target, at_hit=True)
-            amount = physical_damage(cast.context.caster, cast.target)
-            return self._apply_health(cast.context, cast.target, amount, 1, True, True)
+            targets = [cast.target] + self.attacks.secondary_targets(cast)
+            planned = []
+            for target in targets:
+                amount = physical_damage(cast.context.caster, target)
+                if isinstance(target, HeroState) and amount >= target.health:
+                    self._hero_death_state(cast.context.caster, target)
+                planned.append((target, amount))
+            results = []
+            for target, amount in planned:
+                result = self._apply_health(cast.context, target, amount, 1, True, True)
+                result.update(victim=target.guid, secondary=target is not cast.target,
+                              damage_sub_type=7 if target is not cast.target else 0)
+                results.append(result)
+            return results[0] | dict(victims=results)
 
     def _apply_health(self, context, victim, base, damage_type, hit_flash, make_death):
         attacker = context.caster
@@ -401,12 +442,19 @@ class CombatDamage:
             else:
                 self.damage_batch.append((attacker.guid, victim.guid, 0, *args))
         attacker.damage_made += real_reduce
+        attacker.last_make_damage_tick = self.tick
+        attacker.enter_combat_status = True
         victim.last_damage_spell = context.spell_id
         victim.immediate_source = attacker.guid
         if isinstance(victim, HeroState):
             # ``statisticTakeDamage`` records the assist window on the victim. A hero is
             # never the project's summon-owned fixture, so ``exclusive_owner`` stays unset.
             victim.be_attacked[attacker.guid] = self.tick
+            victim.last_take_damage_tick = self.tick
+            victim.enter_combat_status = True
+            if context.cast_guid is not None and victim.human:
+                self.event_recipients[len(self.events)] = victim.guid
+                self.events.append(('NotifyHitedByHero', notify_frame(unit_ref(attacker.guid), 286)))
         else:
             victim.exclusive_owner = attacker.guid
         if victim.health <= 0:
@@ -581,61 +629,107 @@ class CombatDamage:
             raise UnsupportedCombat('unsupported hero victim level')
         if not attacker.attributes.matches(attacker):
             raise UnsupportedCombat('caster attributes do not match the authoritative model')
-        if (not self.is_first_blood or attacker.cur_kill_count or victim.cur_kill_count
-                or victim.cur_death_count or victim.left_shangjin):
-            raise UnsupportedCombat('repeat hero kill unsupported')
-        window = self.tick - MAKE_DAMAGE_EFFECT_DURATION
-        for guid, tick in victim.be_attacked.items():
-            if guid != attacker.guid and tick >= window:
-                raise UnsupportedCombat('hero assist rewards unsupported')
-        for hero in self.heroes.values():
-            if (hero.guid != attacker.guid and hero.faction == attacker.faction
-                    and math.hypot(hero.x - victim.x, hero.z - victim.z)
-                    <= hero_lifecycle.ASSIST_DISTANCE):
-                raise UnsupportedCombat('multi-recipient hero reward unsupported')
-        if victim.guid in self.attacks.casts:
-            raise UnsupportedCombat('unsupported hero death cancellation')
-        if self.runtime is not None and victim.guid in self.runtime.lanes:
-            raise UnsupportedCombat('unsupported hero death cancellation')
+        if (self.heroes.get(victim.guid) is not victim
+                or self.hero_identities[victim.guid] != (victim.unit_id, victim.actor_guid, victim.faction)
+                or victim.faction == attacker.faction):
+            raise UnsupportedCombat('invalid hero victim identity or faction')
+        for hero in [attacker] + self._hero_reward_recipients(attacker, victim)[1]:
+            if (not hero.attributes.matches(hero) or hero.reward_proxy
+                    or hero.support_equipment or hero.chengjie_penalty):
+                raise UnsupportedCombat('unsupported hero reward recipient')
 
-    def _kill_hero_event(self, attacker, victim):
+    def _hero_reward_recipients(self, attacker, victim):
+        recent = sorted(victim.be_attacked.items(), key=lambda row: row[1], reverse=True)
+        assists = [self.heroes[guid] for guid, tick in recent
+                   if guid in self.heroes and guid != attacker.guid
+                   and self.heroes[guid].faction != victim.faction
+                   and tick + MAKE_DAMAGE_EFFECT_DURATION >= self.tick]
+        recipients = list(assists)
+        recipients.extend(hero for hero in self.heroes.values()
+            if hero is not attacker and hero.faction == attacker.faction
+            and hero not in recipients
+            and math.hypot(hero.x - victim.x, hero.z - victim.z) <= hero_lifecycle.ASSIST_DISTANCE)
+        return assists, recipients
+
+    def _kill_hero_event(self, attacker, victim, assists=()):
         """``RecordKillHeroCount`` event list for the bounded branch."""
         events = []
         if attacker is None or attacker is victim:
             return events
-        # FIRST_BLOOD is the only reachable first event: ``_hero_death_state`` requires
-        # the match's first hero kill, so no combo or streak branch can apply here.
+        interval = HERO_CONSTANTS['quintuple_kill_interval'] if attacker.combo_kill_count >= 3 \
+            else HERO_CONSTANTS['double_kill_interval']
+        combo = attacker.cur_kill_count > 1 and attacker.last_kill_tick + interval > self.tick
+        attacker.combo_kill_count = attacker.combo_kill_count + 1 if combo else 0
+        add_shutdown = True
         if self.is_first_blood:
             self.is_first_blood = False
             events.append(KILL_FIRST_BLOOD)
-        else:  # pragma: no cover - guarded by _hero_death_state
+        elif combo:
+            index = min(len(HERO_COMBAT['kill_event_combat_list']), 1 + attacker.combo_kill_count, 5) - 1
+            events.append(HERO_COMBAT['kill_event_combat_list'][index])
+            add_shutdown = False
+        else:
             events.append(KILL_NORMAL)
+        if attacker.cur_kill_count > 2:
+            streak = min(HERO_CONSTANTS['kill_event']['FIRST_KILL'] + attacker.cur_kill_count - 1,
+                         HERO_CONSTANTS['kill_event']['SEVENTH_KILL'])
+            if attacker.enter_combat_status and not attacker.enter_combat_first_kill:
+                attacker.enter_combat_first_kill = True
+                events.append(streak)
+                add_shutdown = False
+            if attacker.cur_kill_count >= 7 and (attacker.cur_kill_count - 7) % 3 == 0:
+                events.append(HERO_CONSTANTS['kill_event']['SEVENTH_KILL_PER_THREE_KILL'])
+        if victim.last_kill_count >= 3 and add_shutdown:
+            events.append(HERO_CONSTANTS['kill_event']['END'])
         if all(hero.is_dead for hero in self.heroes.values() if hero.faction == victim.faction):
             events.append(KILL_FACTION_WIPE_OUT)
-        # The bounded branch has no hero assist, so the source ``for ... else`` always
-        # appends SINGLE_KILL; FACTION_FIRST_BLOOD marks the faction's first hero kill.
-        events.append(KILL_SINGLE)
+        if not assists:
+            events.append(KILL_SINGLE)
         if attacker.faction not in self.faction_first_blood:
             self.faction_first_blood.append(attacker.faction)
             events.append(KILL_FACTION_FIRST_BLOOD)
+        attacker.last_kill_tick = self.tick
         return events
 
     def _settle_hero_death(self, attacker, victim, context):
         """``KillUnit``'s hero branch after the preconditions passed."""
         cost = hero_lifecycle.cost_shangjin(victim)
-        gold_kill_ratio, exp_kill_ratio, _ = hero_lifecycle.share_ratios(0)
+        assists, recipients = self._hero_reward_recipients(attacker, victim)
+        gold_kill_ratio, exp_kill_ratio, exp_assist_ratio = hero_lifecycle.share_ratios(len(recipients))
+        weight = hero_lifecycle.kill_weight(len(recipients))
+        gold_infos, exp_infos, rewards = {}, {}, {}
+        for hero in recipients:
+            share_gold = int(cost['assist_gold'] / len(recipients))
+            hero.gold += share_gold
+            hero.total_gold += share_gold
+            share_exp = int(hero_lifecycle.kill_exp(victim.level)
+                * hero_lifecycle.level_diff_exp_ratio(hero.level, victim.level) * exp_assist_ratio
+                + max(victim.total_exp - hero.total_exp, 0) * weight)
+            self.economy.add_unit_exp(hero, share_exp)
+            gold_infos[str(hero.guid).encode()] = ((hero.gold, hero.total_gold), share_gold)
+            exp_infos[str(hero.guid).encode()] = hero.exp
+            rewards[str(hero.guid)] = dict(gold=share_gold, exp=share_exp)
         first_blood = hero_lifecycle.FIRST_BLOOD_GOLD if self.is_first_blood else 0
         gold = int(cost['gold'] * gold_kill_ratio) + first_blood
         # ``__HeroAddGold``: gold is applied before the EXP grant.
         attacker.gold += gold
         attacker.total_gold += gold
-        weight = hero_lifecycle.kill_weight(0)
         ratio = hero_lifecycle.level_diff_exp_ratio(attacker.level, victim.level)
         exp = int(hero_lifecycle.kill_exp(victim.level) * ratio * exp_kill_ratio
                   + max(victim.total_exp - attacker.total_exp, 0) * weight)
         self.economy.add_unit_exp(attacker, exp)
-        gold_infos = {str(attacker.guid).encode(): ((attacker.gold, attacker.total_gold), gold)}
-        exp_infos = {str(attacker.guid).encode(): attacker.exp}
+        gold_infos[str(attacker.guid).encode()] = ((attacker.gold, attacker.total_gold), gold)
+        exp_infos[str(attacker.guid).encode()] = attacker.exp
+        rewards[str(attacker.guid)] = dict(gold=gold, exp=exp)
+        was_chasing = victim.guid in self.attacks.chase
+        self.attacks.cancel(victim.guid)
+        lane = self.runtime.lanes.get(victim.guid) if self.runtime else None
+        if lane is not None:
+            if lane.movement.direction is not None or was_chasing:
+                self.events.append(('NotifyStopNormalMove', notify_frame(unit_ref(victim.guid),
+                    victim.x, victim.z, 1)))
+            lane.movement.direction = None
+            lane.movement.last_input_ms = None
         # ``unitDie`` then ``unitReleaseForDeath``.
         victim.health = 0
         victim.is_dead = True
@@ -643,11 +737,13 @@ class CombatDamage:
         victim.last_death_tick = self.tick
         victim.last_death_position = (victim.x, victim.z)
         victim.status = STATUS_DIE
+        victim.pos_snapshot.clear()
         removed = self.mapper_units.pop(victim.guid, None) is not None
         # ``RecordKillHeroCount`` / ``statisticBeKilled`` / ``statisticKillUnit``.
         self.faction_die_info[victim.faction] = self.faction_die_info.get(victim.faction, 0) + 1
         self.faction_kill_info[attacker.faction] = self.faction_kill_info.get(attacker.faction, 0) + 1
         victim.last_kill_count = victim.cur_kill_count
+        victim.combo_kill_count = 0
         victim.cur_kill_count = 0
         victim.death_count += 1
         victim.cur_death_count += 1
@@ -657,7 +753,9 @@ class CombatDamage:
         attacker.cur_kill_count += 1
         attacker.cur_death_count = 0
         attacker.kill_any_unit_cnt += 1
-        events = self._kill_hero_event(attacker, victim)
+        for helper in assists:
+            helper.assist_count += 1
+        events = self._kill_hero_event(attacker, victim, assists)
         data = {}
         if events:
             data['event'] = events
@@ -669,14 +767,15 @@ class CombatDamage:
         data['victim_cur_death_count'] = victim.cur_death_count
         data['victim_left_shangjin'] = victim.left_shangjin
         self.events.append(('NotifyUIKillHeroEvent', notify_frame(
-            attacker.guid, victim.guid, [], data, OP_KILL_HERO)))
+            attacker.guid, victim.guid, [hero.guid for hero in assists], data, OP_KILL_HERO)))
         is_shutdown = victim.last_kill_count >= 3
         self.events.append(('NotifyUnitDie', notify_frame(unit_ref(attacker.guid),
             unit_ref(victim.guid), False, gold_infos, exp_infos, True, False, False,
             is_shutdown, OP_DIE)))
         self._register_reborn(victim)
         self.deaths.append(dict(victim_kind='hero', attacker=attacker.guid,
-            immediate_source=victim.immediate_source, victim=victim.guid, assists=[],
+            immediate_source=victim.immediate_source, victim=victim.guid,
+            assists=[hero.guid for hero in assists], rewards=rewards,
             gold=gold, exp=exp, exp_ratio=ratio, kill_exp=hero_lifecycle.kill_exp(victim.level),
             first_blood=first_blood, bounty_row=cost['row_index'], bounty_kind=cost['row_kind'],
             farm_bonus=cost['farm_bonus'], left_shangjin=victim.left_shangjin,
@@ -731,11 +830,30 @@ class CombatDamage:
         x, z = hero_lifecycle.well_position(victim.faction)
         victim.x, victim.z = x, z
         victim.layer = 0
+        victim.pos_snapshot.clear()
+        victim.pos_snapshot.append((x, z))
+        self.attacks.cancel(guid)
+        lane = self.runtime.lanes.get(guid) if self.runtime else None
+        if lane is not None:
+            movement = lane.movement
+            movement.x, movement.z = x, z
+            movement.direction = movement.last_input_ms = None
+            if movement.mapper is not None:
+                movement.mapper.x, movement.mapper.z = x, z
+                movement.mapper.reset_trace()
         self.reborn.pop(guid, None)
         # ``unitInitForMapper(pos_x, pos_z, 0.0, is_computer)`` has no project counterpart:
         # computer heroes are not registered in the mapper unit map.
         self.events.append(('NotifyUnitReborn', notify_frame(unit_ref(guid), x, z, True,
             [True, True], {'is_dead': False, 'fake_dead': False}, victim.health, OP_REBORN)))
+
+    def combat_status_phase(self):
+        for hero in self.heroes.values():
+            if (not hero.is_dead and hero.enter_combat_status
+                    and hero.last_make_damage_tick + 5000 < self.tick
+                    and hero.last_take_damage_tick + 5000 < self.tick):
+                hero.enter_combat_status = False
+                hero.enter_combat_first_kill = False
 
     def advance(self, now, positions=(), *, delta_ms=None):
         with self.lock:
@@ -755,6 +873,8 @@ class CombatDamage:
                 if hero is not None:
                     hero.x, hero.z = record['x'], record['z']
                     hero.layer = record.get('layer', hero.layer)
+            for hero in self.heroes.values():
+                hero.pos_snapshot.append((hero.x, hero.z))
             pending, self.pending_delete = self.pending_delete, []
             for guid in pending:
                 self.events.append(('NotifyDelUnit', notify_frame(unit_ref(guid), OP_DEL)))
@@ -809,7 +929,7 @@ class CombatDamage:
     def snapshot(self):
         with self.lock:
             return dict(target=asdict(self.target) if self.target else None,
-                heroes=[asdict(h) for h in self.heroes.values()],
+                heroes=[asdict(h) | dict(pos_snapshot=list(h.pos_snapshot)) for h in self.heroes.values()],
                 mapper_units=deepcopy(self.mapper_units), unit_guids=list(self.units),
                 results=deepcopy(self.results), deaths=deepcopy(self.deaths),
                 event_count=len(self.events), pending_delete=list(self.pending_delete),

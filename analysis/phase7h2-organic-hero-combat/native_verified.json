@@ -1,0 +1,39 @@
+{
+  "tier": "CONFIRMED ARM64 static instructions; no runtime boundary differential",
+  "library_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "program": "arm64-final:/arm64-mapped.bin",
+  "readonly": true,
+  "noanalysis": true,
+  "exports": {
+    "binding": {
+      "log_sha256": "585db0133c2476965cb11f19fa7e1c386bfbab30ae77ad08b485026ab94e26fd",
+      "export_sha256": "cdf4f1021be46d6e2ec225dd4dc16278899da1fe51adb988590eb070c802daeb"
+    },
+    "core": {
+      "log_sha256": "8fd3f7a5f81944f1b779696abdc22f75616f2deecd9514b02ccc719204ceb5ab",
+      "export_sha256": "e04b4821ede3af83ab78bcbc492ce2a73d226bc24a336714922277e8d9c669ac"
+    },
+    "selection": {
+      "log_sha256": "056184dd688b7c475c6c5db1483c5296e36ed695976bfcd77b1718340b57de55",
+      "export_sha256": "f30f2a1a13e78fa44e64bd4923b445db4735be7e52f187b0f9d501ac83c27910"
+    },
+    "predicates": {
+      "log_sha256": "840b1db665ef5b1be9f0f0a23c7d081f56ea01a5366a603f75c2cf56f22bbdc2",
+      "export_sha256": "6e15b36c7ea1070c3c25d1320b43e2cae9ce11a513fa1024744ec03ce3b04a63"
+    },
+    "addunit": {
+      "log_sha256": "51c4a6334e791a6b8f505870fc4698d7291fbc8f6af7b149f7fc817e91842d4e",
+      "export_sha256": "2fae2a7b4ec88abf6298093a275fa2f4370d2efeeb2334a0b393bc5adeb5272c"
+    },
+    "addcore": {
+      "log_sha256": "35cfaa93d3af304ad9abb40666b25606a7d206ad0eb0cc4b7e7592ab63145307",
+      "export_sha256": "839c87914867316eea4d35568bc77890c9919dc2a457f6e5dda53fa7af906cb6"
+    },
+    "constructor": {
+      "log_sha256": "b7c528b0c47036efccd19e23d2955c003fc3a82420a4b5c6e1a9735937bd480b",
+      "export_sha256": "dc7d54577c314dccdab966d43b8054cb40de508c1ed79c071680b65c18531135"
+    }
+  },
+  "armv7_used": false,
+  "dedicated_server_parity": "UNKNOWN"
+}

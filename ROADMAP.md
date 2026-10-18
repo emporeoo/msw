@@ -10,7 +10,7 @@ longer versions of this file are in git history (up to commit `e416173`).
 | Milestone | Status |
 |---|---|
 | 7H-1 hero death, hero-kill rewards and respawn | **BOUNDED-COMPLETE (owner re-scope to the controlled-trigger, first-kill, no-assist core; independent review SOUND after bounded repairs): 649/648/N1 with no exclusions; 15 sealed 7G-2B scenarios byte-identical; original-client receiver proof passed (visual partial). Awaiting owner commit. [Review](analysis/phase7h1-hero-death-respawn/FINAL_REVIEW.md), [addendum](analysis/phase7h1-hero-death-respawn/SCOPING_ADDENDUM.md)** |
-| 7H-2 organic hero attack, assists and repeat kills (proposed) | **Not started. Owner-approved follow-up from the 7H-1 re-scope: 7F-2 caster/target generalisation incl. secondary swing and chase, hero assists/shares, kill #2 (combo state), kill #3+ (500_2 combat status), organic visual reborn proof** |
+| 7H-2 organic hero attack, assists and repeat kills | **CLOSED (owner-accepted; independent review SOUND WITH REQUIRED FIXES, R1 joystick-breaks-chase and R2-R4 repairs applied). 697/696/N1, real PostgreSQL, zero exclusions; two-enemy fixture approved as a bounded mechanism proof; live chase-cancel verification and the 200 ms cooldown nuance carried to future movement integration. Awaiting owner commit; exactly five owner-approved versioned contract replacements, originals preserved. Final original-client proof confirms hero attack/chase/secondary damage, two kills, proximity shares and well returns; damaging assists and third+ kills source/integration tier. [Review](analysis/phase7h2-organic-hero-combat/FINAL_REVIEW.md), [report](analysis/phase7h2-organic-hero-combat/REPORT.md)** |
 | 7G-2B passive economy, hero level-up, regeneration and spell points | **BOUNDED-COMPLETE (Opus review plus closure pass): 610/609/N1 twice; 15-scenario / 1,427-frame seal accepted; separate retained-guest L0 and one-client 180 s economy proof. F1 cooldown-UI notify is an owner-accepted limitation (to 7K); F8 identifying prose redacted. Awaiting owner commit. [Review](analysis/phase7g2b-economy-leveling/FINAL_REVIEW.md), [evidence](analysis/phase7g2b-economy-leveling/CONTINUATION.md)** |
 | 7G-2A authoritative match runtime and send isolation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; F1/F2 production and F6 runner fixes applied; F5 accepted historical-seal exception); committed and pushed at `3b92fbd`** |
 | 7G-1 match-end skeleton | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; R1 paired teardown production fix and R2-R5 label corrections applied)** |
@@ -140,12 +140,23 @@ was added. The production 180 s combat capture boundary is carried. See its
 
 The unit-level timer moves to 7I-1/7L. The hook registry moves to its first consumer.
 
-7H-1 adds hero death, hero-kill rewards and respawn on the 7G-2B baseline: a real enemy
-computer hero is killed through the authoritative damage path (fail-closed matrix), the
-match pays a correctly attributed hero kill and the hero revives at its faction well after
-the source countdown. Repeat hero kills, hero assists and organic hero-on-hero melee are
-explicitly refused; the live tier is prepared but not executed. See the
-[report](analysis/phase7h1-hero-death-respawn/REPORT.md).
+7H-1 is the accepted controlled-trigger, first-kill/no-assist hero lifecycle core.
+Its original-client death/reward/respawn receivers passed; its visual tier was partial.
+The original refusal contracts remain historical evidence. See the
+[report](analysis/phase7h1-hero-death-respawn/REPORT.md) and accepted addendum.
+
+7H-2 extends the shared authoritative engine with genuine hero-target Captain America
+melee, secondary swings, minimum chase, subsequent bounty/combo/streak settlement,
+500_2 combat status, damage assists/proximity shares and human intent reset on death/reborn.
+One original client verifies the pre-review (v4) production path using disclosed initial-position
+fixtures for two real enemies. Original minimap camera shows returned models at the actual
+enemy well, with Captain America partly occluded; complete spawn animation and natural
+cross-map traversal are not claimed. Damaging assists, repeated-victim cycles and third+
+kills have source/integration coverage. The owner approved exactly five versioned test
+replacements while preserving all historical files. The independent Opus review found
+that the joystick could not break a chase (R1, repaired) and three smaller issues (R2-R4,
+repaired). Live proof remains on pre-repair bytes whose exercised path is unaffected.
+No later milestone has been started. See the [7H-2 report](analysis/phase7h2-organic-hero-combat/REPORT.md).
 
 The master scope sequences later runtime/economy, hero lifecycle, shared attacks
 and towers, base victory, waves/native movement, hero kit, jungle, bounded bots

@@ -1,0 +1,38 @@
+{
+  "phase": "7H-2",
+  "reviewer": "Claude Opus 5.5 independent review",
+  "timestamp_utc": "2026-10-18T13:28:51.845721+00:00",
+  "frozen_part_a_sha256": "cec8a42230240ed24ef82d6e2a6dd6b43f4c050b73342a1c7a72c6f5b59409dc",
+  "repairs": {
+    "server/combat_gateway/basic_attack.py": {
+      "v4_sha256": "357720637510820c3ad4014b55dd62ab00ad06b60aa8fa88388138c00aa56ce6",
+      "repaired_sha256": "bfd0f911c224282cf0bc003db70563d6618f8c86985f7cc14937b1c924e6c78c",
+      "reason": "R1 rocker press/release breaks a chase after the source 200 ms rocker cooldown and is ignored inside it; the chase step no longer erases rocker input. R2 rear-extension victims sort from the rectangle centre (ARM64 aggregate query centre)."
+    },
+    "server/combat_gateway/gameplay_start.py": {
+      "v4_sha256": "611d0dcab9e61543cd5ac68c1fae27d652df440e9a6da4adcb937395da15e86c",
+      "repaired_sha256": "916989ca586cd815655bdc3efa0b87520c7fdf714c0e9ce66cb82153d299ee7a",
+      "reason": "R1 an applied rocker release (action 2) queues a chase-only release command."
+    },
+    "server/combat_gateway/match_runtime.py": {
+      "v4_sha256": "8f7b65ff71aea0f8534514ef6343ea6a059cb60e1e97a2823f1a95722b113179",
+      "repaired_sha256": "b4bdc9475e93ca208df11716e16df809094723dcccfcdb15aff2564c4e462c88",
+      "reason": "R3 correct the stale 500_2 docstring; no behaviour change."
+    },
+    "server/combat_gateway/tests/test_phase7h2_hero_combat.py": {
+      "v4_sha256": "e829506ddaa8566900ef760fc354cf8e78f09c5760a3d6c6f2a5e71f3635ccf7",
+      "repaired_sha256": "64c54ab88b01382ca51249ce0a470520d6f39d2e228bf95f815b0e88caa392fd",
+      "reason": "R1/R2 detection tests (fail on pre-repair logic); R4 three approved replacement definitions strengthened to their approved proposal text (unique second scheduled event, 130-unit outside-radius ally, dead and building exclusion)."
+    },
+    "server/combat_gateway/README.md": {
+      "v4_sha256": "edabee8fa5b132bcede931f552172b6922747179416a48fd4391ea833f607a2e",
+      "repaired_sha256": "1a58f63f535ffb221327af6ba8064a7868bbc36ae7b097f8cacd19252b4abe89",
+      "reason": "Document the rocker/chase rule, the reviewed status and the v5 runner pins."
+    }
+  },
+  "other_v4_pins_unchanged": 53,
+  "other_v4_pins_changed": [],
+  "accepted_test_supersession_added": false,
+  "historical_files_changed": false,
+  "live_tier_note": "Attempt 4 ran on v4 bytes; its log has no rocker input during any chase, so the repaired path was not exercised live."
+}

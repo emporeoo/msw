@@ -1,0 +1,3491 @@
+{
+  "phase": "7H-2",
+  "scenarios": {
+    "damage_assist": {
+      "deaths": [
+        {
+          "assists": [
+            12
+          ],
+          "attacker": 11,
+          "bounty_kind": "death",
+          "bounty_row": 0,
+          "events": [
+            16,
+            19
+          ],
+          "exp": 36,
+          "exp_ratio": 1.0,
+          "farm_bonus": 0,
+          "first_blood": 60,
+          "gold": 260,
+          "immediate_source": 11,
+          "kill_exp": 36,
+          "left_shangjin": 0,
+          "level": 1,
+          "mapper_removed": false,
+          "reborn_ms": 8000,
+          "rewards": {
+            "11": {
+              "exp": 36,
+              "gold": 260
+            },
+            "12": {
+              "exp": 36,
+              "gold": 100
+            }
+          },
+          "spell_id": 100101,
+          "stopped_movement": true,
+          "tick": 533,
+          "transient_state_cleared": true,
+          "victim": 16,
+          "victim_kind": "hero"
+        }
+      ],
+      "frames": [
+        {
+          "index": 1,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990c10000701c2c2c2c3919210cd085bccfc"
+        },
+        {
+          "index": 8,
+          "name": "NotifyDamage",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149ad52b3131d52b31360007cd085cc2c2c2c3ccfd"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUnitExp",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a94d52b31322424cd0102"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUnitExp",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a94d52b31312424cd0102"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUIKillHeroEvent",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "d300000008000ace01950b10910cde0010a56576656e74921013a2313193010000a2313293000001a2313393000000a2313493000000a2313593000000a2313693000100a2313793000000a2313893000000a2313993000000a2323093000000a276738201010200b0676f6c645f6f627461696e5f696e666f82c40231329292cd0190cd019064c40231319292cd0230cd0230cd0104ae6375725f6b696c6c5f636f756e7401b676696374696d5f6375725f64656174685f636f756e7401b476696374696d5f6c6566745f7368616e676a696e00cd01cd"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUnitDie",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "3c00000008000a389ad52b3131d52b3136c282c40231329292cd0190cd019064c40231319292cd0230cd0230cd010482c402313224c402313124c3c2c2c2ccf8"
+        },
+        {
+          "index": 8,
+          "name": "NotifyRegisterUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a93d52b3136cd1f40ccfb"
+        },
+        {
+          "index": 9,
+          "name": "NotifyDelUnit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0b00000008000a0792d52b3136ccf9"
+        },
+        {
+          "index": 15,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd03e89a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 30,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd07d09a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 45,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd0bb89a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 60,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd0fa09a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 75,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd13889a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 90,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd17709a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 105,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd1b589a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 120,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd1f409a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 121,
+          "name": "NotifyUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "3300000008000a2f98d52b3136ca43fa8000ca43fa0148c392c3c382a769735f64656164c2a966616b655f64656164c2ca4505c000ccf7"
+        },
+        {
+          "index": 135,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd23289a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 150,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd27109a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 165,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd2af89a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        }
+      ],
+      "heroes": {
+        "11": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 36,
+          "gold": 560,
+          "health": 2140.0,
+          "kills": 1,
+          "level": 1
+        },
+        "12": {
+          "assists": 1,
+          "dead": false,
+          "deaths": 0,
+          "exp": 36,
+          "gold": 400,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "13": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "14": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "15": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "16": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 1,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "17": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "18": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "19": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "20": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        }
+      }
+    },
+    "full_health_organic_death_reborn": {
+      "deaths": [
+        {
+          "assists": [],
+          "attacker": 11,
+          "bounty_kind": "death",
+          "bounty_row": 0,
+          "events": [
+            16,
+            31,
+            19
+          ],
+          "exp": 36,
+          "exp_ratio": 1.0,
+          "farm_bonus": 0,
+          "first_blood": 60,
+          "gold": 260,
+          "immediate_source": 11,
+          "kill_exp": 36,
+          "left_shangjin": 0,
+          "level": 1,
+          "mapper_removed": false,
+          "reborn_ms": 8000,
+          "rewards": {
+            "11": {
+              "exp": 36,
+              "gold": 260
+            }
+          },
+          "spell_id": 100101,
+          "stopped_movement": true,
+          "tick": 26333,
+          "transient_state_cleared": true,
+          "victim": 16,
+          "victim_kind": "hero"
+        }
+      ],
+      "frames": [
+        {
+          "index": 1,
+          "name": "NotifyPosToAllList",
+          "scope": [
+            "RECIPIENT",
+            11
+          ],
+          "wire": "1100000008000a0d9291950bc09300d09c0142000c"
+        },
+        {
+          "index": 1,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 1,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313142ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 1,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a1396d52b313142ce00018705cd03e781045accb7"
+        },
+        {
+          "index": 5,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310243cd07d0ccee"
+        },
+        {
+          "index": 5,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd0806ccfc"
+        },
+        {
+          "index": 5,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 15,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd03e89a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 16,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131420205ca000000000054"
+        },
+        {
+          "index": 16,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 16,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313144ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 16,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313144ce00018705cd03e782045a01c40761747461636b32ccb7"
+        },
+        {
+          "index": 20,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310245cd07d0ccee"
+        },
+        {
+          "index": 20,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd07b2ccfc"
+        },
+        {
+          "index": 20,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705013a"
+        },
+        {
+          "index": 30,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd07d09a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 31,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131440205ca000000000054"
+        },
+        {
+          "index": 31,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 31,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313146ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 31,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313146ce00018705cd03e782045a01c40761747461636b33ccb7"
+        },
+        {
+          "index": 35,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310247cd07d0ccee"
+        },
+        {
+          "index": 35,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd0762ccfc"
+        },
+        {
+          "index": 35,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 45,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd0bb89a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 46,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131460205ca000000000054"
+        },
+        {
+          "index": 46,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 46,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313148ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 46,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a1396d52b313148ce00018705cd03e781045accb7"
+        },
+        {
+          "index": 50,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310249cd07d0ccee"
+        },
+        {
+          "index": 50,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd0712ccfc"
+        },
+        {
+          "index": 50,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 60,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd0fa09a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 61,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131480205ca000000000054"
+        },
+        {
+          "index": 61,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 61,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b31314ace0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 61,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b31314ace00018705cd03e782045a01c40761747461636b32ccb7"
+        },
+        {
+          "index": 65,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b3131024bcd07d0ccee"
+        },
+        {
+          "index": 65,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd06c2ccfc"
+        },
+        {
+          "index": 65,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705013a"
+        },
+        {
+          "index": 75,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd13889a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 76,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b31314a0205ca000000000054"
+        },
+        {
+          "index": 76,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 76,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b31314cce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 76,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b31314cce00018705cd03e782045a01c40761747461636b33ccb7"
+        },
+        {
+          "index": 80,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b3131024dcd07d0ccee"
+        },
+        {
+          "index": 80,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd0671ccfc"
+        },
+        {
+          "index": 80,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 90,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd17709a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 91,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b31314c0205ca000000000054"
+        },
+        {
+          "index": 91,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 91,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b31314ece0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 91,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a1396d52b31314ece00018705cd03e781045accb7"
+        },
+        {
+          "index": 95,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b3131024fcd07d0ccee"
+        },
+        {
+          "index": 95,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd0621ccfc"
+        },
+        {
+          "index": 95,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 105,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd1b589a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 106,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b31314e0205ca000000000054"
+        },
+        {
+          "index": 106,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 106,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313150ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 106,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313150ce00018705cd03e782045a01c40761747461636b32ccb7"
+        },
+        {
+          "index": 110,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310251cd07d0ccee"
+        },
+        {
+          "index": 110,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd05d1ccfc"
+        },
+        {
+          "index": 110,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705013a"
+        },
+        {
+          "index": 120,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd1f409a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 121,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131500205ca000000000054"
+        },
+        {
+          "index": 121,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 121,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313152ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 121,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313152ce00018705cd03e782045a01c40761747461636b33ccb7"
+        },
+        {
+          "index": 125,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310253cd07d0ccee"
+        },
+        {
+          "index": 125,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd0581ccfc"
+        },
+        {
+          "index": 125,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 135,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd23289a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 136,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131520205ca000000000054"
+        },
+        {
+          "index": 136,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 136,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313154ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 136,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a1396d52b313154ce00018705cd03e781045accb7"
+        },
+        {
+          "index": 140,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310255cd07d0ccee"
+        },
+        {
+          "index": 140,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd052eccfc"
+        },
+        {
+          "index": 140,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 150,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd27109a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 151,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131540205ca000000000054"
+        },
+        {
+          "index": 151,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 151,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313156ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 151,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313156ce00018705cd03e782045a01c40761747461636b32ccb7"
+        },
+        {
+          "index": 155,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310257cd07d0ccee"
+        },
+        {
+          "index": 155,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd04ddccfc"
+        },
+        {
+          "index": 155,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705013a"
+        },
+        {
+          "index": 165,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd2af89a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 166,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131560205ca000000000054"
+        },
+        {
+          "index": 166,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 166,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313158ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 166,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313158ce00018705cd03e782045a01c40761747461636b33ccb7"
+        },
+        {
+          "index": 170,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310259cd07d0ccee"
+        },
+        {
+          "index": 170,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd048dccfc"
+        },
+        {
+          "index": 170,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 180,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd2ee09a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 181,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131580205ca000000000054"
+        },
+        {
+          "index": 181,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 181,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b31315ace0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 181,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a1396d52b31315ace00018705cd03e781045accb7"
+        },
+        {
+          "index": 185,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b3131025bcd07d0ccee"
+        },
+        {
+          "index": 185,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd043dccfc"
+        },
+        {
+          "index": 185,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 195,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd32c89a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 196,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b31315a0205ca000000000054"
+        },
+        {
+          "index": 196,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 196,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b31315cce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 196,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b31315cce00018705cd03e782045a01c40761747461636b32ccb7"
+        },
+        {
+          "index": 200,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b3131025dcd07d0ccee"
+        },
+        {
+          "index": 200,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd03edccfc"
+        },
+        {
+          "index": 200,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705013a"
+        },
+        {
+          "index": 210,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd36b09a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 211,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b31315c0205ca000000000054"
+        },
+        {
+          "index": 211,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 211,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b31315ece0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 211,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b31315ece00018705cd03e782045a01c40761747461636b33ccb7"
+        },
+        {
+          "index": 215,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b3131025fcd07d0ccee"
+        },
+        {
+          "index": 215,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd039cccfc"
+        },
+        {
+          "index": 215,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 225,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd3a989a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 226,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b31315e0205ca000000000054"
+        },
+        {
+          "index": 226,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 226,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313160ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 226,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a1396d52b313160ce00018705cd03e781045accb7"
+        },
+        {
+          "index": 230,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310261cd07d0ccee"
+        },
+        {
+          "index": 230,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd034cccfc"
+        },
+        {
+          "index": 230,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 240,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd3e809a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 241,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131600205ca000000000054"
+        },
+        {
+          "index": 241,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 241,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313162ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 241,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313162ce00018705cd03e782045a01c40761747461636b32ccb7"
+        },
+        {
+          "index": 245,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310263cd07d0ccee"
+        },
+        {
+          "index": 245,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd02fcccfc"
+        },
+        {
+          "index": 245,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705013a"
+        },
+        {
+          "index": 255,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd42689a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 256,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131620205ca000000000054"
+        },
+        {
+          "index": 256,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 256,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313164ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 256,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313164ce00018705cd03e782045a01c40761747461636b33ccb7"
+        },
+        {
+          "index": 260,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310265cd07d0ccee"
+        },
+        {
+          "index": 260,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd02a9ccfc"
+        },
+        {
+          "index": 260,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 270,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd46509a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 271,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131640205ca000000000054"
+        },
+        {
+          "index": 271,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 271,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313166ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 271,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a1396d52b313166ce00018705cd03e781045accb7"
+        },
+        {
+          "index": 275,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310267cd07d0ccee"
+        },
+        {
+          "index": 275,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd0259ccfc"
+        },
+        {
+          "index": 275,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 285,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd4a389a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 286,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131660205ca000000000054"
+        },
+        {
+          "index": 286,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 286,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313168ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 286,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313168ce00018705cd03e782045a01c40761747461636b32ccb7"
+        },
+        {
+          "index": 290,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310269cd07d0ccee"
+        },
+        {
+          "index": 290,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd0208ccfc"
+        },
+        {
+          "index": 290,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705013a"
+        },
+        {
+          "index": 300,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd4e209a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 301,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131680205ca000000000054"
+        },
+        {
+          "index": 301,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 301,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b31316ace0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 301,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b31316ace00018705cd03e782045a01c40761747461636b33ccb7"
+        },
+        {
+          "index": 305,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b3131026bcd07d0ccee"
+        },
+        {
+          "index": 305,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd01b8ccfc"
+        },
+        {
+          "index": 305,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 315,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd52089a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 316,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b31316a0205ca000000000054"
+        },
+        {
+          "index": 316,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 316,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b31316cce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 316,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a1396d52b31316cce00018705cd03e781045accb7"
+        },
+        {
+          "index": 320,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b3131026dcd07d0ccee"
+        },
+        {
+          "index": 320,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd0168ccfc"
+        },
+        {
+          "index": 320,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 330,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd55f09a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 331,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b31316c0205ca000000000054"
+        },
+        {
+          "index": 331,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 331,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b31316ece0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 331,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b31316ece00018705cd03e782045a01c40761747461636b32ccb7"
+        },
+        {
+          "index": 335,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b3131026fcd07d0ccee"
+        },
+        {
+          "index": 335,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149391990b10000156c2c3c2c3919210cd0118ccfc"
+        },
+        {
+          "index": 335,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705013a"
+        },
+        {
+          "index": 345,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd59d89a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 346,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b31316e0205ca000000000054"
+        },
+        {
+          "index": 346,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 346,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313170ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 346,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313170ce00018705cd03e782045a01c40761747461636b33ccb7"
+        },
+        {
+          "index": 350,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310271cd07d0ccee"
+        },
+        {
+          "index": 350,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a139391990b10000156c2c3c2c3919210ccc7ccfc"
+        },
+        {
+          "index": 350,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 360,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd5dc09a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 361,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131700205ca000000000054"
+        },
+        {
+          "index": 361,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 361,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313172ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 361,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a1396d52b313172ce00018705cd03e781045accb7"
+        },
+        {
+          "index": 365,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310273cd07d0ccee"
+        },
+        {
+          "index": 365,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a129391990b10000156c2c3c2c391921077ccfc"
+        },
+        {
+          "index": 365,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 375,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd61a89a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 376,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131720205ca000000000054"
+        },
+        {
+          "index": 376,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 376,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313174ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 376,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313174ce00018705cd03e782045a01c40761747461636b32ccb7"
+        },
+        {
+          "index": 380,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310275cd07d0ccee"
+        },
+        {
+          "index": 380,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a129391990b10000156c2c3c2c391921024ccfc"
+        },
+        {
+          "index": 380,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705013a"
+        },
+        {
+          "index": 390,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd65909a950bcd7530cd75300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 391,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131740205ca000000000054"
+        },
+        {
+          "index": 391,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 391,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313176ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 391,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2100000008000a1d96d52b313176ce00018705cd03e782045a01c40761747461636b33ccb7"
+        },
+        {
+          "index": 395,
+          "name": "NotifyDamage",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a129ad52b3131d52b3136000156c2c3c2c3ccfd"
+        },
+        {
+          "index": 395,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310277cd07d0ccee"
+        },
+        {
+          "index": 395,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1000000008000a0c9291940b10ce00018705003a"
+        },
+        {
+          "index": 395,
+          "name": "NotifyUnitExp",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a94d52b31312424cd0102"
+        },
+        {
+          "index": 395,
+          "name": "NotifyUIKillHeroEvent",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "c600000008000ac101950b1090de0010a56576656e7493101f13a2313193010000a2313293000000a2313393000000a2313493000000a2313593000000a2313693000100a2313793000000a2313893000000a2313993000000a2323093000000a276738201010200b0676f6c645f6f627461696e5f696e666f81c40231319292cd0230cd0230cd0104ae6375725f6b696c6c5f636f756e7401b676696374696d5f6375725f64656174685f636f756e7401b476696374696d5f6c6566745f7368616e676a696e00cd01cd"
+        },
+        {
+          "index": 395,
+          "name": "NotifyUnitDie",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2a00000008000a269ad52b3131d52b3136c281c40231319292cd0230cd0230cd010481c402313124c3c2c2c2ccf8"
+        },
+        {
+          "index": 395,
+          "name": "NotifyRegisterUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a93d52b3136cd1f40ccfb"
+        },
+        {
+          "index": 396,
+          "name": "NotifyDelUnit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0b00000008000a0792d52b3136ccf9"
+        },
+        {
+          "index": 405,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd69789a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 408,
+          "name": "NotifySpellEnd",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1300000008000a0f97d52b3131760200ca000000000054"
+        },
+        {
+          "index": 420,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd6d609a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 435,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd71489a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 450,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd75309a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 465,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd79189a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 480,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd7d009a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 495,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd80e89a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 510,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd84d09a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 513,
+          "name": "NotifyUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "3300000008000a2f98d52b3136ca43fa8000ca43fa0148c392c3c382a769735f64656164c2a966616b655f64656164c2ca4505c000ccf7"
+        },
+        {
+          "index": 525,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd88b89a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 540,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd8ca09a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 555,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd90889a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 570,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd94709a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        }
+      ],
+      "heroes": {
+        "11": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 36,
+          "gold": 560,
+          "health": 2140.0,
+          "kills": 1,
+          "level": 1
+        },
+        "12": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "13": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "14": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "15": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "16": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 1,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "17": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "18": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "19": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "20": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        }
+      }
+    },
+    "primary_and_secondary": {
+      "deaths": [],
+      "frames": [
+        {
+          "index": 1,
+          "name": "NotifyPosToAllList",
+          "scope": [
+            "RECIPIENT",
+            11
+          ],
+          "wire": "1100000008000a0d9291950bc09300d09c0142000c"
+        },
+        {
+          "index": 1,
+          "name": "NotifyFacingTarget",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1600000008000a1294d52b313193ccc800d09c8101d52b313610"
+        },
+        {
+          "index": 1,
+          "name": "NotifySpellStart",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2400000008000a209ad52b313142ce0001870500ce000343f0cd80e8008201c30510ca0000000055"
+        },
+        {
+          "index": 1,
+          "name": "NotifyPlaySpellImpl",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1700000008000a1396d52b313142ce00018705cd03e781045accb7"
+        },
+        {
+          "index": 5,
+          "name": "NotifyVisionBlown",
+          "scope": [
+            "FACTION",
+            2
+          ],
+          "wire": "1000000008000a0c95d52b31310243cd07d0ccee"
+        },
+        {
+          "index": 5,
+          "name": "NotifyDamageList",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2700000008000a239392990b10000156c2c3c2c3990b11000156c2c3c2c3929210cd08069211cd0806ccfc"
+        },
+        {
+          "index": 5,
+          "name": "NotifyCombineCreateFxTypeHit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1900000008000a159292940b10ce0001870500940b11ce00018705003a"
+        }
+      ],
+      "heroes": {
+        "11": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "12": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "13": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "14": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "15": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "16": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2054.0,
+          "kills": 0,
+          "level": 1
+        },
+        "17": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2054.0,
+          "kills": 0,
+          "level": 1
+        },
+        "18": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "19": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "20": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        }
+      }
+    },
+    "proximity_only": {
+      "deaths": [
+        {
+          "assists": [],
+          "attacker": 11,
+          "bounty_kind": "death",
+          "bounty_row": 0,
+          "events": [
+            16,
+            31,
+            19
+          ],
+          "exp": 36,
+          "exp_ratio": 1.0,
+          "farm_bonus": 0,
+          "first_blood": 60,
+          "gold": 260,
+          "immediate_source": 11,
+          "kill_exp": 36,
+          "left_shangjin": 0,
+          "level": 1,
+          "mapper_removed": false,
+          "reborn_ms": 8000,
+          "rewards": {
+            "11": {
+              "exp": 36,
+              "gold": 260
+            },
+            "12": {
+              "exp": 36,
+              "gold": 100
+            }
+          },
+          "spell_id": 100101,
+          "stopped_movement": true,
+          "tick": 533,
+          "transient_state_cleared": true,
+          "victim": 16,
+          "victim_kind": "hero"
+        }
+      ],
+      "frames": [
+        {
+          "index": 8,
+          "name": "NotifyDamage",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149ad52b3131d52b31360007cd085cc2c2c2c3ccfd"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUnitExp",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a94d52b31322424cd0102"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUnitExp",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a94d52b31312424cd0102"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUIKillHeroEvent",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "d300000008000ace01950b1090de0010a56576656e7493101f13a2313193010000a2313293000000a2313393000000a2313493000000a2313593000000a2313693000100a2313793000000a2313893000000a2313993000000a2323093000000a276738201010200b0676f6c645f6f627461696e5f696e666f82c40231329292cd0190cd019064c40231319292cd0230cd0230cd0104ae6375725f6b696c6c5f636f756e7401b676696374696d5f6375725f64656174685f636f756e7401b476696374696d5f6c6566745f7368616e676a696e00cd01cd"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUnitDie",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "3c00000008000a389ad52b3131d52b3136c282c40231329292cd0190cd019064c40231319292cd0230cd0230cd010482c402313224c402313124c3c2c2c2ccf8"
+        },
+        {
+          "index": 8,
+          "name": "NotifyRegisterUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a93d52b3136cd1f40ccfb"
+        },
+        {
+          "index": 9,
+          "name": "NotifyDelUnit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0b00000008000a0792d52b3136ccf9"
+        },
+        {
+          "index": 15,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd03e89a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 30,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd07d09a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 45,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd0bb89a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 60,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd0fa09a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 75,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd13889a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 90,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd17709a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 105,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd1b589a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 120,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd1f409a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 121,
+          "name": "NotifyUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "3300000008000a2f98d52b3136ca43fa8000ca43fa0148c392c3c382a769735f64656164c2a966616b655f64656164c2ca4505c000ccf7"
+        },
+        {
+          "index": 135,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd23289a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 150,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd27109a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 165,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd2af89a950bcddac0cddac00000950ccd9c40cd9c400000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        }
+      ],
+      "heroes": {
+        "11": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 36,
+          "gold": 560,
+          "health": 2140.0,
+          "kills": 1,
+          "level": 1
+        },
+        "12": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 36,
+          "gold": 400,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "13": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "14": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "15": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "16": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 1,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "17": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "18": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "19": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "20": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        }
+      }
+    },
+    "repeated_death_bounty_cycles": {
+      "deaths": [
+        {
+          "assists": [],
+          "attacker": 11,
+          "bounty_kind": "death",
+          "bounty_row": 0,
+          "events": [
+            16,
+            31,
+            19
+          ],
+          "exp": 36,
+          "exp_ratio": 1.0,
+          "farm_bonus": 0,
+          "first_blood": 60,
+          "gold": 260,
+          "immediate_source": 11,
+          "kill_exp": 36,
+          "left_shangjin": 0,
+          "level": 1,
+          "mapper_removed": false,
+          "reborn_ms": 8000,
+          "rewards": {
+            "11": {
+              "exp": 36,
+              "gold": 260
+            }
+          },
+          "spell_id": 100101,
+          "stopped_movement": true,
+          "tick": 533,
+          "transient_state_cleared": true,
+          "victim": 16,
+          "victim_kind": "hero"
+        },
+        {
+          "assists": [],
+          "attacker": 11,
+          "bounty_kind": "death",
+          "bounty_row": 1,
+          "events": [
+            1,
+            31
+          ],
+          "exp": 36,
+          "exp_ratio": 1.0,
+          "farm_bonus": 0,
+          "first_blood": 0,
+          "gold": 200,
+          "immediate_source": 11,
+          "kill_exp": 36,
+          "left_shangjin": 0,
+          "level": 1,
+          "mapper_removed": false,
+          "reborn_ms": 8000,
+          "rewards": {
+            "11": {
+              "exp": 36,
+              "gold": 200
+            }
+          },
+          "spell_id": 100101,
+          "stopped_movement": true,
+          "tick": 12000,
+          "transient_state_cleared": true,
+          "victim": 16,
+          "victim_kind": "hero"
+        },
+        {
+          "assists": [],
+          "attacker": 11,
+          "bounty_kind": "death",
+          "bounty_row": 2,
+          "events": [
+            1,
+            8,
+            31
+          ],
+          "exp": 36,
+          "exp_ratio": 1.0,
+          "farm_bonus": 0,
+          "first_blood": 0,
+          "gold": 180,
+          "immediate_source": 11,
+          "kill_exp": 36,
+          "left_shangjin": 0,
+          "level": 1,
+          "mapper_removed": false,
+          "reborn_ms": 8000,
+          "rewards": {
+            "11": {
+              "exp": 36,
+              "gold": 180
+            }
+          },
+          "spell_id": 100101,
+          "stopped_movement": true,
+          "tick": 24000,
+          "transient_state_cleared": true,
+          "victim": 16,
+          "victim_kind": "hero"
+        }
+      ],
+      "frames": [
+        {
+          "index": 8,
+          "name": "NotifyDamage",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149ad52b3131d52b31360007cd085cc2c2c2c3ccfd"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUnitExp",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a94d52b31312424cd0102"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUIKillHeroEvent",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "c600000008000ac101950b1090de0010a56576656e7493101f13a2313193010000a2313293000000a2313393000000a2313493000000a2313593000000a2313693000100a2313793000000a2313893000000a2313993000000a2323093000000a276738201010200b0676f6c645f6f627461696e5f696e666f81c40231319292cd0230cd0230cd0104ae6375725f6b696c6c5f636f756e7401b676696374696d5f6375725f64656174685f636f756e7401b476696374696d5f6c6566745f7368616e676a696e00cd01cd"
+        },
+        {
+          "index": 8,
+          "name": "NotifyUnitDie",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2a00000008000a269ad52b3131d52b3136c281c40231319292cd0230cd0230cd010481c402313124c3c2c2c2ccf8"
+        },
+        {
+          "index": 8,
+          "name": "NotifyRegisterUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a93d52b3136cd1f40ccfb"
+        },
+        {
+          "index": 9,
+          "name": "NotifyDelUnit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0b00000008000a0792d52b3136ccf9"
+        },
+        {
+          "index": 15,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd03e89a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 30,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd07d09a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 45,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd0bb89a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 60,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd0fa09a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 75,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd13889a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 90,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd17709a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 105,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd1b589a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 120,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd1f409a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 121,
+          "name": "NotifyUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "3300000008000a2f98d52b3136ca43fa8000ca43fa0148c392c3c382a769735f64656164c2a966616b655f64656164c2ca4505c000ccf7"
+        },
+        {
+          "index": 135,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd23289a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 150,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd27109a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 165,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7100000008000a6d95cd2af89a950bcddac0cddac00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 180,
+          "name": "NotifyDamage",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149ad52b3131d52b31360007cd085cc2c2c2c3ccfd"
+        },
+        {
+          "index": 180,
+          "name": "NotifyUnitExp",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a94d52b31314848cd0102"
+        },
+        {
+          "index": 180,
+          "name": "NotifyUIKillHeroEvent",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "c400000008000abf01950b1090de0010a56576656e7492011fa2313193020000a2313293000000a2313393000000a2313493000000a2313593000000a2313693000200a2313793000000a2313893000000a2313993000000a2323093000000a276738201020200b0676f6c645f6f627461696e5f696e666f81c40231319292cd02f8cd02f8ccc8ae6375725f6b696c6c5f636f756e7402b676696374696d5f6375725f64656174685f636f756e7402b476696374696d5f6c6566745f7368616e676a696e00cd01cd"
+        },
+        {
+          "index": 180,
+          "name": "NotifyUnitDie",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2900000008000a259ad52b3131d52b3136c281c40231319292cd02f8cd02f8ccc881c402313148c3c2c2c2ccf8"
+        },
+        {
+          "index": 180,
+          "name": "NotifyRegisterUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a93d52b3136cd1f40ccfb"
+        },
+        {
+          "index": 180,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd2ee09a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 181,
+          "name": "NotifyDelUnit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0b00000008000a0792d52b3136ccf9"
+        },
+        {
+          "index": 195,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd32c89a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 210,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd36b09a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 225,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd3a989a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 240,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd3e809a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 255,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd42689a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 270,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd46509a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 285,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd4a389a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 297,
+          "name": "NotifyUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "3300000008000a2f98d52b3136ca43fa8000ca43fa0148c392c3c382a769735f64656164c2a966616b655f64656164c2ca4505c000ccf7"
+        },
+        {
+          "index": 300,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd4e209a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 315,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd52089a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 330,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd55f09a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 345,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd59d89a950bce000128e0ce000128e00000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 360,
+          "name": "NotifyDamage",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "1800000008000a149ad52b3131d52b31360007cd085cc2c2c2c3ccfd"
+        },
+        {
+          "index": 360,
+          "name": "NotifyUnitExp",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a94d52b31316c6ccd0102"
+        },
+        {
+          "index": 360,
+          "name": "NotifyUIKillHeroEvent",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "c500000008000ac001950b1090de0010a56576656e749301081fa2313193030000a2313293000000a2313393000000a2313493000000a2313593000000a2313693000300a2313793000000a2313893000000a2313993000000a2323093000000a276738201030200b0676f6c645f6f627461696e5f696e666f81c40231319292cd03accd03acccb4ae6375725f6b696c6c5f636f756e7403b676696374696d5f6375725f64656174685f636f756e7403b476696374696d5f6c6566745f7368616e676a696e00cd01cd"
+        },
+        {
+          "index": 360,
+          "name": "NotifyUnitDie",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "2900000008000a259ad52b3131d52b3136c281c40231319292cd03accd03acccb481c40231316cc3c2c2c2ccf8"
+        },
+        {
+          "index": 360,
+          "name": "NotifyRegisterUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0e00000008000a0a93d52b3136cd1f40ccfb"
+        },
+        {
+          "index": 360,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd5dc09a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 361,
+          "name": "NotifyDelUnit",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "0b00000008000a0792d52b3136ccf9"
+        },
+        {
+          "index": 375,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd61a89a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 390,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd65909a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 405,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd69789a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 420,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd6d609a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 435,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd71489a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 450,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd75309a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 465,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd79189a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 473,
+          "name": "NotifyUnitReborn",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "3300000008000a2f98d52b3136ca43fa8000ca43fa0148c392c3c382a769735f64656164c2a966616b655f64656164c2ca4505c000ccf7"
+        },
+        {
+          "index": 480,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd7d009a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 495,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd80e89a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 510,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd84d09a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 525,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd88b89a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 540,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd8ca09a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        },
+        {
+          "index": 555,
+          "name": "NotifyTickTimeSync",
+          "scope": [
+            "ALL"
+          ],
+          "wire": "7500000008000a7195cd90889a950bce00016f30ce00016f300000950ccd7530cd75300000950dcd7530cd75300000950ecd7530cd75300000950fcd7530cd753000009510cd7530cd753000009511cd7530cd753000009512cd7530cd753000009513cd7530cd753000009514cd7530cd75300000c201cceb"
+        }
+      ],
+      "heroes": {
+        "11": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 108,
+          "gold": 940,
+          "health": 2140.0,
+          "kills": 3,
+          "level": 1
+        },
+        "12": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "13": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "14": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "15": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "16": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 3,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "17": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "18": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "19": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        },
+        "20": {
+          "assists": 0,
+          "dead": false,
+          "deaths": 0,
+          "exp": 0,
+          "gold": 300,
+          "health": 2140.0,
+          "kills": 0,
+          "level": 1
+        }
+      }
+    }
+  },
+  "tier": "host integration, no original-client evidence"
+}

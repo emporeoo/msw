@@ -1,0 +1,51 @@
+{
+  "phase": "7H-2",
+  "version": 1,
+  "timestamp_utc": "2026-10-18T11:46:39.419082+00:00",
+  "baseline_sha256": "fd9ed62c53ee74e2f9b395ea16c2ac07ec037b80e8db8b7c0ef935e1d82927ef",
+  "frozen_scope_sha256": "10abaad336a561b26abd56f74d60f50c7bc41cb8121e23b7bb76fb2fab3f24a1",
+  "preserved_paths": 1542,
+  "entries": {
+    "server/combat_gateway/attack_input.py": {
+      "original_sha256": "e490b9367d3028f00cb501f19f2d41bd50f1ea1f225de0ec27ce7377be711ef6",
+      "current_sha256": "3cde3cf9994e6bbea3dd9a2b1c023efa28e842e583809c0c6738d7649ba0838f",
+      "reason": "7H-2 organic hero combat per frozen scope"
+    },
+    "server/combat_gateway/basic_attack.py": {
+      "original_sha256": "1e7f2ff17218bbd3def40be0a513ef4e75abd9862c02ef1f89d501a27a9c2fcd",
+      "current_sha256": "2a7ad1e6ccc552fa72c597508b8f57c016f8552bc9d4ed3e9fb1a32f546b833f",
+      "reason": "7H-2 organic hero combat per frozen scope"
+    },
+    "server/combat_gateway/combat_damage.py": {
+      "original_sha256": "09f79c53a3f323b9f38ea46f724dd86930dd03fc694c4986c2721926d6e6f5c5",
+      "current_sha256": "6e151d57e996c9b29a3a77e626c22b01165941d88e00d248a0f39ac81ed23dba",
+      "reason": "7H-2 organic hero combat per frozen scope"
+    },
+    "server/combat_gateway/gameplay_start.py": {
+      "original_sha256": "6a1bbf96c1e1dbcabc2cef4ee40a5855428d26374fb05d746b1f9ae88b054f23",
+      "current_sha256": "4cb3c00bb46c9e41cd5e41d88bba5d312af366f21e8bf57698a1b911585ca127",
+      "reason": "7H-2 organic hero combat per frozen scope"
+    },
+    "server/combat_gateway/match_runtime.py": {
+      "original_sha256": "dbe67306867d7357b054b08435036a452d5355b302805974c13ce1adb6e0613f",
+      "current_sha256": "8f7b65ff71aea0f8534514ef6343ea6a059cb60e1e97a2823f1a95722b113179",
+      "reason": "7H-2 organic hero combat per frozen scope"
+    }
+  },
+  "pins": {
+    "analysis/phase7h2-organic-hero-combat/baseline.py": "888ef9a45856e494a2bb9d36811c9f2aea06385355e407d5e8c8ee6ec6bb2351",
+    "analysis/phase7h2-organic-hero-combat/combat_data.json": "e777af653d1d870abaa683c14d95ba0c124693d19c0047949f43b3150be38694",
+    "analysis/phase7h2-organic-hero-combat/combat_oracle.py": "7f8b8cde746bac6386d642e784489e460bcddf36709da22715ca69646d173987",
+    "analysis/phase7h2-organic-hero-combat/extract_combat_data.py": "58c15bcf5d864bc73eb1ebc4899e075fd20935c43b75abda4abb86aec22f1ddc",
+    "analysis/phase7h2-organic-hero-combat/freeze_scope.py": "395712f56d43f09be7818a68f18d71acf2eb96e104d5cce196ff590d9032891a",
+    "analysis/phase7h2-organic-hero-combat/pin_implementation.py": "bef82738f29ebb1d0117f55f6388ad9b4c77fec8718a38527b50932ed309b0af",
+    "analysis/phase7h2-organic-hero-combat/run_tests.py": "e58dbbf6e30be80f6812aee3ab22db3d9e4af97628ef04152b9d81c63c3766c3",
+    "server/combat_gateway/attack_input.py": "3cde3cf9994e6bbea3dd9a2b1c023efa28e842e583809c0c6738d7649ba0838f",
+    "server/combat_gateway/basic_attack.py": "2a7ad1e6ccc552fa72c597508b8f57c016f8552bc9d4ed3e9fb1a32f546b833f",
+    "server/combat_gateway/combat_damage.py": "6e151d57e996c9b29a3a77e626c22b01165941d88e00d248a0f39ac81ed23dba",
+    "server/combat_gateway/gameplay_start.py": "4cb3c00bb46c9e41cd5e41d88bba5d312af366f21e8bf57698a1b911585ca127",
+    "server/combat_gateway/hero_combat_data.json": "e777af653d1d870abaa683c14d95ba0c124693d19c0047949f43b3150be38694",
+    "server/combat_gateway/match_runtime.py": "8f7b65ff71aea0f8534514ef6343ea6a059cb60e1e97a2823f1a95722b113179",
+    "server/combat_gateway/tests/test_phase7h2_hero_combat.py": "a090e3f811bd237c944c5ef9847494bdf7fa07db5200b5b27828dca79de56f49"
+  }
+}

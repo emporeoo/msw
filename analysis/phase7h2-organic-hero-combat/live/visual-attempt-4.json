@@ -1,0 +1,41 @@
+{
+  "timestamp_utc": "2026-10-18T12:51:34.771234+00:00",
+  "method": "Codex inspection of original screenshots, no image modification",
+  "screens": {
+    "a4-combat-ready": {
+      "path": "private/ui/a4-combat-ready.png",
+      "sha256": "e5210fdfd4896cf9b0e5dc4b1997296ff2e395b85864ae9ae601e48419666319"
+    },
+    "a4-after-move": {
+      "path": "private/ui/a4-after-move.png",
+      "sha256": "7f390c305ce0355f8052cf35f2b195e40977638722797e4e77912eed0d1936f5"
+    },
+    "a4-first-attack": {
+      "path": "private/ui/a4-first-attack.png",
+      "sha256": "c6a5f41b5590d561fe11b79f1a7dc1904ea3d10e47372686663044fb0df2f879"
+    },
+    "a4-camera-held": {
+      "path": "private/ui/a4-camera-held.png",
+      "sha256": "ac99bb4d1fc734ee72e2c703b10b15708538d3072f3ff00ece4dd441787f88da"
+    },
+    "a4-both-reborn-at-well": {
+      "path": "private/ui/a4-both-reborn-at-well.png",
+      "sha256": "d9ccdd909e70379e816a53016729df7e5448cb4c46a5593618ddffd904f04b38"
+    }
+  },
+  "observed": {
+    "original_joystick_movement": true,
+    "original_attack_pose": true,
+    "target_hp_below_full": true,
+    "enemy_well_camera": true,
+    "iron_man_returned_model": true,
+    "captain_america_returned_label_bar_and_occluded_model": true
+  },
+  "camera": "Original minimap press; no injected camera or state writes",
+  "limitations": [
+    "Still images do not prove the complete spawn animation.",
+    "Both heroes revive at the same source well position; Captain America is partly occluded.",
+    "Initial enemy positions are the disclosed fixture, not natural cross-map traversal.",
+    "The final well image was captured after the bounded gateway proof ended; client state remained rendered."
+  ]
+}

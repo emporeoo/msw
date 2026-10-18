@@ -1,0 +1,105 @@
+{
+  "phase": "7H-2",
+  "version": 4,
+  "timestamp_utc": "2026-10-18T12:51:36.635759+00:00",
+  "baseline_sha256": "fd9ed62c53ee74e2f9b395ea16c2ac07ec037b80e8db8b7c0ef935e1d82927ef",
+  "frozen_scope_sha256": "10abaad336a561b26abd56f74d60f50c7bc41cb8121e23b7bb76fb2fab3f24a1",
+  "preserved_paths": 1542,
+  "entries": {
+    "server/combat_gateway/README.md": {
+      "original_sha256": "2cbda4861f16c9e4a373e7b4dd042eb2d0c12c5d078aa2b4a2ceda748488bdba",
+      "current_sha256": "edabee8fa5b132bcede931f552172b6922747179416a48fd4391ea833f607a2e",
+      "reason": "document supported hero combat, evidence limits and the active phase runner"
+    },
+    "server/combat_gateway/attack_input.py": {
+      "original_sha256": "e490b9367d3028f00cb501f19f2d41bd50f1ea1f225de0ec27ce7377be711ef6",
+      "current_sha256": "40184075e1ee86ea4530b6aa67efdb593b45687ec943b880459d24172609b70c",
+      "reason": "resolve original target GUID against real heroes under the match lock"
+    },
+    "server/combat_gateway/basic_attack.py": {
+      "original_sha256": "1e7f2ff17218bbd3def40be0a513ef4e75abd9862c02ef1f89d501a27a9c2fcd",
+      "current_sha256": "357720637510820c3ad4014b55dd62ab00ad06b60aa8fa88388138c00aa56ce6",
+      "reason": "hero targeting, source range snapshots, existing-lane chase and ARM64 secondary selection"
+    },
+    "server/combat_gateway/combat_damage.py": {
+      "original_sha256": "09f79c53a3f323b9f38ea46f724dd86930dd03fc694c4986c2721926d6e6f5c5",
+      "current_sha256": "8cffc3590a2d6cfb895ec3ff8687b1b7476828b4b6c7ec1cc2aefc6527535e1e",
+      "reason": "physical hero victims, source assist/repeat settlement, combat statistics and human lifecycle"
+    },
+    "server/combat_gateway/gameplay_start.py": {
+      "original_sha256": "6a1bbf96c1e1dbcabc2cef4ee40a5855428d26374fb05d746b1f9ae88b054f23",
+      "current_sha256": "611d0dcab9e61543cd5ac68c1fae27d652df440e9a6da4adcb937395da15e86c",
+      "reason": "reject dead movement while retaining ordinary ping responses"
+    },
+    "server/combat_gateway/match_runtime.py": {
+      "original_sha256": "dbe67306867d7357b054b08435036a452d5355b302805974c13ce1adb6e0613f",
+      "current_sha256": "8f7b65ff71aea0f8534514ef6343ea6a059cb60e1e97a2823f1a95722b113179",
+      "reason": "run combat-status expiration in the existing reserved 500_2 phase"
+    },
+    "server/combat_gateway/hero_combat_data.json": {
+      "original_sha256": null,
+      "current_sha256": "e777af653d1d870abaa683c14d95ba0c124693d19c0047949f43b3150be38694",
+      "reason": "new literal-extracted hero model radii and full source combat event list"
+    }
+  },
+  "pins": {
+    "analysis/phase7h2-organic-hero-combat/baseline.json": "fd9ed62c53ee74e2f9b395ea16c2ac07ec037b80e8db8b7c0ef935e1d82927ef",
+    "analysis/phase7h2-organic-hero-combat/baseline.py": "888ef9a45856e494a2bb9d36811c9f2aea06385355e407d5e8c8ee6ec6bb2351",
+    "analysis/phase7h2-organic-hero-combat/combat_data.json": "e777af653d1d870abaa683c14d95ba0c124693d19c0047949f43b3150be38694",
+    "analysis/phase7h2-organic-hero-combat/combat_oracle.py": "7f8b8cde746bac6386d642e784489e460bcddf36709da22715ca69646d173987",
+    "analysis/phase7h2-organic-hero-combat/contract_replacements.py": "9c84538a563e25df79aeda1cf93cabf1f67857cdaef0fbe6e11ce54616be1703",
+    "analysis/phase7h2-organic-hero-combat/database-after-live-1.json": "7e19bfa00f17a6d010898590c0a45e2abc116d2eb35f90621edf251ce7968c52",
+    "analysis/phase7h2-organic-hero-combat/database-after-live-4.json": "81a8c7333e50be328911e0a63c3ce487f943a28643a1c9b19642af47865113d9",
+    "analysis/phase7h2-organic-hero-combat/database-before-live.json": "d2b4e0d93896778e3b5d53d0b57d736392e5f08f2ee87c816e102fe5ea9cf5c2",
+    "analysis/phase7h2-organic-hero-combat/environment_record.py": "3894fc5aa140afdf61ee517a76517a128c5c73c15e276573c49c5726632852b3",
+    "analysis/phase7h2-organic-hero-combat/ExportHeroCombat.java": "c3fc39ef25da990086bb2e0520f836539a34905cb9b339469234aaae31b3e970",
+    "analysis/phase7h2-organic-hero-combat/extract_combat_data.py": "58c15bcf5d864bc73eb1ebc4899e075fd20935c43b75abda4abb86aec22f1ddc",
+    "analysis/phase7h2-organic-hero-combat/freeze_scope.py": "395712f56d43f09be7818a68f18d71acf2eb96e104d5cce196ff590d9032891a",
+    "analysis/phase7h2-organic-hero-combat/golden_candidate_v1.json": "6a16aa905e9c4c61709537e713d2afaa5470a46721ae11e5f4b4ec908a263022",
+    "analysis/phase7h2-organic-hero-combat/golden_candidate_v2.json": "6a16aa905e9c4c61709537e713d2afaa5470a46721ae11e5f4b4ec908a263022",
+    "analysis/phase7h2-organic-hero-combat/golden_combat.py": "6f3c4e71163aed20716e639753b6ab97c769f01075772002fa8db793d4115cd9",
+    "analysis/phase7h2-organic-hero-combat/live/analyze_live.py": "7afc469b52c7a970ce6ad0c5fe47967d42f81d1b9d1bd98e40b44143bdc497dd",
+    "analysis/phase7h2-organic-hero-combat/live/client_observer.py": "e217ebc4a9a9793fe56a3783270421899a0ca6bf30023cb0f334b8b00a6f0495",
+    "analysis/phase7h2-organic-hero-combat/live/device_integrity-attempt-1.json": "f9b7e057f675de8d950c4403c1820b5f074d24435686b55179e999520e476204",
+    "analysis/phase7h2-organic-hero-combat/live/device_integrity-attempt-2.json": "b5038e5c9f4677c79a2c00231a9f9c6cd2b1a936a8c43b5a3e14f4dc51c48198",
+    "analysis/phase7h2-organic-hero-combat/live/device_integrity-attempt-3.json": "2b0eab076405db4c6b734b5d301a725a9bd5a18bacb6be0a0cebc6b002e85e2a",
+    "analysis/phase7h2-organic-hero-combat/live/device_integrity-attempt-4.json": "50ac826d08d55ff349ed3e68ab4553ce0171643bdacb2649d5f96ee4739eb928",
+    "analysis/phase7h2-organic-hero-combat/live/device_session.py": "ffc70d5b4a2d57ffdbf766c67542d1598723da8daa8359a9093414f19c5e8569",
+    "analysis/phase7h2-organic-hero-combat/live/guest_proofs.py": "dcca25289fa1c76d907f7e69e31a89ef8504c809b4a975382c1b89cb683e2743",
+    "analysis/phase7h2-organic-hero-combat/live/observer_hashes-attempt-1.json": "4c06ed5784b5d52b58a71ed8828e98f60feb9f54db51d2764df454092fb91371",
+    "analysis/phase7h2-organic-hero-combat/live/observer_hashes-attempt-2.json": "b6d344fa0523737ef0caaccbcc9d5111170e3041d5c8e479865c9736f0bdffbf",
+    "analysis/phase7h2-organic-hero-combat/live/observer_hashes-attempt-3.json": "a1cae77f48d155b6b82ccc483f89a9c5db928d06c3fe315232d335542912db40",
+    "analysis/phase7h2-organic-hero-combat/live/observer_hashes.json": "6e6d872ed2088f1c7897f1738f1253f8d50a84b959e0fa3caa61303c15917ce2",
+    "analysis/phase7h2-organic-hero-combat/live/provenance-attempt-4.json": "cb46aa9689079f844234e0653a85b5ab86648c5a6e7833a4321440450eb57400",
+    "analysis/phase7h2-organic-hero-combat/live/setup-failure-attempt-2.json": "06c0a9f1b31e2276ce9c369d07e0a4e0d864474032fd980e17f822968d0149e1",
+    "analysis/phase7h2-organic-hero-combat/live/setup-failure-attempt-3.json": "23fbb82250a90a37f49967149423d103edfbddb8c3ffa4b7d593d56274ccfcf1",
+    "analysis/phase7h2-organic-hero-combat/live/tooling_origin.json": "0eae6971aeabef8ffe66b3298436770a54d7e31a31904d7640f2f5fc69bebb92",
+    "analysis/phase7h2-organic-hero-combat/live/ui.py": "4885073aa8d37b5a20292eb3f4c636ed7e4ab5f02f41b51a82594e9c267a7546",
+    "analysis/phase7h2-organic-hero-combat/live/verified-attempt-1.json": "f055a04db9fbe7dbee6e211c889918defc0afb11b2b8b8e6cc1ef75cf53a1e7c",
+    "analysis/phase7h2-organic-hero-combat/live/verified-attempt-4.json": "221839e095df12507503a1ab4c1c2981d8dd3e54091b921c9fe1304cfef21b6f",
+    "analysis/phase7h2-organic-hero-combat/live/visual-attempt-4.json": "a18e1faa0aca19b14ebd2dc3c38acfb3d2a45f32fbe043431fe4e795446a79a8",
+    "analysis/phase7h2-organic-hero-combat/native_binding.json": "7176e0118f654fd9739a393249cddc4b4798fb9aa11249ba94a6e804bc43d199",
+    "analysis/phase7h2-organic-hero-combat/native_binding.py": "8b577fafd9a211dafa341aed1a57df69c538bc5a0742720e51b0a9381a466d2b",
+    "analysis/phase7h2-organic-hero-combat/native_record.py": "99c63e6d06464077aa3a518ef31ddbbfa2615f6376f77ff9e4b8a3b3b83f9cf4",
+    "analysis/phase7h2-organic-hero-combat/native_verified.json": "f8cf9de260ae5cf0ed5f7cc68d4fcec66f51e7c49569873d6c42db1f6e3b9ed9",
+    "analysis/phase7h2-organic-hero-combat/owner_approval.json": "ab905b86717869741d5277d43fa9600a9d8f1f17e2a45ae3adad8c43c2a72350",
+    "analysis/phase7h2-organic-hero-combat/pin_implementation.py": "a7c92c7bd88eda86765d71ad13907ced5f6a2f3faa77916e98ce9d8464931b62",
+    "analysis/phase7h2-organic-hero-combat/pin_supersession.json": "e1ac7769f983ac196569d216ac7a8a79e5644c69f56acf4cc8c1a3df6b829a83",
+    "analysis/phase7h2-organic-hero-combat/prepare_live_tools.py": "5b25044114f2515c4c80187cc60f144ffb48525f3831a6158143ec6293172e89",
+    "analysis/phase7h2-organic-hero-combat/prepare_review.py": "14ae4dca42c34f748118a4dc7822ee099869d87851f06f5a4d11685d06666fdd",
+    "analysis/phase7h2-organic-hero-combat/publication_audit.py": "3e2cab6fd204b9e305b07d5dd4ef8ffe5d5dd3a7b6ff5d659585fceadd6b9067",
+    "analysis/phase7h2-organic-hero-combat/run_live.py": "b5804d62f83478f6d693d8ce7175240768ddfa5c98fc310873ee2a6baac8732c",
+    "analysis/phase7h2-organic-hero-combat/run_tests.py": "d0659e266c293868e3ae2261494da1e5284392e78421f91fd4c69e2e87e27b9d",
+    "analysis/phase7h2-organic-hero-combat/run_tests_approved.py": "144369da1641306fe3b24a9f956404a4104b716e8f61a3c26b7f193d94f53ab1",
+    "analysis/phase7h2-organic-hero-combat/scope_freeze.json": "10abaad336a561b26abd56f74d60f50c7bc41cb8121e23b7bb76fb2fab3f24a1",
+    "analysis/phase7h2-organic-hero-combat/source_hashes.json": "872f9d174392121a58fa992c66abcb493d5a3f92bb4aefbddfd589d45f06fedd",
+    "server/combat_gateway/attack_input.py": "40184075e1ee86ea4530b6aa67efdb593b45687ec943b880459d24172609b70c",
+    "server/combat_gateway/basic_attack.py": "357720637510820c3ad4014b55dd62ab00ad06b60aa8fa88388138c00aa56ce6",
+    "server/combat_gateway/combat_damage.py": "8cffc3590a2d6cfb895ec3ff8687b1b7476828b4b6c7ec1cc2aefc6527535e1e",
+    "server/combat_gateway/gameplay_start.py": "611d0dcab9e61543cd5ac68c1fae27d652df440e9a6da4adcb937395da15e86c",
+    "server/combat_gateway/hero_combat_data.json": "e777af653d1d870abaa683c14d95ba0c124693d19c0047949f43b3150be38694",
+    "server/combat_gateway/match_runtime.py": "8f7b65ff71aea0f8534514ef6343ea6a059cb60e1e97a2823f1a95722b113179",
+    "server/combat_gateway/README.md": "edabee8fa5b132bcede931f552172b6922747179416a48fd4391ea833f607a2e",
+    "server/combat_gateway/tests/test_phase7h2_hero_combat.py": "e829506ddaa8566900ef760fc354cf8e78f09c5760a3d6c6f2a5e71f3635ccf7"
+  }
+}

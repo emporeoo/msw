@@ -1,0 +1,49 @@
+{
+  "phase": "7H-2",
+  "label": "full-2",
+  "timestamp_utc": "2026-10-18T11:53:15.848003+00:00",
+  "runner_sha256": "e75ada5042a5fe22e9d81f806a4e3f242c4445fd652121a7836e3bd6a2608c61",
+  "implementation_pins_sha256": "471f7f80d9a6e9a5c6910d29b9ea36310293bf81fc9e6257c9d7939b7ff731c5",
+  "discovered_tests": 681,
+  "tests_run": 681,
+  "successful_tests": 675,
+  "passed": false,
+  "failures": [
+    "server.combat_gateway.tests.test_phase7f2_attack.TargetTests.test_secondary_enemy_rejected_before_any_cast_effect",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_assist_in_window_is_refused_before_settlement",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_nearby_ally_is_refused_before_settlement",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_repeat_hero_kill_is_refused_before_settlement",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_scheduled_repeat_hero_kill_is_recorded_as_rejected"
+  ],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit"
+  ],
+  "unexpected_successes": [],
+  "excluded_tests": [],
+  "superseded_tests": [],
+  "owner_contract_approval": "pending",
+  "coverage_complete": true,
+  "protected_historical_paths": 1542,
+  "golden": {
+    "sha256": "09e26578964e7a2089ba39d7f76a56b39dedbc39eaea26ed9160d20ea5364f4b",
+    "scenarios": 3,
+    "frames": {
+      "hero_kill_then_over_freeze": 25,
+      "level_one_solo_hero_kill": 18,
+      "level_three_solo_hero_kill": 17
+    },
+    "sealed_7g2b": {
+      "frames": 1427,
+      "historical_seal_sha256": "a7b6c4e06c0d3b2317b6e866dd6dbbe9d934bd1e27a3ba5062b6a4641f60218c",
+      "scenarios": 15,
+      "sha256": "2df0c2dbc059ae731c0ca0e8482d99383d0d601522a09dcfaecd6ecdec497689"
+    }
+  },
+  "golden_error": null,
+  "clock_cleanup": [],
+  "postgresql_tests_included": true,
+  "real_postgresql_verified": true,
+  "persisted": false
+}
