@@ -30,8 +30,20 @@ manually accepted the policy prompts. See the
 subset. R1 repaired paired match-end teardown when one peer's hall loop has exited
 (source/tests tier). 7G-2 has not started.
 
-**Next action:** owner decision on committing and pushing 7G-1, then 7G-2 scoping and
-implementation as a new milestone. Nothing is staged, committed or pushed.
+7G-1 is committed and pushed at `4e78ff3`.
+
+**7G-2 scoping is written, and 7G-2 has not started**
+([SCOPING](analysis/phase7g2-scheduler-economy/SCOPING.md)). It recommends a split:
+
+- **7G-2A:** one match-owned `MatchRuntime` scheduler, behaviour-preserving,
+  plus F2 send isolation;
+- **7G-2B:** passive gold/EXP, level-up and regen.
+
+Salary starts at 39 s and reaches level 2 at 89 s, so 7G-2B must generalize the
+7F level-1 attack/reward guards.
+
+**Next action:** the owner decides on the 7G-2 scoping and the split. Nothing is staged,
+committed or pushed.
 
 Latest full suite: **499 run, 498 pass, one intentional N1 expected failure**;
 374 combat, 106 dev, 19 real PostgreSQL (`tests-r1-closure.json`). 34 new server tests

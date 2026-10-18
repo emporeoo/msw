@@ -100,7 +100,16 @@ applied. Paired voting/teardown remain source/test tier; no progression or settl
 was added. The production 180 s combat capture boundary is carried. See its
 [report](analysis/phase7g1-match-end/REPORT.md) and
 [source-path correction](analysis/phase7g1-match-end/notification_order.md).
-**7G-2 is next**, after the owner's 7G-1 commit decision, as a new milestone.
+7G-1 is committed and pushed at `4e78ff3`.
+
+**7G-2 is next and has not started.** Its
+[scoping](analysis/phase7g2-scheduler-economy/SCOPING.md) proposes a split, which
+needs an owner decision:
+
+- **7G-2A:** a match-owned scheduler that changes no behaviour, plus send isolation.
+- **7G-2B:** passive gold/EXP, level-up and regen.
+
+The unit-level timer moves to 7I-1/7L. The hook registry moves to its first consumer.
 
 The master scope sequences later runtime/economy, hero lifecycle, shared attacks
 and towers, base victory, waves/native movement, hero kit, jungle, bounded bots

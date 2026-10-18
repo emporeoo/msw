@@ -1,0 +1,339 @@
+{
+ "status": "scoping record, not implementation data; derived by AST literal reading (analysis/phase7c7-pre228-startup/extract_pregame_data.py table()); recovered code never imported or executed",
+ "map": {
+  "name": "pvp_5v5_match_pre_com",
+  "rule_id": "sync_5v5_basic_com",
+  "combat_vx": 1,
+  "combat_vx_time": 8000,
+  "exp_key_list": null
+ },
+ "rule_chain": [
+  "sync_5v5_basic_com",
+  "sync_1v1",
+  "editor"
+ ],
+ "rule_salary_keys": {
+  "salary_gold": null,
+  "salary_exp": null,
+  "init_lv": null,
+  "gaming_settlement_salary": null,
+  "resolved_defaults": {
+   "gold_row": 1,
+   "exp_row": 2,
+   "init_lv": 1,
+   "gaming_settlement_salary": true
+  }
+ },
+ "map_salary_rows": {
+  "1": {
+   "init_val": 300,
+   "source_type": "gold",
+   "time_point": [
+    30,
+    480
+   ],
+   "val_per_sec": [
+    3,
+    4
+   ]
+  },
+  "2": {
+   "init_val": 0,
+   "source_type": "exp",
+   "time_point": [
+    30,
+    60,
+    240,
+    360,
+    600
+   ],
+   "val_per_sec": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ },
+ "change_points_ms": {
+  "gold": [
+   38000,
+   480000
+  ],
+  "exp": [
+   38000,
+   60000,
+   240000,
+   360000,
+   600000
+  ],
+  "rule": "time_point*1000; first point += combat_vx_time because combat_vx == COMBAT_5V5_VX (1); switch when total_tick > point; one point per 1000 ms phase call"
+ },
+ "exp_per_lv": {
+  "1": 180,
+  "2": 290,
+  "3": 400,
+  "4": 510,
+  "5": 620,
+  "6": 730,
+  "7": 840,
+  "8": 950,
+  "9": 1060,
+  "10": 1170,
+  "11": 1280,
+  "12": 1390,
+  "13": 1500,
+  "14": 1610,
+  "15": 1720,
+  "16": 1830,
+  "17": 1940,
+  "18": 2050
+ },
+ "unit_max_level": 18,
+ "heroes": {
+  "1001": {
+   "name": "美国队长",
+   "res_type": 0,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 100.0,
+    "atk_speed": 0.65,
+    "atk_speed_pct": 0.54,
+    "health_regen": 27.0,
+    "mana_regen": 18.0,
+    "max_health": 2140.0,
+    "max_mana": 330.0,
+    "mgc_resist": 79.0,
+    "phy_armor": 79.0,
+    "scale": 1.0,
+    "speed": 36.0,
+    "turn_speed": 21.0
+   },
+   "lv": {
+    "atk_damage": "lambda level: 9 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "atk_speed_pct": "lambda level: 0.01 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "health_regen": "lambda level: 2.4 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "mana_regen": "lambda level: 0.6 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "max_health": "lambda level: 254 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "max_mana": "lambda level: 45 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "mgc_resist": "lambda level: 6 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "phy_armor": "lambda level: 13 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "spell_slots": {
+    "atk1": 100101,
+    "spl1": 100111,
+    "spl2": 100121,
+    "spl3": null,
+    "spl4": 100131,
+    "splp": 100151
+   },
+   "spell_max_lv": [
+    7,
+    7,
+    0,
+    4
+   ]
+  },
+  "1002": {
+   "name": "钢铁侠",
+   "res_type": 1,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 103.0,
+    "atk_speed": 0.6,
+    "atk_speed_pct": 0.67,
+    "health_regen": 26.0,
+    "mana_regen": 20.0,
+    "max_health": 2058.0,
+    "max_mana": 360.0,
+    "mgc_resist": 75.0,
+    "phy_armor": 70.0,
+    "scale": 1.0,
+    "speed": 34.5,
+    "turn_speed": 21.0
+   },
+   "lv": {
+    "atk_damage": "lambda level: 9 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "atk_speed_pct": "lambda level: 0.003 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "health_regen": "lambda level: 2.2 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "mana_regen": "lambda level: 0.8 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "max_health": "lambda level: 212 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "max_mana": "lambda level: 50 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "mgc_resist": "lambda level: 6 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "phy_armor": "lambda level: 10.75 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "spell_slots": {
+    "atk1": 1002101,
+    "spl1": 1002111,
+    "spl2": 1002131,
+    "spl3": null,
+    "spl4": 1002141,
+    "splp": 1002151
+   },
+   "spell_max_lv": [
+    7,
+    7,
+    0,
+    4
+   ]
+  },
+  "1004": {
+   "name": "鹰眼",
+   "res_type": 1,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 93.0,
+    "atk_speed": 0.8,
+    "atk_speed_pct": 0.25,
+    "health_regen": 26.0,
+    "mana_regen": 15.0,
+    "max_health": 2056.0,
+    "max_mana": 300.0,
+    "mgc_resist": 75.0,
+    "phy_armor": 66.0,
+    "scale": 1.0,
+    "speed": 34.0,
+    "turn_speed": 21.0
+   },
+   "lv": {
+    "atk_damage": "lambda level: 10.5 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "atk_speed_pct": "lambda level: 0.018 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "health_regen": "lambda level: 2.4 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "mana_regen": "lambda level: 0.6 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "max_health": "lambda level: 222 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "max_mana": "lambda level: 36 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "mgc_resist": "lambda level: 6 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "phy_armor": "lambda level: 11.5 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "spell_slots": {
+    "atk1": 100401,
+    "spl1": 100411,
+    "spl2": 100431,
+    "spl3": null,
+    "spl4": 100441,
+    "splp": 100451
+   },
+   "spell_max_lv": [
+    7,
+    7,
+    0,
+    4
+   ]
+  },
+  "1018": {
+   "name": "斗篷与匕首",
+   "res_type": 1,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 101.0,
+    "atk_speed": 0.6,
+    "atk_speed_pct": 0.67,
+    "health_regen": 26.0,
+    "mana_regen": 20.0,
+    "max_health": 2148.0,
+    "max_mana": 360.0,
+    "mgc_resist": 75.0,
+    "phy_armor": 73.0,
+    "scale": 1.0,
+    "speed": 35.0,
+    "turn_speed": 21.0
+   },
+   "lv": {
+    "atk_damage": "lambda level: 7 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "atk_speed_pct": "lambda level: 0.003 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "health_regen": "lambda level: 2.2 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "mana_regen": "lambda level: 0.8 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "max_health": "lambda level: 236 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "max_mana": "lambda level: 50 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "mgc_resist": "lambda level: 6 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "phy_armor": "lambda level: 9.25 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "spell_slots": {
+    "atk1": 101801,
+    "spl1": 101811,
+    "spl2": 101821,
+    "spl3": 101831,
+    "spl4": 101841,
+    "splp": 101851
+   },
+   "spell_max_lv": [
+    5,
+    5,
+    5,
+    3
+   ]
+  },
+  "1013": {
+   "name": "快银",
+   "res_type": 2,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 110.0,
+    "atk_speed": 0.72,
+    "atk_speed_pct": 0.54,
+    "health_regen": 27.0,
+    "mana_regen": 18.0,
+    "max_health": 2089.0,
+    "max_mana": 330.0,
+    "max_res": 200.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 79.0,
+    "res_regen": 50.0,
+    "scale": 1.0,
+    "speed": 36.0,
+    "turn_speed": 21.0
+   },
+   "lv": {
+    "atk_damage": "lambda level: 10 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "atk_speed_pct": "lambda level: 0.01 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "health_regen": "lambda level: 2.6 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "mana_regen": "lambda level: 0.6 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "max_health": "lambda level: 238 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "max_mana": "lambda level: 45 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "mgc_resist": "lambda level: 6 * (0.7025 + 0.0175 * (2 * level - 3))",
+    "phy_armor": "lambda level: 13 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "spell_slots": {
+    "atk1": 101301,
+    "spl1": 101361,
+    "spl2": 101321,
+    "spl3": null,
+    "spl4": 101341,
+    "splp": 101351
+   },
+   "spell_max_lv": [
+    7,
+    7,
+    0,
+    4
+   ]
+  }
+ },
+ "timeline_15hz": {
+  "model": "project 15 Hz grid frame_index*1000//15; source accumulators (>= then reset to 0, no carry)",
+  "first_gold_and_exp_ms": 39000,
+  "gold_per_s_from_39000": 3,
+  "gold_per_s_from_481000": 4,
+  "exp_level2_ms": 89000,
+  "exp_level3_ms": 161000,
+  "gold_at_180000": 726,
+  "regen_500_3_first_fire_ms": 800,
+  "regen_period_ms": [
+   533,
+   534
+  ]
+ },
+ "opcodes": {
+  "NotifyTickTimeSync": 235,
+  "NotifyUnitHealth": 255,
+  "NotifyUnitMana": 256,
+  "NotifyUnitResource": 257,
+  "NotifyUnitExp": 258,
+  "NotifyCombineUnitMod": 261,
+  "NotifyUnitLevel": 262,
+  "NotifyAllUnitSalaryExp": 366,
+  "NotifySpellLvState": 92,
+  "NotifyUpgradeSpell": 124
+ }
+}
