@@ -1,0 +1,118 @@
+{
+ "baseline_pins": "analysis/phase7g2b-economy-leveling/closure/current_hashes_v4.json",
+ "baseline_pins_sha256": "46b1de1d59e0c0bfafa349051feeb1b68aa82a566c5885170d9ed1d3601a91e5",
+ "entries": {
+  "analysis/phase7h1-hero-death-respawn/SCOPING.md": {
+   "current_sha256": "bbccb46b89aba8b52f2fcdb0ad4e859f2c84c6c84e4de2c1c3c20c1d49502d39",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/extract_hero_death_data.py": {
+   "current_sha256": "78b53d95bae72e2d7148f7f0cd0eeb6beb1649be25f98945de5e8569a6b39725",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/freeze_scope.py": {
+   "current_sha256": "ac17918c221d8777b72b03fcc97e79fc188fe90c77a6da1342285fed7a1a2527",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/golden_candidate.json": {
+   "current_sha256": "09e26578964e7a2089ba39d7f76a56b39dedbc39eaea26ed9160d20ea5364f4b",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/golden_hero_death.py": {
+   "current_sha256": "aae10546d5635e71cc25529b5d0a469717364d908374c18cdbbb957e56286b43",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/hero_death_data.json": {
+   "current_sha256": "2bd7b1d9961411fbcca47b4031c0dfa7055016861d1d2ec08a0ef20c8f7c19c4",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/hero_death_oracle.py": {
+   "current_sha256": "cb2c480a172b4457d36253e6f95f128a5021645efda945b0ae9e6fe8a4684e48",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/live/analyze_live.py": {
+   "current_sha256": "f71a5526119bb270366f4116d7718ad3e116dadc15412eea9a9b57375d84aa17",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/live/client_observer.py": {
+   "current_sha256": "80725704a620ce3b9126f9b6fb2291530756cd788d4e4f46071c6749143d0372",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/live/device_session.py": {
+   "current_sha256": "792e0c48c50c01934351e5178222b6bdbbe98e32c689ca7b1ee3114b912dcb6d",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/live/guest_proofs.py": {
+   "current_sha256": "12c1dca416af83aef3a6bcec3da3b426083fc1433b24a37ad9528ce64ba7adbf",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/live/ui.py": {
+   "current_sha256": "e92edd4513bfa28cd99590283d591711293a24bf875cac0f441e375743026078",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/publication_audit.py": {
+   "current_sha256": "880694314cec1167195e6883648e239ff881be892fee4d22165928a8e8c11602",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/review/db_review.py": {
+   "current_sha256": "8305ff1e64b171607bb44ee397b79317332b21b19d0f4d5daae2b478d031aa82",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/run_live.py": {
+   "current_sha256": "ce2021a15b94cba4413d894bb7b7191afe9423e9d045bb0e333a34f4fb6b932d",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/scoping_frozen.json": {
+   "current_sha256": "64a83a97be3c2202ee0a209ee9db2b04c68e43607d7b6b2b1fb15b802659677e",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "analysis/phase7h1-hero-death-respawn/source_hashes.json": {
+   "current_sha256": "90b578c39b069f2176a168d71be87334ecd9af2c2585e7cfe9da408fe280ca29",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "server/combat_gateway/combat_damage.py": {
+   "current_sha256": "09f79c53a3f323b9f38ea46f724dd86930dd03fc694c4986c2721926d6e6f5c5",
+   "original_sha256": "37a62e48851969f60d999b2b65a08b9bfd8ce040c2cbd32f583b0c18f1778659",
+   "reason": "7H-1 hero victim entry point, hero death settlement, reborn registry and respawn"
+  },
+  "server/combat_gateway/hero_death_data.json": {
+   "current_sha256": "2bd7b1d9961411fbcca47b4031c0dfa7055016861d1d2ec08a0ef20c8f7c19c4",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "server/combat_gateway/hero_lifecycle.py": {
+   "current_sha256": "7d58392064182492d188fbd31fbe2c609a47ee81718a7495bf9ec7a5626d5306",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  },
+  "server/combat_gateway/match_runtime.py": {
+   "current_sha256": "dbe67306867d7357b054b08435036a452d5355b302805974c13ce1adb6e0613f",
+   "original_sha256": "1549ed925e82f57b04cbe66578ab1ca3bf7955058d57fb646662f5448e92714b",
+   "reason": "7H-1 runs the source UpdateFrame_UnitReborn countdown in the reserved 500_1 phase"
+  },
+  "server/combat_gateway/tests/test_phase7h1_hero_death.py": {
+   "current_sha256": "5054c1043e23acb19bd2d28418ea25c190c7de1d719e2383dfdcadc21c734cc6",
+   "original_sha256": null,
+   "reason": "new in 7H-1"
+  }
+ },
+ "note": "The 7G-2B pin file and every 7G-2B record stay byte-identical. This record states exactly which production bytes 7H-1 changed and why.",
+ "phase": "7H-1"
+}

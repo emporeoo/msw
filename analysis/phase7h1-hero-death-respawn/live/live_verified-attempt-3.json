@@ -1,0 +1,91 @@
+{
+  "label": "attempt-3",
+  "timestamp_utc": "2026-10-18T11:21:47.486587+00:00",
+  "passed": true,
+  "checks": {
+    "receiver_entries_equal_completions": true,
+    "sequence_exact": true,
+    "no_client_errors": true,
+    "damage_lethal": true,
+    "kill_exp": true,
+    "banner_events": true,
+    "banner_kda": true,
+    "gold_plus_260": true,
+    "victim_dead_after_248": true,
+    "countdown": true,
+    "client_countdown_started": true,
+    "delete_next_frame": true,
+    "reborn_within_one_phase": true,
+    "reborn_at_well": true,
+    "reborn_alive_full_health": true,
+    "server_final_alive_at_well": true,
+    "collision_masks_unchanged": true
+  },
+  "client_errors": {
+    "observer_errors": 0,
+    "tracebacks": 0,
+    "kill_banner_warnings": 0
+  },
+  "receiver": {
+    "entries": 18,
+    "completions": 18
+  },
+  "sequence": [
+    {
+      "opcode": 253,
+      "client_tick": 90717
+    },
+    {
+      "opcode": 258,
+      "client_tick": 90717
+    },
+    {
+      "opcode": 461,
+      "client_tick": 90717
+    },
+    {
+      "opcode": 248,
+      "client_tick": 90717
+    },
+    {
+      "opcode": 251,
+      "client_tick": 90717
+    },
+    {
+      "opcode": 249,
+      "client_tick": 90785
+    },
+    {
+      "opcode": 247,
+      "client_tick": 100309
+    }
+  ],
+  "server": {
+    "death_tick": 90733,
+    "victim_level": 2,
+    "gold": 260,
+    "exp": 58,
+    "reborn_ms": 10000,
+    "events": [
+      16,
+      31,
+      19
+    ],
+    "bounty_row": 0,
+    "first_blood": 60
+  },
+  "fire": {
+    "reason": "near_victim",
+    "distance": 237.48,
+    "tick": 86733
+  },
+  "visual": {
+    "kill_banner_on_screen": "see dead.png (First K.O.)",
+    "countdown_on_screen": "dead/dead-late/reborn.png HUD 9/5/0",
+    "victim_model_on_screen": false,
+    "note": "The victim stood ~237 units beyond the camera; the kill banner, score, kill counter and enemy respawn countdown are visible, the victim model and its death/reborn animation are not."
+  },
+  "controlled_instrumentation": true,
+  "organic_attack": false,
+  "persisted": false
+}

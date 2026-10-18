@@ -1,0 +1,47 @@
+{
+ "baseline": {
+  "branch": "main",
+  "head": "b59496d594e6dd1b64b60f744319bdb74b315097",
+  "note": "7G-2B owner-closed baseline; HEAD equals origin/main",
+  "origin_main": "b59496d594e6dd1b64b60f744319bdb74b315097",
+  "status_porcelain": ""
+ },
+ "decision": "GO",
+ "decision_reason": "bounded, source-derived, no accepted-test supersession, death and the full 8-10 s respawn fit inside the unchanged 180 s boundary",
+ "derived_data": {
+  "generator": "analysis/phase7h1-hero-death-respawn/extract_hero_death_data.py",
+  "generator_sha256": "a027fe02f2aadfed1159cd568e24c191ba8d32858a3bdb3ba7ffdadc2d23d1ec",
+  "path": "analysis/phase7h1-hero-death-respawn/hero_death_data.json",
+  "sha256": "8e5acaf51cf190935e95a05e866222423221118c5179d0d0f0d1d198a12ec41b"
+ },
+ "historical_seals_left_untouched": [
+  "analysis/phase7g2b-economy-leveling/closure/tests-closure-1.json",
+  "analysis/phase7g2b-economy-leveling/closure/tests-closure-2.json",
+  "analysis/phase7g2b-economy-leveling/continuation/golden-candidate.json",
+  "analysis/phase7g2a-match-runtime/checkpoints/prechange/traces.json"
+ ],
+ "independent_review": "not performed; Opus review is pending and is not claimed",
+ "kind": "frozen pre-implementation scoping decision and evidence record",
+ "persisted": false,
+ "phase": "7H-1",
+ "pre_change_production_hashes": {
+  "server/combat_gateway/basic_attack.py": "1e7f2ff17218bbd3def40be0a513ef4e75abd9862c02ef1f89d501a27a9c2fcd",
+  "server/combat_gateway/combat_damage.py": "37a62e48851969f60d999b2b65a08b9bfd8ce040c2cbd32f583b0c18f1778659",
+  "server/combat_gateway/damage_data.json": "d7b7bff15b10be7b67e388226592bb7abcd8c263fba71c25003acfe907410340",
+  "server/combat_gateway/economy_data.json": "668f0d445085fdaf00ff47ca0c119da4373c2aeb562f16b2e003703be1d87a80",
+  "server/combat_gateway/match_economy.py": "4387f0cfcd2bd8f844cbfcb30b17cc1f223b2b2b00295bf0b1affd5043124337",
+  "server/combat_gateway/match_runtime.py": "1549ed925e82f57b04cbe66578ab1ca3bf7955058d57fb646662f5448e92714b",
+  "server/combat_gateway/startup_data.json": "e0d8ed98c7d3122761ffedb0fe9a12085092e3863a989edc9bb8b174cea6436a"
+ },
+ "recovered_source_hashes": {
+  "entries": 23,
+  "path": "analysis/phase7h1-hero-death-respawn/source_hashes.json",
+  "sha256": "90b578c39b069f2176a168d71be87334ecd9af2c2585e7cfe9da408fe280ca29"
+ },
+ "scoper": "DeepSeek (sole primary scoper and implementer)",
+ "scoping": {
+  "path": "analysis/phase7h1-hero-death-respawn/SCOPING.md",
+  "sha256": "bbccb46b89aba8b52f2fcdb0ad4e859f2c84c6c84e4de2c1c3c20c1d49502d39"
+ },
+ "timestamp_utc": "2026-10-18T08:58:05.701874+00:00"
+}

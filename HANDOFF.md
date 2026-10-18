@@ -89,9 +89,30 @@ retained. Raw `hall_exit=1` is preserved: the old runner's success whitelist omi
 the actual planned guest/gameplay stop reasons; detailed checks establish the
 bounded result. No production whitelist was changed.
 
-**Immediate next action: owner commit/push of 7G-2B** using the reviewed path list
-and commands in [closure/COMMIT.md](analysis/phase7g2b-economy-leveling/closure/COMMIT.md).
-No agent stage, commit or push. The next phase is not started until the owner scopes it.
+**Phase 7H-1 (hero death, hero-kill rewards and respawn) is BOUNDED-COMPLETE after
+independent review and an owner re-scope; it awaits the owner's commit.** Evidence:
+[SCOPING](analysis/phase7h1-hero-death-respawn/SCOPING.md) +
+[addendum](analysis/phase7h1-hero-death-respawn/SCOPING_ADDENDUM.md),
+[REPORT](analysis/phase7h1-hero-death-respawn/REPORT.md),
+[limits](analysis/phase7h1-hero-death-respawn/unresolved.md),
+[FINAL_REVIEW](analysis/phase7h1-hero-death-respawn/FINAL_REVIEW.md).
+
+**CONFIRMED source/test/live:** a real enemy computer hero is killed by a controlled type-7
+event through the authoritative damage path (fail-closed matrix; one solo first-blood kill
+per match; no assists). The original client received 253 → 258 → 461 → 248 → 251 → 249 →
+247 with zero errors: kill banner `[FIRST_BLOOD, SINGLE_KILL, FACTION_FIRST_BLOOD]`, +260
+gold, kill EXP from the victim's level at death, source countdown (10 000 ms at level 2),
+and reborn at the well with full health. A kill in a salary frame settles before
+salary/235 (approved 7G-2B policy). The 15 sealed 7G-2B scenarios are byte-identical. Full
+suite `tests-review-closure.json`: 649 run / 648 pass / N1 only, no exclusions. Device
+restored byte-identically; retained database unchanged.
+
+**Limits:** the visual proof is partial (banner/score/countdown on screen, victim model
+off-screen). Organic hero attack, assists, repeat kills and the organic visual proof are
+the proposed 7H-2.
+
+**Immediate next action: owner commit of 7H-1** using
+[COMMIT.md](analysis/phase7h1-hero-death-respawn/COMMIT.md). No agent stage, commit or push.
 
 ## 2. What works in the bounded development flow
 
@@ -204,10 +225,11 @@ Detailed limits stay in the phase report and unresolved.md. No new native probe.
 - **Gateways:** hall 22104, combat 22105. Client/proof/gateway processes stopped;
   22104/22105/22114/22115/55432 free. The publication audit covers every proposed
   commit path, including the redacted proposal. Masters unmodified.
-- **Tests:** `.venv\Scripts\python.exe analysis/phase7g2b-economy-leveling/run_tests_closure.py review-new-label`.
+- **Tests:** `.venv\Scripts\python.exe analysis/phase7h1-hero-death-respawn/run_tests.py <label>`.
   Start PostgreSQL first, retain its initial running/stopped state afterwards. Use a
-  label for reruns. Do not run an older phase runner (including `run_tests_rescoped.py`).
-  Local-only prerequisites: [DEPENDENCIES](analysis/phase7g2b-economy-leveling/closure/DEPENDENCIES.md).
+  fresh label for reruns. The 7G-2B closure runner and every older phase runner are
+  superseded for acceptance but stay byte-identical as historical records; do not run
+  them. Local-only prerequisites: [DEPENDENCIES](analysis/phase7g2b-economy-leveling/closure/DEPENDENCIES.md).
 - [Hall operations](server/dev_gateway/README.md), [combat operations](server/combat_gateway/README.md).
 
 ## 6. Carried gates

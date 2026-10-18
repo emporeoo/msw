@@ -7,12 +7,31 @@ from pathlib import Path
 from threading import RLock
 
 from .building_entities import unit_ref
+from . import hero_lifecycle
 from .hero_attributes import HeroAttributes
 from .hero_select import notify_frame
 from .match_economy import DATA as ECONOMY
 from .match_economy import MatchEconomy
 
 DATA = json.loads(Path(__file__).with_name('damage_data.json').read_text())
+
+# Phase 7H-1 hero-death constants, all derived in ``hero_death_data.json``.
+HERO_CONSTANTS = hero_lifecycle.CONSTANTS
+HERO_UNIT_TYPE = HERO_CONSTANTS['unit_type_hero']
+STATUS_DIE = HERO_CONSTANTS['unit_status_die']
+STATUS_NORMAL = HERO_CONSTANTS['unit_status_normal']
+KILL_FIRST_BLOOD = HERO_CONSTANTS['kill_event']['FIRST_BLOOD']
+KILL_NORMAL = HERO_CONSTANTS['kill_event']['NORMAL_KILL']
+KILL_FACTION_WIPE_OUT = HERO_CONSTANTS['kill_event']['FACTION_WIPE_OUT']
+KILL_SINGLE = HERO_CONSTANTS['kill_event']['SINGLE_KILL']
+KILL_FACTION_FIRST_BLOOD = HERO_CONSTANTS['kill_event']['FACTION_FIRST_BLOOD']
+MAKE_DAMAGE_EFFECT_DURATION = HERO_CONSTANTS['make_damage_effect_duration']
+OP_REBORN = hero_lifecycle.opcode('NotifyUnitReborn')
+OP_DIE = hero_lifecycle.opcode('NotifyUnitDie')
+OP_DEL = hero_lifecycle.opcode('NotifyDelUnit')
+OP_REGISTER_REBORN = hero_lifecycle.opcode('NotifyRegisterUnitReborn')
+OP_KILL_HERO = hero_lifecycle.opcode('NotifyUIKillHeroEvent')
+RES_ENERGY = ECONOMY['constants']['res_types']['ENERGY']
 
 
 class UnsupportedCombat(ValueError):
@@ -68,6 +87,26 @@ class HeroState:
     spell_up_lv: dict = field(default_factory=dict)
     spell_need_upgrade: list = field(default_factory=list)
     modifiers: dict = field(default_factory=dict)
+    # Phase 7H-1 death, hero-kill reward and respawn state. Field names follow the
+    # recovered statistic component so the source formulas can be read against them.
+    last_damage_spell: int | None = None
+    immediate_source: int | None = None
+    death_tick: int | None = None
+    last_death_tick: int = 0
+    last_death_position: tuple | None = None
+    be_attacked: dict = field(default_factory=dict)
+    kill_count: int = 0
+    death_count: int = 0
+    assist_count: int = 0
+    cur_kill_count: int = 0
+    cur_death_count: int = 0
+    last_kill_count: int = 0
+    left_shangjin: float = 0
+    fake_dead: bool = False
+    invincible: bool = False
+    immune_damage: bool = False
+    immune_health_pct: float = 0
+    status: int = 2
 
 
 @dataclass
@@ -172,6 +211,7 @@ class CombatDamage:
         self.scheduled = []
         self.submitted = set()
         self.damage_batch = []
+        self.damage_health = {}
         self.death_queue = []
         self.death_drain_blocked = None
         self.pending_delete = []
@@ -185,6 +225,13 @@ class CombatDamage:
         self.is_no_die = False
         self.exp_soldier_pool = {1: 0, 2: 0}
         self.settlement_salary = True
+        # 7H-1 match-scoped hero-kill accounting and the ordered reborn registry.
+        self.is_first_blood = True
+        self.faction_first_blood = []
+        self.faction_kill_info = {1: 0, 2: 0}
+        self.faction_die_info = {1: 0, 2: 0}
+        self.reborn = {}
+        self.reborn_frames = 0
         self.attacks = BasicAttack(self)
 
     def _open(self):
@@ -341,7 +388,12 @@ class CombatDamage:
         real_reduce = 0
         if reduction > 0:
             victim.health = before - reduction
+            if isinstance(victim, HeroState):
+                # Source ``unitDie`` floors a hero at 0 HP; the soldier fixture keeps its
+                # accepted signed-overkill value, which its own tests pin.
+                victim.health = max(0.0, victim.health)
             real_reduce = max(0, max(before, 0) - max(victim.health, 0))
+            self.damage_health[victim.guid] = victim.health
             args = (damage_type, reduction, False, hit_flash, False, True)
             if victim.health == 0:
                 self.events.append(('NotifyDamage', notify_frame(unit_ref(attacker.guid),
@@ -351,7 +403,12 @@ class CombatDamage:
         attacker.damage_made += real_reduce
         victim.last_damage_spell = context.spell_id
         victim.immediate_source = attacker.guid
-        victim.exclusive_owner = attacker.guid
+        if isinstance(victim, HeroState):
+            # ``statisticTakeDamage`` records the assist window on the victim. A hero is
+            # never the project's summon-owned fixture, so ``exclusive_owner`` stays unset.
+            victim.be_attacked[attacker.guid] = self.tick
+        else:
+            victim.exclusive_owner = attacker.guid
         if victim.health <= 0:
             self.death_queue.append((attacker, victim, context))
         result = dict(applied=reduction > 0, health_before=before, health=victim.health,
@@ -378,21 +435,28 @@ class CombatDamage:
 
     def _flush_damage(self):
         if self.damage_batch:
-            health = [(self.target.guid, int(self.target.health))]
+            health = [(guid, int(value)) for guid, value in self.damage_health.items()]
             self.events.append(('NotifyDamageList', notify_frame(self.damage_batch, health, 252)))
             self.damage_batch = []
+        self.damage_health.clear()
 
     def _drain_deaths(self):
         queue, self.death_queue = self.death_queue, []
         for index, (attacker, victim, context) in enumerate(queue):
-            if self.game_over or victim.is_dead or victim.health > 0 or self.units.get(victim.guid) is not victim:
+            if self.game_over or victim.is_dead or victim.health > 0:
+                continue
+            hero_victim = isinstance(victim, HeroState)
+            if not hero_victim and self.units.get(victim.guid) is not victim:
                 continue
             try:
                 if (self.heroes.get(attacker.guid) is not attacker
                         or self.hero_identities.get(attacker.guid) != (
                             attacker.unit_id, attacker.actor_guid, attacker.faction)):
                     raise UnsupportedCombat('death attacker identity changed')
-                self._reward_state(attacker, victim, level_transition=True)
+                if hero_victim:
+                    self._hero_death_state(attacker, victim)
+                else:
+                    self._reward_state(attacker, victim, level_transition=True)
             except UnsupportedCombat as error:
                 self.death_queue = queue[index:]
                 if self.death_drain_blocked is None or self.death_drain_blocked['reason'] != str(error):
@@ -400,6 +464,9 @@ class CombatDamage:
                                                    rejected=True, retained=True)
                 return
             self.death_drain_blocked = None
+            if hero_victim:
+                self._settle_hero_death(attacker, victim, context)
+                continue
             attacker.gold += DATA['gold']
             attacker.total_gold += DATA['gold']
             attacker.cur_shangjin_gold += DATA['gold']
@@ -435,6 +502,241 @@ class CombatDamage:
             self.pending_delete.append(victim.guid)
         self.death_drain_blocked = None
 
+    # -- Phase 7H-1: hero victim, hero kill, reborn ---------------------------
+
+    def hero_victim(self, victim_guid):
+        """Resolve a registered hero victim for a controlled damage event."""
+        with self.lock:
+            self._open()
+            victim = self.heroes.get(victim_guid)
+            if victim is None:
+                raise UnsupportedCombat('unknown hero victim')
+            return victim
+
+    def apply_hero_damage(self, context, victim, base, *, damage_type=7):
+        """Source-shaped lethal/non-lethal damage against a real match hero.
+
+        This is the 7H-1 *entry point*, not a second damage pipeline: it validates the
+        hero victim, then reuses :meth:`_apply_health` and :meth:`_drain_deaths`, so the
+        death, reward, notification and reborn work all run in the accepted combat code.
+        The accepted soldier ``apply_direct_damage`` contract is untouched.
+        """
+        with self.lock:
+            self._open()
+            self._context(context)
+            if not isinstance(victim, HeroState) or self.heroes.get(victim.guid) is not victim:
+                raise UnsupportedCombat('missing, stale or cross-match hero victim')
+            if type(base) is not int or not 0 < base <= 2147483647 or damage_type != 7:
+                raise UnsupportedCombat('positive integral DIRECT_DAMAGE type 7 required')
+            if self.game_over or self.is_no_die:
+                return dict(applied=False, reason='game_over' if self.game_over else 'is_no_die')
+            if victim.is_dead or victim.health <= 0:
+                return dict(applied=False, reason='already_dead')
+            attacker = context.caster
+            if victim is attacker or victim.faction == attacker.faction:
+                raise UnsupportedCombat('same-faction hero kill unsupported')
+            if victim.invincible or victim.immune_damage:
+                return dict(applied=False, reason='invincible' if victim.invincible else 'immune_damage')
+            if attacker.in_different_space != victim.in_different_space:
+                return dict(applied=False, reason='different_space')
+            if attacker.layer != victim.layer:
+                raise UnsupportedCombat('cross-layer hero damage is unsupported')
+            if (type(victim.immune_health_pct) not in (int, float)
+                    or not math.isfinite(victim.immune_health_pct)
+                    or not 0 <= victim.immune_health_pct <= 1):
+                raise UnsupportedCombat('invalid immune_health_pct')
+            if victim.immune_health_pct:
+                raise UnsupportedCombat('hero immunity thresholds are unsupported')
+            if base >= victim.health:
+                # Decide the unsupported branches before any health mutation.
+                self._hero_death_state(attacker, victim)
+            return self._apply_health(context, victim, base, 7, False, True)
+
+    def schedule_hero_damage(self, event_id, due, context, victim, base):
+        """Queue one controlled hero damage event on the match clock."""
+        with self.lock:
+            self._open()
+            self._context(context)
+            if not isinstance(event_id, str) or not event_id or type(due) is not int or due < 0:
+                raise UnsupportedCombat('invalid controlled event identity or deadline')
+            if not isinstance(victim, HeroState) or self.heroes.get(victim.guid) is not victim:
+                raise UnsupportedCombat('missing, stale or cross-match hero victim')
+            if type(base) is not int or not 0 < base <= 2147483647:
+                raise UnsupportedCombat('positive integral DIRECT_DAMAGE type 7 required')
+            if event_id in self.submitted:
+                return False
+            self.scheduled.append((due, event_id, context, victim, base, {}))
+            self.submitted.add(event_id)
+            return True
+
+    def _hero_death_state(self, attacker, victim):
+        """Every precondition of the bounded hero-kill branch, before settlement."""
+        if not self.settlement_salary:
+            # Source ``_GetDeathRecord`` pays nothing without ``gaming_settlement_salary``.
+            raise UnsupportedCombat('unsupported reward state')
+        if (victim.fake_dead or victim.reward_proxy or victim.unit_type != HERO_UNIT_TYPE
+                or victim.exclusive_owner is not None or victim.in_different_space):
+            raise UnsupportedCombat('unsupported hero victim state')
+        if victim.level not in hero_lifecycle.REBORN_ROWS:
+            raise UnsupportedCombat('unsupported hero victim level')
+        if not attacker.attributes.matches(attacker):
+            raise UnsupportedCombat('caster attributes do not match the authoritative model')
+        if (not self.is_first_blood or attacker.cur_kill_count or victim.cur_kill_count
+                or victim.cur_death_count or victim.left_shangjin):
+            raise UnsupportedCombat('repeat hero kill unsupported')
+        window = self.tick - MAKE_DAMAGE_EFFECT_DURATION
+        for guid, tick in victim.be_attacked.items():
+            if guid != attacker.guid and tick >= window:
+                raise UnsupportedCombat('hero assist rewards unsupported')
+        for hero in self.heroes.values():
+            if (hero.guid != attacker.guid and hero.faction == attacker.faction
+                    and math.hypot(hero.x - victim.x, hero.z - victim.z)
+                    <= hero_lifecycle.ASSIST_DISTANCE):
+                raise UnsupportedCombat('multi-recipient hero reward unsupported')
+        if victim.guid in self.attacks.casts:
+            raise UnsupportedCombat('unsupported hero death cancellation')
+        if self.runtime is not None and victim.guid in self.runtime.lanes:
+            raise UnsupportedCombat('unsupported hero death cancellation')
+
+    def _kill_hero_event(self, attacker, victim):
+        """``RecordKillHeroCount`` event list for the bounded branch."""
+        events = []
+        if attacker is None or attacker is victim:
+            return events
+        # FIRST_BLOOD is the only reachable first event: ``_hero_death_state`` requires
+        # the match's first hero kill, so no combo or streak branch can apply here.
+        if self.is_first_blood:
+            self.is_first_blood = False
+            events.append(KILL_FIRST_BLOOD)
+        else:  # pragma: no cover - guarded by _hero_death_state
+            events.append(KILL_NORMAL)
+        if all(hero.is_dead for hero in self.heroes.values() if hero.faction == victim.faction):
+            events.append(KILL_FACTION_WIPE_OUT)
+        # The bounded branch has no hero assist, so the source ``for ... else`` always
+        # appends SINGLE_KILL; FACTION_FIRST_BLOOD marks the faction's first hero kill.
+        events.append(KILL_SINGLE)
+        if attacker.faction not in self.faction_first_blood:
+            self.faction_first_blood.append(attacker.faction)
+            events.append(KILL_FACTION_FIRST_BLOOD)
+        return events
+
+    def _settle_hero_death(self, attacker, victim, context):
+        """``KillUnit``'s hero branch after the preconditions passed."""
+        cost = hero_lifecycle.cost_shangjin(victim)
+        gold_kill_ratio, exp_kill_ratio, _ = hero_lifecycle.share_ratios(0)
+        first_blood = hero_lifecycle.FIRST_BLOOD_GOLD if self.is_first_blood else 0
+        gold = int(cost['gold'] * gold_kill_ratio) + first_blood
+        # ``__HeroAddGold``: gold is applied before the EXP grant.
+        attacker.gold += gold
+        attacker.total_gold += gold
+        weight = hero_lifecycle.kill_weight(0)
+        ratio = hero_lifecycle.level_diff_exp_ratio(attacker.level, victim.level)
+        exp = int(hero_lifecycle.kill_exp(victim.level) * ratio * exp_kill_ratio
+                  + max(victim.total_exp - attacker.total_exp, 0) * weight)
+        self.economy.add_unit_exp(attacker, exp)
+        gold_infos = {str(attacker.guid).encode(): ((attacker.gold, attacker.total_gold), gold)}
+        exp_infos = {str(attacker.guid).encode(): attacker.exp}
+        # ``unitDie`` then ``unitReleaseForDeath``.
+        victim.health = 0
+        victim.is_dead = True
+        victim.death_tick = self.tick
+        victim.last_death_tick = self.tick
+        victim.last_death_position = (victim.x, victim.z)
+        victim.status = STATUS_DIE
+        removed = self.mapper_units.pop(victim.guid, None) is not None
+        # ``RecordKillHeroCount`` / ``statisticBeKilled`` / ``statisticKillUnit``.
+        self.faction_die_info[victim.faction] = self.faction_die_info.get(victim.faction, 0) + 1
+        self.faction_kill_info[attacker.faction] = self.faction_kill_info.get(attacker.faction, 0) + 1
+        victim.last_kill_count = victim.cur_kill_count
+        victim.cur_kill_count = 0
+        victim.death_count += 1
+        victim.cur_death_count += 1
+        victim.cur_shangjin_gold = 0
+        victim.cur_enemy_shangjin_gold = 0
+        attacker.kill_count += 1
+        attacker.cur_kill_count += 1
+        attacker.cur_death_count = 0
+        attacker.kill_any_unit_cnt += 1
+        events = self._kill_hero_event(attacker, victim)
+        data = {}
+        if events:
+            data['event'] = events
+        for guid, hero in self.heroes.items():
+            data[str(guid)] = (hero.kill_count, hero.death_count, hero.assist_count)
+        data['vs'] = dict(self.faction_kill_info)
+        data['gold_obtain_info'] = gold_infos
+        data['cur_kill_count'] = attacker.cur_kill_count
+        data['victim_cur_death_count'] = victim.cur_death_count
+        data['victim_left_shangjin'] = victim.left_shangjin
+        self.events.append(('NotifyUIKillHeroEvent', notify_frame(
+            attacker.guid, victim.guid, [], data, OP_KILL_HERO)))
+        is_shutdown = victim.last_kill_count >= 3
+        self.events.append(('NotifyUnitDie', notify_frame(unit_ref(attacker.guid),
+            unit_ref(victim.guid), False, gold_infos, exp_infos, True, False, False,
+            is_shutdown, OP_DIE)))
+        self._register_reborn(victim)
+        self.deaths.append(dict(victim_kind='hero', attacker=attacker.guid,
+            immediate_source=victim.immediate_source, victim=victim.guid, assists=[],
+            gold=gold, exp=exp, exp_ratio=ratio, kill_exp=hero_lifecycle.kill_exp(victim.level),
+            first_blood=first_blood, bounty_row=cost['row_index'], bounty_kind=cost['row_kind'],
+            farm_bonus=cost['farm_bonus'], left_shangjin=victim.left_shangjin,
+            events=events, spell_id=context.spell_id, tick=self.tick,
+            level=victim.level, reborn_ms=self.reborn.get(victim.guid),
+            stopped_movement=True, mapper_removed=removed, transient_state_cleared=True))
+        # ``yield 1``: the 249 for a dead hero is emitted on the next frame, exactly as
+        # the source does. The server keeps the entity in the reborn registry.
+        self.pending_delete.append(victim.guid)
+
+    def _register_reborn(self, victim):
+        """``_DeathRegisterReborn`` + 251 ``NotifyRegisterUnitReborn``."""
+        left = hero_lifecycle.reborn_time_ms(victim.level, self.tick)
+        self.reborn[victim.guid] = left
+        self.events.append(('NotifyRegisterUnitReborn', notify_frame(
+            unit_ref(victim.guid), left, OP_REGISTER_REBORN)))
+
+    def reborn_phase(self, delta):
+        """``UpdateFrame_UnitReborn`` for one 500 ms phase."""
+        with self.lock:
+            self._open()
+            if self.game_over or not self.reborn:
+                return []
+            if type(delta) is not int or delta < 0:
+                raise UnsupportedCombat('invalid reborn delta')
+            self.reborn_frames += 1
+            due = []
+            for guid in list(self.reborn):
+                self.reborn[guid] -= delta
+                if self.reborn[guid] <= 0:
+                    due.append(guid)
+            for guid in sorted(due):
+                self._reborn_unit(guid)
+            return sorted(due)
+
+    def _reborn_unit(self, guid):
+        """``RebornUnit`` for the bounded faction-well respawn."""
+        victim = self.heroes.get(guid)
+        if victim is None:
+            self.reborn.pop(guid, None)
+            return
+        # ``statisticOnReborn``.
+        victim.be_attacked.clear()
+        # ``unitInitForBorn``.
+        victim.health = victim.max_health
+        victim.mana = victim.max_mana
+        if victim.res_type == RES_ENERGY:
+            victim.resource = victim.max_res
+        victim.is_dead = False
+        victim.status = STATUS_NORMAL
+        victim.orientation = 0.0
+        x, z = hero_lifecycle.well_position(victim.faction)
+        victim.x, victim.z = x, z
+        victim.layer = 0
+        self.reborn.pop(guid, None)
+        # ``unitInitForMapper(pos_x, pos_z, 0.0, is_computer)`` has no project counterpart:
+        # computer heroes are not registered in the mapper unit map.
+        self.events.append(('NotifyUnitReborn', notify_frame(unit_ref(guid), x, z, True,
+            [True, True], {'is_dead': False, 'fake_dead': False}, victim.health, OP_REBORN)))
+
     def advance(self, now, positions=(), *, delta_ms=None):
         with self.lock:
             self._open()
@@ -455,7 +757,7 @@ class CombatDamage:
                     hero.layer = record.get('layer', hero.layer)
             pending, self.pending_delete = self.pending_delete, []
             for guid in pending:
-                self.events.append(('NotifyDelUnit', notify_frame(unit_ref(guid), 249)))
+                self.events.append(('NotifyDelUnit', notify_frame(unit_ref(guid), OP_DEL)))
                 self.units.pop(guid, None)
             work, self.scheduled = self.scheduled, []
             for due, event_id, context, victim, base, options in sorted(work, key=lambda row: row[0]):
@@ -463,7 +765,10 @@ class CombatDamage:
                     self.scheduled.append((due, event_id, context, victim, base, options))
                     continue
                 try:
-                    result = self.apply_direct_damage(context, victim, base, **options)
+                    if isinstance(victim, HeroState):
+                        result = self.apply_hero_damage(context, victim, base, **options)
+                    else:
+                        result = self.apply_direct_damage(context, victim, base, **options)
                 except UnsupportedCombat as error:
                     result = dict(applied=False, reason=str(error), rejected=True)
                 self.results.append(dict(event_id=event_id, **result))
@@ -509,6 +814,11 @@ class CombatDamage:
                 results=deepcopy(self.results), deaths=deepcopy(self.deaths),
                 event_count=len(self.events), pending_delete=list(self.pending_delete),
                 pending_deaths=len(self.death_queue), death_drain_blocked=deepcopy(self.death_drain_blocked),
+                reborn=dict(self.reborn), reborn_frames=self.reborn_frames,
+                is_first_blood=self.is_first_blood,
+                faction_first_blood=list(self.faction_first_blood),
+                faction_kill_info=dict(self.faction_kill_info),
+                faction_die_info=dict(self.faction_die_info),
                 attacks=self.attacks.snapshot(),
                 closed=self.closed, persisted=False)
 
@@ -533,10 +843,17 @@ class CombatDamage:
             self.scheduled.clear()
             self.submitted.clear()
             self.damage_batch.clear()
+            self.damage_health.clear()
             self.death_queue.clear()
             self.death_drain_blocked = None
             self.pending_delete.clear()
             self.results.clear()
             self.deaths.clear()
             self.exp_soldier_pool.clear()
+            self.reborn.clear()
+            self.reborn_frames = 0
+            self.is_first_blood = True
+            self.faction_first_blood = []
+            self.faction_kill_info = {1: 0, 2: 0}
+            self.faction_die_info = {1: 0, 2: 0}
             self.target = None

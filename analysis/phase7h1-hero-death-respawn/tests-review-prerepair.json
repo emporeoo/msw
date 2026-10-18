@@ -1,0 +1,76 @@
+{
+  "phase": "7H-1",
+  "label": "review-prerepair",
+  "timestamp_utc": "2026-10-18T09:57:56.209754+00:00",
+  "tests_run": 646,
+  "successful_tests": 645,
+  "passed": true,
+  "suite_counts": {
+    "total": 646,
+    "excluded": 0
+  },
+  "source_pins": {
+    "preserved_hashes.json": 152,
+    "implementation_hashes.json": 17,
+    "current": 76,
+    "superseded_tests": [
+      "server/combat_gateway/tests/test_phase7g1_match_end.py",
+      "server/combat_gateway/tests/test_phase7g2a_runtime.py"
+    ],
+    "redacted_proposal_sha256": "bf15755255511c7c97c4de9e41ef8ca7738b3a10e90bb03691616921f92c69df",
+    "production_supersession": [
+      "server/combat_gateway/combat_damage.py",
+      "server/combat_gateway/match_runtime.py"
+    ]
+  },
+  "runner_sha256": "4e08939b181b5a2dd1fb05a7c12e439c336e09f4ba77ed36f5d8eb3b5266590e",
+  "excluded_tests": [],
+  "exclusion_reason": null,
+  "coverage_complete": true,
+  "golden": {
+    "sha256": "8d4951b5b6615d2d4392f9ae2c0c94a7910c3ec424512382c922a7120c4c6282",
+    "scenarios": 3,
+    "frames": {
+      "hero_kill_then_over_freeze": 25,
+      "level_one_solo_hero_kill": 18,
+      "level_three_solo_hero_kill": 17
+    },
+    "sealed_7g2b": {
+      "frames": 1427,
+      "historical_seal_sha256": "a7b6c4e06c0d3b2317b6e866dd6dbbe9d934bd1e27a3ba5062b6a4641f60218c",
+      "scenarios": 15,
+      "sha256": "2df0c2dbc059ae731c0ca0e8482d99383d0d601522a09dcfaecd6ecdec497689"
+    }
+  },
+  "golden_error": null,
+  "fixture_clock_cleanup": [],
+  "ignored_repository_reads": {
+    "files": 393,
+    "groups": {
+      "**/__pycache__": 211,
+      ".env": 1,
+      ".venv/lib": 2,
+      "analysis/phase5-login-success": 2,
+      "analysis/phase5b-connect-reply": 5,
+      "analysis/phase5c-account-avatar": 4,
+      "analysis/phase5d-become-player": 8,
+      "analysis/phase6a-hall-bootstrap": 2,
+      "analysis/phase7c9-collision-replication/private/maps": 6,
+      "analysis/phase7d1-dynamic-collision/private/maps": 11,
+      "analysis/phase7g2b-economy-leveling/private/continuation": 38,
+      "analysis/phase7h1-hero-death-respawn/private/": 1,
+      "recovered-client/original": 101,
+      "recovered-client/original_manifest.json": 1
+    },
+    "limitation": "In-process audit hook; files read only by child processes are not listed"
+  },
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit (server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit)"
+  ],
+  "unexpected_successes": [],
+  "real_postgresql_integration": true,
+  "persisted": false
+}

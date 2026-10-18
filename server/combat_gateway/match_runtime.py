@@ -65,7 +65,8 @@ class Lane:
 class MatchRuntime:
     """The single authoritative simulation clock for one match."""
 
-    # Reserved phase slots. 7G-2A reserves them and must not run regen or salary.
+    # Reserved phase slots. 7G-2A reserved them; 7H-1 runs the source reborn countdown
+    # in 500_1. 500_2 still runs no hero combat-status work.
     PHASE_MS = 500
     SYNC_MS = 1000
     # Source phase start thresholds: a phase only accumulates from total >= start.
@@ -299,16 +300,23 @@ class MatchRuntime:
     def _phases(self):
         """Source `CoreGameUpdateFrame` phase slots, in source order.
 
-        500_1 and 500_2 stay reserved (reborn and hero combat status are not in
-        this milestone). 500_3 runs regeneration and emits nothing: the source
-        passes ``is_notify=False`` and the sync client predicts regen locally.
-        1000 runs salary gold, salary EXP with level-ups, then 235. The combined
-        261 for queued level-up mods flushes once per frame afterwards.
+        500_1 runs the source ``UpdateFrame_UnitReborn`` countdown (Phase 7H-1); the
+        reserved 500_2 slot still runs no hero combat-status work. 500_3 runs
+        regeneration and emits nothing: the source passes ``is_notify=False`` and the
+        sync client predicts regen locally. 1000 runs salary gold, salary EXP with
+        level-ups, then 235. The combined 261 for queued level-up mods flushes once per
+        frame afterwards.
         """
-        for name, counter in (('phase_500_1', 'p500_1'), ('phase_500_2', 'p500_2')):
-            if getattr(self, name) >= self.PHASE_MS:
-                setattr(self, name, 0)
-                self.phase_counts[counter] += 1
+        if self.phase_500_1 >= self.PHASE_MS:
+            delta = self.phase_500_1
+            self.phase_500_1 = 0
+            self.phase_counts['p500_1'] += 1
+            if self.combat is not None:
+                self.combat.reborn_phase(delta)
+                self._copy_combat()
+        if self.phase_500_2 >= self.PHASE_MS:
+            self.phase_500_2 = 0
+            self.phase_counts['p500_2'] += 1
         if self.phase_500_3 >= self.PHASE_MS:
             delta = self.phase_500_3
             self.phase_500_3 = 0

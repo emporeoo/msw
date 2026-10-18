@@ -1,0 +1,31 @@
+{
+ "file": "analysis/phase7h1-hero-death-respawn/FINAL_REVIEW.md",
+ "scope": "Part A, from byte 0 through the end-of-Part-A marker",
+ "part_a_sha256": "25f678ee98fd3ae0db61047ddc8014c8d775bbb0e0c18bae58c6e5fa24e738de",
+ "part_a_bytes": 15342,
+ "timestamp_utc": "2026-10-18T10:00:47.913714+00:00",
+ "reviewer": "Claude Opus 5.5",
+ "pre_repair_production": [
+  {
+   "path": "server/combat_gateway/combat_damage.py",
+   "sha256": "886b4e5ddeb4062469dea9b0312d2c2fbd9f3c6f4866134509b19ac0d6faa617"
+  },
+  {
+   "path": "server/combat_gateway/match_runtime.py",
+   "sha256": "dbe67306867d7357b054b08435036a452d5355b302805974c13ce1adb6e0613f"
+  },
+  {
+   "path": "server/combat_gateway/hero_lifecycle.py",
+   "sha256": "7d58392064182492d188fbd31fbe2c609a47ee81718a7495bf9ec7a5626d5306"
+  },
+  {
+   "path": "server/combat_gateway/hero_death_data.json",
+   "sha256": "8e5acaf51cf190935e95a05e866222423221118c5179d0d0f0d1d198a12ec41b"
+  },
+  {
+   "path": "server/combat_gateway/tests/test_phase7h1_hero_death.py",
+   "sha256": "afdb9e49b10ce3ace5b78c4517e12806dd9c04879db279a7234820994388df17"
+  }
+ ],
+ "note": "Hash list restructured (path/sha256 objects) after the freeze so the publication audit recognises each line as a digest; values unchanged."
+}

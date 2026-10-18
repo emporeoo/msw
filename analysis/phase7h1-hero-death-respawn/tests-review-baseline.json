@@ -1,0 +1,118 @@
+{
+  "phase": "7H-1",
+  "label": "review-baseline",
+  "timestamp_utc": "2026-10-18T09:43:39.434321+00:00",
+  "tests_run": 610,
+  "successful_tests": 609,
+  "passed": true,
+  "suite_counts": {
+    "total": 610,
+    "excluded": 36
+  },
+  "source_pins": {
+    "preserved_hashes.json": 152,
+    "implementation_hashes.json": 17,
+    "current": 76,
+    "superseded_tests": [
+      "server/combat_gateway/tests/test_phase7g1_match_end.py",
+      "server/combat_gateway/tests/test_phase7g2a_runtime.py"
+    ],
+    "redacted_proposal_sha256": "bf15755255511c7c97c4de9e41ef8ca7738b3a10e90bb03691616921f92c69df",
+    "production_supersession": [
+      "server/combat_gateway/combat_damage.py",
+      "server/combat_gateway/match_runtime.py"
+    ]
+  },
+  "runner_sha256": "8803163819e7b2899f19c859f5e3f23d22374e662e5a8f73757e6cde3f052283",
+  "excluded_tests": [
+    "server.combat_gateway.tests.test_phase7g2b_closure.RedactionPinTests.test_any_published_proposal_change_is_rejected",
+    "server.combat_gateway.tests.test_phase7g2b_closure.RedactionPinTests.test_entry_snapshot_exemption_is_only_the_redacted_proposal",
+    "server.combat_gateway.tests.test_phase7g2b_closure.RedactionPinTests.test_published_proposal_is_the_pinned_redaction",
+    "server.combat_gateway.tests.test_phase7g2b_closure.RedactionPinTests.test_redaction_record_change_is_rejected",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.CaptureIsolationTests.test_blocked_adb_capture_does_not_block_gateway_poll_or_match_advancement",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.GuestProofGuardTests.test_fresh_connected_runtime_proof_can_release_only_the_connected_step",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.GuestProofGuardTests.test_invalid_account_registry_still_fails_after_player_filter",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.GuestProofGuardTests.test_no_reply_or_missing_runtime_marker_does_not_release_creation",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.GuestProofGuardTests.test_player_creation_does_not_replace_the_account_creation_proof",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.GuestProofGuardTests.test_present_sdk_identity_stops_instead_of_selecting_or_injecting_one",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.GuestProofGuardTests.test_stale_epoch_and_newer_different_epoch_are_rejected",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.GuestProofGuardTests.test_wrong_root_and_stopped_gateway_fail_closed",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_current_test_tampering_is_rejected",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_exact_approved_pair_is_accepted",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_extra_declared_target_is_rejected_even_with_a_plausible_hash",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_missing_decision_record_fails_closed",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_original_test_tampering_is_rejected",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_runner_restores_a_documented_inherited_mock_only_after_its_test",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_unexpected_clock_mutation_is_not_silently_allowed",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_changed_migration_is_rejected_without_data_loss",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_corrupt_profile_fails_clearly",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_create_account_and_associated_player",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_database_unavailable_has_no_fallback",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_duplicate_credential_race_commits_one_player",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_existing_lookup_never_duplicates",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_failing_migration_rolls_back",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_fresh_process_loads_same_database_record",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_ids_are_unique_and_allocated_above_legacy_fixture",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_migration_initializes_and_tracks_checksum",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_missing_associated_player_is_not_silently_recreated",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_player_creation_failure_rolls_back_account",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_profile_save_and_reload_roundtrip",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_region_aid_role_guid_roundtrip",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_repeated_migration_preserves_data",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_unaudited_region_and_missing_save_rejected",
+    "server.persistence.tests.test_guests.PostgreSQLTests.test_unknown_credential_lookup_only_and_invalid_never_create"
+  ],
+  "exclusion_reason": "two host-level restrictions in this session: (a) any process that connects to the retained PostgreSQL cluster is terminated, so the real-PostgreSQL integration tests cannot run; (b) the sandbox denies the recursive cleanup of TemporaryDirectory fixtures created under analysis/phase7g2b-economy-leveling/private, so the 7G-2B tooling and redaction-pin guard tests cannot run. Neither touches 7H-1 production code",
+  "coverage_complete": false,
+  "golden": {
+    "sha256": "8d4951b5b6615d2d4392f9ae2c0c94a7910c3ec424512382c922a7120c4c6282",
+    "scenarios": 3,
+    "frames": {
+      "hero_kill_then_over_freeze": 25,
+      "level_one_solo_hero_kill": 18,
+      "level_three_solo_hero_kill": 17
+    },
+    "sealed_7g2b": {
+      "frames": 1427,
+      "historical_seal_sha256": "a7b6c4e06c0d3b2317b6e866dd6dbbe9d934bd1e27a3ba5062b6a4641f60218c",
+      "scenarios": 15,
+      "sha256": "2df0c2dbc059ae731c0ca0e8482d99383d0d601522a09dcfaecd6ecdec497689"
+    }
+  },
+  "golden_error": null,
+  "fixture_clock_cleanup": [
+    {
+      "test": "test_two_clients_poll_while_input_and_teardown_race (server.combat_gateway.tests.test_phase7g2a_runtime.RaceTests.test_two_clients_poll_while_input_and_teardown_race)",
+      "clock_type": "MagicMock",
+      "restored": true
+    }
+  ],
+  "ignored_repository_reads": {
+    "files": 386,
+    "groups": {
+      "**/__pycache__": 205,
+      ".venv/lib": 2,
+      "analysis/phase5-login-success": 2,
+      "analysis/phase5b-connect-reply": 5,
+      "analysis/phase5c-account-avatar": 4,
+      "analysis/phase5d-become-player": 8,
+      "analysis/phase6a-hall-bootstrap": 2,
+      "analysis/phase7c9-collision-replication/private/maps": 6,
+      "analysis/phase7d1-dynamic-collision/private/maps": 11,
+      "analysis/phase7g2b-economy-leveling/private/continuation": 38,
+      "analysis/phase7h1-hero-death-respawn/private/": 1,
+      "recovered-client/original": 101,
+      "recovered-client/original_manifest.json": 1
+    },
+    "limitation": "In-process audit hook; files read only by child processes are not listed"
+  },
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit (server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit)"
+  ],
+  "unexpected_successes": [],
+  "real_postgresql_integration": true,
+  "persisted": false
+}

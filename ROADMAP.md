@@ -9,6 +9,8 @@ longer versions of this file are in git history (up to commit `e416173`).
 
 | Milestone | Status |
 |---|---|
+| 7H-1 hero death, hero-kill rewards and respawn | **BOUNDED-COMPLETE (owner re-scope to the controlled-trigger, first-kill, no-assist core; independent review SOUND after bounded repairs): 649/648/N1 with no exclusions; 15 sealed 7G-2B scenarios byte-identical; original-client receiver proof passed (visual partial). Awaiting owner commit. [Review](analysis/phase7h1-hero-death-respawn/FINAL_REVIEW.md), [addendum](analysis/phase7h1-hero-death-respawn/SCOPING_ADDENDUM.md)** |
+| 7H-2 organic hero attack, assists and repeat kills (proposed) | **Not started. Owner-approved follow-up from the 7H-1 re-scope: 7F-2 caster/target generalisation incl. secondary swing and chase, hero assists/shares, kill #2 (combo state), kill #3+ (500_2 combat status), organic visual reborn proof** |
 | 7G-2B passive economy, hero level-up, regeneration and spell points | **BOUNDED-COMPLETE (Opus review plus closure pass): 610/609/N1 twice; 15-scenario / 1,427-frame seal accepted; separate retained-guest L0 and one-client 180 s economy proof. F1 cooldown-UI notify is an owner-accepted limitation (to 7K); F8 identifying prose redacted. Awaiting owner commit. [Review](analysis/phase7g2b-economy-leveling/FINAL_REVIEW.md), [evidence](analysis/phase7g2b-economy-leveling/CONTINUATION.md)** |
 | 7G-2A authoritative match runtime and send isolation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; F1/F2 production and F6 runner fixes applied; F5 accepted historical-seal exception); committed and pushed at `3b92fbd`** |
 | 7G-1 match-end skeleton | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; R1 paired teardown production fix and R2-R5 label corrections applied)** |
@@ -137,6 +139,13 @@ was added. The production 180 s combat capture boundary is carried. See its
   [LOGIN_UNBLOCK_PLAN](analysis/phase7g2b-economy-leveling/LOGIN_UNBLOCK_PLAN.md).
 
 The unit-level timer moves to 7I-1/7L. The hook registry moves to its first consumer.
+
+7H-1 adds hero death, hero-kill rewards and respawn on the 7G-2B baseline: a real enemy
+computer hero is killed through the authoritative damage path (fail-closed matrix), the
+match pays a correctly attributed hero kill and the hero revives at its faction well after
+the source countdown. Repeat hero kills, hero assists and organic hero-on-hero melee are
+explicitly refused; the live tier is prepared but not executed. See the
+[report](analysis/phase7h1-hero-death-respawn/REPORT.md).
 
 The master scope sequences later runtime/economy, hero lifecycle, shared attacks
 and towers, base victory, waves/native movement, hero kit, jungle, bounded bots

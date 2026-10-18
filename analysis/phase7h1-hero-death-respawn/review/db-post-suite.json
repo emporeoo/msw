@@ -1,0 +1,50 @@
+{
+  "timestamp_utc": "2026-10-18T10:04:05.940436+00:00",
+  "label": "post-suite",
+  "account_count": 2,
+  "player_count": 2,
+  "account_ids": [
+    2,
+    3
+  ],
+  "player_ids": [
+    2,
+    3
+  ],
+  "migrations": [
+    {
+      "version": "001_guest.sql",
+      "sha256": "a684c5e5c855981ab0de9e24229f9b2d46979acbe48ea74afaba2f07a94271d5"
+    }
+  ],
+  "schemas": [
+    {
+      "schema": "public",
+      "owner": "pg_database_owner",
+      "objects": 10,
+      "tables": [
+        "accounts",
+        "players",
+        "schema_migrations"
+      ],
+      "populated": [
+        {
+          "table": "accounts",
+          "rows": 2
+        },
+        {
+          "table": "players",
+          "rows": 2
+        },
+        {
+          "table": "schema_migrations",
+          "rows": 1
+        }
+      ],
+      "temporary": false,
+      "removable": false
+    }
+  ],
+  "reset": false,
+  "persisted": false
+}

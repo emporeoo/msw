@@ -1,0 +1,117 @@
+{
+ "recovered-client/original/py/01913d0a.py": {
+  "cited_for": "248 NotifyUnitDie, 247 NotifyUnitReborn, 251 NotifyRegisterUnitReborn, 249 NotifyDelUnit",
+  "sha256": "996e199d100940d70c421b3e01c37787f902991e7da30593aa87f56aeef1f9a2",
+  "virtual_filename": "gcore/notifys/unit_notify.py"
+ },
+ "recovered-client/original/py/02cb45cc.py": {
+  "cited_for": "exp_key_list presence on the active map",
+  "sha256": "6f092ecf02fa6beb28e22624488537f8a8bbffe2ce3493ea445a1ff5039a349f",
+  "virtual_filename": "game_data/MapInfoProto.py"
+ },
+ "recovered-client/original/py/073483eb.py": {
+  "cited_for": "hero bounty rows",
+  "sha256": "b8a6920171ab8a4cee0e89b25ceb2b8ee132febf3d93a62999ffe5a231c13ec8",
+  "virtual_filename": "game_data/HeroKillGoldModifyProto.py"
+ },
+ "recovered-client/original/py/10ffd0b8.py": {
+  "cited_for": "reborn_time_pvp and base_kill_exp per level",
+  "sha256": "46b6133816c04f6664393a2bba902e5f62946e783a6390d87ea494db04a3e77c",
+  "virtual_filename": "game_data/ExpConfigProto.py"
+ },
+ "recovered-client/original/py/1a331826.py": {
+  "cited_for": "GetFactionWell",
+  "sha256": "17e20113acd83cecf2f1a7f613aca4d500ffd7d1b7ff56772db48a9dd90fd903",
+  "virtual_filename": "gcore/systems/building_system.py"
+ },
+ "recovered-client/original/py/2268c82d.py": {
+  "cited_for": "247/251/461 opcodes",
+  "sha256": "e0b8f4e5c686086583326a88da0ae3de414df2f5bda0835b90bace7b87adc30c",
+  "virtual_filename": "both/opcode.py"
+ },
+ "recovered-client/original/py/240048e3.py": {
+  "cited_for": "Action_CalcUnitRebornTime",
+  "sha256": "e404f384b02628a6cc9c8e7e92e8c10d72c69acf7e75db0ba80291bb5998d696",
+  "virtual_filename": "gcore/action/unit_action.py"
+ },
+ "recovered-client/original/py/49a0d5ef.py": {
+  "cited_for": "InitFromMapName exp keys, GetRebornTime, GetKillExp",
+  "sha256": "7abeca645351b2af5695a12f744c9cc38bd2f78d30255c4e3baf1e5d23de75a4",
+  "virtual_filename": "gcore/combat_env.py"
+ },
+ "recovered-client/original/py/59510414.py": {
+  "cited_for": "can_reborn default",
+  "sha256": "f2b39f3e58ea70b9c5c6a0377cec22ef99632dad2b376bbcd3e5d034b9006a9d",
+  "virtual_filename": "gcore/entities/combat_unit.py"
+ },
+ "recovered-client/original/py/61300108.py": {
+  "cited_for": "unitInitForBorn, unitInitForMapper, unitReleaseForMapper, unitReleaseForDeath, unitDie",
+  "sha256": "7e362724c33d333daff1b7e98a2e6fafe0404e3fc88ae1653ed5acf3163bf790",
+  "virtual_filename": "gcore/components/unit_comp.py"
+ },
+ "recovered-client/original/py/61ccb70a.py": {
+  "cited_for": "CoreGameUpdateFrame 500_1 reborn phase",
+  "sha256": "596f6302fef568d05a0a273776450ea2cdbd432c965ab9637c7c5ac83535ef66",
+  "virtual_filename": "gcore/combat_update.py"
+ },
+ "recovered-client/original/py/6419e6df.py": {
+  "cited_for": "hero kill/assist share ratios",
+  "sha256": "271f183ea0def028cefd51910c879b55f78f2b691ef79f9a8b880325e7327948",
+  "virtual_filename": "game_data/ExpGoldShareProto.py"
+ },
+ "recovered-client/original/py/6832c884.py": {
+  "cited_for": "KillUnit, _DeathRemove, _DeathRegisterReborn, CalcUnitRebornTime, RebornUnit, _CalcGoldAndExp_Hero, GetLevelDiffExpRatio, _GetExpGoldShareInfo, __HeroAddGold, _DeathRecord, _DeathLogic, UpdateFrame_UnitReborn",
+  "sha256": "1b7a7747eb3de8bc0481adf8863a49cbeadc8ea567e818d21ab124c57f94cf60",
+  "virtual_filename": "gcore/systems/unit_system.py"
+ },
+ "recovered-client/original/py/6ebe9923.py": {
+  "cited_for": "RegisterUnitReborn, RemoveUnitReborn, UpdateTimer, GetUnitRebornCd",
+  "sha256": "2e65c7548fda04a7acb9ec73ca7588834034d922bbffc9cde98ca21fc8d6a53e",
+  "virtual_filename": "gcore/entities/combat_unit_mgr.py"
+ },
+ "recovered-client/original/py/7d99c710.py": {
+  "cited_for": "ExtractAssistsInfo, KillHero, RecordKillHeroCount",
+  "sha256": "d0a1ff6768262ad9773693c1ec974eb20e69061dfa8361e4e66acbb94b96e7c4",
+  "virtual_filename": "gcore/systems/statistic_system.py"
+ },
+ "recovered-client/original/py/8968afb7.py": {
+  "cited_for": "hero level-difference EXP ratio",
+  "sha256": "8a1a75d6d7b6bc35a65b0801e159f5cb1632b6499ea387efc2a70a08a97e3d1f",
+  "virtual_filename": "game_data/HeroLevelDiffExpProto.py"
+ },
+ "recovered-client/original/py/8f9ea8a0.py": {
+  "cited_for": "well sub_type for the respawn position",
+  "sha256": "6d170ed790ed347ae211f44b0f97fede6810e84c647561bb1409d2b588f3cd38",
+  "virtual_filename": "game_data/MapUnitProto.py"
+ },
+ "recovered-client/original/py/91ce5958.py": {
+  "cited_for": "assist EXP weight by hero count",
+  "sha256": "35093d8af760eb86da02438aedb301d83eaa7ce2382fd64715567b497db5b80d",
+  "virtual_filename": "game_data/ExpKillWeightProto.py"
+ },
+ "recovered-client/original/py/c4edaf55.py": {
+  "cited_for": "DisplayExpAndGold gold_infos shape",
+  "sha256": "28caa337d23ec28c4e83fe0c4818b9c3d514db1a73ecdc0f5ec537eae70ee216",
+  "virtual_filename": "gvisual/visuals/unit_visual.py"
+ },
+ "recovered-client/original/py/d1454dd4.py": {
+  "cited_for": "ex_reborn_time_ratio presence",
+  "sha256": "1353b4142b79f358c5483e7698ff6c722cce5ec0aa80cf0cc60b226fa565669f",
+  "virtual_filename": "game_data/MapRuleProto.py"
+ },
+ "recovered-client/original/py/d52f40e4.py": {
+  "cited_for": "MAKE_DAMAGE_EFFECT_DURATION, kill intervals, EUnitStatus, EKillEvent, EExpGoldFrom, EUnitType, EUnitSubtype",
+  "sha256": "893299fbafd194a89a58f52f81c264b2e28fa4399ec4838904ca38652aacf98a",
+  "virtual_filename": "both/consts.py"
+ },
+ "recovered-client/original/py/edeeb57f.py": {
+  "cited_for": "GetHeroKillGold, CostShangjinGold, statisticBeKilled, statisticKillUnit, statisticOnReborn, statisticTakeDamage, MAX_SHANGJIN",
+  "sha256": "decca4a28450449c71146ed10b30045c15922fb51533fc2148d97d2d2d0d43e0",
+  "virtual_filename": "gcore/components/statistic_comp.py"
+ },
+ "recovered-client/original/py/eeeec4e9.py": {
+  "cited_for": "461 NotifyUIKillHeroEvent packing",
+  "sha256": "1550b74347d1c43895a9ebf5dcd7cfe80b2371f346f483666af2b9409a87016b",
+  "virtual_filename": "gcore/notifys/ui_notify.py"
+ }
+}
