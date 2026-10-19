@@ -9,9 +9,10 @@ longer versions of this file are in git history (up to commit `e416173`).
 
 | Milestone | Status |
 |---|---|
-| 7H-1 hero death, hero-kill rewards and respawn | **BOUNDED-COMPLETE (owner re-scope to the controlled-trigger, first-kill, no-assist core; independent review SOUND after bounded repairs): 649/648/N1 with no exclusions; 15 sealed 7G-2B scenarios byte-identical; original-client receiver proof passed (visual partial). Awaiting owner commit. [Review](analysis/phase7h1-hero-death-respawn/FINAL_REVIEW.md), [addendum](analysis/phase7h1-hero-death-respawn/SCOPING_ADDENDUM.md)** |
+| 7I-1 tower combat | **READY FOR OWNER ACCEPTANCE: independent closure review SOUND WITH REQUIRED FIXES, fixes applied (R1: 462 unit refs); 759/758/N1, pins v5 ([closure review](analysis/phase7i1-tower-combat/CLOSURE_REVIEW_v1.md)); not owner-accepted or committed.** Prior independent review SOUND WITH REQUIRED FIXES, applied. Owner accepts the full-health live destruction limitation and authorizes addendum A2: source-derived tower gold, once-only 462 to all, faction building counts, building bookkeeping and reward infos on 248. New behavior is source/integration tier only; 755/754/N1, real PostgreSQL, all 1,622 protected paths and reviewed goldens unchanged, zero new supersession. [Closure](analysis/phase7i1-tower-combat/CLOSURE_REPORT.md), [addendum](analysis/phase7i1-tower-combat/CLOSURE_SCOPE_ADDENDUM.md), [prior review](analysis/phase7i1-tower-combat/FINAL_REVIEW.md) |
 | 7H-2 organic hero attack, assists and repeat kills | **CLOSED (owner-accepted; independent review SOUND WITH REQUIRED FIXES, R1 joystick-breaks-chase and R2-R4 repairs applied). 697/696/N1, real PostgreSQL, zero exclusions; two-enemy fixture approved as a bounded mechanism proof; live chase-cancel verification and the 200 ms cooldown nuance carried to future movement integration. Awaiting owner commit; exactly five owner-approved versioned contract replacements, originals preserved. Final original-client proof confirms hero attack/chase/secondary damage, two kills, proximity shares and well returns; damaging assists and third+ kills source/integration tier. [Review](analysis/phase7h2-organic-hero-combat/FINAL_REVIEW.md), [report](analysis/phase7h2-organic-hero-combat/REPORT.md)** |
-| 7G-2B passive economy, hero level-up, regeneration and spell points | **BOUNDED-COMPLETE (Opus review plus closure pass): 610/609/N1 twice; 15-scenario / 1,427-frame seal accepted; separate retained-guest L0 and one-client 180 s economy proof. F1 cooldown-UI notify is an owner-accepted limitation (to 7K); F8 identifying prose redacted. Awaiting owner commit. [Review](analysis/phase7g2b-economy-leveling/FINAL_REVIEW.md), [evidence](analysis/phase7g2b-economy-leveling/CONTINUATION.md)** |
+| 7H-1 hero death, hero-kill rewards and respawn | **BOUNDED-COMPLETE (owner re-scope to the controlled-trigger, first-kill, no-assist core; independent review SOUND after bounded repairs): 649/648/N1 with no exclusions; 15 sealed 7G-2B scenarios byte-identical; original-client receiver proof passed (visual partial). [Review](analysis/phase7h1-hero-death-respawn/FINAL_REVIEW.md), [addendum](analysis/phase7h1-hero-death-respawn/SCOPING_ADDENDUM.md)** |
+| 7G-2B passive economy, hero level-up, regeneration and spell points | **BOUNDED-COMPLETE (Opus review plus closure pass): 610/609/N1 twice; 15-scenario / 1,427-frame seal accepted; separate retained-guest L0 and one-client 180 s economy proof. F1 cooldown-UI notify is an owner-accepted limitation (to 7K); F8 identifying prose redacted. [Review](analysis/phase7g2b-economy-leveling/FINAL_REVIEW.md), [evidence](analysis/phase7g2b-economy-leveling/CONTINUATION.md)** |
 | 7G-2A authoritative match runtime and send isolation | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; F1/F2 production and F6 runner fixes applied; F5 accepted historical-seal exception); committed and pushed at `3b92fbd`** |
 | 7G-1 match-end skeleton | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES; R1 paired teardown production fix and R2-R5 label corrections applied)** |
 | 7F-2 one organic melee basic-attack path | **Complete, independently reviewed (SOUND WITH REQUIRED FIXES, documentation-only, applied)** |
@@ -158,10 +159,27 @@ that the joystick could not break a chase (R1, repaired) and three smaller issue
 repaired). Live proof remains on pre-repair bytes whose exercised path is unaffected.
 No later milestone has been started. See the [7H-2 report](analysis/phase7h2-organic-hero-combat/REPORT.md).
 
+**7I-1 is independently reviewed** (master scope §12): SOUND WITH REQUIRED FIXES, with the
+fixes applied, and owner acceptance pending. Towers start their real `tower_atk` spell and
+the 7E-1 hook. They follow the source frame order, target priority, hate, warm-up and
+cooldown. They fire EBulletData smart-guided bullets with the source damage, the 2 %
+max-HP addition and the capped stack. They take hero melee through the production attack
+path, with the source defence, armour and guard share. Tower kills send the source 461
+record.
+
+The original client confirms both directions of tower combat. The owner accepts the
+full-health live destruction limitation and authorizes tower rewards/banner under separate
+[addendum A2](analysis/phase7i1-tower-combat/CLOSURE_SCOPE_ADDENDUM.md). Closure implements
+the source gold pools and once-only 462/248 reward payload, tested at integration tier,
+with no new live destruction claim. The independent closure review repaired the 462 unit
+encoding; the phase is READY FOR OWNER ACCEPTANCE, not owner-accepted.
+Nothing from 7I-2 was absorbed. See the [prior review](analysis/phase7i1-tower-combat/FINAL_REVIEW.md)
+and [limits](analysis/phase7i1-tower-combat/unresolved.md).
+
 The master scope sequences later runtime/economy, hero lifecycle, shared attacks
 and towers, base victory, waves/native movement, hero kit, jungle, bounded bots
-and integration hardening. Those milestones have not started. Phase 8 settlement,
-progression, history and live-service systems remain separate.
+and integration hardening. **7I-2 (protection chain, well and base-kill victory) has not
+started.** Phase 8 settlement, progression, history and live-service systems remain separate.
 
 The original dedicated server is unavailable, so server behaviour remains reconstructed from the
 client and its native library, and is labelled as such.

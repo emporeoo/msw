@@ -1,0 +1,52 @@
+{
+  "phase": "7I-1",
+  "timestamp_utc": "2026-10-19T03:47:45.886121+00:00",
+  "database": {
+    "initial_state": "stopped",
+    "final_state": "stopped",
+    "reset": false,
+    "started_via_harness_escalation": true,
+    "sandbox_start_failure": "pg_ctl restricted-token error 87",
+    "accounts": 2,
+    "players": 2,
+    "snapshot_fields_equal": [
+      "accounts",
+      "players",
+      "schemas",
+      "migrations",
+      "public_tables"
+    ],
+    "retained_row_content_before_hash": false,
+    "note": "Retained counts/schema/migrations compared; no new before/after full-row digest. Regression DB writes use isolated temporary schemas."
+  },
+  "device": {
+    "runs": [],
+    "modified": false,
+    "overlay_staged": false,
+    "guest_changed": false,
+    "documents_rehashed": false,
+    "historical_integrity_documents": 113,
+    "watcher_started": false
+  },
+  "native": {
+    "probes": [],
+    "armv7_used": false
+  },
+  "processes": {
+    "owned_game_processes_started": 0,
+    "owned_database_stopped": true,
+    "checked_ports": [
+      22104,
+      22105,
+      22114,
+      22115,
+      55432
+    ],
+    "all_free": true
+  },
+  "git": {
+    "staged": false,
+    "committed": false,
+    "pushed": false
+  }
+}

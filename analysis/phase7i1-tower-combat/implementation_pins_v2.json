@@ -1,0 +1,39 @@
+{
+  "phase": "7I-1",
+  "version": "v2",
+  "scope_freeze_sha256": "2e90d6b274b11392fca03bc3ed7bb5ebb86eabba13f3ac00652cbcd0ce342e26",
+  "scoping_sha256": "50bff1a9b28f05b87b6ac0b0766ef95c19a892209b1163c2c8caa3d57a659f68",
+  "pins": {
+    "server/combat_gateway/basic_attack.py": "6abda47bda407906a747bcb8f370fc959d6e85b30ae4e8776286520da1e09ce2",
+    "server/combat_gateway/building_entities.py": "a4055d78e8f84a63a1f2d214771dcc81975161d19abb69e81e3ae0cb90c897d2",
+    "server/combat_gateway/combat_damage.py": "c6976c7e1c85d398e87db9bd6ad3dae92a9436d861a6e401c6498164c303424e"
+  },
+  "added": {
+    "server/combat_gateway/tower_combat.py": {
+      "sha256": "0963d36c99d10c2c3d444873075cb464258b39fc6e3055ca7648898429e5f2fa",
+      "reason": "new match-owned tower startup, targeting, firing, damage and destruction"
+    },
+    "server/combat_gateway/tower_data.json": {
+      "sha256": "2a0d5ff6ef10ad7c974e1671dd1aa43381d10fdad11048831ef24be5d77d6424",
+      "reason": "new restricted-literal extraction of the pinned tower templates and attack protos"
+    }
+  },
+  "unchanged": [
+    "server/combat_gateway/hero_death_data.json",
+    "server/combat_gateway/lifecycle_data.json",
+    "server/combat_gateway/match_runtime.py",
+    "server/combat_gateway/startup_data.json"
+  ],
+  "changed_from_freeze_before": {
+    "server/combat_gateway/basic_attack.py": "bfd0f911c224282cf0bc003db70563d6618f8c86985f7cc14937b1c924e6c78c",
+    "server/combat_gateway/building_entities.py": "4253658d4a775522ab2d67cc5985d1d9bca149127d5f02b06be1c352cb6b31e0",
+    "server/combat_gateway/combat_damage.py": "8cffc3590a2d6cfb895ec3ff8687b1b7476828b4b6c7ec1cc2aefc6527535e1e"
+  },
+  "reasons": {
+    "server/combat_gateway/basic_attack.py": "expose the source melee reach for the tower target check",
+    "server/combat_gateway/building_entities.py": "expose the pinned template/HP and accept the real tower-spell ownership hook",
+    "server/combat_gateway/combat_damage.py": "bounded tower damage entry points sharing the accepted HP/death/reborn path",
+    "server/combat_gateway/tower_combat.py": "new match-owned tower startup, targeting, firing, damage and destruction",
+    "server/combat_gateway/tower_data.json": "new restricted-literal extraction of the pinned tower templates and attack protos"
+  }
+}

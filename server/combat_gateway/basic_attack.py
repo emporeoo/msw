@@ -117,6 +117,11 @@ class BasicAttack:
                 or not hero.attributes.matches(hero)
                 or hero.is_dead or hero.health <= 0 or not hero.attack_enabled or hero.exclusive_owner is not None):
             raise UnsupportedCombat('unsupported attack caster')
+        if getattr(target, 'tower_target', False):
+            # Phase 7I-1: a building victim; the tower module owns its eligibility.
+            return engine.towers.validate_hero_attack(
+                hero, target, at_hit=at_hit, check_range=check_range,
+                reach=DATA['distance'], defaults=DATA['defaults'])
         from .combat_damage import HeroState
         hero_target = isinstance(target, HeroState)
         if hero_target:
@@ -162,6 +167,10 @@ class BasicAttack:
         if outside and check_range:
             raise UnsupportedCombat('hit out of range' if at_hit else 'out of range; chase unsupported')
         return not outside
+
+    def reach(self):
+        """The source melee start distance (``basic_attack_data.json`` ``distance``)."""
+        return DATA['distance']
 
     def secondary_targets(self, cast):
         """Source sector plus rear rectangle, using ARM64 model-radius bounds."""
@@ -211,8 +220,10 @@ class BasicAttack:
         engine = self.combat
         hero = engine.heroes[guid]
         from .combat_damage import HeroState
-        in_range = self.validate(hero, target, check_range=not isinstance(target, HeroState))
-        if isinstance(target, HeroState) and (not in_range or guid in self.chase):
+        # Phase 7I-1: ``MoveToUnit`` chases a building victim exactly like a hero victim.
+        chaseable = isinstance(target, HeroState) or getattr(target, 'tower_target', False)
+        in_range = self.validate(hero, target, check_range=not chaseable)
+        if chaseable and (not in_range or guid in self.chase):
             goal = DATA['distance'] * .7 + target.model_radius
             if not in_range or math.hypot(hero.x - target.x, hero.z - target.z) > goal:
                 if guid not in self.chase:

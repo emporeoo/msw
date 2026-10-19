@@ -1,0 +1,22 @@
+{
+  "phase": "7I-1",
+  "label": "opus-closure-review-after",
+  "persisted": false,
+  "reset": false,
+  "accounts": 2,
+  "players": 2,
+  "schemas": [
+    "public"
+  ],
+  "migrations": [
+    [
+      "001_guest.sql",
+      "a684c5e5c855981ab0de9e24229f9b2d46979acbe48ea74afaba2f07a94271d5"
+    ]
+  ],
+  "public_tables": [
+    "accounts",
+    "players",
+    "schema_migrations"
+  ]
+}

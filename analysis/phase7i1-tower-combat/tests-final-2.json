@@ -1,0 +1,57 @@
+{
+  "phase": "7I-1",
+  "label": "final-2",
+  "timestamp_utc": "2026-10-18T16:51:23.994164+00:00",
+  "runner_sha256": "581c9d0fceaf9412e0988fe74e0da507456272fc7b06c66d09d448aba95cfb03",
+  "implementation_pins_sha256": "9789a73950638e224106e6c8e8258013f08a518f767be9b726f9c3d80c928abd",
+  "scoping_sha256": "50bff1a9b28f05b87b6ac0b0766ef95c19a892209b1163c2c8caa3d57a659f68",
+  "baseline_head": "c2978b733756be38444f50cc135b680f6fcaeb47",
+  "discovered_tests": 728,
+  "tests_run": 728,
+  "successful_tests": 727,
+  "passed": true,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit"
+  ],
+  "unexpected_successes": [],
+  "excluded_tests": [],
+  "superseded_tests": {
+    "server.combat_gateway.tests.test_phase7f2_attack.TargetTests.test_secondary_enemy_rejected_before_any_cast_effect": "server.combat_gateway.tests.test_phase7h2_hero_combat.SecondaryTests.test_fan_and_rear_extension_hit_independently_and_exclude_invalid_units",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_repeat_hero_kill_is_refused_before_settlement": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_repeated_kills_pay_bounty_rows_and_first_blood_only_once",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_scheduled_repeat_hero_kill_is_recorded_as_rejected": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_duplicate_scheduled_identity_and_late_damage_cannot_settle_twice",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_assist_in_window_is_refused_before_settlement": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_distant_dead_damager_gets_assist_but_expired_history_does_not",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_nearby_ally_is_refused_before_settlement": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_proximity_rewards_do_not_grant_damage_assist_statistics"
+  },
+  "owner_contract_approval_sha256": "ab905b86717869741d5277d43fa9600a9d8f1f17e2a45ae3adad8c43c2a72350",
+  "supersession_requested_this_phase": 0,
+  "replacement_execution": "five original IDs invoke approved new assertions; those new assertions also run at their own discovered IDs",
+  "coverage_complete": true,
+  "protected_historical_paths": 1622,
+  "golden": {
+    "sha256": "09e26578964e7a2089ba39d7f76a56b39dedbc39eaea26ed9160d20ea5364f4b",
+    "scenarios": 3,
+    "frames": {
+      "hero_kill_then_over_freeze": 25,
+      "level_one_solo_hero_kill": 18,
+      "level_three_solo_hero_kill": 17
+    },
+    "sealed_7g2b": {
+      "frames": 1427,
+      "historical_seal_sha256": "a7b6c4e06c0d3b2317b6e866dd6dbbe9d934bd1e27a3ba5062b6a4641f60218c",
+      "scenarios": 15,
+      "sha256": "2df0c2dbc059ae731c0ca0e8482d99383d0d601522a09dcfaecd6ecdec497689"
+    },
+    "phase7h2_scenarios": 5,
+    "phase7h2_sha256": "6a16aa905e9c4c61709537e713d2afaa5470a46721ae11e5f4b4ec908a263022",
+    "phase7i1_scenarios": 1,
+    "phase7i1_sha256": "806645693668c6d225b5226fa39337dc101bf5cf90d9b344efcb4199e4d92eff"
+  },
+  "golden_error": null,
+  "clock_cleanup": [],
+  "postgresql_tests_included": true,
+  "real_postgresql_verified": true,
+  "persisted": false
+}

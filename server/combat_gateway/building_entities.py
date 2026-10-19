@@ -13,6 +13,7 @@ from .hero_select import notify_frame
 from .runtime_guids import RuntimeGuids
 
 DATA = json.loads(Path(__file__).with_name('lifecycle_data.json').read_text())
+STARTUP = json.loads(Path(__file__).with_name('startup_data.json').read_text())
 TOWERS = frozenset((631, 632, 633))
 
 
@@ -37,6 +38,11 @@ class BuildingEntities:
                 raise ValueError('runtime building does not match source placement')
         self.lock = RLock()
         self.units = {b['guid']: dict(b, is_dead=False) for b in buildings}
+        self.templates = DATA['unit_templates']
+        # Phase 7I-1 authoritative building HP, initialised from the same pinned startup
+        # template the client received (``base[2]`` is HP x 100, the hero convention).
+        self.hp = {b['guid']: STARTUP['unit_templates'][str(b['unit_id'])]['base']['2'] / 100.0
+                   for b in buildings}
         self.mapper_buildings = {guid: deepcopy(b['mapper']) for guid, b in expected.items()}
         self.catalog = expected
         self.delay = {}
@@ -139,6 +145,10 @@ class BuildingEntities:
                 raise ValueError('invalid lifecycle event cursor')
             return len(self.events), list(self.events[cursor:])
 
+    def hp_max(self, guid):
+        """The pinned maximum HP of one building (``base[2] / 100``)."""
+        return STARTUP['unit_templates'][str(self.units[guid]['unit_id'])]['base']['2'] / 100.0
+
     def register_tower_spell(self, tower_id, spell_id):
         """Accept the tower-spell ownership hook without running targeting or attacks."""
         with self.lock:
@@ -154,7 +164,7 @@ class BuildingEntities:
             raise ValueError('static building removal is teardown-only')
         return self.mapper_buildings.pop(identity, None) is not None
 
-    def _death_remove(self, guid, attacker, sub_type):
+    def _death_remove(self, guid, attacker, sub_type, gold_infos=None, exp_infos=None):
         unit = self.units[guid]
         mapper = self.mapper_buildings[guid]
         mapper['sight_day'] = mapper['sight_night'] = 0
@@ -162,10 +172,10 @@ class BuildingEntities:
         unit['is_dead'] = True
         self.effects.append(dict(guid=guid, tick=self.tick, **asdict(effect)))
         self._emit('NotifyUnitDie', notify_frame(unit_ref(attacker), unit_ref(guid),
-                   False, None, None, True, False, False, False, 248))
+                   False, gold_infos, exp_infos, True, False, False, False, 248))
         self.pending_delete.append((self.tick + 1, guid))
 
-    def kill_tower(self, tower_id, attacker=None):
+    def kill_tower(self, tower_id, attacker=None, *, gold_infos=None, exp_infos=None):
         """Lifecycle transition for a future damage caller or an opt-in analysis trigger."""
         with self.lock:
             source = self.catalog.get(tower_id)
@@ -183,7 +193,7 @@ class BuildingEntities:
                 if cure is not None:
                     self._death_remove(cure, tower_id, 73)
                     self._emit('NotifyShowTowerCureCd', notify_frame([cure], False, True, 362))
-            self._death_remove(tower_id, attacker, source['sub_type'])
+            self._death_remove(tower_id, attacker, source['sub_type'], gold_infos, exp_infos)
             return True
 
     def snapshot(self):

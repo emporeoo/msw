@@ -1,0 +1,50 @@
+{
+  "phase": "7I-1",
+  "version": "v3",
+  "author": "independent review repair",
+  "scope_freeze_sha256": "2e90d6b274b11392fca03bc3ed7bb5ebb86eabba13f3ac00652cbcd0ce342e26",
+  "scoping_sha256": "50bff1a9b28f05b87b6ac0b0766ef95c19a892209b1163c2c8caa3d57a659f68",
+  "supersedes_for_runner": "implementation_pins.json (v1/v2 kept unmodified)",
+  "pins": {
+    "server/combat_gateway/attack_input.py": "c419e10380361f297b346aa782417f7a94109264e27a16636f6f7c8311d5d4d8",
+    "server/combat_gateway/basic_attack.py": "eeb1ee8d5d50d8ee1ed17c3fa0c20b0148c14333657af642279b50fc60d96a81",
+    "server/combat_gateway/building_entities.py": "a4055d78e8f84a63a1f2d214771dcc81975161d19abb69e81e3ae0cb90c897d2",
+    "server/combat_gateway/combat_damage.py": "9e56bb7ad5f44d3725eacad6f401d95f188a7401ee162dff0a1616acf5232fc6",
+    "server/combat_gateway/paired_match.py": "117cca147881ef193ffc58bc03b3e86855b0c3441b908b6a87bef8da12ca3926",
+    "server/combat_gateway/static_world.py": "805376495923894f5568eea97165261fc3f0fd0c13bba6af2dd5b0bd2d50dabc"
+  },
+  "added": {
+    "server/combat_gateway/tower_combat.py": {
+      "sha256": "0db28cdec89fc4ccdb7c1f700c3685a1776cee4a60f1f83affe9ce6aeea0cf12",
+      "reason": "match-owned tower startup, targeting, firing, damage, reception and destruction"
+    },
+    "server/combat_gateway/tower_data.json": {
+      "sha256": "6ecea54b483500636c92c85acb535476345321904362337ddb3c577740e1af35",
+      "reason": "restricted-literal extraction of tower templates, attack protos, buffs and defaults"
+    }
+  },
+  "unchanged": [
+    "server/combat_gateway/hero_death_data.json",
+    "server/combat_gateway/lifecycle_data.json",
+    "server/combat_gateway/match_runtime.py",
+    "server/combat_gateway/startup_data.json"
+  ],
+  "changed_from_head": {
+    "server/combat_gateway/attack_input.py": "40184075e1ee86ea4530b6aa67efdb593b45687ec943b880459d24172609b70c",
+    "server/combat_gateway/basic_attack.py": "bfd0f911c224282cf0bc003db70563d6618f8c86985f7cc14937b1c924e6c78c",
+    "server/combat_gateway/building_entities.py": "4253658d4a775522ab2d67cc5985d1d9bca149127d5f02b06be1c352cb6b31e0",
+    "server/combat_gateway/combat_damage.py": "8cffc3590a2d6cfb895ec3ff8687b1b7476828b4b6c7ec1cc2aefc6527535e1e",
+    "server/combat_gateway/paired_match.py": "a081e50a94abcff4a5b98e0fe0d043ef6330513b279a6cd1a7217549189f37f2",
+    "server/combat_gateway/static_world.py": "b9d790762aa4d980674d9b0007a4a2ed0f78f5c16218cb328439609faa399be4"
+  },
+  "reasons": {
+    "server/combat_gateway/attack_input.py": "resolve an enemy tower GUID as a basic-attack target (review repair F1)",
+    "server/combat_gateway/basic_attack.py": "route a tower victim to the tower module for attack eligibility",
+    "server/combat_gateway/building_entities.py": "expose the pinned template/HP and accept the real tower-spell ownership hook",
+    "server/combat_gateway/combat_damage.py": "tower damage entry, tower-victim hits, hate hook and the source tower-kill record",
+    "server/combat_gateway/paired_match.py": "bind the same tower combat in the bounded paired match",
+    "server/combat_gateway/static_world.py": "bind tower combat where the match combat state is created",
+    "server/combat_gateway/tower_combat.py": "match-owned tower startup, targeting, firing, damage, reception and destruction",
+    "server/combat_gateway/tower_data.json": "restricted-literal extraction of tower templates, attack protos, buffs and defaults"
+  }
+}

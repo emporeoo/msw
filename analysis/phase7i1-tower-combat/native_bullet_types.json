@@ -1,0 +1,22 @@
+{
+  "question": "value of mapper.BULLET_TYPE_SMART_GUIDED used by Action_CreateSmartGuidedBullet",
+  "tier": "CONFIRMED ARM64 static data (name/value int-constant table); registration call not traced",
+  "library_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "program": "arm64-final:/arm64-mapped.bin",
+  "image_sha256": "cc69ceb71f043935514b81f97e064cd523c7482c2cee3236326ea0051046f07c",
+  "readonly": true,
+  "noanalysis": true,
+  "armv7_used": false,
+  "table_address": "0x0276b628",
+  "values": {
+    "BULLET_TYPE_GUIDED": 1,
+    "BULLET_TYPE_STRAIGHT": 2,
+    "BULLET_TYPE_SMART_GUIDED": 3,
+    "BULLET_TYPE_TRACK": 13
+  },
+  "script": "ExportBulletTypes.java",
+  "script_sha256": "4b3fc84b19a5773e10ff609cda7fcac1456a51dff677f0f4c0a3f12af3864de7",
+  "export_sha256": "f4f58b27bf673127c83cb926cf6184c97e1e5f575f22431c1b7061b272c1e1c7",
+  "log_sha256": "94ff477dfc043fa1b6696f9203f76287ff2a719bf3bc3a033826c1324a289e6c",
+  "dedicated_server_parity": "UNKNOWN"
+}

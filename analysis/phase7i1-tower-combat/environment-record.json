@@ -1,0 +1,48 @@
+{
+  "phase": "7I-1",
+  "timestamp_utc": "2026-10-19T00:45:00+08:00",
+  "python_environment": {
+    "problem": "the .venv base interpreter was missing: C:/laragon/bin/python/python-3.13 contained only Lib/Scripts/share and no python.exe or stdlib",
+    "impact_before_repair": "every documented command failed with 'did not find executable at C:/laragon/bin/python/python-3.13/python.exe'",
+    "repair": "installed CPython 3.13.16, copied the 11 missing top-level files, the DLLs/libs/tcl trees and the stdlib into C:/laragon/bin/python/python-3.13 with robocopy /XC /XN /XO so the existing Lib/site-packages were never overwritten",
+    "result": "python 3.13.16 runs; msgpack (1,2,3) and psycopg 3.2.13 import; math.fma available; production modules import cleanly",
+    "packages_changed": false
+  },
+  "device": {
+    "tool": "analysis/phase7i1-tower-combat/live/device_session.py",
+    "restorations": ["a1", "a6"],
+    "documents": 113,
+    "document_hashes_identical": true,
+    "neox_identical": true,
+    "apk_obb_native_npk_identical": true,
+    "guest_unchanged": true,
+    "overlay_removed": true,
+    "client_stopped": true,
+    "account_chooser": "dismissed with Android Back in every run; no personal account selected",
+    "retained_guest": "confirmed, never recreated",
+    "authorised_prompts": ["service-stopped notice", "privacy policy and terms of use", "hall privacy document"]
+  },
+  "database": {
+    "accounts_before": 2,
+    "accounts_after": 2,
+    "players_before": 2,
+    "players_after": 2,
+    "schema_identical": true,
+    "migrations_identical": true,
+    "reset": false,
+    "initial_state": "stopped",
+    "final_state": "stopped"
+  },
+  "processes": {
+    "ports_checked": [22104, 22105, 22114, 22115, 55432],
+    "all_free_after": true,
+    "python_processes_after": 0,
+    "generated_overlay_present_after": false
+  },
+  "git": {
+    "head": "c2978b733756be38444f50cc135b680f6fcaeb47",
+    "committed": false,
+    "staged": false,
+    "pushed": false
+  }
+}

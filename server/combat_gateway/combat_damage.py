@@ -34,6 +34,27 @@ OP_DEL = hero_lifecycle.opcode('NotifyDelUnit')
 OP_REGISTER_REBORN = hero_lifecycle.opcode('NotifyRegisterUnitReborn')
 OP_KILL_HERO = hero_lifecycle.opcode('NotifyUIKillHeroEvent')
 RES_ENERGY = ECONOMY['constants']['res_types']['ENERGY']
+UNIT_TYPE_BUILDING = HERO_CONSTANTS.get('unit_type_building', 6)
+
+
+class _TowerAttributes:
+    """Minimal attribute carrier for a building attacker.
+
+    ``_apply_health`` reads ``attacker.attributes.matches`` only to decide whether an
+    attacker is authoritative; towers are validated by their own pinned row instead, so
+    this carries the two published values and always matches its own caster.
+    """
+    __slots__ = ('max_health', 'atk_damage')
+
+    def __init__(self, max_health, atk_damage):
+        self.max_health = max_health
+        self.atk_damage = atk_damage
+
+    def effective(self, name):
+        return getattr(self, name, 0.0)
+
+    def matches(self, hero):
+        return True
 
 
 class UnsupportedCombat(ValueError):
@@ -129,6 +150,10 @@ class HeroState:
     enter_combat_first_kill: bool = False
     last_make_damage_tick: int = 0
     last_take_damage_tick: int = 0
+    # Phase 7I-1: an attacker of unit type BUILDING (a tower) rather than a match hero.
+    is_tower: bool = False
+    destroy_building_count: int = 0
+    assist_building_count: int = 0
 
     @property
     def armor(self):
@@ -231,6 +256,9 @@ class CombatDamage:
         for hero in self.heroes.values():
             self.economy.init_spells(hero, ECONOMY['heroes'][str(hero.unit_id)])
         self.target = None
+        # Like `units`/`mapper_units`, empty until a caller registers a unit, so the
+        # accepted fixtures and goldens are unchanged when no tower is bound.
+        self.attacks = BasicAttack(self)
         self.units = {}
         self.mapper_units = {}
         self.contexts = {}
@@ -261,7 +289,8 @@ class CombatDamage:
         self.faction_die_info = {1: 0, 2: 0}
         self.reborn = {}
         self.reborn_frames = 0
-        self.attacks = BasicAttack(self)
+        # Phase 7I-1: tower combat shares this lock, journal and GUID allocator.
+        self.towers = None
 
     def _open(self):
         if self.closed:
@@ -406,7 +435,13 @@ class CombatDamage:
             targets = [cast.target] + self.attacks.secondary_targets(cast)
             planned = []
             for target in targets:
-                amount = physical_damage(cast.context.caster, target)
+                if getattr(target, 'tower_target', False):
+                    # Phase 7I-1: a hero normal attack on a building victim.
+                    from .basic_attack import DATA as ATTACK
+                    amount = self.towers.hero_hit_amount(cast.context.caster, target,
+                                                         ATTACK['power'])
+                else:
+                    amount = physical_damage(cast.context.caster, target)
                 if isinstance(target, HeroState) and amount >= target.health:
                     self._hero_death_state(cast.context.caster, target)
                 planned.append((target, amount))
@@ -415,6 +450,9 @@ class CombatDamage:
                 result = self._apply_health(cast.context, target, amount, 1, True, True)
                 result.update(victim=target.guid, secondary=target is not cast.target,
                               damage_sub_type=7 if target is not cast.target else 0)
+                if getattr(target, 'tower_target', False):
+                    result['tower_killed'] = self.towers.after_tower_hit(
+                        target, cast.context.caster.guid)
                 results.append(result)
             return results[0] | dict(victims=results)
 
@@ -452,11 +490,17 @@ class CombatDamage:
             victim.be_attacked[attacker.guid] = self.tick
             victim.last_take_damage_tick = self.tick
             victim.enter_combat_status = True
-            if context.cast_guid is not None and victim.human:
+            if context.cast_guid is not None and victim.human and not attacker.is_tower:
                 self.event_recipients[len(self.events)] = victim.guid
                 self.events.append(('NotifyHitedByHero', notify_frame(unit_ref(attacker.guid), 286)))
+            if (reduction > 0 and self.towers is not None and isinstance(attacker, HeroState)
+                    and not attacker.is_tower):
+                # ``ON_MAKE_DAMAGE`` -> ``_OnEnemyHeroMakeDamageInTower`` (Phase 7I-1).
+                self.towers.on_hero_make_damage(attacker, victim)
         else:
             victim.exclusive_owner = attacker.guid
+            if getattr(victim, 'tower_target', False) and real_reduce > 0:
+                victim.be_attacked[attacker.guid] = self.tick
         if victim.health <= 0:
             self.death_queue.append((attacker, victim, context))
         result = dict(applied=reduction > 0, health_before=before, health=victim.health,
@@ -495,6 +539,31 @@ class CombatDamage:
                 continue
             hero_victim = isinstance(victim, HeroState)
             if not hero_victim and self.units.get(victim.guid) is not victim:
+                continue
+            if getattr(attacker, 'is_tower', False):
+                # Phase 7I-1: a tower's hit was lethal. Source ``KillUnit`` ->
+                # ``ExtractAssistsInfo`` credits the most recent hero damage maker, whose kill
+                # then runs the accepted hero branch; with none, the tower is the killer.
+                if not hero_victim:
+                    continue
+                credited = self._tower_kill_credit(victim)
+                try:
+                    if credited is None:
+                        self._tower_death_state(victim)
+                    else:
+                        self._hero_death_state(credited, victim)
+                except UnsupportedCombat as error:
+                    self.death_queue = queue[index:]
+                    if self.death_drain_blocked is None or self.death_drain_blocked['reason'] != str(error):
+                        self.death_drain_blocked = dict(victim=victim.guid, reason=str(error),
+                                                        tick=self.tick, rejected=True, retained=True)
+                    return
+                self.death_drain_blocked = None
+                if credited is None:
+                    self._settle_tower_kill(attacker, victim, context)
+                else:
+                    self._settle_hero_death(credited, victim, context)
+                    self.deaths[-1].update(killer_kind='hero', immediate_killer=attacker.guid)
                 continue
             try:
                 if (self.heroes.get(attacker.guid) is not attacker
@@ -617,8 +686,182 @@ class CombatDamage:
             self.submitted.add(event_id)
             return True
 
+    def apply_tower_damage(self, spell, victim, amount):
+        """Phase 7I-1: one authoritative tower attack on a hero.
+
+        This is an *entry point*, not a second pipeline. The tower module computes the
+        source-shaped amount; this applies it through :meth:`_apply_health`, so HP,
+        replication, attribution, death drain, rewards and reborn all run in the accepted
+        combat code. A tower is not a hero, so hero-kill settlement is deliberately skipped:
+        the 7H-1 ``KillUnit`` hero branch requires a hero killer, and inventing a tower killer
+        record would be an unsupported rule. The victim still dies through the source
+        ``unitDie`` state, is queued for reborn, and keeps its death notifications.
+        """
+        with self.lock:
+            self._open()
+            if not isinstance(victim, HeroState) or self.heroes.get(victim.guid) is not victim:
+                raise UnsupportedCombat('missing, stale or cross-match hero victim')
+            if type(amount) is not int or not 0 < amount <= 2147483647:
+                raise UnsupportedCombat('positive integral tower damage required')
+            if self.game_over or self.is_no_die:
+                return dict(applied=False, reason='game_over' if self.game_over else 'is_no_die')
+            if victim.is_dead or victim.health <= 0:
+                return dict(applied=False, reason='already_dead')
+            if victim.invincible or victim.immune_damage:
+                return dict(applied=False, reason='invincible' if victim.immune_damage is False
+                            else 'immune_damage')
+            # Source `DoModifyHealth` only rejects a different *space*; it does not compare
+            # structural layers. The live proof showed a PLAYING hero carrying a non-zero layer,
+            # so a layer equality guard here would raise mid-match and close the connection.
+            if victim.in_different_space:
+                return dict(applied=False, reason='different_space')
+            if (type(victim.immune_health_pct) not in (int, float)
+                    or not math.isfinite(victim.immune_health_pct)
+                    or not 0 <= victim.immune_health_pct <= 1):
+                raise UnsupportedCombat('invalid immune_health_pct')
+            if amount >= victim.health:
+                # Decide the unsupported branches before any health mutation.
+                credited = self._tower_kill_credit(victim)
+                if credited is None:
+                    self._tower_death_state(victim)
+                else:
+                    self._hero_death_state(credited, victim)
+            context = self._tower_context(spell)
+            return self._apply_health(context, victim, amount, 1, True, True)
+
+    def _tower_context(self, spell):
+        """The source spell context of the tower's own attack (not a hero attack)."""
+        if not hasattr(self, '_tower_contexts'):
+            self._tower_contexts = {}
+        cached = self._tower_contexts.get(spell.tower_guid)
+        if cached is None:
+            caster = self._tower_caster(spell.tower_guid)
+            cached = ActionContext(caster, spell.spell_id, 2, False, True,
+                                   'organic tower smart-guided bullet arrival', None, 'arrive')
+            self._tower_contexts[spell.tower_guid] = cached
+        return cached
+
+    def _tower_caster(self, tower_guid):
+        """A minimal building attacker carrying the authoritative tower identity."""
+        if not hasattr(self, '_tower_casters'):
+            self._tower_casters = {}
+        caster = self._tower_casters.get(tower_guid)
+        if caster is not None:
+            return caster
+        record = self.towers.buildings.units.get(tower_guid)
+        if record is None:
+            raise UnsupportedCombat('unknown tower caster')
+        attack_damage = self.towers.row(tower_guid).attack_damage
+        caster = HeroState(guid=tower_guid, unit_id=record['unit_id'], actor_guid=0,
+                           faction=record['faction'], x=record['x'], z=record['z'],
+                           human=False, unit_type=UNIT_TYPE_BUILDING,
+                           health=self.towers.max_hp(tower_guid),
+                           max_health=self.towers.max_hp(tower_guid),
+                           attack_damage=attack_damage)
+        caster.is_tower = True
+        caster.attributes = _TowerAttributes(caster.max_health, attack_damage)
+        self._tower_casters[tower_guid] = caster
+        return caster
+
+    def _tower_death_state(self, victim):
+        """Preconditions for a tower-caused hero death, all checked before any HP change."""
+        if (victim.fake_dead or victim.reward_proxy or victim.unit_type != HERO_UNIT_TYPE
+                or victim.exclusive_owner is not None or victim.in_different_space):
+            raise UnsupportedCombat('unsupported hero victim state')
+        if self.heroes.get(victim.guid) is not victim:
+            raise UnsupportedCombat('invalid hero victim identity')
+        return True
+
+    def _tower_kill_credit(self, victim):
+        """``ExtractAssistsInfo`` for a non-hero killer: the most recent hero damage maker.
+
+        Damage makers inside ``MAKE_DAMAGE_EFFECT_DURATION`` are sorted by their last
+        damage tick, newest first, and the first hero among them becomes the killer.
+        """
+        recent = sorted(victim.be_attacked.items(), key=lambda row: row[1], reverse=True)
+        for guid, tick in recent:
+            hero = self.heroes.get(guid)
+            if (hero is not None and hero is not victim and not hero.is_tower
+                    and tick + MAKE_DAMAGE_EFFECT_DURATION >= self.tick):
+                return hero
+        return None
+
+    def _settle_tower_kill(self, attacker, victim, context):
+        """``KillUnit`` for a hero victim whose only recent damage maker was a tower.
+
+        Same transition as the hero branch: stop/cancel intent and lane movement, the
+        source ``unitDie`` state and the reborn registration with its 251. Source
+        ``_CalcGoldAndExp`` returns nothing for a non-hero killer, so there is no bounty,
+        EXP or assist payment and ``gold_infos``/``exp_infos`` are ``None``.
+        ``_DeathRecord`` still runs ``statistic_system.KillHero``: ``RecordKillHeroCount``
+        counts the tower faction's kill and the victim's death with ``[NORMAL_KILL]``, and
+        ``NotifyUIKillHeroEvent`` (461) names the tower as the killer.
+        """
+        was_chasing = victim.guid in self.attacks.chase
+        self.attacks.cancel(victim.guid)
+        lane = self.runtime.lanes.get(victim.guid) if self.runtime else None
+        if lane is not None:
+            if lane.movement.direction is not None or was_chasing:
+                self.events.append(('NotifyStopNormalMove', notify_frame(
+                    unit_ref(victim.guid), victim.x, victim.z, 1)))
+            lane.movement.direction = None
+            lane.movement.last_input_ms = None
+        victim.health = 0
+        victim.is_dead = True
+        victim.death_tick = self.tick
+        victim.last_death_tick = self.tick
+        victim.last_death_position = (victim.x, victim.z)
+        victim.status = STATUS_DIE
+        victim.pos_snapshot.clear()
+        removed = self.mapper_units.pop(victim.guid, None) is not None
+        # ``RecordKillHeroCount`` / ``statisticBeKilled`` with a non-hero attacker.
+        self.faction_die_info[victim.faction] = self.faction_die_info.get(victim.faction, 0) + 1
+        self.faction_kill_info[attacker.faction] = self.faction_kill_info.get(attacker.faction, 0) + 1
+        victim.last_kill_count = victim.cur_kill_count
+        victim.combo_kill_count = 0
+        victim.cur_kill_count = 0
+        victim.death_count += 1
+        victim.cur_death_count += 1
+        victim.cur_shangjin_gold = 0
+        victim.cur_enemy_shangjin_gold = 0
+        events = [KILL_NORMAL]
+        data = {'event': events}
+        for guid, hero in self.heroes.items():
+            data[str(guid)] = (hero.kill_count, hero.death_count, hero.assist_count)
+        data['vs'] = dict(self.faction_kill_info)
+        data['gold_obtain_info'] = None
+        data['victim_cur_death_count'] = victim.cur_death_count
+        data['victim_left_shangjin'] = victim.left_shangjin
+        self.events.append(('NotifyUIKillHeroEvent', notify_frame(
+            attacker.guid, victim.guid, [], data, OP_KILL_HERO)))
+        is_shutdown = victim.last_kill_count >= 3
+        self.events.append(('NotifyUnitDie', notify_frame(
+            unit_ref(attacker.guid), unit_ref(victim.guid), False, None, None, True, False,
+            False, is_shutdown, OP_DIE)))
+        self._register_reborn(victim)
+        self.deaths.append(dict(victim_kind='hero', killer_kind='tower',
+            attacker=attacker.guid, immediate_source=victim.immediate_source,
+            victim=victim.guid, assists=[], rewards={}, gold=0, exp=0, events=events,
+            spell_id=context.spell_id, tick=self.tick, level=victim.level,
+            reborn_ms=self.reborn.get(victim.guid), stopped_movement=True,
+            mapper_removed=removed, transient_state_cleared=True,
+            bounty_paid=False, is_shutdown=is_shutdown))
+        self.pending_delete.append(victim.guid)
+
+    def tower_target(self, tower_guid):
+        """Phase 7I-1: the attack-input view of a live enemy-attackable tower, or None."""
+        with self.lock:
+            self._open()
+            if self.towers is None:
+                return None
+            return self.towers.target(tower_guid)
+
     def _hero_death_state(self, attacker, victim):
         """Every precondition of the bounded hero-kill branch, before settlement."""
+        if getattr(attacker, 'is_tower', False) and self.towers is not None:
+            # Phase 7I-1 tower mode. A building attacker is not a match hero, so the hero
+            # reward branch cannot run; ``_settle_tower_kill`` owns this death instead.
+            return self._tower_death_state(victim)
         if not self.settlement_salary:
             # Source ``_GetDeathRecord`` pays nothing without ``gaming_settlement_salary``.
             raise UnsupportedCombat('unsupported reward state')
@@ -892,6 +1135,10 @@ class CombatDamage:
                 except UnsupportedCombat as error:
                     result = dict(applied=False, reason=str(error), rejected=True)
                 self.results.append(dict(event_id=event_id, **result))
+            # ``UpdateFrame_Buildings`` runs before the damage flush, so a tower hit in this
+            # frame is replicated by this frame's 252/253 exactly like any other damage.
+            if self.towers is not None:
+                self.towers.update_frame(now, positions)
             self.attacks.advance(delta_ms)
             self._flush_damage()
             self.attacks.flush_fx()

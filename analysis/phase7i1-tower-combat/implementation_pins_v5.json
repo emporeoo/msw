@@ -1,0 +1,139 @@
+{
+  "phase": "7I-1",
+  "version": "v5",
+  "author": "Opus independent closure review repair",
+  "scope_freeze_sha256": "2e90d6b274b11392fca03bc3ed7bb5ebb86eabba13f3ac00652cbcd0ce342e26",
+  "scoping_sha256": "50bff1a9b28f05b87b6ac0b0766ef95c19a892209b1163c2c8caa3d57a659f68",
+  "supersedes_for_runner": "v5 active; v1/v2/v3/v4 manifests preserved as history",
+  "pins": {
+    "server/combat_gateway/attack_input.py": "c419e10380361f297b346aa782417f7a94109264e27a16636f6f7c8311d5d4d8",
+    "server/combat_gateway/basic_attack.py": "eeb1ee8d5d50d8ee1ed17c3fa0c20b0148c14333657af642279b50fc60d96a81",
+    "server/combat_gateway/building_entities.py": "5ed60d068e566a82124f40ccc9fccecbaa3533cea8157c8e7f06002c27ac429d",
+    "server/combat_gateway/combat_damage.py": "d424f92d7773936f8e082c4bd3bfd3da7aed7e09322691f09ecfacdfd5e60da6",
+    "server/combat_gateway/paired_match.py": "117cca147881ef193ffc58bc03b3e86855b0c3441b908b6a87bef8da12ca3926",
+    "server/combat_gateway/static_world.py": "805376495923894f5568eea97165261fc3f0fd0c13bba6af2dd5b0bd2d50dabc"
+  },
+  "added": {
+    "server/combat_gateway/tower_combat.py": {
+      "sha256": "0497bd27378c673ca67620c30e7496e63cb3383df9d66ac164f9debe1113246a",
+      "reason": "match-owned tower startup, targeting, firing, damage, reception and destruction"
+    },
+    "server/combat_gateway/tower_data.json": {
+      "sha256": "6ecea54b483500636c92c85acb535476345321904362337ddb3c577740e1af35",
+      "reason": "restricted-literal extraction of tower templates, attack protos, buffs and defaults"
+    },
+    "server/combat_gateway/tower_reward_data.json": {
+      "sha256": "f6f7c630f575959fcf88deeb1cad0f41772ce70723695711266c8cc8bfa685e2",
+      "reason": "source-extracted tower reward pools"
+    }
+  },
+  "unchanged": [
+    "server/combat_gateway/hero_death_data.json",
+    "server/combat_gateway/lifecycle_data.json",
+    "server/combat_gateway/match_runtime.py",
+    "server/combat_gateway/startup_data.json"
+  ],
+  "changed_from_head": {
+    "server/combat_gateway/attack_input.py": "40184075e1ee86ea4530b6aa67efdb593b45687ec943b880459d24172609b70c",
+    "server/combat_gateway/basic_attack.py": "bfd0f911c224282cf0bc003db70563d6618f8c86985f7cc14937b1c924e6c78c",
+    "server/combat_gateway/building_entities.py": "4253658d4a775522ab2d67cc5985d1d9bca149127d5f02b06be1c352cb6b31e0",
+    "server/combat_gateway/combat_damage.py": "8cffc3590a2d6cfb895ec3ff8687b1b7476828b4b6c7ec1cc2aefc6527535e1e",
+    "server/combat_gateway/paired_match.py": "a081e50a94abcff4a5b98e0fe0d043ef6330513b279a6cd1a7217549189f37f2",
+    "server/combat_gateway/static_world.py": "b9d790762aa4d980674d9b0007a4a2ed0f78f5c16218cb328439609faa399be4"
+  },
+  "reasons": {
+    "server/combat_gateway/attack_input.py": "resolve an enemy tower GUID as a basic-attack target (review repair F1)",
+    "server/combat_gateway/basic_attack.py": "route a tower victim to the tower module for attack eligibility",
+    "server/combat_gateway/building_entities.py": "expose the pinned template/HP and accept the real tower-spell ownership hook",
+    "server/combat_gateway/combat_damage.py": "tower damage entry, tower-victim hits, hate hook and the source tower-kill record",
+    "server/combat_gateway/paired_match.py": "bind the same tower combat in the bounded paired match",
+    "server/combat_gateway/static_world.py": "bind tower combat where the match combat state is created",
+    "server/combat_gateway/tower_combat.py": "match-owned tower startup, targeting, firing, damage, reception and destruction",
+    "server/combat_gateway/tower_data.json": "restricted-literal extraction of tower templates, attack protos, buffs and defaults"
+  },
+  "preserved": {
+    "analysis/phase7i1-tower-combat/ExportBulletTypes.java": "4b3fc84b19a5773e10ff609cda7fcac1456a51dff677f0f4c0a3f12af3864de7",
+    "analysis/phase7i1-tower-combat/FINAL_REVIEW.md": "11b29cded2570148837534f6f99b75847381436d4643c5ab50a6d6ac90c1817d",
+    "analysis/phase7i1-tower-combat/SCOPING.md": "50bff1a9b28f05b87b6ac0b0766ef95c19a892209b1163c2c8caa3d57a659f68",
+    "analysis/phase7i1-tower-combat/SCOPING_ADDENDUM.md": "bf60642e1caa495ebae9f5e9c143bdfd8a60bbb7529fd12bf318f35678ec5b23",
+    "analysis/phase7i1-tower-combat/database-after.json": "d85799fbbc39ed8863a286ae02f13e4c1335e16fbd8faa8416e8c325bc2689c5",
+    "analysis/phase7i1-tower-combat/database-before.json": "eaf552e89ea506f1f628e15142a8b37048d739c16b8660ca2d6c7e5be220858a",
+    "analysis/phase7i1-tower-combat/db_snapshot.py": "c11cad34e616e46db779ecc9b25ea2a5881c6d465b61e096c1fa9736985c5091",
+    "analysis/phase7i1-tower-combat/environment-record-review.json": "79cc53966819225bae24a8947da0e2cb23bf353667ad94af2d4d9a3be5024a95",
+    "analysis/phase7i1-tower-combat/environment-record.json": "b52d5ebbf7b0ad609e50c0b293b1299255c34ae4c4762ecc41d622b6c5437545",
+    "analysis/phase7i1-tower-combat/extract_tower_data.py": "a617ce91116c6287f096f3a09507f55775dd541fe1a795b10069737a2366b1e2",
+    "analysis/phase7i1-tower-combat/fixture.py": "b90c5860756f9514c704452ca092ee5536c1c0036782db4dbfb67947f10bad08",
+    "analysis/phase7i1-tower-combat/freeze_scope.py": "45f40b36e3679200f75462de69636ca515957dbf213856336b07a5505173b707",
+    "analysis/phase7i1-tower-combat/golden_tower.json": "806645693668c6d225b5226fa39337dc101bf5cf90d9b344efcb4199e4d92eff",
+    "analysis/phase7i1-tower-combat/golden_tower.py": "d35afaabc5ff9121acbab62d8c63cf7b9aa60a6a4af09275c0a9554a2bfe3a4d",
+    "analysis/phase7i1-tower-combat/golden_tower_v2.json": "4c18dbce4e2dce92f884d8e5fdc994a55937f029c4ff19f10e2676ed508e1e1b",
+    "analysis/phase7i1-tower-combat/implementation_pins.json": "9789a73950638e224106e6c8e8258013f08a518f767be9b726f9c3d80c928abd",
+    "analysis/phase7i1-tower-combat/implementation_pins_v2.json": "9789a73950638e224106e6c8e8258013f08a518f767be9b726f9c3d80c928abd",
+    "analysis/phase7i1-tower-combat/implementation_pins_v3.json": "ea7a01121a88f296ba8a00504176cf69d0399fbf2a27738f1573a668d4da40d7",
+    "analysis/phase7i1-tower-combat/live/analyze_live.py": "7afc469b52c7a970ce6ad0c5fe47967d42f81d1b9d1bd98e40b44143bdc497dd",
+    "analysis/phase7i1-tower-combat/live/client_observer.py": "82b37c11e85962a2965babc5227b0ed0a4ec9509edd0b3ec0311ce64c3c57d69",
+    "analysis/phase7i1-tower-combat/live/client_observer_review.py": "4cefd94b43a52c1e8fb6b91f8124f5ca9d641949ee2f037ad89a53b828b99d8b",
+    "analysis/phase7i1-tower-combat/live/device_integrity-a1.json": "7b1a7bd6ef289eced5402bbff752cee54a6d0978022b2baedf6ffc21bb7838cb",
+    "analysis/phase7i1-tower-combat/live/device_integrity-a6.json": "6b7552fd648fa7f61eb8f6a51840b708fc955d5c16475bc381b2d464cf97e101",
+    "analysis/phase7i1-tower-combat/live/device_integrity-review-1.json": "c9de9d5ebf75ded9a3ea5ad04cae96b44870b50433e8ee14d421654e9cdb7f0c",
+    "analysis/phase7i1-tower-combat/live/device_integrity-review-2.json": "f8d0fdd94b089ed75e3f8604503412d7e3b5764c992744c6a6d4b6241ad4bbda",
+    "analysis/phase7i1-tower-combat/live/device_integrity-review-3.json": "4c599c5da27438ce4bd78cbe49516c309552442e585d62ff1538a0f01696ac42",
+    "analysis/phase7i1-tower-combat/live/device_session.py": "8fa1f3b3fa28a5e8ae2336c81be57bb289a9c0e9baeb29f77988f6dbe5b470b1",
+    "analysis/phase7i1-tower-combat/live/guest_proofs.py": "4a671f2e629406f1096cf724e77df01afa1ab102c5fa08afbfcf11cb67f17c0f",
+    "analysis/phase7i1-tower-combat/live/observer_hashes.json": "5c3a86fad9723001f9bd47e1284e2c0c81b1bd45f902906d68b2fce143b27b1b",
+    "analysis/phase7i1-tower-combat/live/observer_hashes_review.json": "b3dd75aec7c896c088344dc9836a2d54f0891bb420f43e0d42ee2b7f1394cc34",
+    "analysis/phase7i1-tower-combat/live/review_session.py": "9bade73b2e34caa1819fa1a6b71e3dcad939ebc6d2670beb9e6a529fb61e60ee",
+    "analysis/phase7i1-tower-combat/live/ui.py": "4885073aa8d37b5a20292eb3f4c636ed7e4ab5f02f41b51a82594e9c267a7546",
+    "analysis/phase7i1-tower-combat/live_driver.py": "4c9a97faab9a3f50b5921f398c05a9837350fa16cd63753a8bcdc1261d33e882",
+    "analysis/phase7i1-tower-combat/live_review_driver.py": "44ac54b5224c32fa6729b0593a746515eda7e2ee2f4dbcad954178e3540133ed",
+    "analysis/phase7i1-tower-combat/native_bullet_types.json": "04a074c1e19f4f9b2596f63a99216d129579429df13b7acca5918626fcf01d74",
+    "analysis/phase7i1-tower-combat/pin_implementation.py": "34239ad7f079210c32a0bd45a9f483130b6d0d475c07baf2dd4df5de8a29e25d",
+    "analysis/phase7i1-tower-combat/pin_review_repair.py": "951b13cf8459bf182693b5137f9f90660d862b1fd9e10ca0b8a35ed4fc3a7a5c",
+    "analysis/phase7i1-tower-combat/publication_audit.json": "97fa923ef64326f77fe0820023169b9c9d144a3e4b12c90b6d511fdf9bc7cdb2",
+    "analysis/phase7i1-tower-combat/publication_audit.py": "92273cdcbca2d4a0d5746a68e2eab838a4054e82728fde34ced6663e07febc58",
+    "analysis/phase7i1-tower-combat/publication_audit_review.json": "df45db68a5699e2c4add6a0ded891fc287ac79f6a71b63679da9e22ee3358a21",
+    "analysis/phase7i1-tower-combat/scope_freeze.json": "2e90d6b274b11392fca03bc3ed7bb5ebb86eabba13f3ac00652cbcd0ce342e26",
+    "analysis/phase7i1-tower-combat/tests-final-1.json": "78a48633485ba8c86508d44734a515e4d314a807d20583a1fcddbb116c65f24c",
+    "analysis/phase7i1-tower-combat/tests-final-2.json": "95e40405b0d1e00294d18d37ab688c5b93c92ebeb89b385a3b025bc94f1b5806",
+    "analysis/phase7i1-tower-combat/tests-final-3.json": "4358b1bba4cf830e043a4141768b990a0c0b972adb76059f6eb0161be836a867",
+    "analysis/phase7i1-tower-combat/tests-review-asdelivered.json": "573439521572bcedb2f158108571065445302795656cff9ccfc39f8f76c96325",
+    "analysis/phase7i1-tower-combat/tests-review-repair-1.json": "8795e63ec7ac72248a443990b632f3a402e6d1bb0d4a19c3fafdfd164351005c",
+    "analysis/phase7i1-tower-combat/tests-review-repair-2.json": "84919edc2f0ec61ab10b5bd6d15c5ede19330cca5b610f34a9ddbf2b575effe8",
+    "analysis/phase7i1-tower-combat/tower_oracle.py": "1e15e7679741e61f334ad26a8e0c49abd6d03da65c37d45dab8a38486e121885",
+    "server/combat_gateway/tests/test_phase7i1_tower.py": "aa8f02ae74566cf21092471dc729862b47ba6e92d5d81077a872bbdc1a409547",
+    "analysis/phase7i1-tower-combat/implementation_pins_v4.json": "66d2d73c1a111e397401019c76b0aa6b526d2b004a4ab68fb6449a8bf52ebd70",
+    "analysis/phase7i1-tower-combat/pin_closure.py": "025b75330382f23b3139a68aee5d47dc2a0acf2a1eb2b275435c7959d476cbe0",
+    "analysis/phase7i1-tower-combat/closure_entry.json": "f8862d352915084419e2464466e244b968102c85417aa4ac1487dd4f0850ad69",
+    "analysis/phase7i1-tower-combat/audit_closure.py": "72f876c3b0768d78bd3a5a395b5cfe4e6f34a93768b67a2c22b799738371789d",
+    "analysis/phase7i1-tower-combat/closure_integrity.json": "97fa288cd8d7609844365240cb3f2e998715c1e1e8934153e1848299625d60a0",
+    "analysis/phase7i1-tower-combat/tests-closure-1.json": "84b36ebd19d1a2756ab836fd4b71be103d43283bb74de305459e1d817b5fdb89",
+    "analysis/phase7i1-tower-combat/tests-focused-closure.json": "f6ad55bcf644a10e497eac51d72368e423e89490ac713d1b082f793509a757ee",
+    "analysis/phase7i1-tower-combat/environment-record-closure.json": "fc964ff2cb72a04d4b844a31fc584b09f2827938ff1dca06f5f0b49c05ef52cc",
+    "analysis/phase7i1-tower-combat/database-closure-before.json": "13260a583d7bc83511beb6e2d353787e6edacd4932b9d88d613b3519f2d5904f",
+    "analysis/phase7i1-tower-combat/database-closure-after.json": "4f37c6a6c13e530db011b3c1f5b6c84f71ab45957c0b4752afd10cf5e8dd2920",
+    "analysis/phase7i1-tower-combat/HANDOFF_COMPLETENESS_AUDIT.md": "b64dede63b383475e16429d0ea72c3800cf67bc6e5a0fe18b6d1c65cbef85565",
+    "analysis/phase7i1-tower-combat/tests-opus-closure-asdelivered.json": "5d593be9e39b084c239b606c0e4e19f7379465c1034a4939122dc5d87a5bbf69",
+    "analysis/phase7i1-tower-combat/database-opus-closure-review-before.json": "79667f7565d857e612a7ed335dcda42f095bdab0c50fd2c27521b6690c39d4d4"
+  },
+  "verification": {
+    "analysis/phase7i1-tower-combat/run_tests.py": "a8c0344c844b58069220d5fe91ed100f53c63d2dd375238b0c220dfcbd9788ea",
+    "server/combat_gateway/tests/test_phase7i1_rewards_v1.py": "6522d556626062a25ba790e837c28daca7958812845edcece2ee5f5ef3f6e698",
+    "server/combat_gateway/tests/test_phase7i1_closure_review_v1.py": "275b2bc662cd7d7c96ef89e88f8f1db72c1c67ec1cdba71d539ac8fdb3f2a71b",
+    "analysis/phase7i1-tower-combat/extract_tower_rewards.py": "6be7587bebfe82d73b798f9dd764cb7e13d7c601613890396afe7f53c91d76d5",
+    "analysis/phase7i1-tower-combat/pin_closure_review.py": "6f0e6e1070b46daa6206fcb74166aa70a8b277ed6c77609b7346ff774dc95705"
+  },
+  "review_repairs": {
+    "server/combat_gateway/tower_combat.py": {
+      "v4_sha256": "15a0b3d1aadd4ee04f421e235988d36de3898e16f34b1b471f27b0b319959cdd",
+      "reason": "462 attacker/victim as ExtType 43 unit refs (source bson_msgpack packing; base Notify PackParms pass-through)"
+    },
+    "server/combat_gateway/tests/test_phase7i1_rewards_v1.py": {
+      "v4_sha256": "549e0fef7463196956defd409fe94ddc6e1662798fb8702436e9a103373f58bb",
+      "reason": "462 wire assertion corrected from raw ints to ExtType 43"
+    },
+    "analysis/phase7i1-tower-combat/run_tests.py": {
+      "v4_sha256": "c45cda56409197185e63736fc7df8ea7121c5b972649d87e92e6485356038483",
+      "reason": "active manifest switched from v4 to v5; no other change"
+    }
+  }
+}

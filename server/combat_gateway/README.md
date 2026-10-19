@@ -1,4 +1,66 @@
-# Bounded combat startup, movement and melee attack
+# Bounded combat startup, movement, melee attack and towers
+
+## Phase 7I-1: tower combat (independently reviewed; repairs applied, owner acceptance pending)
+
+Every ordinary tower (`sub_type` 631/632/633) starts its pinned `tower_atk` spell inside
+the match runtime. The target-form spell is registered in `building_spell_dict`, which
+populates the 7E-1 hook. The warn and attack radii come from `shape[0]`/`shape[1]`, and
+the guard-town hook is subscribed.
+
+Each frame follows the source `CoreGameUpdateFrame` order: bullet arrival, timers
+(warm-up, stack expiry), enemy-set refresh, then `UpdateFrame_Buildings`. Targeting:
+
+- Towers keep a still-selectable current hero, then hate heroes, then the nearest
+  selectable hero. Hate is set when an enemy hero inside the tower damages an allied hero
+  in range.
+- An emptied enemy set re-arms the 350 ms warm-up.
+- The cooldown is `1 / min(atk_speed, 6) * 1000`.
+
+Each shot sends the source `EBulletData`-keyed `NotifyCreateBullet`. The type is smart
+guided, 3, ARM64-confirmed. The bullet arrives at the source missile speed of 100. Its
+damage is:
+
+- the HERO proto (tower AD) × the stack ratio, which caps at 3 stacks and expires 3 s
+  after the last;
+- hero armour, against the tower's effective `pene_phy_percent` of 0.5;
+- plus the merged REAL addition of 2 % of the target's max HP.
+
+A tower kill sends 461 with the tower as killer and no bounty, unless a hero damaged the
+victim recently. In that case that hero takes the kill through the 7H branch.
+
+A client attack on an enemy tier-1 tower (no `pre_die_list`) chases into melee reach and
+hits through the accepted 252/253 path. The tower takes:
+
+- its `damage_reduce` (the added no-soldier `pctr` 0.7, plus the opening 180 s
+  protection buff);
+- its armour 200;
+- the guard-town share.
+
+Zero HP settles tower gold once and sends `462` to both factions, then runs the accepted
+7E-1 destruction (`248` cure, `362`, `248` tower, deferred `249`). The tower's `248` carries
+the same gold breakdown and current EXP infos. For tier 1, 250 gold is split among faction
+heroes within centre distance 80 and 150 among all faction heroes, including dead heroes.
+Each pool truncates separately per recipient. Current tower templates grant zero EXP.
+Protected tier-2/3 towers are refused (7I-2). Tower state, HP, bullets and destruction live
+in the single `MatchRuntime` frame. Tower spell GUIDs are derived from the tower identity.
+
+**Limits.**
+- Full-health tower destruction and the new reward/banner path have source/integration
+  evidence only. The owner accepts the live destruction limitation; no low-HP live fixture
+  was authorized.
+- The sight, trigger and native building-assist circle-edge models are INFERRED.
+
+See [unresolved](../../analysis/phase7i1-tower-combat/unresolved.md) and the
+[review](../../analysis/phase7i1-tower-combat/FINAL_REVIEW.md).
+
+Current full regression command, with the retained PostgreSQL cluster running:
+
+```powershell
+.\.venv\Scripts\python.exe analysis/phase7i1-tower-combat/run_tests.py review-new-label
+```
+
+Use a fresh label. Exactly the five owner-approved 7H-2 historical contracts use versioned
+replacement assertions; this phase adds none and every historical file remains unchanged.
 
 ## Phase 7H-2: organic hero combat (independently reviewed; repairs applied)
 
@@ -32,6 +94,8 @@ Current full regression command, with the retained PostgreSQL cluster running:
 Use a fresh label. Exactly five owner-approved historical contracts use versioned
 replacement assertions; every historical file remains unchanged. Older phase runners
 and the pre-approval diagnostic runner are historical records, not current acceptance.
+This 7H-2 runner is now historical too: it pins 7H-2 production bytes, so it correctly
+refuses after 7I-1 changes. Use the 7I-1 runner above.
 
 ## Phase 7G-2B: passive economy, level-up, regeneration and spell points
 

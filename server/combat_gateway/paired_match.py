@@ -50,6 +50,12 @@ class PairedMatch:
                 self.combat.runtime = MatchRuntime(
                     self.combat, origin, lifecycle=self.building_entities,
                     gold_rows=self.combat.gold_rows(), multi_tick_times=multi_tick_times)
+                origin_ms = origin
+            if self.combat.towers is None:
+                from .tower_combat import TowerCombat
+                self.combat.towers = TowerCombat(self.combat, self.building_entities)
+                self.combat.towers.start(origin_ms if origin_ms is not None
+                                        else self.combat.runtime.start_ms)
             elif [(h['guid'], h['unit_id'], h['actor_guid'], h['faction']) for h in heroes] != [
                     (h.guid, h.unit_id, h.actor_guid, h.faction) for h in self.combat.heroes.values()]:
                 raise ValueError('peer hero startup differs from match combat state')

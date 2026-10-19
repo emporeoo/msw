@@ -1,0 +1,3336 @@
+{
+  "origin": {
+    "unit_module": "recovered-client/original/py/8f9ea8a0.py",
+    "spell_module": "recovered-client/original/py/480f4d08.py",
+    "unit_module_sha256": "6d170ed790ed347ae211f44b0f97fede6810e84c647561bb1409d2b588f3cd38",
+    "spell_module_sha256": "130663c086c82d24b16d5324de53f07dbf429b5bcfd4f33f95a0eed5019f9369",
+    "reader": "restricted ast literal + structural lambda recognition"
+  },
+  "constants": {
+    "HERO_RADIUS": 7,
+    "DEFAULT_PRIORITY": 20,
+    "ACTIVATE_NEED_TIME": 350,
+    "ST_INACTIVE": 0,
+    "ST_ACTIVATING": 1,
+    "ST_FIRE": 2,
+    "SELECT_SOLDIER_PRIORITY": {
+      "33": 11,
+      "43": 10,
+      "44": 9,
+      "41": 8,
+      "42": 8
+    },
+    "DAMAGE_PROTO_INDEX": {
+      "42": 0,
+      "41": 1,
+      "44": 2,
+      "43": 3,
+      "33": 3,
+      "HERO": 4,
+      "8": 4,
+      "34": 4
+    },
+    "RESIST_COEF": 500.0,
+    "YARD_TO_METER": 0.1,
+    "EUnitType": {
+      "NONE": 0,
+      "HERO": 1,
+      "MONSTER": 2,
+      "SUMMON": 3,
+      "SOLDIER": 4,
+      "BOSS": 5,
+      "BUILDING": 6,
+      "EYE": 7,
+      "HATRED_SUMMON": 8,
+      "RES_COLLECT": 9,
+      "RES_PLACE": 10,
+      "BULLET": 11,
+      "RES_BUFFER": 12,
+      "NATURE_BUILDING": 13
+    },
+    "EUnitSubtype": {
+      "_reload_all": true,
+      "NONE": 0,
+      "HERO_DEADMAN": 11,
+      "HERO_FAKE": 12,
+      "HERO_GELUTE": 13,
+      "MONSTER_BLUE_BUFF": 21,
+      "MONSTER_RED_BUFF": 22,
+      "MONSTER_RIVER": 23,
+      "MONSTER_GOLD": 24,
+      "MONSTER_SMALL_1": 25,
+      "MONSTER_SMALL_2": 26,
+      "MONSTER_SMALL_3": 27,
+      "MONSTER_SMALL_4": 28,
+      "MONSTER_RED_BUFF_SUMMON": 29,
+      "SUMMON_PET": 31,
+      "SUMMON_WEAPON": 32,
+      "SUMMON_SOLDIER": 33,
+      "SUMMON_HERO": 34,
+      "SUMMON_BUILDING": 35,
+      "SUMMON_SIGHT": 36,
+      "BOSS_SMALL": 51,
+      "BOSS_BIG": 52,
+      "SOLDIER_RANGE": 41,
+      "SOLDIER_CLOSE": 42,
+      "SOLDIER_SUPER": 43,
+      "SOLDIER_TANK": 44,
+      "SOLDIER_FAKE": 45,
+      "BUILDING_BASE": 61,
+      "BUILDING_TOWER": 63,
+      "BUILDING_TOWER_1": 631,
+      "BUILDING_TOWER_2": 632,
+      "BUILDING_TOWER_3": 633,
+      "BUILDING_WELL": 64,
+      "BUILDING_DOOR": 65,
+      "BUILDING_FLAG": 66,
+      "BUILDING_GOD": 67,
+      "BUILDING_SUMMON_DOOR": 68,
+      "EYE_MOTHER": 71,
+      "EYE_CHILD": 72,
+      "MAP_CURE": 73,
+      "MAP_BOOM": 74
+    },
+    "EDamageType": {
+      "NONE": 0,
+      "PHYSIC": 1,
+      "MAGIC": 2,
+      "REAL": 3,
+      "REDUCE_MANA": 4,
+      "CURE_HEALTH": 5,
+      "CURE_MANA": 6,
+      "DIRECT_DAMAGE": 7,
+      "CURE_RESOURCE": 8,
+      "DEATH_ENERGY": 9,
+      "CARD_RAGE": 10
+    },
+    "EDamageSubType": {
+      "NONE": 0,
+      "SINGLE": 1,
+      "RANGE": 2,
+      "REBOUND": 3,
+      "SHARE": 4,
+      "ADDITION": 5,
+      "BUFF": 6,
+      "NORMAL_RANGE": 7
+    },
+    "EDamageEnhanceType": {
+      "NONE": 0,
+      "AP": 1,
+      "AD": 2,
+      "AR": 3,
+      "MR": 4,
+      "MH": 5,
+      "CH": 6,
+      "LH": 7,
+      "MM": 8,
+      "CM": 9,
+      "LM": 10,
+      "LV": 11,
+      "MAP_LV": 12,
+      "CARD_MR": 13,
+      "CARD_CR": 14,
+      "SH": 15
+    },
+    "MAX_ATK_SPEED": 6,
+    "EBulletData": {
+      "BULLET_GUID": 0,
+      "CASTER_GUID": 1,
+      "FACTION": 2,
+      "SOURCE_UNIT_GUID": 3,
+      "SOURCE_POS": 4,
+      "SOURCE_HEIGHT": 5,
+      "SOURCE_ATTACH": 6,
+      "TARGET_UNIT_GUID": 7,
+      "TARGET_POS": 8,
+      "TARGET_HEIGHT": 9,
+      "TARGET_ATTACH": 10,
+      "SPELL_ID": 11,
+      "SPELL_TYPE": 12,
+      "SPELL_PROTO": 13,
+      "BULLET_PROTO": 14,
+      "BULLET_PROTO_IDX": 15,
+      "SFX_PROTO": 16,
+      "SFX_PROTO_IDX": 17,
+      "SELECT_PROTO": 18,
+      "VIEW_TYPE": 19,
+      "AGGREGATE_TYPE": 20,
+      "BULLET_TYPE": 21,
+      "BULLET_FLAG": 22,
+      "SPEED": 23,
+      "DX": 24,
+      "DZ": 25,
+      "DHEIGHT": 26,
+      "CHECK_WIDTH": 27,
+      "CHECK_LENGTH": 28,
+      "BLOCK_RANGE": 29,
+      "USE_CLIENT_DIR": 31,
+      "BATCH_CREATE_CB": 32,
+      "NOTIFY_TYPE": 33,
+      "SIGHT_DAY": 34,
+      "SIGHT_NIGHT": 35,
+      "MINIMAP_SHOW": 36,
+      "NEED_FILTER": 37,
+      "FROM_SUB_MODEL": 38,
+      "TRACK_PATH": 39,
+      "CLIENT_CHECK": 40,
+      "ARRIVE_CB": 41,
+      "ARRIVE_CB_ARG": 42,
+      "BLOCK_CB": 43,
+      "BLOCK_CB_ARG": 44,
+      "CRASH_CB": 45,
+      "CRASH_CB_ARG": 46,
+      "BULLET_UNIT_GUID": 47,
+      "IS_DESTROY_BULLET_UNIT": 48,
+      "AOI_FACTION": 49,
+      "CASTER": 50,
+      "IS_MOCK_CASTER": 51,
+      "FORCE_PARTICLE_PROTO_ID": 52,
+      "HEAD_UI": 53,
+      "CHECK_STOP_LEN": 54,
+      "SOLDIER_CACHE_SFX": 55,
+      "SERVER_SOURCE_POS": 56,
+      "IS_DURATIVE": 57,
+      "EXIST_BULLET_GUID": 58,
+      "MISSILE_SFX": 59,
+      "CHECK_LENGTH_FORWARD": 60,
+      "CHECK_LENGTH_BACKWARD": 61,
+      "HEAD_UI_ENEMY": 62,
+      "SLOW_REGION": 63
+    },
+    "EExplodeType": {
+      "NONE": 0,
+      "ARRIVED": 1,
+      "HITTED": 2,
+      "BLOCK": 3,
+      "MANUAL": 4
+    }
+  },
+  "towers": {
+    "4051": {
+      "unit_id": 4051,
+      "sub_type": 631,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 5000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 400 + 28 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 205110,
+      "spells": [
+        205111,
+        205113
+      ],
+      "waypoint_id": 2,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205113,
+          "buff_id": [
+            20511301
+          ],
+          "name": "\u4e2d\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        }
+      ]
+    },
+    "4052": {
+      "unit_id": 4052,
+      "sub_type": 632,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 7500,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 460 + 32 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 205210,
+      "spells": [
+        205111,
+        205113
+      ],
+      "waypoint_id": 2,
+      "sight": 105.0,
+      "radius": 2.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205113,
+          "buff_id": [
+            20511301
+          ],
+          "name": "\u4e2d\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        }
+      ]
+    },
+    "4053": {
+      "unit_id": 4053,
+      "sub_type": 633,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 10000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 520 + 34 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 205310,
+      "spells": [
+        205111,
+        205113,
+        2300400
+      ],
+      "waypoint_id": 2,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205113,
+          "buff_id": [
+            20511301
+          ],
+          "name": "\u4e2d\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        }
+      ]
+    },
+    "4059": {
+      "unit_id": 4059,
+      "sub_type": 631,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 5000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 400 + 28 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 205910,
+      "spells": [
+        205111,
+        205113
+      ],
+      "waypoint_id": 2,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205113,
+          "buff_id": [
+            20511301
+          ],
+          "name": "\u4e2d\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        }
+      ]
+    },
+    "4060": {
+      "unit_id": 4060,
+      "sub_type": 632,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 7500,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 460 + 32 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 206010,
+      "spells": [
+        205111,
+        205113,
+        208000
+      ],
+      "waypoint_id": 2,
+      "sight": 105.0,
+      "radius": 4.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205113,
+          "buff_id": [
+            20511301
+          ],
+          "name": "\u4e2d\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        },
+        {
+          "spell_id": 208000,
+          "buff_id": [
+            20510101
+          ],
+          "name": "2,3\u5854\u4e0d\u643a\u5e26\u56de\u8840\u88c5\u7f6e"
+        }
+      ]
+    },
+    "4061": {
+      "unit_id": 4061,
+      "sub_type": 633,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 10000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 520 + 34 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 206110,
+      "spells": [
+        205111,
+        205113,
+        208000,
+        2300400
+      ],
+      "waypoint_id": 2,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205113,
+          "buff_id": [
+            20511301
+          ],
+          "name": "\u4e2d\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        },
+        {
+          "spell_id": 208000,
+          "buff_id": [
+            20510101
+          ],
+          "name": "2,3\u5854\u4e0d\u643a\u5e26\u56de\u8840\u88c5\u7f6e"
+        }
+      ]
+    },
+    "4063": {
+      "unit_id": 4063,
+      "sub_type": 631,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 5000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 400 + 28 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 206310,
+      "spells": [
+        205111,
+        205112
+      ],
+      "waypoint_id": 1,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205112,
+          "buff_id": [
+            20511201
+          ],
+          "name": "\u4e0a\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        }
+      ]
+    },
+    "4064": {
+      "unit_id": 4064,
+      "sub_type": 632,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 7500,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 460 + 32 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 206410,
+      "spells": [
+        205111,
+        205112,
+        208000
+      ],
+      "waypoint_id": 1,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205112,
+          "buff_id": [
+            20511201
+          ],
+          "name": "\u4e0a\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        },
+        {
+          "spell_id": 208000,
+          "buff_id": [
+            20510101
+          ],
+          "name": "2,3\u5854\u4e0d\u643a\u5e26\u56de\u8840\u88c5\u7f6e"
+        }
+      ]
+    },
+    "4065": {
+      "unit_id": 4065,
+      "sub_type": 633,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 10000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 520 + 34 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 206510,
+      "spells": [
+        205111,
+        205112,
+        208000,
+        2300400
+      ],
+      "waypoint_id": 1,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205112,
+          "buff_id": [
+            20511201
+          ],
+          "name": "\u4e0a\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        },
+        {
+          "spell_id": 208000,
+          "buff_id": [
+            20510101
+          ],
+          "name": "2,3\u5854\u4e0d\u643a\u5e26\u56de\u8840\u88c5\u7f6e"
+        }
+      ]
+    },
+    "4066": {
+      "unit_id": 4066,
+      "sub_type": 631,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 5000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 400 + 28 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 206610,
+      "spells": [
+        205111,
+        205112
+      ],
+      "waypoint_id": 1,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205112,
+          "buff_id": [
+            20511201
+          ],
+          "name": "\u4e0a\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        }
+      ]
+    },
+    "4067": {
+      "unit_id": 4067,
+      "sub_type": 632,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 7500,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 460 + 32 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 206710,
+      "spells": [
+        205111,
+        205112,
+        208000
+      ],
+      "waypoint_id": 1,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205112,
+          "buff_id": [
+            20511201
+          ],
+          "name": "\u4e0a\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        },
+        {
+          "spell_id": 208000,
+          "buff_id": [
+            20510101
+          ],
+          "name": "2,3\u5854\u4e0d\u643a\u5e26\u56de\u8840\u88c5\u7f6e"
+        }
+      ]
+    },
+    "4068": {
+      "unit_id": 4068,
+      "sub_type": 633,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 10000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 520 + 34 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 206810,
+      "spells": [
+        205111,
+        205112,
+        208000,
+        2300400
+      ],
+      "waypoint_id": 1,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205112,
+          "buff_id": [
+            20511201
+          ],
+          "name": "\u4e0a\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        },
+        {
+          "spell_id": 208000,
+          "buff_id": [
+            20510101
+          ],
+          "name": "2,3\u5854\u4e0d\u643a\u5e26\u56de\u8840\u88c5\u7f6e"
+        }
+      ]
+    },
+    "4069": {
+      "unit_id": 4069,
+      "sub_type": 631,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 5000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 400 + 28 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 206910,
+      "spells": [
+        205111,
+        205114
+      ],
+      "waypoint_id": 3,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205114,
+          "buff_id": [
+            20511401
+          ],
+          "name": "\u4e0b\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        }
+      ]
+    },
+    "4070": {
+      "unit_id": 4070,
+      "sub_type": 632,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 7500,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 460 + 32 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 207010,
+      "spells": [
+        205111,
+        205114,
+        208000
+      ],
+      "waypoint_id": 3,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205114,
+          "buff_id": [
+            20511401
+          ],
+          "name": "\u4e0b\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        },
+        {
+          "spell_id": 208000,
+          "buff_id": [
+            20510101
+          ],
+          "name": "2,3\u5854\u4e0d\u643a\u5e26\u56de\u8840\u88c5\u7f6e"
+        }
+      ]
+    },
+    "4071": {
+      "unit_id": 4071,
+      "sub_type": 633,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 10000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 520 + 34 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 207110,
+      "spells": [
+        205111,
+        205114,
+        208000,
+        2300400
+      ],
+      "waypoint_id": 3,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205114,
+          "buff_id": [
+            20511401
+          ],
+          "name": "\u4e0b\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        },
+        {
+          "spell_id": 208000,
+          "buff_id": [
+            20510101
+          ],
+          "name": "2,3\u5854\u4e0d\u643a\u5e26\u56de\u8840\u88c5\u7f6e"
+        }
+      ]
+    },
+    "4072": {
+      "unit_id": 4072,
+      "sub_type": 631,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 5000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 400 + 28 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 207210,
+      "spells": [
+        205111,
+        205114
+      ],
+      "waypoint_id": 3,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205114,
+          "buff_id": [
+            20511401
+          ],
+          "name": "\u4e0b\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        }
+      ]
+    },
+    "4073": {
+      "unit_id": 4073,
+      "sub_type": 632,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 7500,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 460 + 32 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 207310,
+      "spells": [
+        205111,
+        205114,
+        208000
+      ],
+      "waypoint_id": 3,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205114,
+          "buff_id": [
+            20511401
+          ],
+          "name": "\u4e0b\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        },
+        {
+          "spell_id": 208000,
+          "buff_id": [
+            20510101
+          ],
+          "name": "2,3\u5854\u4e0d\u643a\u5e26\u56de\u8840\u88c5\u7f6e"
+        }
+      ]
+    },
+    "4074": {
+      "unit_id": 4074,
+      "sub_type": 633,
+      "unit_type": 6,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 10000,
+        "pene_phy_percent": -0.5,
+        "scale": 1.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 520 + 34 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "bd_damage_reduce": 0.7,
+      "base_level": 0,
+      "atk1": 207410,
+      "spells": [
+        205111,
+        205114,
+        208000,
+        2300400
+      ],
+      "waypoint_id": 3,
+      "sight": 105.0,
+      "radius": 6.0,
+      "model_radius": 15.0,
+      "attack_sight": 80.0,
+      "passive_buffs": [
+        {
+          "spell_id": 205111,
+          "buff_id": [
+            20510101
+          ],
+          "name": "\u771f\u5b9e\u89c6\u91ce"
+        },
+        {
+          "spell_id": 205114,
+          "buff_id": [
+            20511401
+          ],
+          "name": "\u4e0b\u8def\u5854\u524d3\u5206\u949f\u4fdd\u62a4"
+        },
+        {
+          "spell_id": 208000,
+          "buff_id": [
+            20510101
+          ],
+          "name": "2,3\u5854\u4e0d\u643a\u5e26\u56de\u8840\u88c5\u7f6e"
+        }
+      ]
+    }
+  },
+  "spells": {
+    "205110": {
+      "spell_id": 205110,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.5,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        5.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e00\u4e2d\u8def1\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "205210": {
+      "spell_id": 205210,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 70.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        4.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e00\u4e2d\u8def2\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "205310": {
+      "spell_id": 205310,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        3.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e00\u4e2d\u8def3\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "205910": {
+      "spell_id": 205910,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        15.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e8c\u4e2d\u8def1\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "206010": {
+      "spell_id": 206010,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 70.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        14.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e8c\u4e2d\u8def2\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "206110": {
+      "spell_id": 206110,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        13.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e8c\u4e2d\u8def3\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "206310": {
+      "spell_id": 206310,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        2.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e00\u4e0a\u8def1\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "206410": {
+      "spell_id": 206410,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 70.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        1.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e00\u4e0a\u8def2\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "206510": {
+      "spell_id": 206510,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        0.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e00\u4e0a\u8def3\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "206610": {
+      "spell_id": 206610,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        18.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e8c\u4e0a\u8def1\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "206710": {
+      "spell_id": 206710,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 70.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        17.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e8c\u4e0a\u8def2\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "206810": {
+      "spell_id": 206810,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        16.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e8c\u4e0a\u8def3\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "206910": {
+      "spell_id": 206910,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        8.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e00\u4e0b\u8def1\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "207010": {
+      "spell_id": 207010,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 70.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        7.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e00\u4e0b\u8def2\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "207110": {
+      "spell_id": 207110,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        6.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e00\u4e0b\u8def3\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "207210": {
+      "spell_id": 207210,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        12.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e8c\u4e0b\u8def1\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "207310": {
+      "spell_id": 207310,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 70.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        11.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e8c\u4e0b\u8def2\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    },
+    "207410": {
+      "spell_id": 207410,
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 240000 else max(0.12, 0.21 - 0.09 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 240000 else max(0.15, 0.26 - 0.11 * int((core_env.total_tick_time - 240000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.06 if core_env.total_tick_time < 240000 else max(0.04, 0.06 - 0.02 * int((core_env.total_tick_time - 210000) / 60000) / 11)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.0625"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 80.0"
+          },
+          "type": 1
+        }
+      ],
+      "user_defined": [
+        0.4,
+        0.1,
+        0.3,
+        40235.0,
+        40236.0,
+        10.0
+      ],
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "name": "\u9635\u8425\u4e8c\u4e0b\u8def3\u5854",
+      "spell_type": 1,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ]
+    }
+  },
+  "buffs": {
+    "2051001": {
+      "buff_id": 2051001,
+      "max_amount": 3,
+      "max_duration": 3000,
+      "attr": [],
+      "amount_timer_type": null
+    },
+    "20510101": {
+      "buff_id": 20510101,
+      "max_amount": 1,
+      "max_duration": 0,
+      "attr": [],
+      "amount_timer_type": null
+    },
+    "20511201": {
+      "buff_id": 20511201,
+      "max_amount": 1,
+      "max_duration": 180000,
+      "attr": [
+        {
+          "id": 1056,
+          "value": 0.6,
+          "attr_name": "damage_reduce",
+          "attr_type": "pctr"
+        }
+      ],
+      "amount_timer_type": null
+    },
+    "20511301": {
+      "buff_id": 20511301,
+      "max_amount": 1,
+      "max_duration": 180000,
+      "attr": [
+        {
+          "id": 1056,
+          "value": 0.6,
+          "attr_name": "damage_reduce",
+          "attr_type": "pctr"
+        }
+      ],
+      "amount_timer_type": null
+    },
+    "20511401": {
+      "buff_id": 20511401,
+      "max_amount": 1,
+      "max_duration": 180000,
+      "attr": [
+        {
+          "id": 1056,
+          "value": 0.4,
+          "attr_name": "damage_reduce",
+          "attr_type": "pctr"
+        }
+      ],
+      "amount_timer_type": null
+    }
+  },
+  "attr_defaults": {
+    "pene_phy_percent": 1.0,
+    "damage_reduce": 1.0,
+    "real_damage_reduce": 1.0
+  },
+  "buff_module": "recovered-client/original/py/7f32f5ca.py",
+  "buff_module_sha256": "f9b375d6f13192ed2ce9081f6a26e2cfa26914ab44d54c928f4d2d40292dbf2e",
+  "attr_module": "recovered-client/original/py/3054e21d.py",
+  "attr_module_sha256": "dcc5f070c8fc0dfa4f1442945abe1f6a81c1116430041a1c269f31e64777f58e"
+}

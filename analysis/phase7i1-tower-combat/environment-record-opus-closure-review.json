@@ -1,0 +1,28 @@
+{
+  "phase": "7I-1",
+  "pass": "independent Opus closure review",
+  "date": "2026-10-19",
+  "head": "c2978b733756be38444f50cc135b680f6fcaeb47",
+  "branch": "main",
+  "staged_files": 0,
+  "postgresql": {
+    "initial_state": "running (127.0.0.1:55432 listening at review entry; HANDOFF had recorded it stopped after closure, so it was started after that pass)",
+    "final_state": "running (initial state restored; not stopped)",
+    "reset": false,
+    "snapshots": ["database-opus-closure-review-before.json", "database-opus-closure-review-after.json"],
+    "accounts": 2,
+    "players": 2,
+    "schema_migrations_tables_equal": true
+  },
+  "runs": {
+    "focused_as_delivered": "test_phase7i1_rewards_v1: 17 run / 17 OK",
+    "full_as_delivered": "tests-opus-closure-asdelivered.json: 755 run / 754 OK / N1",
+    "focused_after_repair": "test_phase7i1_rewards_v1 + test_phase7i1_closure_review_v1: 21 run / 21 OK",
+    "full_after_repair": "tests-opus-closure-review-1.json: 759 run / 758 OK / N1"
+  },
+  "device": "not used; no adb, overlay, watcher, guest login or package change",
+  "native": "no new probe; one ARM64 claim reused unchanged (native_bullet_types.json)",
+  "processes": "no gateway, game or device process started; only the unit-test runner",
+  "recovered_python_executed": false,
+  "raw_logs": ["private/tests-opus-closure-asdelivered.txt", "private/tests-opus-closure-review-1.txt"]
+}

@@ -135,6 +135,10 @@ class StaticWorld:
                 gold_rows=self.combat.gold_rows(),
                 multi_tick_times=session.startup.multi_tick_times)
         self.combat.attacks.world = self.lifecycle
+        if self.combat.towers is None:
+            from .tower_combat import TowerCombat
+            self.combat.towers = TowerCombat(self.combat, self.lifecycle)
+            self.combat.towers.start(origin_ms)
         return self.combat
 
     def snapshot(self):
