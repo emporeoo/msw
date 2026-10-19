@@ -121,7 +121,7 @@ def decompile_payload(data, cache_dir):
 
 
 def _decompile_payload(data, cache_dir, adapted):
-    from msw_decompiler import adaptations
+    from msw_decompiler import adaptations, folded_constants
     from xdis.unmarshal import load_code
     from uncompyle6.main import decompile
     from uncompyle6.semantics.pysource import SourceWalker
@@ -140,7 +140,7 @@ def _decompile_payload(data, cache_dir, adapted):
         else:
             original_load_const(walker, node)
     try:
-        with (adaptations() if adapted else nullcontext()), patch.object(SourceWalker, 'n_LOAD_CONST', load_const), redirect_stdout(log), redirect_stderr(log):
+        with (adaptations() if adapted else nullcontext()), folded_constants(), patch.object(SourceWalker, 'n_LOAD_CONST', load_const), redirect_stdout(log), redirect_stderr(log):
             decompile(code, bytecode_version=(2, 7), out=source, magic_int=62211, code_objects={})
     except Exception as error:
         raise DecompilationError(error, log.getvalue() + source.getvalue()) from error

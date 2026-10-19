@@ -54,6 +54,61 @@ def independent_suffix(code, start):
     return True
 
 
+class RenderedConstant:
+    """Finished element text; n_const_list emits it through repr() or str()."""
+
+    def __init__(self, text):
+        self.text = text
+
+    def __repr__(self):
+        return self.text
+
+    __str__ = __repr__
+
+
+@contextmanager
+def folded_constants():
+    """Render Python 2 folded list/set constants by value instead of co_consts index.
+
+    uncompyle6 3.9.3 folds BUILD_LIST/BUILD_SET of >= 5 plain loads into ADD_VALUE tokens.
+    Scanner2 keeps the co_consts index in LOAD_CONST attr and the value in pattr, but
+    n_const_list prints attr. Each constant is rendered here by the walker's own
+    n_LOAD_CONST, exactly as an unfolded element would be; layout and variables are unchanged.
+    """
+    from importlib.metadata import version
+    from io import StringIO
+    from spark_parser.ast import GenericASTTraversalPruningException
+    from uncompyle6.semantics.pysource import SourceWalker
+
+    if version('uncompyle6') != '3.9.3':
+        raise RuntimeError('folded-constant adapter is verified only for uncompyle6 3.9.3')
+    const_list = SourceWalker.n_const_list
+
+    def render(walker, token):
+        output, pending = walker.f, walker.pending_newlines
+        walker.f, walker.pending_newlines = StringIO(), 0
+        try:
+            walker.n_LOAD_CONST(token)
+        except GenericASTTraversalPruningException:
+            pass
+        finally:
+            text, walker.f, walker.pending_newlines = walker.f.getvalue(), output, pending
+        return text
+
+    def folded(walker, node):
+        if walker.version < (3, 0) and node[2].kind.endswith(('LIST', 'SET')):
+            for elem in node[1]:
+                token = elem[0] if elem == 'add_value' else elem
+                if token == 'ADD_VALUE' and not isinstance(token.attr, RenderedConstant):
+                    if not isinstance(token.attr, int):
+                        raise ValueError('folded Python 2 constant without a co_consts index')
+                    token.attr = RenderedConstant(render(walker, token))
+        const_list(walker, node)
+
+    with patch.object(SourceWalker, 'n_const_list', folded):
+        yield
+
+
 @contextmanager
 def adaptations():
     from uncompyle6.parsers.parse27 import Python27Parser
