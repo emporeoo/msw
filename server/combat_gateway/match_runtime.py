@@ -186,6 +186,9 @@ class MatchRuntime:
         self._accumulate(delta)
         self._lanes(delta)
         self._lifecycle(delta)
+        if end is not None and end.is_gameover:
+            self._freeze(end.over_tick)
+            return
         self._phases()
 
     def _freeze(self, over_tick):
@@ -232,6 +235,9 @@ class MatchRuntime:
                 self._append(RECIPIENT(guid), 'NotifyPosToAllList', frame)
             if lane.fountain is not None:
                 for name, frame in lane.fountain.update(lane.movement, self.total_tick):
+                    if (name == 'NotifyQuanshuiStatus' and self.combat.towers is not None
+                            and self.combat.towers.structures is not None):
+                        continue
                     self._append(RECIPIENT(guid), name, frame)
 
     def _layer_frames(self, entries):
@@ -325,6 +331,9 @@ class MatchRuntime:
             self.phase_counts['p500_3'] += 1
             if self.combat is not None:
                 self.combat.economy.regen(delta)
+                towers = self.combat.towers
+                if towers is not None and towers.structures is not None:
+                    towers.structures.regen(delta)
         if self.phase_1000 >= self.SYNC_MS:
             delta = self.phase_1000
             self.phase_1000 = 0

@@ -1,0 +1,168 @@
+{
+  "phase": "7I-2",
+  "run": "correction-1",
+  "verdict": "PASS",
+  "tier": "CONFIRMED original-client receiver/state proof for the F1/F2 correction; staged tower-24 HP fixture; not gameplay parity",
+  "original_receiver_enter_done_counts": {
+    "248": 3,
+    "249": 3,
+    "251": 1,
+    "252": 1,
+    "253": 2,
+    "255": 7,
+    "259": 5,
+    "408": 9,
+    "461": 1,
+    "462": 1,
+    "601": 3,
+    "602": 3,
+    "661": 26,
+    "662": 2,
+    "669": 28,
+    "670": 2
+  },
+  "observer_errors": 0,
+  "initial_protection_669": 26,
+  "initial_well_669": 2,
+  "initial_protection_661": 26,
+  "protection_keys": {
+    "21": 66,
+    "22": 67,
+    "25": 68,
+    "26": 69,
+    "27": 70,
+    "28": 71,
+    "29": 72,
+    "32": 73,
+    "33": 74,
+    "34": 75,
+    "35": 76,
+    "36": 77,
+    "39": 78,
+    "40": 79,
+    "45": 80,
+    "46": 81,
+    "49": 82,
+    "50": 83,
+    "51": 84,
+    "52": 85,
+    "55": 86,
+    "56": 87,
+    "57": 88,
+    "58": 89,
+    "61": 90,
+    "62": 91
+  },
+  "pedestal_initial_client_state": {
+    "45": {
+      "buff_info": {
+        "80": 100036
+      },
+      "immune_tmpl": {
+        "80": 104
+      }
+    },
+    "46": {
+      "buff_info": {
+        "81": 100036
+      },
+      "immune_tmpl": {
+        "81": 104
+      }
+    },
+    "49": {
+      "buff_info": {
+        "82": 100036
+      },
+      "immune_tmpl": {
+        "82": 104
+      }
+    },
+    "50": {
+      "buff_info": {
+        "83": 100036
+      },
+      "immune_tmpl": {
+        "83": 104
+      }
+    }
+  },
+  "unlock_on_tower_24": [
+    {
+      "opcode": 670,
+      "unit": 25,
+      "key": 68
+    },
+    {
+      "opcode": 662,
+      "unit": 25,
+      "key": 68
+    },
+    {
+      "opcode": 670,
+      "unit": 49,
+      "key": 82
+    },
+    {
+      "opcode": 662,
+      "unit": 49,
+      "key": 82
+    }
+  ],
+  "post_unlock_client_state": {
+    "25": {
+      "buff_info": {},
+      "immune_tmpl": {}
+    },
+    "49": {
+      "buff_info": {},
+      "immune_tmpl": {}
+    }
+  },
+  "observed_f3_limit": "Client immune_tmpl holds only the protection key; no default (key=GUID) immunity for towers or pedestals is present. F3 is excluded from this correction.",
+  "fixture_disclosure": {
+    "test_only_positions": true,
+    "test_only_hp": true,
+    "hp_fixture_targets": [
+      24
+    ],
+    "prerequisite_deaths_staged": [],
+    "attack_input_injected": false,
+    "notification_injected": false
+  },
+  "restoration": {
+    "label": "correction-1",
+    "timestamp_utc": "2026-10-19T12:34:24.626147+00:00",
+    "document_count": 113,
+    "document_hashes_identical": true,
+    "neox_identical": true,
+    "apk_obb_native_identical": true,
+    "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+    "npks_identical": true,
+    "guest_unchanged": true,
+    "client_stopped": true,
+    "generated_overlay_removed": true,
+    "removed_device_files": [
+      "4d53574c4f47494e30303031.mq",
+      "99b766a309271b72.dat",
+      "combat_not_patch",
+      "dev-phase5a/script/game_hall/__init__.nxs",
+      "localdata.2",
+      "localdata.before_login",
+      "server_list"
+    ],
+    "restored_document_count": 3
+  },
+  "private_evidence_sha256": {
+    "private/ui/c1-final-runtime.txt": "511cd89a6476cd1269cada17ccda7c7c175a94a15b6bd0840fd6d539cdbfcb5f",
+    "private/live/correction-1/events.jsonl": "49b913d10765bd64b613e2afe0b39dc72146ca59bc7c11b5078d80fd26dd941e",
+    "private/live/correction-1/hp-fixture.jsonl": "2963602eabbbdb73c0b9a48600188e4130581a1ba5e6ffb708770c244d502b4d"
+  },
+  "observer_hashes": {
+    "mode": "combat-observe",
+    "observer_sha256": "4b5b5c645e7b50ad677b22cd46c35f7261c92ccaa7bbc502617ee4b014a0b146",
+    "original_config_sha256": "7ce50444f78aed3fb351bc47928bff51f668208dab18554e4e28a25d6677f35f",
+    "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+    "receiver_observer_sha256": "8f1ea0d9eb40e0be28ffec5028d30d65d275cdbe35b1e1451c64cf707f9e4b8a"
+  }
+}

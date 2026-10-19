@@ -1,0 +1,11 @@
+{
+  "run": "attempt-9",
+  "observer_snapshot": "checkpoints/client_observer-run9.py",
+  "observer_run_sha256": "6c7cb43be784646e26f2d372bdd74dc4ea62b2c805cd7ce7ad18e3b285fbad3d",
+  "current_observer_sha256": "d4b7e9f94a9f59ba49c48d91eb3438d393a04388979dcdc51bcb2e5213fbce9e",
+  "observer_difference": "Comment-only cleanup after the completed run. Frozen snapshot reproduces the run metadata hash.",
+  "driver_difference": "Removed an unused import and capture/restore of an unmodified method after the run. Fixture operations and predicates unchanged.",
+  "other_tooling_differences": "Docstring/typo cleanup in device_session.py and ui.py; no behavior change.",
+  "production_and_test_sources_identical_to_final_suite": true,
+  "active_candidate_pins": 5
+}

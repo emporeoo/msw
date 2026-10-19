@@ -1,6 +1,38 @@
-# Bounded combat startup, movement, melee attack and towers
+# Bounded combat startup, movement, melee attack and structures
 
-## Phase 7I-1: tower combat (independently reviewed; repairs applied, owner acceptance pending)
+## Phase 7I-2: protection, wells and base victory (reviewed and corrected candidate)
+
+Ordinary single/paired world startup enables the source placement graph. Same-lane
+tower predecessors gate tier 2/3; any one tier-3 death unlocks its base. The 12
+BUILDING_FLAG pedestals with a predecessor are protected and unlock with it, too.
+Protected buildings reject selection and damage. Notifications 669/670 use original unit
+refs and matching buff keys. Each 669 is followed by the protection buff's 661, and
+each 670 by its 662. Map spell 10016 adds permanent .2 faction-1 building reduction.
+
+Bases share building HP/lifecycle, tower attacks and 500_3 regeneration. A real lethal
+base hit settles once, sends 248 then KILL_BASE/230 with the losing faction, freezes
+simulation and uses existing results/hall release and requeue. Wells attack enemies
+through the existing bullet/death path, remain immune, and heal allied heroes only
+inside the source circles with delayed 10% HP/mana pulses. Source parameters are pinned
+in structure_data.json. No waves, bot AI or persistent result settlement is added.
+
+Original-client proof uses disclosed positions and pre-hit HP fixtures. It confirms
+protection, attacks, well receivers, WIN/results/hall and a fresh allocation. Full-health
+balance, result-statistics parity and native trigger/flight/sight boundaries remain limits.
+See [report](../../analysis/phase7i2-structure-victory/REPORT.md) and
+[limits](../../analysis/phase7i2-structure-victory/unresolved.md).
+
+Current full runner, with the retained PostgreSQL cluster running:
+
+```powershell
+.\.venv\Scripts\python.exe analysis/phase7i2-structure-victory/run_tests.py review-new-label
+```
+
+Use a fresh label. Five accepted 7H-2 and nine separately owner-authorized 7I-2 slots
+use versioned assertions; all originals remain immutable. Older phase commands below
+are historical records and must not be run for current acceptance.
+
+## Phase 7I-1: tower combat (reviewed, owner-accepted; extended by 7I-2)
 
 Every ordinary tower (`sub_type` 631/632/633) starts its pinned `tower_atk` spell inside
 the match runtime. The target-form spell is registered in `building_spell_dict`, which
@@ -41,26 +73,19 @@ Zero HP settles tower gold once and sends `462` to both factions, then runs the 
 the same gold breakdown and current EXP infos. For tier 1, 250 gold is split among faction
 heroes within centre distance 80 and 150 among all faction heroes, including dead heroes.
 Each pool truncates separately per recipient. Current tower templates grant zero EXP.
-Protected tier-2/3 towers are refused (7I-2). Tower state, HP, bullets and destruction live
+Protected tier-2/3 towers are refused until their 7I-2 dependencies clear. Tower state, HP, bullets and destruction live
 in the single `MatchRuntime` frame. Tower spell GUIDs are derived from the tower identity.
 
 **Limits.**
 - Full-health tower destruction and the new reward/banner path have source/integration
-  evidence only. The owner accepts the live destruction limitation; no low-HP live fixture
-  was authorized.
+  evidence only. The later 7I-2 authorization adds a staged HP-fixture live destruction
+  and banner proof; it does not establish natural full-health balance.
 - The sight, trigger and native building-assist circle-edge models are INFERRED.
 
 See [unresolved](../../analysis/phase7i1-tower-combat/unresolved.md) and the
 [review](../../analysis/phase7i1-tower-combat/FINAL_REVIEW.md).
 
-Current full regression command, with the retained PostgreSQL cluster running:
-
-```powershell
-.\.venv\Scripts\python.exe analysis/phase7i1-tower-combat/run_tests.py review-new-label
-```
-
-Use a fresh label. Exactly the five owner-approved 7H-2 historical contracts use versioned
-replacement assertions; this phase adds none and every historical file remains unchanged.
+The historical 7I-1 runner pins earlier production bytes. Use the 7I-2 runner above.
 
 ## Phase 7H-2: organic hero combat (independently reviewed; repairs applied)
 
@@ -85,7 +110,7 @@ reward/respawn receivers and returned models at the enemy well through the origi
 minimap. Damaging assists and third+ kills remain source/integration evidence. See the
 [report](../../analysis/phase7h2-organic-hero-combat/REPORT.md) for limits and reproduction.
 
-Current full regression command, with the retained PostgreSQL cluster running:
+Historical 7H-2 regression command, superseded by the current runner above:
 
 ```powershell
 .\.venv\Scripts\python.exe analysis/phase7h2-organic-hero-combat/run_tests_approved.py review-new-label --pins 5
@@ -95,7 +120,7 @@ Use a fresh label. Exactly five owner-approved historical contracts use versione
 replacement assertions; every historical file remains unchanged. Older phase runners
 and the pre-approval diagnostic runner are historical records, not current acceptance.
 This 7H-2 runner is now historical too: it pins 7H-2 production bytes, so it correctly
-refuses after 7I-1 changes. Use the 7I-1 runner above.
+refuses after later production changes. Use the 7I-2 runner above.
 
 ## Phase 7G-2B: passive economy, level-up, regeneration and spell points
 
@@ -261,7 +286,7 @@ observer staging and restoration. It is not a general gameplay/death command. Th
 [review package](../../analysis/phase7e1-combat-entity-lifecycle/REVIEW_PACKAGE.md) describes
 its exact tower/spell/time bounds and evidence limits. Raw attempts must stay private.
 
-Current full suite, with retained PostgreSQL data:
+Historical 7F-2 suite command, superseded by the current runner above:
 
 ```powershell
 .\.venv\Scripts\python.exe -m server.persistence.dev_db start

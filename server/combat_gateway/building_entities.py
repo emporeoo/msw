@@ -54,6 +54,7 @@ class BuildingEntities:
                         distance=p.get('delay_show_distance', 800) * .1, timer_done=False)
         self.cures = {}
         self.building_spell_dict = {}
+        self.on_building_die = None
         self.events = []
         self.pending_delete = []
         self.effects = []
@@ -153,7 +154,7 @@ class BuildingEntities:
         """Accept the tower-spell ownership hook without running targeting or attacks."""
         with self.lock:
             source = self.catalog.get(tower_id)
-            if (source is None or source['sub_type'] not in TOWERS
+            if (source is None or source['sub_type'] not in TOWERS | {61, 64}
                     or not spell_id or spell_id != source['tower_spell']
                     or tower_id not in self.units or self.units[tower_id]['is_dead']):
                 raise ValueError('invalid source tower-spell association')
@@ -177,9 +178,19 @@ class BuildingEntities:
 
     def kill_tower(self, tower_id, attacker=None, *, gold_infos=None, exp_infos=None):
         """Lifecycle transition for a future damage caller or an opt-in analysis trigger."""
+        if self.catalog.get(tower_id, {}).get('sub_type') not in TOWERS:
+            raise ValueError('only catalog tower lifecycle is supported')
+        return self._kill_building(tower_id, attacker, gold_infos, exp_infos)
+
+    def kill_base(self, base_id, attacker, *, gold_infos=None, exp_infos=None):
+        if self.catalog.get(base_id, {}).get('sub_type') != 61:
+            raise ValueError('only catalog base lifecycle is supported')
+        return self._kill_building(base_id, attacker, gold_infos, exp_infos)
+
+    def _kill_building(self, tower_id, attacker, gold_infos, exp_infos):
         with self.lock:
             source = self.catalog.get(tower_id)
-            if self.closed or source is None or source['sub_type'] not in TOWERS:
+            if self.closed or source is None or source['sub_type'] not in TOWERS | {61}:
                 raise ValueError('only catalog tower lifecycle is supported')
             tower = self.units.get(tower_id)
             if tower is None or tower['is_dead']:
@@ -193,7 +204,12 @@ class BuildingEntities:
                 if cure is not None:
                     self._death_remove(cure, tower_id, 73)
                     self._emit('NotifyShowTowerCureCd', notify_frame([cure], False, True, 362))
+            if self.on_building_die is not None:
+                self.on_building_die(tower_id)
             self._death_remove(tower_id, attacker, source['sub_type'], gold_infos, exp_infos)
+            if source['sub_type'] == 61:
+                self.pending_delete = [(tick, guid) for tick, guid in self.pending_delete
+                                       if guid != tower_id]
             return True
 
     def snapshot(self):

@@ -1,0 +1,18 @@
+{
+  "authorization": "Explicit owner reply in this chat: Authorize the bounded versioned successors and continue",
+  "proposal_sha256": "b4ab822b9a75c96e9896388afcc62f18d8fe50e4c917967e5030f13c606bd82d",
+  "additional_replacements": {
+    "server.combat_gateway.tests.test_frame_loop.FrameLoopTests.test_gameplay_snapshot_cadence_and_frames_independent_of_capture_history": "server.combat_gateway.tests.test_phase7i2_contracts_v1.SuccessorTests.test_capture_cadence_with_structure_notices_v1",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_single_session_frames_match_the_sealed_prechange_bytes": "server.combat_gateway.tests.test_phase7i2_contracts_v1.SuccessorTests.test_single_stream_successor_and_isolated_history_v1",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_paired_frames_match_the_sealed_prechange_bytes": "server.combat_gateway.tests.test_phase7i2_contracts_v1.SuccessorTests.test_paired_stream_successor_and_isolated_history_v1",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.OwnershipTests.test_recipient_scope_is_not_shared_between_two_humans": "server.combat_gateway.tests.test_phase7i2_contracts_v1.SuccessorTests.test_recipient_isolation_with_global_structure_notices_v1",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_partial_health_uses_delta_over_5000": "server.combat_gateway.tests.test_phase7i2_contracts_v1.SuccessorTests.test_passive_health_regen_outside_well_v1",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_death_energy_caps_regen": "server.combat_gateway.tests.test_phase7i2_contracts_v1.SuccessorTests.test_passive_death_energy_outside_well_v1",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_mana_and_energy_regenerate": "server.combat_gateway.tests.test_phase7i2_contracts_v1.SuccessorTests.test_passive_resource_regen_outside_well_v1",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_regen_emits_no_notifications": "server.combat_gateway.tests.test_phase7i2_contracts_v1.SuccessorTests.test_passive_regen_silent_outside_well_v1"
+  },
+  "originals_preserved": true,
+  "successor_golden": "golden_structures_v1.json",
+  "successor_golden_sha256": "2e7373433d4da8300ba39ecf4e3f38963abafa3f0b0d7229e05f8e594ed400f1",
+  "historical_replay_mode": "Unchanged historical oracles and byte comparisons in explicit pre-structure fixtures; full production sealed separately without packet filtering"
+}

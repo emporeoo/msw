@@ -1,0 +1,248 @@
+{
+  "inputs": {
+    "analysis/phase7i2-structure-victory/golden_structures_v1.json": "2e7373433d4da8300ba39ecf4e3f38963abafa3f0b0d7229e05f8e594ed400f1"
+  },
+  "label": "opus-independent-review",
+  "pedestals": {
+    "candidate_protected_sub_types": [
+      61,
+      631,
+      632,
+      633
+    ],
+    "count": 12,
+    "flag_sub_type_66_with_pre_die_list": [
+      45,
+      46,
+      49,
+      50,
+      51,
+      52,
+      55,
+      56,
+      57,
+      58,
+      61,
+      62
+    ]
+  },
+  "reading": "Residual deltas of +14 (binary GUID) and +2/-6 (ASCII decimal GUID 66->80 in ExtType 43 data) are the 14 protection-key allocations shifting later runtime GUIDs.",
+  "stream": {
+    "byte_deltas": {
+      "-6": 17,
+      "14": 123,
+      "2": 17
+    },
+    "name_or_length_mismatches": 0,
+    "scenarios": {
+      "clock_only": [
+        {
+          "added": {},
+          "changed": {},
+          "frames": 3
+        }
+      ],
+      "paired_concurrent_drivers": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 22
+          },
+          "changed": {},
+          "frames": 59
+        },
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 22
+          },
+          "changed": {},
+          "frames": 59
+        }
+      ],
+      "paired_lost_hall_shutdown": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 10
+          },
+          "changed": {
+            "NotifyCreateUnit": 6
+          },
+          "frames": 139
+        },
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 20
+          },
+          "changed": {
+            "NotifyCreateUnit": 6
+          },
+          "frames": 147
+        }
+      ],
+      "paired_movement_order_forward": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 22
+          },
+          "changed": {},
+          "frames": 58
+        },
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 22
+          },
+          "changed": {},
+          "frames": 59
+        }
+      ],
+      "paired_movement_order_reverse": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 22
+          },
+          "changed": {},
+          "frames": 59
+        },
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 22
+          },
+          "changed": {},
+          "frames": 58
+        }
+      ],
+      "single_attack_kill": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 11
+          },
+          "changed": {
+            "NotifyCombineCreateFxTypeHit": 11,
+            "NotifyCreateUnit": 7,
+            "NotifyDamage": 1,
+            "NotifyDamageList": 10,
+            "NotifyDelUnit": 1,
+            "NotifyFacingTarget": 11,
+            "NotifyPlaySpellImpl": 11,
+            "NotifySpellEnd": 11,
+            "NotifySpellStart": 11,
+            "NotifyUnitDie": 1
+          },
+          "frames": 133
+        }
+      ],
+      "single_damage": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 10
+          },
+          "changed": {
+            "NotifyCreateUnit": 1,
+            "NotifyDamage": 1,
+            "NotifyDamageList": 2,
+            "NotifyDelUnit": 1,
+            "NotifyUnitDie": 1
+          },
+          "frames": 10
+        }
+      ],
+      "single_fountain": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 10
+          },
+          "changed": {},
+          "frames": 112
+        }
+      ],
+      "single_intro": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 10
+          },
+          "changed": {},
+          "frames": 28
+        }
+      ],
+      "single_lifecycle": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 10
+          },
+          "changed": {
+            "NotifyCreateUnit": 6
+          },
+          "frames": 56
+        }
+      ],
+      "single_movement_collision": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 10
+          },
+          "changed": {},
+          "frames": 71
+        }
+      ],
+      "single_requeue_fresh_match": [
+        {
+          "added": {
+            "NotifyAddImmune": 32,
+            "NotifyQuanshuiStatus": 20
+          },
+          "changed": {
+            "NotifyCreateUnit": 6
+          },
+          "frames": 146
+        }
+      ],
+      "single_stall_catchup": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 10
+          },
+          "changed": {
+            "NotifyCreateUnit": 6
+          },
+          "frames": 80
+        }
+      ],
+      "single_surrender_shutdown": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 10
+          },
+          "changed": {
+            "NotifyCreateUnit": 6
+          },
+          "frames": 144
+        }
+      ],
+      "single_timer_boundaries": [
+        {
+          "added": {
+            "NotifyAddImmune": 16,
+            "NotifyQuanshuiStatus": 10
+          },
+          "changed": {},
+          "frames": 4
+        }
+      ]
+    }
+  }
+}

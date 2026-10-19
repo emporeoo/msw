@@ -41,6 +41,7 @@ from .hero_select import notify_frame
 
 DATA = json.loads(Path(__file__).with_name('tower_data.json').read_text())
 REWARDS = json.loads(Path(__file__).with_name('tower_reward_data.json').read_text())
+STRUCTURES = json.loads(Path(__file__).with_name('structure_data.json').read_text())
 CONSTS = DATA['constants']
 RESIST_COEF = CONSTS['RESIST_COEF']
 MAX_ATK_SPEED = CONSTS['MAX_ATK_SPEED']
@@ -269,6 +270,7 @@ class TowerCombat:
         self.frame_count = 0
         self.started_at = 0
         self.faction_kill_building_info = {1: 0, 2: 0}
+        self.structures = None
 
     # -- construction and source start-up -----------------------------------
 
@@ -280,15 +282,29 @@ class TowerCombat:
 
     def row(self, tower_guid):
         record = self._record(tower_guid)
-        pinned = DATA['towers'].get(str(record['unit_id']))
+        pinned = self.pinned(tower_guid)
         if pinned is None:
             raise UnsupportedTower('no pinned tower row for unit %s' % record['unit_id'])
         return TowerRow(pinned['unit_id'], record['faction'], pinned['base_level'],
                         pinned['attr'], pinned['attr_lambda'], pinned['bd_damage_reduce'])
 
     def spell_row(self, tower_guid):
-        pinned = DATA['towers'][str(self._record(tower_guid)['unit_id'])]
-        return DATA['spells'][str(pinned['atk1'])]
+        key = str(self.pinned(tower_guid)['atk1'])
+        return DATA['spells'].get(key) or STRUCTURES['spells'][key]
+
+    def pinned(self, guid):
+        key = str(self._record(guid)['unit_id'])
+        return DATA['towers'].get(key) or STRUCTURES['buildings'].get(key)
+
+    def start_objectives(self):
+        from .structure_combat import StructureCombat
+        with self.lock:
+            if self.structures is not None:
+                return
+            for guid, record in sorted(self.buildings.units.items()):
+                if self.sub_type(guid) in (61, 64):
+                    self._start_tower(guid, record, self.combat.tick)
+            self.structures = StructureCombat(self)
 
     def sub_type(self, tower_guid):
         return self.buildings.catalog[tower_guid]['sub_type']
@@ -326,9 +342,10 @@ class TowerCombat:
             raise UnsupportedTower('tower attack spell is not a normal attack')
         warn = calc_lambda(spell['shape'][0]['data1'], pinned)
         attack = calc_lambda(spell['shape'][1]['data1'], pinned)
-        stack_buff = DATA['buffs'][str(spell['buff_id'][0])]
+        buff_key = str(spell['buff_id'][0])
+        stack_buff = DATA['buffs'].get(buff_key) or STRUCTURES['buffs'][buff_key]
         state = TowerSpell(
-            tower_guid=guid, spell_id=DATA['towers'][str(pinned.unit_id)]['atk1'],
+            tower_guid=guid, spell_id=self.pinned(guid)['atk1'],
             spell_guid=tower_spell_guid(guid), attack_radius=attack,
             warn_radius=warn, buff_index=4, reduce_ratio=spell['user_defined'][1],
             stack=TowerStack(spell['buff_id'][0], spell['user_defined'][0],
@@ -342,7 +359,7 @@ class TowerCombat:
             state.weak_defense_attr = False
         # Passive ``common_add_buff`` (``SpellStart`` adds each buff to the tower itself):
         # the opening ``damage_reduce`` protection with its ``max_duration``.
-        for passive in DATA['towers'][str(pinned.unit_id)].get('passive_buffs', ()):
+        for passive in self.pinned(guid).get('passive_buffs', ()):
             for buff_id in passive['buff_id']:
                 buff = DATA['buffs'][str(buff_id)]
                 for attr in buff['attr']:
@@ -350,6 +367,8 @@ class TowerCombat:
                         raise UnsupportedTower('unsupported tower passive attr')
                     expires = now + buff['max_duration'] if buff['max_duration'] else None
                     state.protection.append((attr['value'], expires))
+        if record['faction'] == 1:
+            state.protection.append((STRUCTURES['buffs']['100161']['attr'][0]['value'], None))
         self.spells[guid] = state
         # The 7E-1 tower-spell ownership hook, populated by the real start-up path.
         self.buildings.register_tower_spell(guid, state.spell_id)
@@ -367,6 +386,8 @@ class TowerCombat:
                 return []
             self._advance_bullets(now)                 # ``UpdateFrame_Bullet``
             self._run_timers(now)                      # ``UpdateFrame_TimerMgr``
+            if self.structures is not None:
+                self.structures.update(now)
             self._refresh_enemy_sets(heroes)           # ``UpdateFrame_Trigger``
             for guid in sorted(self.spells):           # ``UpdateFrame_Buildings``
                 spell = self.spells[guid]
@@ -670,7 +691,9 @@ class TowerCombat:
 
     def target(self, tower_guid):
         """The basic-attack victim view of a live, attackable enemy-side tower, or None."""
-        if self.closed or not isinstance(tower_guid, int) or not self.is_tower(tower_guid):
+        if (self.closed or type(tower_guid) is not int
+                or not (self.is_tower(tower_guid) or tower_guid in self.spells
+                        and self.sub_type(tower_guid) == 61)):
             return None
         record = self.buildings.units.get(tower_guid)
         if record is None or record.get('is_dead') or tower_guid not in self.spells:
@@ -706,6 +729,8 @@ class TowerCombat:
         return not outside
 
     def _pre_die_list(self, tower_guid):
+        if self.structures is not None:
+            return self.structures.remaining.get(tower_guid, []) if tower_guid in self.structures.protected else []
         from .building_entities import STARTUP
         map_id = self.buildings.catalog[tower_guid].get('map_id')
         for row in STARTUP['buildings']:
@@ -724,6 +749,8 @@ class TowerCombat:
         finally ``_OnTownBeforeTakeDamage`` appends ``real * (1 - user_defined[1])``.
         """
         now = self.combat.tick
+        if self._pre_die_list(target.guid):
+            raise UnsupportedTower('protected building damage')
         damage = hero.attack_damage * power
         damage *= self.damage_reduce(target.guid, now)
         damage = max(damage, 1)
@@ -744,6 +771,10 @@ class TowerCombat:
             if (self.closed or self.combat.game_over or target.is_dead
                     or target.health > 0):
                 return False
+            if self._pre_die_list(target.guid):
+                raise UnsupportedTower('protected building destruction')
+            if target.sub_type == 61 and self.combat.match_end is None:
+                raise UnsupportedTower('base destruction requires match-end ownership')
             attacker = self.combat.heroes.get(attacker_guid)
             if (self.targets.get(target.guid) is not target or attacker is None
                     or attacker.is_tower or attacker.faction == target.faction):
@@ -752,6 +783,11 @@ class TowerCombat:
             self.results.append(dict(event='tower_killed', tower=target.guid,
                                      attacker=attacker_guid, tick=self.combat.tick))
             self._destroy_tower(target.guid, attacker_guid, gold_infos, exp_infos)
+            if target.sub_type == 61:
+                end = self.combat.match_end
+                if end is None:
+                    raise UnsupportedTower('base destruction requires match-end ownership')
+                end.kill_base(target.guid, self.combat.tick)
             return True
 
     def _settle_destruction(self, target, attacker):
@@ -762,7 +798,8 @@ class TowerCombat:
                   <= REWARDS['nearby_distance']]
         gold_infos, exp_infos = None, None
         if self.combat.settlement_salary:
-            row = REWARDS['towers'][str(target.unit_id)]
+            row = REWARDS['towers'].get(str(target.unit_id),
+                                        dict(share_gold=0, assist_gold=0, exp=0))
             gold_infos, exp_infos = {}, {}
             for hero in heroes:
                 # Each pool truncates independently in __HeroAddGold.
@@ -809,8 +846,9 @@ class TowerCombat:
     def _destroy_tower(self, tower_guid, attacker_guid, gold_infos=None, exp_infos=None):
         """Hand the zero-HP tower to the accepted 7E-1 destruction lifecycle."""
         self.on_tower_die(tower_guid, attacker_guid)
-        self.buildings.kill_tower(tower_guid, attacker_guid,
-                                  gold_infos=gold_infos, exp_infos=exp_infos)
+        kill = (self.buildings.kill_base if self.sub_type(tower_guid) == 61
+                else self.buildings.kill_tower)
+        kill(tower_guid, attacker_guid, gold_infos=gold_infos, exp_infos=exp_infos)
 
     # -- destruction -------------------------------------------------------
 
@@ -859,6 +897,9 @@ class TowerCombat:
             self.bullets.clear()
             self.results.clear()
             self.targets.clear()
+            if self.structures is not None:
+                self.structures.close()
+                self.structures = None
             self.faction_kill_building_info = {1: 0, 2: 0}
             self.combat = self.buildings = None
 

@@ -1,0 +1,131 @@
+{
+  "kind": "counterfactual source modifier, not deployed or an acceptance run",
+  "modifier": {
+    "faction": 1,
+    "buff_id": 100161,
+    "attribute": "damage_reduce",
+    "operation": "pctr",
+    "value": 0.2,
+    "permanent": true
+  },
+  "production_files_modified": false,
+  "historical_tests_modified": false,
+  "tests_run": 41,
+  "failures": [
+    "server.combat_gateway.tests.test_phase7i1_tower.StartupTests.test_no_soldier_defence_and_opening_protection_follow_the_source_pctr"
+  ],
+  "errors": [],
+  "skipped": [],
+  "golden_tower_v2_equal": true,
+  "baseline_golden_sha256": "4c18dbce4e2dce92f884d8e5fdc994a55937f029c4ff19f10e2676ed508e1e1b",
+  "tower_reduction": [
+    {
+      "guid": 21,
+      "faction": 1,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.09600000000000003
+    },
+    {
+      "guid": 22,
+      "faction": 1,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.09600000000000003
+    },
+    {
+      "guid": 23,
+      "faction": 1,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.09600000000000003
+    },
+    {
+      "guid": 24,
+      "faction": 2,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.12000000000000002
+    },
+    {
+      "guid": 25,
+      "faction": 2,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.12000000000000002
+    },
+    {
+      "guid": 26,
+      "faction": 2,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.12000000000000002
+    },
+    {
+      "guid": 28,
+      "faction": 1,
+      "baseline": 0.18000000000000002,
+      "with_map_spell": 0.14400000000000002
+    },
+    {
+      "guid": 29,
+      "faction": 1,
+      "baseline": 0.18000000000000002,
+      "with_map_spell": 0.14400000000000002
+    },
+    {
+      "guid": 30,
+      "faction": 1,
+      "baseline": 0.18000000000000002,
+      "with_map_spell": 0.14400000000000002
+    },
+    {
+      "guid": 31,
+      "faction": 2,
+      "baseline": 0.18000000000000002,
+      "with_map_spell": 0.18000000000000002
+    },
+    {
+      "guid": 32,
+      "faction": 2,
+      "baseline": 0.18000000000000002,
+      "with_map_spell": 0.18000000000000002
+    },
+    {
+      "guid": 33,
+      "faction": 2,
+      "baseline": 0.18000000000000002,
+      "with_map_spell": 0.18000000000000002
+    },
+    {
+      "guid": 35,
+      "faction": 1,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.09600000000000003
+    },
+    {
+      "guid": 36,
+      "faction": 1,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.09600000000000003
+    },
+    {
+      "guid": 37,
+      "faction": 1,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.09600000000000003
+    },
+    {
+      "guid": 38,
+      "faction": 2,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.12000000000000002
+    },
+    {
+      "guid": 39,
+      "faction": 2,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.12000000000000002
+    },
+    {
+      "guid": 40,
+      "faction": 2,
+      "baseline": 0.12000000000000002,
+      "with_map_spell": 0.12000000000000002
+    }
+  ]
+}

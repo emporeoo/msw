@@ -139,6 +139,7 @@ class StaticWorld:
             from .tower_combat import TowerCombat
             self.combat.towers = TowerCombat(self.combat, self.lifecycle)
             self.combat.towers.start(origin_ms)
+            self.combat.towers.start_objectives()
         return self.combat
 
     def snapshot(self):

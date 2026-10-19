@@ -265,12 +265,27 @@ class MatchEnd:
                 self.trace.append(dict(tick=self.shutdown_deadline, method='CombatGameShutdown'))
             self.tick = now
 
-    def _game_over(self, faction, result):
+    def kill_base(self, base_guid, tick):
+        with self.lock:
+            if self.closed or self.is_gameover:
+                return False
+            if type(base_guid) is not int or base_guid not in self.bases.values():
+                raise ValueError('foreign base victory')
+            if type(tick) is not int or tick < self.tick:
+                raise ValueError('invalid base victory clock')
+            faction = next(f for f, guid in self.bases.items() if guid == base_guid)
+            self.tick = tick
+            result = self.build_result(tick, faction)
+            result['reason'] = 1
+            return self._game_over(faction, result, reason=1)
+
+    def _game_over(self, faction, result, *, reason=None):
         if self.is_gameover:
             return False
         self.result = deepcopy(result)
         self.build_result = None
-        self._notify('NotifyGameOver', (DATA['reason'], None, unit_ref(self.bases[faction]), [faction], result), 230)
+        self._notify('NotifyGameOver', (DATA['reason'] if reason is None else reason,
+            None, unit_ref(self.bases[faction]), [faction], result), 230)
         self.is_gameover = True
         self.status = DATA['status_over']
         self.over_tick = self.tick

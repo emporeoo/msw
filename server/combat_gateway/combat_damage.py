@@ -126,6 +126,7 @@ class HeroState:
     last_kill_count: int = 0
     left_shangjin: float = 0
     fake_dead: bool = False
+    no_regen: bool = False
     invincible: bool = False
     immune_damage: bool = False
     immune_health_pct: float = 0
@@ -1194,6 +1195,8 @@ class CombatDamage:
             self.closed = True
             if self.runtime is not None:
                 self.runtime.close()
+            if self.towers is not None and not self.towers.closed:
+                self.towers.close()
             self.runtime = None
             if self.match_end is not None and (not self.match_end.is_gameover or self.match_end.shutdown):
                 self.match_end.close()

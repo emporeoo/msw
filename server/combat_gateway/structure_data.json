@@ -1,0 +1,1165 @@
+{
+  "buildings": {
+    "4054": {
+      "unit_id": 4054,
+      "base_level": 0,
+      "attr": {
+        "atk_speed": 0.83,
+        "health_regen": 500.0,
+        "max_health": 11000,
+        "pene_phy_percent": -0.5
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 640 + 36 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "atk1": 205410,
+      "bd_damage_reduce": 0.8,
+      "sub_type": 61,
+      "passive_buffs": [],
+      "default_immune_effect": 103
+    },
+    "4062": {
+      "unit_id": 4062,
+      "base_level": 0,
+      "attr": {
+        "atk_speed": 0.83,
+        "health_regen": 500.0,
+        "max_health": 11000,
+        "pene_phy_percent": -0.5
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 640 + 36 * int(level / 2)"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 200"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 200"
+        }
+      },
+      "atk1": 206210,
+      "bd_damage_reduce": 0.8,
+      "sub_type": 61,
+      "passive_buffs": [],
+      "default_immune_effect": 103
+    },
+    "4075": {
+      "unit_id": 4075,
+      "base_level": 0,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 99999,
+        "scale": 0.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 9999"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 99999"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 99999"
+        }
+      },
+      "atk1": 207510,
+      "bd_damage_reduce": 0,
+      "sub_type": 64,
+      "passive_buffs": [],
+      "default_immune_effect": 102
+    },
+    "4076": {
+      "unit_id": 4076,
+      "base_level": 0,
+      "attr": {
+        "atk_speed": 0.83,
+        "max_health": 99999,
+        "scale": 0.0
+      },
+      "attr_lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: 9999"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 99999"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 99999"
+        }
+      },
+      "atk1": 207610,
+      "bd_damage_reduce": 0,
+      "sub_type": 64,
+      "passive_buffs": [],
+      "default_immune_effect": 102
+    }
+  },
+  "spells": {
+    "205410": {
+      "active": false,
+      "anim_name": "attack",
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "code": "tower_atk",
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 300000 else max(0.12, 0.24 - 0.12 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 300000 else max(0.15, 0.3 - 0.15 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.1 if core_env.total_tick_time < 300000 else max(0.08, 0.1 - 0.02 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.08"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "distance": 90.0,
+      "hit_sfx": [
+        {
+          "attach": "chest",
+          "id": 90051,
+          "scale": 1.0
+        }
+      ],
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ],
+      "missile_sfx": [
+        {
+          "attach": "missile",
+          "id": 90056,
+          "scale": 1.0
+        }
+      ],
+      "select": {
+        "faction": 1
+      },
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 120.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 90.0"
+          },
+          "type": 1
+        }
+      ],
+      "spell_type": 1,
+      "target_type": 2,
+      "user_defined": [
+        0.4,
+        0.1,
+        40233.0,
+        40234.0
+      ]
+    },
+    "206210": {
+      "active": false,
+      "anim_name": "attack",
+      "buff_id": [
+        2051001,
+        2051002,
+        2051003,
+        2051004,
+        2051005,
+        2051006,
+        2051007
+      ],
+      "code": "tower_atk",
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 300000 else max(0.12, 0.24 - 0.12 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 300000 else max(0.15, 0.3 - 0.15 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.1 if core_env.total_tick_time < 300000 else max(0.08, 0.1 - 0.02 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.08"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "distance": 90.0,
+      "hit_sfx": [
+        {
+          "attach": "chest",
+          "id": 90053,
+          "scale": 1.0
+        }
+      ],
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ],
+      "missile_sfx": [
+        {
+          "attach": "missile",
+          "id": 90052,
+          "scale": 1.0
+        }
+      ],
+      "select": {
+        "faction": 1
+      },
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 120.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 90.0"
+          },
+          "type": 1
+        }
+      ],
+      "spell_type": 1,
+      "target_type": 2,
+      "user_defined": [
+        0.4,
+        0.1,
+        40233.0,
+        40234.0
+      ]
+    },
+    "207510": {
+      "active": false,
+      "anim_name": "attack",
+      "buff_id": [
+        2051101
+      ],
+      "code": "well_atk",
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 300000 else max(0.12, 0.24 - 0.12 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 300000 else max(0.15, 0.3 - 0.15 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.1 if core_env.total_tick_time < 300000 else max(0.08, 0.1 - 0.02 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.08"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "distance": 90.0,
+      "hit_sfx": [
+        {
+          "attach": "chest",
+          "id": 90051,
+          "scale": 1.0
+        }
+      ],
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ],
+      "missile_sfx": [
+        {
+          "attach": "missile",
+          "id": 90056,
+          "scale": 1.0
+        }
+      ],
+      "select": {
+        "faction": 1
+      },
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 55.0"
+          },
+          "type": 1
+        }
+      ],
+      "spell_type": 1,
+      "target_type": 2,
+      "user_defined": [
+        0.4,
+        0.1,
+        40233.0,
+        40234.0
+      ]
+    },
+    "207610": {
+      "active": false,
+      "anim_name": "attack",
+      "buff_id": [
+        2051101
+      ],
+      "code": "well_atk",
+      "damage": [
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.24 if core_env.total_tick_time < 300000 else max(0.12, 0.24 - 0.12 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3 if core_env.total_tick_time < 300000 else max(0.15, 0.3 - 0.15 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.1 if core_env.total_tick_time < 300000 else max(0.08, 0.1 - 0.02 * int((core_env.total_tick_time - 300000) / 60000) / 10)"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.08"
+              },
+              "source": -50
+            }
+          ],
+          "type": 1
+        },
+        {
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "target_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.02"
+              },
+              "source": -50
+            }
+          ],
+          "type": 3
+        }
+      ],
+      "distance": 90.0,
+      "hit_sfx": [
+        {
+          "attach": "chest",
+          "id": 90053,
+          "scale": 1.0
+        }
+      ],
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: distance"
+          },
+          "length": 5.0,
+          "speed": 100.0,
+          "type": 3,
+          "width": 10.0
+        }
+      ],
+      "missile_sfx": [
+        {
+          "attach": "missile",
+          "id": 90052,
+          "scale": 1.0
+        }
+      ],
+      "select": {
+        "faction": 1
+      },
+      "shape": [
+        {
+          "data1": {
+            "lambda": "lambda distance: 100.0"
+          },
+          "type": 1
+        },
+        {
+          "data1": {
+            "lambda": "lambda distance: 55.0"
+          },
+          "type": 1
+        }
+      ],
+      "spell_type": 1,
+      "target_type": 2,
+      "user_defined": [
+        0.4,
+        0.1,
+        40233.0,
+        40234.0
+      ]
+    }
+  },
+  "buffs": {
+    "100036": {
+      "buff_code_name_list": [
+        "sfx"
+      ],
+      "can_clear": false,
+      "immune_effect": 104,
+      "notify_client": true,
+      "sfx_enable_type": [
+        0
+      ]
+    },
+    "100161": {
+      "attr": [
+        {
+          "id": 1056,
+          "value": 0.2
+        }
+      ],
+      "buff_code_name_list": [
+        "attr"
+      ]
+    },
+    "100162": {
+      "attr": [
+        {
+          "id": 1056,
+          "value": 0.2
+        }
+      ],
+      "buff_code_name_list": [
+        "attr"
+      ]
+    },
+    "2051101": {
+      "max_amount": 3,
+      "max_duration": 3000
+    }
+  },
+  "map_spell": {
+    "buff_id": [
+      100161,
+      100162
+    ],
+    "code": "computer_map_passive",
+    "spell_type": 3
+  },
+  "map_spell_attr": {
+    "attr_name": "damage_reduce",
+    "attr_type": "pctr",
+    "equip_format": ".0%",
+    "format": ".0%",
+    "permission": true,
+    "py_arg": 1.0,
+    "talent_format": ".0%"
+  },
+  "immune_templates": {
+    "102": {
+      "attack_select": 1,
+      "tower_select": 1,
+      "hithulk": 1,
+      "mag_damage": 1,
+      "phy_damage": 1,
+      "spell_select": 1,
+      "tower_damage": 1,
+      "true_damage": 1
+    },
+    "104": {
+      "attack_select": 1,
+      "charm": 3,
+      "fear": 3,
+      "frozen": 3,
+      "glass": 3,
+      "hithulk": 3,
+      "hypnosis": 3,
+      "knockdown": 3,
+      "knockup": 3,
+      "mag_damage": 1,
+      "no_attack": 3,
+      "phy_damage": 1,
+      "silence": 3,
+      "sleep": 3,
+      "spell_select": 1,
+      "stone": 3,
+      "stun": 3,
+      "taunt": 3,
+      "tower_damage": 1,
+      "tower_select": 1,
+      "true_damage": 1,
+      "youd": 3,
+      "no_move": 3,
+      "speed": 3
+    }
+  },
+  "placements": [
+    {
+      "guid": 21,
+      "map_id": 1,
+      "faction": 1,
+      "unit_id": 4065,
+      "pre_die_guids": [
+        22
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 22,
+      "map_id": 2,
+      "faction": 1,
+      "unit_id": 4064,
+      "pre_die_guids": [
+        23
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 23,
+      "map_id": 3,
+      "faction": 1,
+      "unit_id": 4063,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 24,
+      "map_id": 4,
+      "faction": 2,
+      "unit_id": 4066,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 25,
+      "map_id": 5,
+      "faction": 2,
+      "unit_id": 4067,
+      "pre_die_guids": [
+        24
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 26,
+      "map_id": 6,
+      "faction": 2,
+      "unit_id": 4068,
+      "pre_die_guids": [
+        25
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 27,
+      "map_id": 7,
+      "faction": 1,
+      "unit_id": 4054,
+      "pre_die_guids": [
+        21,
+        35,
+        28
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 28,
+      "map_id": 8,
+      "faction": 1,
+      "unit_id": 4071,
+      "pre_die_guids": [
+        29
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 29,
+      "map_id": 9,
+      "faction": 1,
+      "unit_id": 4070,
+      "pre_die_guids": [
+        30
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 30,
+      "map_id": 10,
+      "faction": 1,
+      "unit_id": 4069,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 31,
+      "map_id": 11,
+      "faction": 2,
+      "unit_id": 4072,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 32,
+      "map_id": 12,
+      "faction": 2,
+      "unit_id": 4073,
+      "pre_die_guids": [
+        31
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 33,
+      "map_id": 13,
+      "faction": 2,
+      "unit_id": 4074,
+      "pre_die_guids": [
+        32
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 34,
+      "map_id": 14,
+      "faction": 2,
+      "unit_id": 4062,
+      "pre_die_guids": [
+        26,
+        40,
+        33
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 35,
+      "map_id": 15,
+      "faction": 1,
+      "unit_id": 4053,
+      "pre_die_guids": [
+        36
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 36,
+      "map_id": 16,
+      "faction": 1,
+      "unit_id": 4052,
+      "pre_die_guids": [
+        37
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 37,
+      "map_id": 17,
+      "faction": 1,
+      "unit_id": 4051,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 38,
+      "map_id": 18,
+      "faction": 2,
+      "unit_id": 4059,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 39,
+      "map_id": 19,
+      "faction": 2,
+      "unit_id": 4060,
+      "pre_die_guids": [
+        38
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 40,
+      "map_id": 20,
+      "faction": 2,
+      "unit_id": 4061,
+      "pre_die_guids": [
+        39
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 41,
+      "map_id": 21,
+      "faction": 1,
+      "unit_id": 4075,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 42,
+      "map_id": 22,
+      "faction": 2,
+      "unit_id": 4076,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 43,
+      "map_id": 27,
+      "faction": 1,
+      "unit_id": 4077,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 44,
+      "map_id": 28,
+      "faction": 2,
+      "unit_id": 4077,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 45,
+      "map_id": 29,
+      "faction": 1,
+      "unit_id": 4311,
+      "pre_die_guids": [
+        22
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 46,
+      "map_id": 30,
+      "faction": 1,
+      "unit_id": 4310,
+      "pre_die_guids": [
+        23
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 47,
+      "map_id": 31,
+      "faction": 1,
+      "unit_id": 4309,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 48,
+      "map_id": 32,
+      "faction": 2,
+      "unit_id": 4312,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 49,
+      "map_id": 33,
+      "faction": 2,
+      "unit_id": 4313,
+      "pre_die_guids": [
+        24
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 50,
+      "map_id": 34,
+      "faction": 2,
+      "unit_id": 4314,
+      "pre_die_guids": [
+        25
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 51,
+      "map_id": 35,
+      "faction": 1,
+      "unit_id": 4317,
+      "pre_die_guids": [
+        29
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 52,
+      "map_id": 36,
+      "faction": 1,
+      "unit_id": 4316,
+      "pre_die_guids": [
+        30
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 53,
+      "map_id": 37,
+      "faction": 1,
+      "unit_id": 4315,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 54,
+      "map_id": 38,
+      "faction": 2,
+      "unit_id": 4318,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 55,
+      "map_id": 39,
+      "faction": 2,
+      "unit_id": 4319,
+      "pre_die_guids": [
+        31
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 56,
+      "map_id": 40,
+      "faction": 2,
+      "unit_id": 4320,
+      "pre_die_guids": [
+        32
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 57,
+      "map_id": 41,
+      "faction": 1,
+      "unit_id": 4303,
+      "pre_die_guids": [
+        36
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 58,
+      "map_id": 42,
+      "faction": 1,
+      "unit_id": 4302,
+      "pre_die_guids": [
+        37
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 59,
+      "map_id": 43,
+      "faction": 1,
+      "unit_id": 4301,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 60,
+      "map_id": 44,
+      "faction": 2,
+      "unit_id": 4305,
+      "pre_die_guids": [],
+      "all_pre_die": false
+    },
+    {
+      "guid": 61,
+      "map_id": 45,
+      "faction": 2,
+      "unit_id": 4306,
+      "pre_die_guids": [
+        38
+      ],
+      "all_pre_die": false
+    },
+    {
+      "guid": 62,
+      "map_id": 46,
+      "faction": 2,
+      "unit_id": 4307,
+      "pre_die_guids": [
+        39
+      ],
+      "all_pre_die": false
+    }
+  ],
+  "heal": {
+    "health_factor": 0.1,
+    "mana_factor": 0.1,
+    "check_ms": 200,
+    "period_ms": 500,
+    "triggers": [
+      [
+        -500,
+        -500,
+        70,
+        1
+      ],
+      [
+        500,
+        500,
+        70,
+        2
+      ]
+    ]
+  },
+  "source_hashes": {
+    "recovered-client/original/py/1a331826.py": "17e20113acd83cecf2f1a7f613aca4d500ffd7d1b7ff56772db48a9dd90fd903",
+    "recovered-client/original/py/3f1f4d42.py": "1e29b4f6b7619ea2ee5e94c23136f1bd579b3b356b6ddf2f24feac87a1d77d91",
+    "recovered-client/original/py/8f9ea8a0.py": "6d170ed790ed347ae211f44b0f97fede6810e84c647561bb1409d2b588f3cd38",
+    "recovered-client/original/py/480f4d08.py": "130663c086c82d24b16d5324de53f07dbf429b5bcfd4f33f95a0eed5019f9369",
+    "recovered-client/original/py/7f32f5ca.py": "f9b375d6f13192ed2ce9081f6a26e2cfa26914ab44d54c928f4d2d40292dbf2e",
+    "recovered-client/original/py/8b1f8dec.py": "d11e11d8bccc72a9d85c1ac3b6e83ad7dd65d1112736cbda4d54c719b6175d99",
+    "recovered-client/original/py/3054e21d.py": "dcc5f070c8fc0dfa4f1442945abe1f6a81c1116430041a1c269f31e64777f58e",
+    "recovered-client/original/py/0efc1434.py": "e3ce03edbfbd669a4c2495e41c5c540c22fdbea6b52185c6a4a902ab6e7431d9",
+    "recovered-client/original/py/02cb45cc.py": "6f092ecf02fa6beb28e22624488537f8a8bbffe2ce3493ea445a1ff5039a349f",
+    "recovered-client/original/py/bc59530a.py": "e8fd71734e77e234003dc297b92132d97d674e97e36d791a176e3dc13d3c584c",
+    "recovered-client/original/py/2a7b0d3f.py": "3c20acbd6fd3e566e2b11516687717e3d23dcb73f23fcc6a573cecb6ef63f280",
+    "recovered-client/original/py/916b9d2b.py": "100fa0dda5cd32834312e53b2e4a42b37e7eafdf25551e7d2e87d175b0f59303",
+    "recovered-client/original/py/6832c884.py": "1b7a7747eb3de8bc0481adf8863a49cbeadc8ea567e818d21ab124c57f94cf60",
+    "recovered-client/original/py/b5abcd99.py": "a39e4785cef0b4c4ddeb61dbe937610871f188014495196786577a4a214c1aed",
+    "recovered-client/original/py/01913d0a.py": "996e199d100940d70c421b3e01c37787f902991e7da30593aa87f56aeef1f9a2",
+    "recovered-client/original/py/5c357121.py": "59308a532f9c318cab0401128d259e990506179aec25d3c4f771c05a8bf7d6fe",
+    "recovered-client/original/py/7bee0c97.py": "0ac6bd276ef52e4b29f21f62f19218bea4ce803ddddb9aee3a3c0b6020c72ec3",
+    "recovered-client/original/py/a5449be1.py": "2ffafe33d55ee6ad3d9821ba338906eabb26ac8c0f26729bf02c204131e9f016",
+    "recovered-client/original/py/747f619f.py": "8cc4e3763beed26511cb6e1176a55581b90d28d6dea6e03d24054d32cc0f9d65",
+    "recovered-client/original/py/a3598319.py": "f9bf74310b484a38d29a80a24c314e61a8fa7cea16af9df2d816d97549ff0584",
+    "recovered-client/original/py/02621879.py": "affc7d1c52fa5724e839388bac367e2ad1949e81b1b640e524d02ceff50c1bb5",
+    "recovered-client/original/py/910b659e.py": "709f9bb131a52a245d177f80f49a2d689bc41cd89099dff509d76adbd8dbec97",
+    "recovered-client/original/py/d52f40e4.py": "893299fbafd194a89a58f52f81c264b2e28fa4399ec4838904ca38652aacf98a",
+    "recovered-client/original/py/dd27448d.py": "e9f03e1d0947f93ca691950117ee0fe79c2657d94c2d718d3f4fb3666e1b48dc",
+    "analysis/phase7i1-tower-combat/extract_tower_data.py": "a617ce91116c6287f096f3a09507f55775dd541fe1a795b10069737a2366b1e2",
+    "server/combat_gateway/startup_data.json": "e0d8ed98c7d3122761ffedb0fe9a12085092e3863a989edc9bb8b174cea6436a",
+    "server/combat_gateway/lifecycle_data.json": "af990bc0cc7976d70c79568d729561f0717bcab1d31aec78a284feeeaf787ed2"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "authorization": "Explicit owner reply in this chat: 'I authorize Option B: one strictly bounded 7I-2 correction pass addressing F1 and F2 from your FINAL_REVIEW.md.'",
+  "review_basis": "checkpoints/FINAL_REVIEW-pre-correction.md",
+  "review_basis_sha256": "bca4588cd0cd0e426140cb7109924ad4f2b2f5633ed4e72c08f3dcb2079d3bc0",
+  "corrections": {
+    "F1": "BUILDING_FLAG (66) pedestals with a pre_die_list receive buff 100036 / immunity 104 and lose it on predecessor death (InitTowersAttackOrder skips only DOOR 65 and GOD 67)",
+    "F2": "NotifyAddBuff 661 after each protection 669; NotifyDelBuff 662 after each 670 (buff 100036 notify_client, type ALL)"
+  },
+  "supersedes": "owner_approval_v2.json",
+  "supersedes_sha256": "fc96f64a923d710b2ecd9363c372392356e75ee716209c199d2fbc68c1d14a50",
+  "superseded_successor_module": "server/combat_gateway/tests/test_phase7i2_contracts_v1.py (preserved byte-identically at checkpoints/pre-correction/)",
+  "superseded_successor_sha256": "4c2d54148c4a99f496563826613c8d3c57c16cf89b551125ee0f4f0179a1c0da",
+  "additional_replacements": {
+    "server.combat_gateway.tests.test_frame_loop.FrameLoopTests.test_gameplay_snapshot_cadence_and_frames_independent_of_capture_history": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_capture_cadence_with_structure_notices_v2",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_single_session_frames_match_the_sealed_prechange_bytes": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_single_stream_successor_and_isolated_history_v2",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_paired_frames_match_the_sealed_prechange_bytes": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_paired_stream_successor_and_isolated_history_v2",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.OwnershipTests.test_recipient_scope_is_not_shared_between_two_humans": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_recipient_isolation_with_global_structure_notices_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_partial_health_uses_delta_over_5000": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_health_regen_outside_well_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_death_energy_caps_regen": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_death_energy_outside_well_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_mana_and_energy_regenerate": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_resource_regen_outside_well_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_regen_emits_no_notifications": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_regen_silent_outside_well_v2"
+  },
+  "changed_successor_bodies": [
+    "test_capture_cadence_with_structure_notices_v2",
+    "test_single_stream_successor_and_isolated_history_v2",
+    "test_paired_stream_successor_and_isolated_history_v2",
+    "test_recipient_isolation_with_global_structure_notices_v2"
+  ],
+  "unchanged_successor_bodies_renamed_only": [
+    "test_passive_health_regen_outside_well_v2",
+    "test_passive_death_energy_outside_well_v2",
+    "test_passive_resource_regen_outside_well_v2",
+    "test_passive_regen_silent_outside_well_v2"
+  ],
+  "historical_slots_unchanged": [
+    "server.combat_gateway.tests.test_frame_loop.FrameLoopTests.test_gameplay_snapshot_cadence_and_frames_independent_of_capture_history",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_paired_frames_match_the_sealed_prechange_bytes",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_single_session_frames_match_the_sealed_prechange_bytes",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.OwnershipTests.test_recipient_scope_is_not_shared_between_two_humans",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_death_energy_caps_regen",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_mana_and_energy_regenerate",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_partial_health_uses_delta_over_5000",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_regen_emits_no_notifications"
+  ],
+  "total_7i2_historical_slots": 9,
+  "defence_slot": "owner_approval.json, unchanged",
+  "successor_golden": "golden_structures_v2.json",
+  "v1_golden_preserved": "golden_structures_v1.json",
+  "v1_golden_sha256": "2e7373433d4da8300ba39ecf4e3f38963abafa3f0b0d7229e05f8e594ed400f1",
+  "originals_preserved": true,
+  "excluded": "F3 and every unrelated native limitation; 7J; equipment; decompiler; research files"
+}
