@@ -1,0 +1,19 @@
+{
+  "phase": "7J-0",
+  "date": "2026-10-20",
+  "source": "Owner message in the Opus research/scoping chat",
+  "decisions": {
+    "D1": {"ruling": "APPROVED", "text": "Perform the bounded device-side native movement oracle using the established reversible overlay procedure. Require verified backup, restoration and integrity evidence."},
+    "D2": {"ruling": "APPROVED", "text": "Extend 7J-0 to include the smallest production movement implementation and one original-client live proof. Do not modify the frozen Phase 7 master scope or claim dedicated-server parity."},
+    "D3": {"ruling": "APPROVED", "text": "Use the existing 4039 soldier as a staged scripted movement fixture, not as actual minion AI."},
+    "D4": {"ruling": "APPROVED", "text": "Create a new 7J-0 full-suite runner that inherits and verifies all EQ-1 and earlier protected contracts. Do not weaken or edit historical tests, pins or goldens."}
+  },
+  "conditions": [
+    "DeepSeek must execute Stage A before production implementation.",
+    "Exact native movement timing, positions, WALK/STOP records, faction delivery and AOI observations must come from the oracle, not assumptions.",
+    "If Stage A contradicts the proposed contract, exact reproduction fails, device restoration fails, or historical contracts require changes, STOP and provide a concrete conflict report for owner approval.",
+    "No Git staging, commits or pushes."
+  ],
+  "proposed_freeze_preserved": "scope_freeze.json",
+  "master_scope_modified": false
+}

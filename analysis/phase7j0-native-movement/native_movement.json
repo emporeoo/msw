@@ -1,0 +1,223 @@
+{
+  "tier": "CONFIRMED ARM64 static (relocations, tables, read-only decompilation); no runtime differential; client native is not dedicated-server parity",
+  "library_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "mapped_sha256": "cc69ceb71f043935514b81f97e064cd523c7482c2cee3236326ea0051046f07c",
+  "program": "arm64-final:/arm64-mapped.bin",
+  "readonly": true,
+  "noanalysis": true,
+  "armv7_used": false,
+  "export_script_sha256": "ffb16ef1781802c41bcb8817b2d012ea792e6166bfade06f560f19add265d273",
+  "mapper_methods": {
+    "AddUnit": {
+      "slot": "0x28fd5c0",
+      "binding": "0xa0f854"
+    },
+    "RemoveUnit": {
+      "slot": "0x28fd6c0",
+      "binding": "0xa13a14"
+    },
+    "SetForceSyncMovementInfo": {
+      "slot": "0x28fd840",
+      "binding": "0xa14b70"
+    },
+    "SetSpeed": {
+      "slot": "0x28fd980",
+      "binding": "0xa15548"
+    },
+    "SetSendClientMessage": {
+      "slot": "0x28fda00",
+      "binding": "0xa15930"
+    },
+    "MoveTo": {
+      "slot": "0x28fdba0",
+      "binding": "0xa16900"
+    },
+    "MovePathPoints": {
+      "slot": "0x28fdc00",
+      "binding": "0xa16ce0"
+    },
+    "SetTarget": {
+      "slot": "0x28fddc0",
+      "binding": "0xa17f78"
+    },
+    "StopMove": {
+      "slot": "0x28fdfc0",
+      "binding": "0xa193e0"
+    },
+    "Update": {
+      "slot": "0x28fe0a0",
+      "binding": "0xa19da8"
+    },
+    "SetMessageMode": {
+      "slot": "0x28fe100",
+      "binding": "0xa19ff8"
+    },
+    "EnableMapAOI": {
+      "slot": "0x28fe120",
+      "binding": "0xa1a0d4"
+    },
+    "EnableSightMap": {
+      "slot": "0x28fe140",
+      "binding": "0xa1a1b8"
+    },
+    "GetCurrentPositionInfo": {
+      "slot": "0x28fe460",
+      "binding": "0xa1bd84"
+    },
+    "CleanupMovementInfoPool": {
+      "slot": "0x28fe480",
+      "binding": "0xa1bec8"
+    },
+    "GetAllMovementInfo": {
+      "slot": "0x28fe4a0",
+      "binding": "0xa1bf68"
+    },
+    "GenerateMovementInfo": {
+      "slot": "0x28fe4c0",
+      "binding": "0xa1c1e0"
+    },
+    "IsInSightOfByFaction": {
+      "slot": "0x28fe9c0",
+      "binding": "0xa2113c"
+    },
+    "InitMovementGuid": {
+      "slot": "0x28fee80",
+      "binding": "0xa24688"
+    }
+  },
+  "mapper_method_count": 200,
+  "clogic_methods": {
+    "handle_movement_info": {
+      "slot": "0x28d34c0",
+      "binding": "0x7717e0"
+    },
+    "clear_movement_info": {
+      "slot": "0x28d34e0",
+      "binding": "0x7718ec"
+    },
+    "clear_movement_info_by_guid": {
+      "slot": "0x28d3500",
+      "binding": "0x771844"
+    },
+    "update_all_movement": {
+      "slot": "0x28d3540",
+      "binding": "0x7719e0"
+    },
+    "set_speed": {
+      "slot": "0x28d3580",
+      "binding": "0x771cb4"
+    }
+  },
+  "clogic_method_count": 44,
+  "constants": {
+    "MOVEMENT_NONE": 0,
+    "MOVEMENT_WALK": 1,
+    "MOVEMENT_STOP": 2,
+    "MOVEMENT_TELE": 3,
+    "MOVEMENT_AOI": 4,
+    "MOVEMENT_TRANS": 5,
+    "EVENT_LEAVE": 0,
+    "EVENT_ENTER": 1,
+    "EVENT_BEGIN": 2,
+    "EVENT_UPDATE": 3,
+    "EVENT_BREAK": 4,
+    "EVENT_BLOCK": 5
+  },
+  "mapper_vtable": "0x276bd10",
+  "vtable_slots": {
+    "0x1b0": {
+      "role": "MovePathPoints impl",
+      "function": "0xa28020"
+    },
+    "0x2b8": {
+      "role": "StopMove impl",
+      "function": "0xa2aee4"
+    },
+    "0x300": {
+      "role": "Update impl",
+      "function": "0xa2df88"
+    },
+    "0x430": {
+      "role": "CleanupMovementInfoPool impl",
+      "function": "0xa30f48"
+    },
+    "0x440": {
+      "role": "GetAllMovementInfo impl",
+      "function": "0xa30f58"
+    },
+    "0x448": {
+      "role": "GenerateMovementInfo impl",
+      "function": "0xa31158"
+    }
+  },
+  "format_strings": {
+    "0x1db366c": {
+      "role": "MovePathPoints args",
+      "value": "iO"
+    },
+    "0x1e873e4": {
+      "role": "GetAllMovementInfo args",
+      "value": "i"
+    },
+    "0x1dc7f79": {
+      "role": "GetAllMovementInfo record",
+      "value": "{s:i,s:i,s:f,s:f,s:f,s:f,s:f,s:f,s:i,s:i}"
+    },
+    "0x1f9b1c4": {
+      "role": "path key 1",
+      "value": "x"
+    },
+    "0x1f5a63f": {
+      "role": "path key 2",
+      "value": "z"
+    },
+    "0x1da6ae7": {
+      "role": "handle_movement_info args",
+      "value": "iiiffffff"
+    },
+    "0x1f57d88": {
+      "role": "update_all_movement args",
+      "value": "iib"
+    },
+    "0x1dc9cab": {
+      "role": "pool append log",
+      "value": "AppendMovementInfoPool unit->status = %d"
+    }
+  },
+  "float_constants": {
+    "0x1db8168": {
+      "role": "pool WALK speed scale",
+      "value": 100.0
+    },
+    "0x1da4f6c": {
+      "role": "client WALK speed scale",
+      "value": 0.009999999776482582
+    },
+    "0x1da69b0": {
+      "role": "client ms-to-s scale",
+      "value": 0.0010000000474974513
+    }
+  },
+  "private_exports": {
+    "native-bindings-1.txt": {
+      "sha256": "a1b5aec6eeb8ef093ca4658f770a6f471a5573a297f46c7b95b333ed425b1ba9",
+      "log_sha256": "3a66daba6b9fbfb84d86d4052f6b9ee1471bd060f78964e148d1abd9115e489b"
+    },
+    "native-impl-2.txt": {
+      "sha256": "558d97f3405245b75c0601222ee000b7327c7b2f3e7d80979437c914f1595764",
+      "log_sha256": "a0741b356d4f444aae104e764c95a21bbac4ebfd31f217b4dc74d1a982e8ac0e"
+    },
+    "native-client-3.txt": {
+      "sha256": "163a8b3d1f5db9133900dd878dd6fe66a273a81e11e18c9b809139e2f4043d42",
+      "log_sha256": "c523f9b8fa0a63c2afcadb9cf0d299cebc8ffc9187b390e3bb52d450d07638d1"
+    },
+    "native-producer-4.txt": {
+      "sha256": "938c5adf6953162b6c8273b36061b4708a17ce6f01dab1fcafc59ffd3a435e96",
+      "log_sha256": "924ba7bdcea758b68c87c8e64d9318f59aedb65757fc096cd5cf7481ea02d5c1"
+    },
+    "native-pool-5.txt": {
+      "sha256": "971d5e6d8a132c705b89fd8d31d927549cd36e18edfc30a81efa66ca72c0d513",
+      "log_sha256": "31e6bb66229b15517eeabba7f3e0a8a9b1442ee0691ecc9a9343400159b716f6"
+    }
+  }
+}

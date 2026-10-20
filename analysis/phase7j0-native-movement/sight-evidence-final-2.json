@@ -1,0 +1,1355 @@
+{
+  "date": "2026-10-20",
+  "tier": "CONFIRMED raw inventory and source projection; static-derived refresh schedule",
+  "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "native_sight_model_implemented": false,
+  "full_native_parity_claimed": false,
+  "raw_oracle_records_identical": true,
+  "counts": {
+    "cases": 11,
+    "raw_records_by_faction": 67,
+    "player_wire_records": 54,
+    "neutral_records_discarded": 13
+  },
+  "native_defaults": {
+    "main_ms": 200,
+    "secondary_ms": 400,
+    "height_threshold": 50,
+    "fade_ms": 800
+  },
+  "default_refresh_schedule": [
+    {
+      "frame": 0,
+      "elapsed": 66,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 1,
+      "elapsed": 133,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 2,
+      "elapsed": 200,
+      "refresh": true,
+      "full": false
+    },
+    {
+      "frame": 3,
+      "elapsed": 266,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 4,
+      "elapsed": 333,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 5,
+      "elapsed": 400,
+      "refresh": true,
+      "full": true
+    },
+    {
+      "frame": 6,
+      "elapsed": 466,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 7,
+      "elapsed": 533,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 8,
+      "elapsed": 600,
+      "refresh": true,
+      "full": false
+    },
+    {
+      "frame": 9,
+      "elapsed": 666,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 10,
+      "elapsed": 733,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 11,
+      "elapsed": 800,
+      "refresh": true,
+      "full": true
+    }
+  ],
+  "default_first_post_build_mask_frame": 6,
+  "recovered_server_configuration": {
+    "sight_map_update_interval_main": 100,
+    "sight_map_update_interval_secondary": 100,
+    "sight_fade_away_time": 350
+  },
+  "source_configuration_schedule": [
+    {
+      "frame": 0,
+      "elapsed": 66,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 1,
+      "elapsed": 133,
+      "refresh": true,
+      "full": true
+    },
+    {
+      "frame": 2,
+      "elapsed": 200,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 3,
+      "elapsed": 266,
+      "refresh": true,
+      "full": true
+    },
+    {
+      "frame": 4,
+      "elapsed": 333,
+      "refresh": false,
+      "full": false
+    },
+    {
+      "frame": 5,
+      "elapsed": 400,
+      "refresh": true,
+      "full": true
+    }
+  ],
+  "source_first_post_build_mask_frame_prediction": 2,
+  "prediction_limit": "Source-profile timing is a static prediction only; not a native measurement or an authorized replacement oracle.",
+  "hashes": {
+    "analysis/phase7j0-native-movement/sight_evidence.py": "ac3db521ba601b6c7e942e7d9897e4030849aa01ff9c967e1849bf93f8d7d0f8",
+    "analysis/phase7j0-native-movement/native_movement_oracle.json": "4cb8d21a04e49f33819c8e63236adf7868f45625b4c7f55f9ec0acae5fbdb434",
+    "analysis/phase7j0-native-movement/private/client0/phase7j0-movement.json": "f37cb74c15db551747589977b0a34fd4fb2415b57970b1ffe47671b4eea32790",
+    "recovered-client/original/py/49a0d5ef.py": "7abeca645351b2af5695a12f744c9cc38bd2f78d30255c4e3baf1e5d23de75a4",
+    "recovered-client/original/py/32acf5e0.py": "0eaef58eacce9a078bd13fd44671f7b3febcff14de27bde17035986966f0c304",
+    "recovered-client/original/py/d2fcdf88.py": "7d3dbd0d432f83b4293fcf29713043f52e3683b3b1a28c0830843f54181ab414",
+    "recovered-client/original/py/7d81771c.py": "42b0625f01b09503cccc98c319dc49a7d78f0634b535cb8fc332fd9771f06f7b",
+    "analysis/phase7j0-native-movement/fit_rule_v3.py": "acecd297b167d50cb63715a2b4dd467dd3ef063948da7403652eceacf0421a77",
+    "analysis/phase7j0-native-movement/sol-diagnosis-verification-1.json": "51b96be54044b914044405b9a5671f4c272e03880eeebb6917edcf2bea647601",
+    "analysis/phase7j0-native-movement/sight-export-config-1.json": "bc8f5c49d6cdbde21c0214f654ff75b4ce3a0c1d7423367d6b2879cb482b4bcb",
+    "analysis/phase7j0-native-movement/sight-export-config-2.json": "ef45fddd59cf39be3e65aa83278eca4e20165ab5440dbc564a6b098cc81ba2e4",
+    "analysis/phase7j0-native-movement/sight-export-defaults-1.json": "8a987acada49c05aa8b61c9a24b9127163c5f9645ff5b16db8ba969b38c46461",
+    "analysis/phase7j0-native-movement/sight-export-defaults-2.json": "076a0ba65fed44455a637b95b65693b211b636783d17270f05d87e20bf2444ac",
+    "analysis/phase7j0-native-movement/sight-export-initial-1.json": "324d6aeeda51aa93be1bdf91124ec023aec6ad9bb7981d0f25f8c6c1fbea4f61",
+    "analysis/phase7j0-native-movement/sight-export-initialization-1.json": "12a1f406dfc208293a646b54a20a080b3c83e4c70f3d0de903c7e9c0e58a9b4d",
+    "analysis/phase7j0-native-movement/sight-export-pool-1.json": "99348e8583d62e7d669fdb45526ae10653d49a8dae283ea6306e657d4c69d5ae",
+    "analysis/phase7j0-native-movement/sight-export-refresh-1.json": "cb29551fde1e1b173c1afedaec520b3c8c5cb9e6c5b476c500f37deac4260101",
+    "analysis/phase7j0-native-movement/sight-export-settings-1.json": "0f3c01cc752ac0cc32a9f63aeee14e10b95f6de075540ecd78cbcd2fd6387280",
+    "analysis/phase7j0-native-movement/sight-export-unit-1.json": "0b287429a42b914a74dcb01342a7c59b2d7480fe8ee88587f68265b28725b4e5",
+    "analysis/phase7j0-native-movement/sight-export-unit-2.json": "d6ab16bb321cf1453bfba1cb6f6619eb2173157bbe5ffe384757a5ab7b69e24e"
+  },
+  "cases": [
+    {
+      "case": "C1-straight",
+      "record_counts": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 1,
+          "2": 1
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -36000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -36000,
+                -44200,
+                -34000,
+                -44200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -442.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -360.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        {
+          "frame": 13,
+          "elapsed": 933,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                2,
+                -44200,
+                -34093
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        }
+      ]
+    },
+    {
+      "case": "C2-corner",
+      "record_counts": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 2,
+          "2": 1
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -36000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -36000,
+                -44200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -442.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -360.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        {
+          "frame": 14,
+          "elapsed": 1000,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -34093,
+                -47200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 34,
+          "elapsed": 2333,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                2,
+                -47131,
+                -34002
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        }
+      ]
+    },
+    {
+      "case": "C3-three-segments",
+      "record_counts": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 3,
+          "2": 1
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -36000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -36000,
+                -44200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -442.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -360.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        {
+          "frame": 14,
+          "elapsed": 1000,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -34093,
+                -47200,
+                -34000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 35,
+          "elapsed": 2400,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -47131,
+                -34002,
+                -47200,
+                -37000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 54,
+          "elapsed": 3666,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                2,
+                -47198,
+                -36934
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        }
+      ]
+    },
+    {
+      "case": "C4-stop-mid-segment",
+      "record_counts": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 1,
+          "2": 1
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -36000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -36000,
+                -44200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -442.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -360.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        {
+          "frame": 10,
+          "elapsed": 733,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                2,
+                -44200,
+                -34533
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        }
+      ]
+    },
+    {
+      "case": "C5-repeat-same-path",
+      "record_counts": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 3,
+          "2": 1
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -36000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -36000,
+                -44200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -442.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -360.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        {
+          "frame": 14,
+          "elapsed": 1000,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -34093,
+                -47200,
+                -34000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 35,
+          "elapsed": 2400,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -47131,
+                -34002,
+                -47200,
+                -37000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 54,
+          "elapsed": 3666,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                2,
+                -47198,
+                -36934
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        }
+      ]
+    },
+    {
+      "case": "C6-new-path-while-moving",
+      "record_counts": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 2,
+          "2": 1
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -36000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -36000,
+                -44200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -442.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -360.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        {
+          "frame": 10,
+          "elapsed": 733,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -34533,
+                -47200,
+                -37000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 36,
+          "elapsed": 2466,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                2,
+                -47145,
+                -36955
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        }
+      ]
+    },
+    {
+      "case": "C7-first-point-behind",
+      "record_counts": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 2,
+          "2": 1
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -47200,
+                -34000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -47200,
+                -34000,
+                -47200,
+                -34000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -472.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -340.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        {
+          "frame": 1,
+          "elapsed": 133,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -47200,
+                -34000,
+                -47200,
+                -37000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 21,
+          "elapsed": 1466,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                2,
+                -47200,
+                -36933
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        }
+      ]
+    },
+    {
+      "case": "C8-observer-near",
+      "record_counts": {
+        "0": {
+          "4": 2
+        },
+        "1": {
+          "4": 2,
+          "1": 3,
+          "2": 1
+        },
+        "2": {
+          "4": 2,
+          "1": 3,
+          "2": 2
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -36000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900002,
+                4,
+                -45600,
+                -39200,
+                0
+              ],
+              [
+                900001,
+                1,
+                -44200,
+                -36000,
+                -44200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -442.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -360.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -456.0,
+              "type": 4,
+              "id": 900002,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -392.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        {
+          "frame": 6,
+          "elapsed": 466,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -34973,
+                1
+              ],
+              [
+                900001,
+                1,
+                -44200,
+                -34973,
+                -44200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ],
+            "2": [
+              [
+                900002,
+                4,
+                -45600,
+                -39200,
+                1
+              ],
+              [
+                900002,
+                2,
+                -45600,
+                -39200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 14,
+          "elapsed": 1000,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                1,
+                -44200,
+                -34093,
+                -47200,
+                -34000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -34093,
+                -47200,
+                -34000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 35,
+          "elapsed": 2400,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                1,
+                -47131,
+                -34002,
+                -47200,
+                -37000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -47131,
+                -34002,
+                -47200,
+                -37000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 54,
+          "elapsed": 3666,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                2,
+                -47198,
+                -36934
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                2,
+                -47198,
+                -36934
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        }
+      ],
+      "sampled_separation": {
+        "min": 27.72482051009794,
+        "max": 54.18898292250887
+      },
+      "observed_entry_to_stop_window": {
+        "start_frame": 6,
+        "stop_frame": 54,
+        "elapsed_ms": 3200,
+        "distinct_authoritative_positions": 47,
+        "original_client_live_proof": false
+      }
+    },
+    {
+      "case": "C8-observer-far",
+      "record_counts": {
+        "0": {
+          "4": 2
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "4": 1,
+          "1": 3,
+          "2": 1
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -36000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900002,
+                4,
+                -5600,
+                -39200,
+                0
+              ],
+              [
+                900001,
+                1,
+                -44200,
+                -36000,
+                -44200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -442.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -360.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -56.0,
+              "type": 4,
+              "id": 900002,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -392.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        {
+          "frame": 14,
+          "elapsed": 1000,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -34093,
+                -47200,
+                -34000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 35,
+          "elapsed": 2400,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -47131,
+                -34002,
+                -47200,
+                -37000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 54,
+          "elapsed": 3666,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                2,
+                -47198,
+                -36934
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        }
+      ],
+      "sampled_separation": {
+        "min": 387.4480846803643,
+        "max": 418.55886562725675
+      }
+    },
+    {
+      "case": "C9-natural-end",
+      "record_counts": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 3,
+          "2": 1
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -36000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -36000,
+                -44200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -442.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -360.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        {
+          "frame": 14,
+          "elapsed": 1000,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -34093,
+                -47200,
+                -34000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 35,
+          "elapsed": 2400,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                1,
+                -47131,
+                -34002,
+                -47200,
+                -37000,
+                -47200,
+                -37000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        },
+        {
+          "frame": 54,
+          "elapsed": 3666,
+          "player_wire_records": {
+            "2": [
+              [
+                900001,
+                2,
+                -47198,
+                -36934
+              ]
+            ]
+          },
+          "discarded_neutral_records": []
+        }
+      ]
+    },
+    {
+      "case": "C10-remove-mid-walk",
+      "record_counts": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 1
+        }
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "elapsed": 66,
+          "player_wire_records": {
+            "1": [
+              [
+                900001,
+                4,
+                -44200,
+                -36000,
+                0
+              ]
+            ],
+            "2": [
+              [
+                900001,
+                1,
+                -44200,
+                -36000,
+                -44200,
+                -34000,
+                -47200,
+                -34000,
+                2200
+              ]
+            ]
+          },
+          "discarded_neutral_records": [
+            {
+              "x1": -442.0,
+              "type": 4,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -360.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

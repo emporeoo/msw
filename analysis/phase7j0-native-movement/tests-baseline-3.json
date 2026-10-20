@@ -1,0 +1,81 @@
+{
+  "phase": "7J-0",
+  "label": "baseline-3",
+  "timestamp_utc": "2026-10-20T05:02:14.272366+00:00",
+  "baseline_head": "e4279e493b5e1af11f472cf6b32d40fedaa56473",
+  "runner_sha256": "dbbd43ebca4aa11ca858c98de829adf2bf8ab1208db498d79a1ace74699ca647",
+  "discovered_tests": 814,
+  "implementation_pins": null,
+  "implementation_pins_sha256": null,
+  "authorized_production_supersessions": [],
+  "supersession_authorization": null,
+  "tests_run": 814,
+  "successful_tests": 813,
+  "passed": true,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit"
+  ],
+  "unexpected_successes": [],
+  "excluded_tests": [],
+  "superseded_tests": {
+    "server.combat_gateway.tests.test_phase7f2_attack.TargetTests.test_secondary_enemy_rejected_before_any_cast_effect": "server.combat_gateway.tests.test_phase7h2_hero_combat.SecondaryTests.test_fan_and_rear_extension_hit_independently_and_exclude_invalid_units",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_repeat_hero_kill_is_refused_before_settlement": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_repeated_kills_pay_bounty_rows_and_first_blood_only_once",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_scheduled_repeat_hero_kill_is_recorded_as_rejected": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_duplicate_scheduled_identity_and_late_damage_cannot_settle_twice",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_assist_in_window_is_refused_before_settlement": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_distant_dead_damager_gets_assist_but_expired_history_does_not",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_nearby_ally_is_refused_before_settlement": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_proximity_rewards_do_not_grant_damage_assist_statistics",
+    "server.combat_gateway.tests.test_phase7i1_tower.StartupTests.test_no_soldier_defence_and_opening_protection_follow_the_source_pctr": "server.combat_gateway.tests.test_phase7i2_structure.SourceTests.test_map_spell_defence_v1",
+    "server.combat_gateway.tests.test_frame_loop.FrameLoopTests.test_gameplay_snapshot_cadence_and_frames_independent_of_capture_history": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_capture_cadence_with_structure_notices_v2",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_single_session_frames_match_the_sealed_prechange_bytes": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_single_stream_successor_and_isolated_history_v2",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_paired_frames_match_the_sealed_prechange_bytes": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_paired_stream_successor_and_isolated_history_v2",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.OwnershipTests.test_recipient_scope_is_not_shared_between_two_humans": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_recipient_isolation_with_global_structure_notices_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_partial_health_uses_delta_over_5000": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_health_regen_outside_well_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_death_energy_caps_regen": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_death_energy_outside_well_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_mana_and_energy_regenerate": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_resource_regen_outside_well_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_regen_emits_no_notifications": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_regen_silent_outside_well_v2"
+  },
+  "new_supersessions": 0,
+  "protected_paths": 1886,
+  "golden": {
+    "phase7i2_scenarios": 15,
+    "phase7i2_seal": "v2",
+    "phase7i2_sha256": "52bb4f63cff9d6f4ad8aa656c13676b5f70507a01e7005e2af9bd4de4dc0fafb",
+    "phase7i2_v1_preserved_sha256": "2e7373433d4da8300ba39ecf4e3f38963abafa3f0b0d7229e05f8e594ed400f1",
+    "legacy_7g2b_mode": "explicit isolated pre-structure fixture; not current production bytes",
+    "legacy_7g2b_sha256": "2df0c2dbc059ae731c0ca0e8482d99383d0d601522a09dcfaecd6ecdec497689",
+    "phase7h1_scenarios": 3,
+    "phase7h1_unchanged": true,
+    "source_notice_counts": {
+      "NotifyAddBuff": 390,
+      "NotifyAddImmune": 420,
+      "NotifyQuanshuiStatus": 154
+    },
+    "EQ-1": {
+      "scenarios": 5,
+      "sha256": "a2a36871f1855c4eaeee92a5f8542f60ab3651a0728027ec925a02dc29b5a96b",
+      "filtered_frames": 0
+    },
+    "phase7h2-organic-hero-combat": "6a16aa905e9c4c61709537e713d2afaa5470a46721ae11e5f4b4ec908a263022",
+    "phase7i1-tower-combat": "4c18dbce4e2dce92f884d8e5fdc994a55937f029c4ff19f10e2676ed508e1e1b"
+  },
+  "golden_error": null,
+  "clock_cleanup": [],
+  "postgresql_tests_included": true,
+  "coverage_complete": true,
+  "database": {
+    "accounts": {
+      "count": 2,
+      "sha256": "a1012a94e64f27968fcdeb996061de00350f3d2f6f9494a4baea808d726ce5d7"
+    },
+    "players": {
+      "count": 2,
+      "sha256": "af33382467b9ce09182045a9e8fcffe2b03c3a81c3affd206d3ad772be6dd99f"
+    },
+    "schema_migrations": {
+      "count": 1,
+      "sha256": "72f2db045f6cb511e9c9db917dd7d6315deee757eafb5632fc1c0bdc7a0002ee"
+    }
+  }
+}

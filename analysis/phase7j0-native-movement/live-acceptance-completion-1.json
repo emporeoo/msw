@@ -1,0 +1,48 @@
+{
+  "verdict": "PASS",
+  "acceptance": "OWNER_DECISIONS_ADDENDUM_v2.md",
+  "actual_server_path_commands": 1,
+  "native_sight_parity_claimed": false,
+  "distinct_client_intermediate_positions": 32,
+  "client_segment_sample_counts": [
+    8,
+    12,
+    12
+  ],
+  "segment_assignment": "nearest planned finite segment, no distance tolerance used",
+  "client_moving_sample_span_seconds": 3.401,
+  "final_client_endpoint_distance": 0.6603062885247728,
+  "receiver_exceptions": 0,
+  "moving_animation": "run",
+  "stopped_animation": "idle",
+  "visibility_order": "245, faction-1 143, opcode 6 [AOI-enter, idle STOP], then WALK x3, STOP",
+  "server_records_equal_original_client_records": true,
+  "trace_clock_erratum": "LIVE_TRACE_CLOCK_ERRATUM_2026-10-20.md",
+  "command_runtime_tick": 78533,
+  "first_motion_runtime_tick": 78600,
+  "stop_runtime_tick": 82200,
+  "command_to_stop_ms": 3667,
+  "visual_review": {
+    "passed": true,
+    "video_duration_seconds": 19.975878,
+    "video_frames": 600,
+    "resolution": [
+      1600,
+      900
+    ],
+    "reviewer": "implementing agent; independent Opus review pending",
+    "finding": "Red soldier visibly walks all three segments, turns and holds idle; original 0-8 s frames inspected",
+    "derived_contact_sheet": "private/live/attempt-5/motion-contact-sheet.png"
+  },
+  "video_sha256": "8b15a4c76f646f49a5f90e33346fb1267d8310772108dc393311f78eea20efe2",
+  "runtime_sha256": "d320204de9cd5f132e9d33b1202838af33d3f5d47a28287fdcb5c44a4f6748c2",
+  "server_trace_sha256": "4117729050ba44fcbec05d9e8884ded961dc77330829daceec6f4c1ca0a952ee",
+  "all_five_device_restorations_verified": true,
+  "own_temporary_device_video_removed": true,
+  "tested_and_live_production_manifest": "implementation_pins_v7.json",
+  "production_sha256": {
+    "server/combat_gateway/combat_damage.py": "3cb93567dc5e4707ecc5ce326e387d64a7bed4ccab5b8a058859e7cd24acdba6",
+    "server/combat_gateway/match_runtime.py": "43cde2e15bcfc39f5f3bf754c866e7e4789fb1f22239ae2e365053e58506522d",
+    "server/combat_gateway/ai_movement.py": "185017d9a658886ca1aa5611fb98f960d0d6bf7fedf4a0a49a681de8a8dfcfb2"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "phase": "7J-0",
+  "label": "sol-after-1",
+  "database": {
+    "accounts": {
+      "count": 2,
+      "sha256": "a1012a94e64f27968fcdeb996061de00350f3d2f6f9494a4baea808d726ce5d7"
+    },
+    "players": {
+      "count": 2,
+      "sha256": "af33382467b9ce09182045a9e8fcffe2b03c3a81c3affd206d3ad772be6dd99f"
+    },
+    "schema_migrations": {
+      "count": 1,
+      "sha256": "72f2db045f6cb511e9c9db917dd7d6315deee757eafb5632fc1c0bdc7a0002ee"
+    }
+  },
+  "retained_rows_identical": true,
+  "matches_entry_snapshot": true,
+  "database_running": true,
+  "database_reset": false,
+  "protected_history_identical": true,
+  "protected_paths": 1886,
+  "production_paths": 99,
+  "authorized_production_supersessions": [
+    "server/combat_gateway/combat_damage.py",
+    "server/combat_gateway/match_runtime.py"
+  ],
+  "index_empty": true,
+  "head": "e4279e493b5e1af11f472cf6b32d40fedaa56473"
+}

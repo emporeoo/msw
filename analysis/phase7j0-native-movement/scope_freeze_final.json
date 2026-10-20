@@ -1,0 +1,38 @@
+{
+  "phase": "7J-0",
+  "status": "FINAL; owner-approved D1-D4 on 2026-10-20",
+  "baseline_head": "e4279e493b5e1af11f472cf6b32d40fedaa56473",
+  "authoritative_brief": "DEEPSEEK_HANDOFF_FINAL.md",
+  "supersedes_status_of": [
+    "scope_freeze.json",
+    "SCOPING.md status line"
+  ],
+  "proposed_versions_preserved": true,
+  "master_scope_modified": false,
+  "stage_order": [
+    "Stage 0 preflight",
+    "Stage A native oracle (before any production edit)",
+    "Stage B production",
+    "Stage C one original-client live proof"
+  ],
+  "files": {
+    "RESEARCH.md": "bf302b78a898e837190979dd6ee35ef9248958cab5a43ae85e2f78cf591edf48",
+    "SCOPING.md": "c7449f7ecb69279a76e3e9db201519208c62716714a92d2907910da63b2690e5",
+    "DEEPSEEK_HANDOFF.md": "9950f2259b23d53b0f7b2d5c9e5cdc5fc736f55eaf973735a07ec5625b7a5204",
+    "DEEPSEEK_HANDOFF_FINAL.md": "35fcaefc2a312cf29ca1dfa9ef00ab0a9357f0c859a5269a11ee342810f1d26e",
+    "OWNER_DECISIONS.md": "6059d79f59378184fcc55361c63048492b36d62a5b040a92ae0a88ddf87a0cb2",
+    "owner_approval.json": "0630e6946d4159aba9b241552cb816f17916614e946e9e026ea5c5041db1192e",
+    "scope_freeze.json": "cdac562ea9b602e9a51e5888b1135c61177d4f069745e0be3b83d263e6ee8a09",
+    "entry.json": "82dd05b19d1a262d165520d7324c45d08259bc78abb9e406160f851a680e3b2f",
+    "source_hashes.json": "23de64dd8e6251974c977c9115f400a132d12816fd8f424d34124c164b2ac0ba",
+    "native_movement.json": "3adca2810998dbd726105cbffdded687efe6c55ae1178a5a0c6e58b6cee8b1f5",
+    "native_bindings.py": "81d06db3179a8bd93c062e83be61a2d119356620f19a003795425a62dd96db83",
+    "ExportMovement.java": "ffb16ef1781802c41bcb8817b2d012ea792e6166bfade06f560f19add265d273",
+    "record_entry.py": "54282e12b5c3f18ebd0a831015b406f8e2becae59e7e7bab4e40a0a8cc664a93",
+    "freeze_scope.py": "e590d9bc7c689cf8cb2ffbbc199f384b06d786c768aff1a7fa9760aabd0313db",
+    "freeze_final.py": "2d957580679eb152312f35140b74300a7f8626027089eadb03e8250950095e5f"
+  },
+  "appendable": [
+    "unresolved.md"
+  ]
+}

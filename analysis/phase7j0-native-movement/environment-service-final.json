@@ -1,0 +1,14 @@
+{
+  "phase": "7J-0",
+  "label": "final",
+  "service_state": "stopped",
+  "starting_state": "stopped",
+  "restored_to_starting_state": true,
+  "data_retained": true,
+  "database_reset": false,
+  "accounts": 2,
+  "players": 2,
+  "schema_migrations": 1,
+  "retained_rows_identical_to_entry": true,
+  "note": "The cluster was stopped at entry, started without reset for each suite run, and stopped again. Data was never reset. One hung run was caused by stopping it too early and was discarded."
+}

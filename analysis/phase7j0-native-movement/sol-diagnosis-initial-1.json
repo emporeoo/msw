@@ -1,0 +1,559 @@
+{
+  "date": "2026-10-20",
+  "tier": "CONFIRMED comparison; analysis model only",
+  "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "raw_oracle_payloads_identical": true,
+  "baseline_returncode": 1,
+  "position_exact_cases": 11,
+  "own_movement_exact_cases": 11,
+  "full_gate_exact_cases": 0,
+  "full_gate_ready": false,
+  "unsupported": "Sight/AOI and enemy-faction routing are not modeled; counted as mismatches, never excluded.",
+  "hashes": {
+    "analysis/phase7j0-native-movement/fit_rule_v3.py": "d7d02081f42c4119715fd3f0a8950b0bc1b9e53ec67e27ae4a95ce998923ca17",
+    "server/combat_gateway/collision.py": "8dcb7252fabac4f5f550d8fa3fe09511b7f9a332a9bc97f42a376192c3c3b02b",
+    "analysis/phase7j0-native-movement/native_movement_oracle.json": "4cb8d21a04e49f33819c8e63236adf7868f45625b4c7f55f9ec0acae5fbdb434",
+    "analysis/phase7j0-native-movement/fit_rule_v2.py": "8ea50691dce8266df168c44ee5b28feeb01e2c673efb7d3b92d7b72b766aa3de",
+    "analysis/phase7j0-native-movement/private/client0/phase7j0-movement.json": "f37cb74c15db551747589977b0a34fd4fb2415b57970b1ffe47671b4eea32790",
+    "analysis/phase7j0-native-movement/private/sol-native-transition-1.txt": "b469f27e141721e217e944b3631841d8474345067f120b19a02dd091ba560d84",
+    "analysis/phase7j0-native-movement/private/sol-native-transition-2.txt": "b0f7dc31de64eab02cf0d4dcc853ecb17ccbf408f6b73b0b9398757042d3f71f",
+    "analysis/phase7j0-native-movement/private/sol-native-transition-3.txt": "71b2a80c4ce3ed9be3d6caa9daa62b199fff85ebcc13b63a630f9c12e81baa54",
+    "analysis/phase7j0-native-movement/private/sol-ghidra-transition-1.log": "a35b36ef1e52f24b6a0e1b9424a9f034a5c4709c93b8c869d2dab8cf2257c318",
+    "analysis/phase7j0-native-movement/private/sol-ghidra-transition-2.log": "3c87b664464a5dc93b5d929523f6a22b625ac1264cc628882cbc46fd2f932a2a",
+    "analysis/phase7j0-native-movement/private/sol-ghidra-transition-3.log": "eca1fe69a9143346891169d23fea925b2d2fb204d95a8c3c5e1c1241e5bafaf1",
+    "analysis/phase7j0-native-movement/private/sol-ghidra-transition-4.log": "f482120aee58d3982622621e3c3a8a93a23d8898405419082f11bbe7c5ed6d18"
+  },
+  "cases": [
+    {
+      "case": "C1-straight",
+      "frames": 90,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 1,
+          "2": 1
+        }
+      },
+      "full_gate_exact": false
+    },
+    {
+      "case": "C2-corner",
+      "frames": 110,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ],
+        [
+          34,
+          "2"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 2,
+          "2": 1
+        }
+      },
+      "full_gate_exact": false
+    },
+    {
+      "case": "C3-three-segments",
+      "frames": 190,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ],
+        [
+          54,
+          "2"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 3,
+          "2": 1
+        }
+      },
+      "full_gate_exact": false
+    },
+    {
+      "case": "C4-stop-mid-segment",
+      "frames": 120,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 1,
+          "2": 1
+        }
+      },
+      "full_gate_exact": false
+    },
+    {
+      "case": "C5-repeat-same-path",
+      "frames": 160,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ],
+        [
+          54,
+          "2"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 3,
+          "2": 1
+        }
+      },
+      "full_gate_exact": false
+    },
+    {
+      "case": "C6-new-path-while-moving",
+      "frames": 160,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ],
+        [
+          36,
+          "2"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 2,
+          "2": 1
+        }
+      },
+      "full_gate_exact": false
+    },
+    {
+      "case": "C7-first-point-behind",
+      "frames": 120,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ],
+        [
+          21,
+          "2"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 2,
+          "2": 1
+        }
+      },
+      "full_gate_exact": false
+    },
+    {
+      "case": "C8-observer-near",
+      "frames": 120,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ],
+        [
+          0,
+          "2"
+        ],
+        [
+          6,
+          "1"
+        ],
+        [
+          6,
+          "2"
+        ],
+        [
+          14,
+          "1"
+        ],
+        [
+          35,
+          "1"
+        ],
+        [
+          54,
+          "1"
+        ],
+        [
+          54,
+          "2"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ],
+        [
+          0,
+          "2"
+        ],
+        [
+          6,
+          "1"
+        ],
+        [
+          6,
+          "2"
+        ],
+        [
+          14,
+          "1"
+        ],
+        [
+          35,
+          "1"
+        ],
+        [
+          54,
+          "1"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 2
+        },
+        "1": {
+          "4": 2,
+          "1": 3,
+          "2": 1
+        },
+        "2": {
+          "4": 2,
+          "1": 3,
+          "2": 2
+        }
+      },
+      "full_gate_exact": false
+    },
+    {
+      "case": "C8-observer-far",
+      "frames": 120,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ],
+        [
+          0,
+          "2"
+        ],
+        [
+          54,
+          "2"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ],
+        [
+          0,
+          "2"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 2
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "4": 1,
+          "1": 3,
+          "2": 1
+        }
+      },
+      "full_gate_exact": false
+    },
+    {
+      "case": "C9-natural-end",
+      "frames": 210,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ],
+        [
+          54,
+          "2"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 3,
+          "2": 1
+        }
+      },
+      "full_gate_exact": false
+    },
+    {
+      "case": "C10-remove-mid-walk",
+      "frames": 120,
+      "max_xz_error": 0.0,
+      "position_bit_mismatch_frames": [],
+      "own_movement_mismatch_frames": [],
+      "all_raw_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "all_source_wire_record_mismatch_frame_factions": [
+        [
+          0,
+          "0"
+        ],
+        [
+          0,
+          "1"
+        ]
+      ],
+      "observed_record_counts_by_faction_and_type": {
+        "0": {
+          "4": 1
+        },
+        "1": {
+          "4": 1
+        },
+        "2": {
+          "1": 1
+        }
+      },
+      "full_gate_exact": false
+    }
+  ]
+}

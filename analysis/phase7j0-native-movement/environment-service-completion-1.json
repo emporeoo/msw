@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-10-20T09:50:56.144281+00:00",
+  "database_stopped": true,
+  "database_data_retained": true,
+  "database_reset": false,
+  "postmaster_pid_absent": true,
+  "pg_ctl_running_false": true,
+  "database_rows_verified": "environment-completion-after-1.json",
+  "gateway_processes_stopped": [
+    "attempt-2-process",
+    "attempt-3-process",
+    "attempt-4-process",
+    "attempt-5-process"
+  ],
+  "status_cli_after_stop": "Generic failure from querying a stopped service; running() and absent postmaster PID independently confirm stopped state",
+  "tcp_timeout_not_used_as_shutdown_proof": true
+}

@@ -5,68 +5,58 @@ Rules: [CLAUDE.md](CLAUDE.md). Milestones: [ROADMAP.md](ROADMAP.md).
 
 ## Current state
 
-**EQ-1 equipment core: independent Opus review SOUND WITH EXPLICIT DEFERRALS; ready
-for owner acceptance as a bounded milestone. No code, pin or golden change was needed.**
-Review rerun: 814/813/N1 (`tests-opus-independent-review-1.json`), pins v3 unchanged.
-[Final review](analysis/phase-eq1-equipment-core/FINAL_REVIEW.md).
+**Phase 7J-0: independent Opus review ACCEPTED (no fixes needed); ready for owner final
+acceptance.** [Final review](analysis/phase7j0-native-movement/FINAL_REVIEW.md); rerun
+826/825/N1 (`tests-opus-review-1.json`), replay 11/11 exact, pins v9 unchanged.
+One server-controlled scripted 4039 soldier
+visibly walks three segments and stops in the original Android client. Owner addendum
+v2 resolves the acceptance/sight conflict while preserving all frozen originals.
+[Completion report](analysis/phase7j0-native-movement/COMPLETION_REPORT_2026-10-20.md),
+[review entry point](analysis/phase7j0-native-movement/COMPLETION_REVIEW_PACKAGE.md),
+[approved addendum](analysis/phase7j0-native-movement/OWNER_DECISIONS_ADDENDUM_v2.md).
 
-Entry was clean main at `85d3942f81d40b368d89e82aa9fdc680f12de4dd`. 7I-2 is committed
-by the owner at `b5602c1`, followed by P4 repair at `85d3942`. Earlier uncommitted-state
-prose was stale. EQ-1 remains unstaged/uncommitted; this task performed no Git writes.
+All 11 captured native trajectories and all 34 soldier-own WALK/STOP records are exact.
+This does not claim full native faction-record or sight parity. The fixture uses the
+source-supported explicit visibility entitlement, faction-1 143 and ordered opcode-6
+AOI-entry/current-state refresh. Native sight eligibility, full C8 near/far observer
+parity, complete AOI/general visibility, minion AI and waves are deferred explicitly.
 
-Exactly 1001,1004,1011,1027,1029,1030,1031 support buy/compose/sell, six slots,
-authoritative gold/attack/armor/HP and final result equipment through the existing match
-lock, runtime, model and journal. Unsupported equipment fails closed. Dead purchases
-follow source; OVER/teardown refuses mutations. No SQL, passives, actives, bots or hall
-inventory was added. Master Phase 7 M1-M9 is unchanged.
+CONFIRMED original-client proof: 32 distinct intermediate moving positions over
+3.401 s, three segments, run then idle animation, final error 0.6603 units and zero
+receiver/HandleAIMovement exceptions. One server path command; no client movement input.
+Initial hero/fixture positions and the scripted path are disclosed test staging.
+No original dedicated-server parity claim.
 
-CONFIRMED original-client staged online proof:
+Full suite: **826 run / 825 successful / N1 sole expected failure**, real retained
+PostgreSQL, zero failures/errors/skips/new exclusions/unexpected successes.
+`analysis/phase7j0-native-movement/tests-completion-final-2.json` verifies all inherited
+seals/goldens and 1,886 protected historical paths. All 96 prior public phase files
+remain unchanged. Only existing `combat_damage.py` and `match_runtime.py` have authorized
+production successors; `ai_movement.py` is new. No Git staging, commit or push.
 
-- Authentic 496 before production edits; real 1001 -> 1004 -> sell/497, plus 1029.
-- 265/261 stat separation and 255/265/261 HP order; zero Python receiver exceptions.
-- Two real 193-damage melee hits at level 3: base attack 113.275 plus item attack 80.
-- Real surrender/results show Bloodstone in its slot; LeaveCombatGame releases the
-  allocation and returns to the hall team UI. Score remains 2.2.
-
-Initial position/gold and one stationary full-HP 4039 target are explicitly staged.
-Levels advance naturally. Four other items, partial-health scaling, dead purchases and
-paired gateway delivery remain integration-tier. No dedicated-server parity claim.
-
-Entry baseline: 795/794/N1. Development-2: 812/811/N1, pins v1. All 1,825 historical
-analysis/test/tool paths unchanged. Final pins v3 include 19 new tests and five unfiltered
-equipment goldens. All fifteen 7I-2 v2 scenarios and inherited component seals reproduce
-unchanged. No new historical supersession or exclusion was authorized.
-
-Final full suite: **814 run / 813 successful / N1 sole expected failure**, real
-PostgreSQL, zero failures/errors/skips/exclusions/unexpected successes. Record:
-`analysis/phase-eq1-equipment-core/tests-final-2.json`.
-
-[Report](analysis/phase-eq1-equipment-core/REPORT.md),
-[review entry point](analysis/phase-eq1-equipment-core/REVIEW_PACKAGE.md),
-[frozen scope](analysis/phase-eq1-equipment-core/SCOPING.md),
-[live proof](analysis/phase-eq1-equipment-core/live-proof.json),
-[limits](analysis/phase-eq1-equipment-core/unresolved.md).
+Entry/current HEAD is owner commit `e4279e4` on main, containing the independently
+reviewed EQ-1 equipment core. The 7J-0 candidate is uncommitted and independently
+reviewed. Master Phase 7 M1-M9/M10 policy remains unchanged.
 
 ## Next action
 
-Owner decision: accept EQ-1 as bounded milestone; separately decide M10. Review
-deferrals R1 (untouched results []) and R2 (literal HP expression) are EQ-2 notes.
-No EQ-2, 7J or 7K. Owner alone stages/commits/pushes. Protected historical contract
-changes require an exact proposal and explicit owner approval.
+Owner final acceptance of 7J-0, then owner Git actions.
+Do not start 7J-1, EQ-2, 7K or another milestone without owner scope.
 
 ## Retained environment and operations
 
 - ARM64: `63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f`.
-  No native probe required/rerun. Read-only headless arm64-final only; interactive
-  Ghidra is ARMv7. Client native is a stand-in, never dedicated-server evidence.
+  Existing Stage A native evidence retained; no additional native differential.
+  Read-only headless arm64-final only. Interactive Ghidra is ARMv7.
 - MuMu primary `adb connect 127.0.0.1:16384`, secondary `16416`.
-- All three attempts restored 113 documents each, configs, packages and NPKs identically.
-  Retained guest unchanged; app stopped; overlays removed. Raw evidence ignored/private.
-  Local gateway stopped; combat ports released.
-- PostgreSQL was stopped at entry, started without reset and is stopped again with data
-  retained. Final fingerprints: 2 accounts / 2 players plus migrations unchanged.
+  Five completion sessions each restored 113 documents, configs, packages and NPKs
+  byte-identically; retained guest unchanged, app stopped and overlays removed.
+  The temporary video was verified/pulled/removed. Raw evidence stays ignored/private.
+- PostgreSQL was stopped at entry, started without reset, and is stopped again with
+  data retained. Two accounts/two players and migration fingerprints match entry.
+  Gateway processes exited. See completion environment/integrity records.
 - Latest full runner, with retained PostgreSQL running and a fresh label:
-  `.venv\Scripts\python.exe analysis/phase-eq1-equipment-core/run_tests.py <fresh-label>`.
+  `.venv\Scripts\python.exe analysis/phase7j0-native-movement/run_tests.py <fresh-label>`.
   Never run an older phase runner for this candidate.
 - Original venv repair retained. Operations: [database](server/persistence/README.md),
   [combat](server/combat_gateway/README.md), [hall](server/dev_gateway/README.md),

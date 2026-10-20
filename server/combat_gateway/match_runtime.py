@@ -184,6 +184,7 @@ class MatchRuntime:
                 return
         self.total_tick += delta
         self._accumulate(delta)
+        self._ai_movement(delta)
         self._lanes(delta)
         self._lifecycle(delta)
         if end is not None and end.is_gameover:
@@ -200,6 +201,15 @@ class MatchRuntime:
         return self.combat.match_end if self.combat is not None else None
 
     # -- phases ------------------------------------------------------------
+
+    def _ai_movement(self, delta):
+        if self.combat is None:
+            return
+        mover = self.combat.ai_movement
+        if mover.movers:
+            self._copy_combat()
+        for faction, records in mover.step(delta):
+            self._append(FACTION(faction), 'NotifyAIMovement', notify_frame(records, 6))
 
     def _lanes(self, delta):
         if not self.lanes or self.combat is None:
@@ -426,6 +436,8 @@ class MatchRuntime:
             if self.closed:
                 return
             self.closed = True
+            if self.combat is not None:
+                self.combat.ai_movement.clear()
             self.lanes.clear()
             self.journal.clear()
             self.lifecycle_cursor = self.combat_cursor = self.match_end_cursor = 0

@@ -1,0 +1,53 @@
+"""Press original hero-selection controls within the unchanged online selection timer."""
+import json
+from pathlib import Path
+import subprocess
+import sys
+import time
+
+PHASE = Path(__file__).resolve().parents[1]
+run = Path(sys.argv[1]).resolve()
+assert run.is_relative_to(PHASE / 'private/live')
+adb = ['adb', '-s', '127.0.0.1:16384']
+actions = []
+
+
+def snapshot():
+    try:
+        return json.loads((run / 'hero_selection.json').read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return {}
+
+
+def tap(name, x, y):
+    image = run / ('ui-' + name + '.png')
+    image.write_bytes(subprocess.run(adb + ['exec-out', 'screencap', '-p'],
+        capture_output=True, check=True).stdout)
+    subprocess.run(adb + ['shell', 'input', 'tap', str(x), str(y)], check=True)
+    actions.append(dict(action=name, x=x, y=y, wall_time=time.time()))
+    (run / 'selection-ui-actions.json').write_text(json.dumps(actions, indent=2))
+
+
+deadline = time.monotonic() + 14400
+while time.monotonic() < deadline:
+    if (run / 'run.json').exists():
+        raise SystemExit('gateway stopped before selection')
+    if snapshot().get('select_period') == 3:
+        break
+    time.sleep(.2)
+else:
+    raise SystemExit('selection not reached')
+time.sleep(1)
+for attempt in range(6):
+    if snapshot().get('first_request') is not None:
+        break
+    tap('captain-%d' % attempt, 1265, 75)
+    time.sleep(.7)
+assert snapshot().get('first_request') is not None, 'original selection RPC not observed'
+for attempt in range(6):
+    if snapshot().get('confirmation') is not None:
+        break
+    tap('lock-%d' % attempt, 1395, 839)
+    time.sleep(.7)
+assert snapshot().get('confirmation') is not None, 'original lock RPC not observed'
+print('Original UI selection and lock completed')

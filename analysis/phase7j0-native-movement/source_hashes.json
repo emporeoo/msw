@@ -1,0 +1,83 @@
+{
+  "recovered-client/original/py/32acf5e0.py": {
+    "sha256": "0eaef58eacce9a078bd13fd44671f7b3febcff14de27bde17035986966f0c304",
+    "virtual": "gcore/systems/move_system.py",
+    "role": "server AI movement update, pool read, WALK/STOP/TELE/AOI packing",
+    "p4_inventoried": true,
+    "p4_overlay": null,
+    "p4_note": "no folded site; published source used"
+  },
+  "recovered-client/original/py/d2fcdf88.py": {
+    "sha256": "7d3dbd0d432f83b4293fcf29713043f52e3683b3b1a28c0830843f54181ab414",
+    "virtual": "gvisual/visuals/move_visual.py",
+    "role": "client HandleAIMovement and update_all_movement consumer",
+    "p4_inventoried": true,
+    "p4_overlay": null,
+    "p4_note": "no folded site; published source used"
+  },
+  "recovered-client/original/py/ba7dd511.py": {
+    "sha256": "65044d17bf477b5c0f68899ea30acd8db7476dba15dafbbd394bebf0ea39f714",
+    "virtual": "gcore/notifys/move_notify.py",
+    "role": "NotifyAIMovement receiver class",
+    "p4_inventoried": true,
+    "p4_overlay": null,
+    "p4_note": "no folded site; published source used"
+  },
+  "recovered-client/original/py/2268c82d.py": {
+    "sha256": "e0b8f4e5c686086583326a88da0ae3de414df2f5bda0835b90bace7b87adc30c",
+    "virtual": "both/opcode.py",
+    "role": "EOPCODE.NotifyAIMovement = 6",
+    "p4_inventoried": true,
+    "p4_overlay": null,
+    "p4_note": "no folded site; published source used"
+  },
+  "recovered-client/original/py/61ccb70a.py": {
+    "sha256": "596f6302fef568d05a0a273776450ea2cdbd432c965ab9637c7c5ac83535ef66",
+    "virtual": "gcore/combat_update.py",
+    "role": "CoreGameUpdateFrame order; human PosToAll path",
+    "p4_inventoried": true,
+    "p4_overlay": null,
+    "p4_note": "no folded site; published source used"
+  },
+  "recovered-client/original/py/1c5f43ae.py": {
+    "sha256": "f5b7dc996b64d65bfb996986a042f2db5cabaa8eaa6d3ca67343c43552bd8c41",
+    "virtual": "gcore/systems/ai_system.py",
+    "role": "soldier MovePathPoints and lane waypoint construction",
+    "p4_inventoried": true,
+    "p4_overlay": "dump/script-decoder/p4-folded-constants-v1/original/py/1c5f43ae.py",
+    "p4_overlay_sha256": "a0f6641c6831043f5956bcbb2f852bed3b582540f07b412831d21d1d84e696c1",
+    "p4_note": "overlay differs only at hero-waypoint offset lists (lines 1075-1076) and line 2036; no cited 7J-0 line changes"
+  },
+  "recovered-client/original/py/85a212ac.py": {
+    "sha256": "011f84abe2813948c85caa97f0ad9608cb4bf139622796201f22b56f0d852e29",
+    "virtual": "gcore/bases/notify_manager.py",
+    "role": "NotifyFaction routing and receive dispatch",
+    "p4_inventoried": true,
+    "p4_overlay": null,
+    "p4_note": "no folded site; published source used"
+  },
+  "recovered-client/original/py/5c357121.py": {
+    "sha256": "59308a532f9c318cab0401128d259e990506179aec25d3c4f771c05a8bf7d6fe",
+    "virtual": "gcore/bases/notify.py",
+    "role": "default pass-through UnpackParms",
+    "p4_inventoried": true,
+    "p4_overlay": null,
+    "p4_note": "no folded site; published source used"
+  },
+  "recovered-client/original/py/22ca25fa.py": {
+    "sha256": "d7e0b71e052613d9465267fd3a1b60d3c719c3cc2d6b246d4c53f403e09ac26d",
+    "virtual": "gvisual/entities/visual_unit_mgr.py",
+    "role": "every client unit registered in clogic",
+    "p4_inventoried": true,
+    "p4_overlay": null,
+    "p4_note": "no folded site; published source used"
+  },
+  "recovered-client/original/py/49a0d5ef.py": {
+    "sha256": "7abeca645351b2af5695a12f744c9cc38bd2f78d30255c4e3baf1e5d23de75a4",
+    "virtual": "gcore/combat_env.py",
+    "role": "server mapper MESSAGE_REMOTE and EnableSightMap(True, True)",
+    "p4_inventoried": true,
+    "p4_overlay": null,
+    "p4_note": "no folded site; published source used"
+  }
+}

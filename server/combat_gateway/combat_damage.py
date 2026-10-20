@@ -294,6 +294,8 @@ class CombatDamage:
         self.towers = None
         from .equipment import Equipment
         self.equipment = Equipment(self)
+        from .ai_movement import AIMovement
+        self.ai_movement = AIMovement(self)
 
     def _open(self):
         if self.closed:
@@ -612,6 +614,7 @@ class CombatDamage:
             attacker.kill_soldier_cnt += 1
             attacker.kill_any_unit_cnt += 1
             removed = self.mapper_units.pop(victim.guid, None) is not None
+            self.ai_movement.remove(victim.guid)
             self.deaths.append(dict(attacker=attacker.guid, immediate_source=victim.immediate_source,
                 exclusive_owner=victim.exclusive_owner, victim=victim.guid, assists=[],
                 gold=DATA['gold'], exp=granted, exp_ratio=ratio, exp_pool_bonus=pool_bonus,
@@ -817,6 +820,7 @@ class CombatDamage:
         victim.status = STATUS_DIE
         victim.pos_snapshot.clear()
         removed = self.mapper_units.pop(victim.guid, None) is not None
+        self.ai_movement.remove(victim.guid)
         # ``RecordKillHeroCount`` / ``statisticBeKilled`` with a non-hero attacker.
         self.faction_die_info[victim.faction] = self.faction_die_info.get(victim.faction, 0) + 1
         self.faction_kill_info[attacker.faction] = self.faction_kill_info.get(attacker.faction, 0) + 1
@@ -985,6 +989,7 @@ class CombatDamage:
         victim.status = STATUS_DIE
         victim.pos_snapshot.clear()
         removed = self.mapper_units.pop(victim.guid, None) is not None
+        self.ai_movement.remove(victim.guid)
         # ``RecordKillHeroCount`` / ``statisticBeKilled`` / ``statisticKillUnit``.
         self.faction_die_info[victim.faction] = self.faction_die_info.get(victim.faction, 0) + 1
         self.faction_kill_info[attacker.faction] = self.faction_kill_info.get(attacker.faction, 0) + 1
@@ -1196,6 +1201,7 @@ class CombatDamage:
         with self.lock:
             self.closed = True
             self.equipment.close()
+            self.ai_movement.clear()
             if self.runtime is not None:
                 self.runtime.close()
             if self.towers is not None and not self.towers.closed:
