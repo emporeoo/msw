@@ -55,6 +55,7 @@ class BuildingEntities:
         self.cures = {}
         self.building_spell_dict = {}
         self.on_building_die = None
+        self.combat_attackers = {}
         self.events = []
         self.pending_delete = []
         self.effects = []
@@ -196,7 +197,10 @@ class BuildingEntities:
             if tower is None or tower['is_dead']:
                 return False
             if attacker is not None and attacker not in self.units and attacker not in range(11, 21):
-                raise ValueError('unknown lifecycle attacker')
+                unit = self.combat_attackers.get(attacker)
+                if (unit is None or unit.guid != attacker or unit.unit_type != 4
+                        or unit.faction not in (1, 2) or unit.faction == tower['faction']):
+                    raise ValueError('unknown lifecycle attacker')
             tower['is_dead'] = True
             spell = self.building_spell_dict.pop(tower_id, None)
             if spell and source['sub_type'] == 631:
@@ -227,6 +231,7 @@ class BuildingEntities:
             self.delay.clear()
             self.cures.clear()
             self.building_spell_dict.clear()
+            self.combat_attackers = {}
             self.events.clear()
             self.pending_delete.clear()
             self.effects.clear()

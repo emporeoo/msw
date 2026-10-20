@@ -1,0 +1,14 @@
+{
+  "verdict": "PASS",
+  "postgres_running": false,
+  "listeners_accepting_connections": {
+    "55432": false,
+    "22104": false,
+    "22105": false
+  },
+  "database_stopped_data_retained": true,
+  "reset_performed": false,
+  "client_force_stopped": true,
+  "entry_service_observation": "Prior canonical handoff said stopped; initial sandbox status was unavailable. Returned stopped.",
+  "status_command_explanation": "dev_db status opens a DB connection, so its failure after stop is expected; pg_ctl reports stopped and the database socket refuses connections."
+}

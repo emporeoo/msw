@@ -1,0 +1,11 @@
+{
+  "attempt": 3,
+  "stage": "match confirmation",
+  "waves_started": false,
+  "result": "RETRY",
+  "retained_guest_online_proven": true,
+  "cause": "The screenshot-driven loop exceeded the short original match confirmation timer before Accept. No ConfirmMatch RPC reached the gateway.",
+  "correction": "Keep screenshot-driven guest entry; send the established Match/Accept/selection inputs in one bounded helper without model pauses.",
+  "cleanup_record": "live/device_integrity-attempt-3.json",
+  "video": "private/live/attempt-3/visible-wave.mp4 (lobby only)"
+}

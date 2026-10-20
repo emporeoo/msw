@@ -72,10 +72,14 @@ class MatchRuntime:
     # Source phase start thresholds: a phase only accumulates from total >= start.
     PHASE_START = dict(phase_500_1=100, phase_500_2=200, phase_500_3=300)
 
-    def __init__(self, combat, origin_ms, *, lifecycle=None, gold_rows=(), multi_tick_times=1):
+    def __init__(self, combat, origin_ms, *, lifecycle=None, gold_rows=(), multi_tick_times=1, waves_enabled=False):
         if type(origin_ms) is not int or origin_ms < 0:
             raise ValueError('match runtime requires an integer gameplay origin')
         self.combat = combat
+        if waves_enabled:
+            if combat is None:
+                raise ValueError('waves require a combat owner')
+            combat.enable_waves()
         self.lifecycle = lifecycle
         self.lock = combat.lock if combat is not None else RLock()
         self.start_ms = origin_ms
@@ -438,6 +442,11 @@ class MatchRuntime:
             self.closed = True
             if self.combat is not None:
                 self.combat.ai_movement.clear()
+                if self.combat.waves is not None:
+                    self.combat.soldier_ai.close()
+                    self.combat.soldier_combat.close()
+                    self.combat.wave_sight.close()
+                    self.combat.waves.close()
             self.lanes.clear()
             self.journal.clear()
             self.lifecycle_cursor = self.combat_cursor = self.match_end_cursor = 0

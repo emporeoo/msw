@@ -1,0 +1,38 @@
+{
+  "phase": "7J-1 research and scoping (Opus); no implementation",
+  "date": "2026-10-20",
+  "head": "7810efd649c24a63bb6479b5cde57861d578b536",
+  "head_subject": "Completed 7J-0",
+  "branch": "main",
+  "status_at_write": [
+    "?? analysis/phase7j1-first-wave/extract_wave_research.py",
+    "?? analysis/phase7j1-first-wave/lane_geometry.json",
+    "?? analysis/phase7j1-first-wave/lane_geometry.py",
+    "?? analysis/phase7j1-first-wave/source_hashes.json",
+    "?? analysis/phase7j1-first-wave/wave_research_data.json"
+  ],
+  "index": "",
+  "j0_committed": true,
+  "j0_commit": "7810efd649c24a63bb6479b5cde57861d578b536",
+  "j0_runner_head_lock": {
+    "entry_head": "e4279e493b5e1af11f472cf6b32d40fedaa56473",
+    "refuses_at_current_head": true,
+    "evidence": "analysis/phase7j0-native-movement/preflight.py verify(): HEAD must equal entry.json head"
+  },
+  "j0_entry_protected_paths": 1886,
+  "j0_entry_protected_changed": [],
+  "j0_entry_production_paths": 99,
+  "j0_entry_production_changed_vs_research_entry": [
+    "server/combat_gateway/combat_damage.py",
+    "server/combat_gateway/match_runtime.py"
+  ],
+  "production_or_tests_modified_by_this_task": false,
+  "database_touched": false,
+  "device_touched": false,
+  "ghidra_used": false,
+  "recovered_code_executed": false,
+  "generated_private": [
+    "analysis/phase7j1-first-wave/private/active-source/480f4d08 (updater MapUnitSpellProto, decoded as data)",
+    "analysis/phase7j1-first-wave/private/active-source/88bd78fe (updater AnimSkDataProto, decoded as data)"
+  ]
+}

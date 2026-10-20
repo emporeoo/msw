@@ -855,3 +855,19 @@ socket and project PostgreSQL access. Raw packets/device values remain under ign
 private evidence directories. Reports/catalogs redact them. See the
 [Phase 7B report](../../analysis/phase7b-combat-login/REPORT.md) and
 [Phase 7C boundary](../../analysis/phase7b-combat-login/phase7c_readiness.md).
+
+
+## First-wave reconstruction (7J-1)
+
+Add `--waves` to the ordinary `--stage move --mapper-assets <verified-maps>` server
+command to enable the source first wave: 24 soldiers across all three lanes, both
+factions, one pass. Evidence output may use a fresh directory inside
+`analysis/phase7j1-first-wave/private/`. Waves are off by default, preserving the
+accepted non-wave matches and GUID stream. `CombatDamage(..., waves_enabled=True)`
+or `MatchRuntime(..., waves_enabled=True)` is the equivalent construction API.
+
+This is a source reconstruction, with measured mid-lane obstacle corners. Moving
+chase, sight eligibility, trigger edges and core missile travel retain explicit
+INFERRED bounds. It does not claim original dedicated-server parity. Wave 2 and
+later, crowding and computer-hero AI remain outside this switch. See
+[7J-1 evidence](../../analysis/phase7j1-first-wave/REPORT.md).

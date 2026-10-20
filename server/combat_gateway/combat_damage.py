@@ -221,7 +221,7 @@ class ActionContext:
 
 
 class CombatDamage:
-    def __init__(self, heroes, human_guids, guids):
+    def __init__(self, heroes, human_guids, guids, *, waves_enabled=False):
         from .basic_attack import BasicAttack, DATA as ATTACK
         from .static_world import DATA as STARTUP
         self.lock = RLock()
@@ -296,6 +296,73 @@ class CombatDamage:
         self.equipment = Equipment(self)
         from .ai_movement import AIMovement
         self.ai_movement = AIMovement(self)
+        self.waves = None
+        self.wave_units = {}
+        if waves_enabled:
+            self.enable_waves()
+
+    def enable_waves(self):
+        if self.waves is not None:
+            return
+        if self.tick or self.closed:
+            raise UnsupportedCombat('waves must be enabled at match construction')
+        from .wave_spawn import WaveSpawn
+        from .wave_sight import WaveSight
+        from .soldier_combat import SoldierCombat
+        from .soldier_ai import SoldierAI
+        self.wave_sight = WaveSight(self)
+        self.soldier_combat = SoldierCombat(self)
+        self.soldier_ai = SoldierAI(self, self.soldier_combat)
+        self.waves = WaveSpawn(self, max_waves=1)
+
+    def wave_visible(self, faction, unit):
+        return self.waves is not None and self.wave_sight.visible(faction, unit)
+
+    def wave_damage(self, attacker, victim, base, spell_id, *, missile=None):
+        from .tower_combat import calc_victim_resist
+        launched = (self.waves is not None
+                    and self.soldier_combat.authorizes_missile(missile, attacker, victim))
+        if missile is not None and not launched:
+            raise UnsupportedCombat('unregistered launched soldier missile')
+        if (self.closed or self.game_over or self.waves is None
+                or not launched and (self.wave_units.get(attacker.guid) is not attacker
+                                     or attacker.is_dead or attacker.health <= 0)):
+            return dict(applied=False, reason='inactive wave attacker')
+        if (type(base) not in (int, float) or not math.isfinite(base) or base <= 0
+                or spell_id != attacker.atk_spell):
+            raise UnsupportedCombat('invalid soldier damage or spell')
+        registered = (self.wave_units.get(victim.guid) is victim
+                      or self.heroes.get(victim.guid) is victim
+                      or self.towers is not None and self.towers.targets.get(victim.guid) is victim)
+        if (not registered or victim.is_dead or victim.health <= 0
+                or victim.faction == attacker.faction or victim.layer != attacker.layer
+                or victim.in_different_space != attacker.in_different_space
+                or victim.invincible or victim.immune_damage):
+            return dict(applied=False, reason='invalid wave target')
+        if getattr(victim, 'tower_target', False):
+            if self.towers._pre_die_list(victim.guid):
+                return dict(applied=False, reason='protected building')
+            base *= self.towers.damage_reduce(victim.guid, self.tick)
+        amount = max(int(max(base, 1) * (1 - calc_victim_resist(victim.armor, 1.0))), 1)
+        if isinstance(victim, HeroState) and amount >= victim.health:
+            self._tower_death_state(victim)
+        context = ActionContext(attacker, spell_id, 1, True, False,
+                                'source soldier attack animation or core missile')
+        if launched:
+            self.soldier_combat.authorize_context(context, missile)
+        if victim.guid in self.wave_units:
+            from .wave_rewards import validate
+            try:
+                validate(self, attacker, victim, context)
+            except Exception:
+                self.soldier_combat.damage_contexts.pop(id(context), None)
+                raise
+        result = self._apply_health(context, victim, amount, 1, True, True)
+        if getattr(victim, 'tower_target', False):
+            result['tower_killed'] = self.towers.after_tower_hit(victim, attacker.guid)
+        if launched and victim.health > 0:
+            self.soldier_combat.damage_contexts.pop(id(context), None)
+        return result
 
     def _open(self):
         if self.closed:
@@ -447,6 +514,12 @@ class CombatDamage:
                                                          ATTACK['power'])
                 else:
                     amount = physical_damage(cast.context.caster, target)
+                if target.guid in self.wave_units:
+                    from .wave_rewards import validate
+                    validate(self, cast.context.caster, target, cast.context)
+                if target.guid in self.wave_units and (target.health < target.max_health * .2
+                        or target.health < self.waves.direct_kill_damage):
+                    amount = target.health
                 if isinstance(target, HeroState) and amount >= target.health:
                     self._hero_death_state(cast.context.caster, target)
                 planned.append((target, amount))
@@ -495,7 +568,7 @@ class CombatDamage:
             victim.be_attacked[attacker.guid] = self.tick
             victim.last_take_damage_tick = self.tick
             victim.enter_combat_status = True
-            if context.cast_guid is not None and victim.human and not attacker.is_tower:
+            if context.cast_guid is not None and victim.human and attacker.unit_type == 1 and not attacker.is_tower:
                 self.event_recipients[len(self.events)] = victim.guid
                 self.events.append(('NotifyHitedByHero', notify_frame(unit_ref(attacker.guid), 286)))
             if (reduction > 0 and self.towers is not None and isinstance(attacker, HeroState)
@@ -506,6 +579,8 @@ class CombatDamage:
             victim.exclusive_owner = attacker.guid
             if getattr(victim, 'tower_target', False) and real_reduce > 0:
                 victim.be_attacked[attacker.guid] = self.tick
+        if self.waves is not None and real_reduce > 0:
+            self.soldier_ai.on_damage(attacker, victim, self.tick)
         if victim.health <= 0:
             self.death_queue.append((attacker, victim, context))
         result = dict(applied=reduction > 0, health_before=before, health=victim.health,
@@ -545,7 +620,13 @@ class CombatDamage:
             hero_victim = isinstance(victim, HeroState)
             if not hero_victim and self.units.get(victim.guid) is not victim:
                 continue
-            if getattr(attacker, 'is_tower', False):
+            if victim.guid in self.wave_units:
+                from .wave_rewards import settle
+                settle(self, attacker, victim, context)
+                continue
+            launched = (self.waves is not None
+                        and self.soldier_combat.authorizes_context(context, attacker, victim))
+            if getattr(attacker, 'is_tower', False) or attacker.guid in self.wave_units or launched:
                 # Phase 7I-1: a tower's hit was lethal. Source ``KillUnit`` ->
                 # ``ExtractAssistsInfo`` credits the most recent hero damage maker, whose kill
                 # then runs the accepted hero branch; with none, the tower is the killer.
@@ -566,6 +647,8 @@ class CombatDamage:
                 self.death_drain_blocked = None
                 if credited is None:
                     self._settle_tower_kill(attacker, victim, context)
+                    if attacker.guid in self.wave_units or launched:
+                        self.deaths[-1]['killer_kind'] = 'soldier'
                 else:
                     self._settle_hero_death(credited, victim, context)
                     self.deaths[-1].update(killer_kind='hero', immediate_killer=attacker.guid)
@@ -705,6 +788,14 @@ class CombatDamage:
         """
         with self.lock:
             self._open()
+            if self.wave_units.get(victim.guid) is victim:
+                if type(amount) is not int or not 0 < amount <= 2147483647:
+                    raise UnsupportedCombat('positive integral tower damage required')
+                if victim.is_dead or victim.health <= 0 or self.game_over:
+                    return dict(applied=False, reason='inactive victim')
+                from .wave_rewards import validate
+                validate(self, self._tower_context(spell).caster, victim, self._tower_context(spell))
+                return self._apply_health(self._tower_context(spell), victim, amount, 1, True, True)
             if not isinstance(victim, HeroState) or self.heroes.get(victim.guid) is not victim:
                 raise UnsupportedCombat('missing, stale or cross-match hero victim')
             if type(amount) is not int or not 0 < amount <= 2147483647:
@@ -1130,6 +1221,7 @@ class CombatDamage:
             for guid in pending:
                 self.events.append(('NotifyDelUnit', notify_frame(unit_ref(guid), OP_DEL)))
                 self.units.pop(guid, None)
+                self.wave_units.pop(guid, None)
             work, self.scheduled = self.scheduled, []
             for due, event_id, context, victim, base, options in sorted(work, key=lambda row: row[0]):
                 if due > now:
@@ -1145,12 +1237,33 @@ class CombatDamage:
                 self.results.append(dict(event_id=event_id, **result))
             # ``UpdateFrame_Buildings`` runs before the damage flush, so a tower hit in this
             # frame is replicated by this frame's 252/253 exactly like any other damage.
+            if self.waves is not None:
+                self.soldier_combat.advance_bullets(now)
+                if self.towers is not None:
+                    self.towers.advance_bullets(now)
+                self.soldier_combat.advance_timers(now)
+                if self.towers is not None:
+                    self.towers.advance_timers(now)
+                    self.towers.refresh_triggers(positions)
+                self.wave_sight.advance(now)
+                self.soldier_ai.poll_triggers(now)
+                self.soldier_ai.advance(now)
+                self.waves.create_queued(now)
+                self.soldier_ai.flush_hate_notifications()
             if self.towers is not None:
-                self.towers.update_frame(now, positions)
+                if self.waves is not None:
+                    self.towers.update_buildings(now)
+                else:
+                    self.towers.update_frame(now, positions)
+            if self.waves is not None:
+                self.soldier_combat.advance_animations(now, delta_ms)
+                self.waves.push_due(now)
             self.attacks.advance(delta_ms)
             self._flush_damage()
             self.attacks.flush_fx()
             self._drain_deaths()
+            if self.waves is not None:
+                self.soldier_combat.damage_contexts.clear()
 
     def frames_since(self, cursor, faction=None):
         with self.lock:
@@ -1201,6 +1314,12 @@ class CombatDamage:
         with self.lock:
             self.closed = True
             self.equipment.close()
+            if self.waves is not None:
+                self.soldier_ai.close()
+                self.soldier_combat.close()
+                self.wave_sight.close()
+                self.waves.close()
+                self.wave_units.clear()
             self.ai_movement.clear()
             if self.runtime is not None:
                 self.runtime.close()

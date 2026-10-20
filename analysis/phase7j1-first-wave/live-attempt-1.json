@@ -1,0 +1,11 @@
+{
+  "attempt": 1,
+  "stage": "pre-game hero selection",
+  "waves_started": false,
+  "result": "RETRY",
+  "cause": "Windows WinError5 snapshot replacement raced the live select helper reading hero_selection.json.",
+  "correction": "Phase-local UI helper now reads append-only events.jsonl, no production change.",
+  "retained_guest_online_proven": true,
+  "original_client_wave_proof": false,
+  "cleanup_record": "live/device_integrity-attempt-1.json"
+}

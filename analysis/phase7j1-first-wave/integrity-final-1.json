@@ -1,0 +1,94 @@
+{
+  "verdict": "PASS",
+  "head": "7810efd649c24a63bb6479b5cde57861d578b536",
+  "index_empty": true,
+  "protected_paths_verified": 1886,
+  "preserved_7j0_files": 154,
+  "source_manifests_verified": [
+    "source_hashes.json",
+    "soldier_source_hashes.json",
+    "projectile_source_hashes.json",
+    "packet_source_hashes.json"
+  ],
+  "device_sessions_restored": 7,
+  "documents_per_session": 113,
+  "device_records": [
+    "live/device_integrity-attempt-1.json",
+    "live/device_integrity-attempt-2.json",
+    "live/device_integrity-attempt-3.json",
+    "live/device_integrity-attempt-4.json",
+    "live/device_integrity-attempt-5.json",
+    "live/device_integrity-attempt-6.json",
+    "live/device_integrity-attempt-7.json"
+  ],
+  "fresh_backup_inventories_identical": 9,
+  "retained_guest_unchanged": true,
+  "retained_database_rows_identical": true,
+  "database_before": {
+    "accounts": {
+      "count": 2,
+      "sha256": "a1012a94e64f27968fcdeb996061de00350f3d2f6f9494a4baea808d726ce5d7"
+    },
+    "players": {
+      "count": 2,
+      "sha256": "af33382467b9ce09182045a9e8fcffe2b03c3a81c3affd206d3ad772be6dd99f"
+    },
+    "schema_migrations": {
+      "count": 1,
+      "sha256": "72f2db045f6cb511e9c9db917dd7d6315deee757eafb5632fc1c0bdc7a0002ee"
+    }
+  },
+  "database_after": {
+    "accounts": {
+      "count": 2,
+      "sha256": "a1012a94e64f27968fcdeb996061de00350f3d2f6f9494a4baea808d726ce5d7"
+    },
+    "players": {
+      "count": 2,
+      "sha256": "af33382467b9ce09182045a9e8fcffe2b03c3a81c3affd206d3ad772be6dd99f"
+    },
+    "schema_migrations": {
+      "count": 1,
+      "sha256": "72f2db045f6cb511e9c9db917dd7d6315deee757eafb5632fc1c0bdc7a0002ee"
+    }
+  },
+  "database_reset": false,
+  "golden": {
+    "matched": true,
+    "repetitions": 2,
+    "sha256": "3fc154b23d2af25b6c1dd67dc6c045ba60b7a2e8e2634042dd3354147329ae20",
+    "summary": {
+      "attack_events": {
+        "cast": 512,
+        "hit": 482,
+        "missile": 308
+      },
+      "death_kinds": {
+        "soldier": 20
+      },
+      "deaths": 20,
+      "duration_ms": 90000,
+      "frames": 1350,
+      "journal_records": 962,
+      "pool": {
+        "1": 468,
+        "2": 468
+      },
+      "spawned": 24,
+      "survivors": 4
+    }
+  },
+  "production_sha256": {
+    "server/combat_gateway/ai_movement.py": "4cc90bb4537c43339624a295486e5caa9ec7b87b0861472858959156c98e4af9",
+    "server/combat_gateway/basic_attack.py": "18981ad8ea6341f59469464ec3626d2855937557e0a6f9c8ba9c40fc473fbcea",
+    "server/combat_gateway/building_entities.py": "b5019472dfc343f9002f0fb8254f61343f9e8a227ac956d841b5502475fa82fd",
+    "server/combat_gateway/combat_damage.py": "d405c25821a27a5617128d1618fd174b141ebbd752e7fb7d4c04199c3c059f1a",
+    "server/combat_gateway/match_runtime.py": "d6e68c7e14ae133b879db1b7a41ff0cfa5dcbfdef241e6c0aaaff12e9f951561",
+    "server/combat_gateway/paired_match.py": "3de18d4f76fa7a3b261c13c5410974b17b28322f8956dbc8ad6d3c2bb5b922b2",
+    "server/combat_gateway/README.md": "83a0161ba05c6d9066d4f34d1558718f83d25ef0536c1d78e80141c7da1819d1",
+    "server/combat_gateway/server.py": "475f8af10a0103fe258b462a9bef95945318bc47c1ce972e5bfdf9d4e61e7e09",
+    "server/combat_gateway/static_world.py": "12023de3a67c46601f54174a42e723cac2f3a1160a77136c538e110a286f5dc7",
+    "server/combat_gateway/tower_combat.py": "11d69539ed708faf3921b232de6773aae378a05063a1792a2b2358b4939ff7b0"
+  },
+  "stage_commit_push_performed": false
+}

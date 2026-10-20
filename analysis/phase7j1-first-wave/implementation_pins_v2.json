@@ -1,0 +1,122 @@
+{
+  "phase": "7J-1",
+  "version": 2,
+  "authorization": "SOL_IMPLEMENTATION_HANDOFF.md",
+  "superseded": {
+    "server/combat_gateway/ai_movement.py": {
+      "original_sha256": "185017d9a658886ca1aa5611fb98f960d0d6bf7fedf4a0a49a681de8a8dfcfb2",
+      "resulting_sha256": "4cc90bb4537c43339624a295486e5caa9ec7b87b0861472858959156c98e4af9",
+      "reason": "Generalize only registered wave movers, measured mid-lane corners, chase and faction AOI; preserve fixture replay."
+    },
+    "server/combat_gateway/basic_attack.py": {
+      "original_sha256": "eeb1ee8d5d50d8ee1ed17c3fa0c20b0148c14333657af642279b50fc60d96a81",
+      "resulting_sha256": "18981ad8ea6341f59469464ec3626d2855937557e0a6f9c8ba9c40fc473fbcea",
+      "reason": "Accept visible registered enemy soldiers and chase moving wave targets through existing hero attack control."
+    },
+    "server/combat_gateway/building_entities.py": {
+      "original_sha256": "3394cf494f621f24da3bc3d41e56e911faa3205e4679606fa51258693d50178c",
+      "resulting_sha256": "b5019472dfc343f9002f0fb8254f61343f9e8a227ac956d841b5502475fa82fd",
+      "reason": "Accept exact registered hostile soldier identities in building destruction lifecycle."
+    },
+    "server/combat_gateway/combat_damage.py": {
+      "original_sha256": "3cb93567dc5e4707ecc5ce326e387d64a7bed4ccab5b8a058859e7cd24acdba6",
+      "resulting_sha256": "d405c25821a27a5617128d1618fd174b141ebbd752e7fb7d4c04199c3c059f1a",
+      "reason": "Wave construction, ordered phases, physical damage, DirectKill, shared rewards and non-hero hero-kill attribution."
+    },
+    "server/combat_gateway/match_runtime.py": {
+      "original_sha256": "43cde2e15bcfc39f5f3bf754c866e7e4789fb1f22239ae2e365053e58506522d",
+      "resulting_sha256": "d6e68c7e14ae133b879db1b7a41ff0cfa5dcbfdef241e6c0aaaff12e9f951561",
+      "reason": "Explicit construction switch and wave subsystem teardown on runtime close."
+    },
+    "server/combat_gateway/paired_match.py": {
+      "original_sha256": "1414bfa6eaabe8d23b81cc36e4afa7fc54d9d50382c578a6717f98cf6320594b",
+      "resulting_sha256": "3de18d4f76fa7a3b261c13c5410974b17b28322f8956dbc8ad6d3c2bb5b922b2",
+      "reason": "Pass the explicit wave switch into the single shared match constructor."
+    },
+    "server/combat_gateway/README.md": {
+      "original_sha256": "08011ab2e9481873f60f5de5b327e48aba866c385772bf5981124898603360f9",
+      "resulting_sha256": "83a0161ba05c6d9066d4f34d1558718f83d25ef0536c1d78e80141c7da1819d1",
+      "reason": "Document the new default-off operational switch and evidence bounds."
+    },
+    "server/combat_gateway/server.py": {
+      "original_sha256": "433b0802b492b23977ecd5133f543021621ef2514201454ab8fea92a57b72555",
+      "resulting_sha256": "475f8af10a0103fe258b462a9bef95945318bc47c1ce972e5bfdf9d4e61e7e09",
+      "reason": "Default-off --waves operator flag and phase-local private output path."
+    },
+    "server/combat_gateway/static_world.py": {
+      "original_sha256": "61797eff05801020b7ea82f34f563381ca08e613118e9a0a40743ec37f26f993",
+      "resulting_sha256": "12023de3a67c46601f54174a42e723cac2f3a1160a77136c538e110a286f5dc7",
+      "reason": "Pass the operator wave switch to ordinary and shared production match construction."
+    },
+    "server/combat_gateway/tower_combat.py": {
+      "original_sha256": "395f6b889d791565dd96a4badc1772ac6bcce6658d4c5e8b3d67582ac53927a7",
+      "resulting_sha256": "11d69539ed708faf3921b232de6773aae378a05063a1792a2b2358b4939ff7b0",
+      "reason": "Soldier enemy sets, source priorities/damage/defence toggles and soldier-caused destruction."
+    }
+  },
+  "pins": {
+    "server/combat_gateway/ai_movement.py": "4cc90bb4537c43339624a295486e5caa9ec7b87b0861472858959156c98e4af9",
+    "server/combat_gateway/basic_attack.py": "18981ad8ea6341f59469464ec3626d2855937557e0a6f9c8ba9c40fc473fbcea",
+    "server/combat_gateway/building_entities.py": "b5019472dfc343f9002f0fb8254f61343f9e8a227ac956d841b5502475fa82fd",
+    "server/combat_gateway/combat_damage.py": "d405c25821a27a5617128d1618fd174b141ebbd752e7fb7d4c04199c3c059f1a",
+    "server/combat_gateway/match_runtime.py": "d6e68c7e14ae133b879db1b7a41ff0cfa5dcbfdef241e6c0aaaff12e9f951561",
+    "server/combat_gateway/paired_match.py": "3de18d4f76fa7a3b261c13c5410974b17b28322f8956dbc8ad6d3c2bb5b922b2",
+    "server/combat_gateway/README.md": "83a0161ba05c6d9066d4f34d1558718f83d25ef0536c1d78e80141c7da1819d1",
+    "server/combat_gateway/server.py": "475f8af10a0103fe258b462a9bef95945318bc47c1ce972e5bfdf9d4e61e7e09",
+    "server/combat_gateway/static_world.py": "12023de3a67c46601f54174a42e723cac2f3a1160a77136c538e110a286f5dc7",
+    "server/combat_gateway/tower_combat.py": "11d69539ed708faf3921b232de6773aae378a05063a1792a2b2358b4939ff7b0",
+    "analysis/phase7j1-first-wave/build_native_wave_oracle.py": "d2b1520ce60c6b0969b38a73fa1f62e12608b6163ff6bbd7b847a35fb04d50d6",
+    "analysis/phase7j1-first-wave/database-before.json": "bc203808250ccc7f20153fd1dc0a9db50395cbe700ac1f76d37954282d349773",
+    "analysis/phase7j1-first-wave/evaluate_live_wave.py": "2c86295ed56d39c3f5f7433f7f89c4c16a15128e0cbc0716a77ebea7f50de08b",
+    "analysis/phase7j1-first-wave/extract_wave_data.py": "65f14a258a91c76eaf179d43bb9c9a6141eea8dd5a924da54c3b096735841faf",
+    "analysis/phase7j1-first-wave/extract_wave_research.py": "42de46cdedf14604654e254c0dc5e5de16f42afc3b8bb17d6d0f2e8183e8624d",
+    "analysis/phase7j1-first-wave/fixture.py": "96579632cf752c3983897a4c345c0417b6bc52c83cc92c23a9cd0e1501816fda",
+    "analysis/phase7j1-first-wave/golden_wave.json": "43a49af5e7bde5b0c87fc6b80d8d86cca332f79e893d4bcb795a555f836bb22f",
+    "analysis/phase7j1-first-wave/golden_wave.py": "374f65b844703890b98f02dc0c7ae6a7b829dfdfa3e7172ab8f26432eda5a662",
+    "analysis/phase7j1-first-wave/golden_wave_replay.json": "e925c3478e5cc8347a5a0fb7dfa70930f7df94063bef2be1e90e5c6c1d6e9311",
+    "analysis/phase7j1-first-wave/implementation-entry.json": "208a183a8448fd31d581e3856845056f48a54846150be5e5f135fa80c3b623b5",
+    "analysis/phase7j1-first-wave/lane_geometry.json": "f419ddb7d7fcb8eff912adb85c90883e2bc096f06a8a1caeb700eef79c0af27d",
+    "analysis/phase7j1-first-wave/lane_geometry.py": "e00cb5bef216c4773fa640e28c730830837dda6a1b467618fb03cbf78e04f948",
+    "analysis/phase7j1-first-wave/live_driver_wave.py": "13afb510da378795bd545bed0f5c676ad5dd61894b38ee5975273a4bb52d3c4a",
+    "analysis/phase7j1-first-wave/make_native_wave_probe.py": "0619c6216ba42b99699707dea76fac0cadda32e219b8785c195a828e69556b96",
+    "analysis/phase7j1-first-wave/NATIVE_FINDINGS.md": "1f52e5f8579145814f694d4496ff8ea790958416a7df104ad39ea4bdddd12118",
+    "analysis/phase7j1-first-wave/native_probe_cleanup.json": "129d800734eba51efeff7eb6ffa31026e62a831c75a986c7f6d4070467bd6eb2",
+    "analysis/phase7j1-first-wave/native_wave_oracle.json": "a631b77b2ff79435866aa0f232d65e3968af2d282c01afa30ee6b139a8abfacf",
+    "analysis/phase7j1-first-wave/native_wave_probe.py": "d9c1e1c23bbdd1f7e8b82c0030980f655f230ec3d570d0f726aaecf40bd129f0",
+    "analysis/phase7j1-first-wave/native_wave_probe_inputs.json": "ce1441fcdc3983d8f9d27767fb80057d8eac1b3b23886d2152854b82f66d3d02",
+    "analysis/phase7j1-first-wave/preflight.py": "78f2ae00d1ded9fe2367e885a95066b4fd4a2073f8b7ecd53deb2801f74e4b65",
+    "analysis/phase7j1-first-wave/PRE_REVIEW_AUDIT.md": "75b3dacfe99d92bf18291354d2a4f3a2ae92982190e6a715c9c0a228aec6e28c",
+    "analysis/phase7j1-first-wave/replay_wave_movement.py": "0094507f28dc5511c482ba1b13d861356f061113e4d52dfcaca8b1966dd09e8a",
+    "analysis/phase7j1-first-wave/research-entry.json": "7900068231718c4ead54b2d7364061828927de0ccb71440f89cc9a5fdd393bf8",
+    "analysis/phase7j1-first-wave/RESEARCH.md": "f77ee3e629b2e04c501c65d4564de664d94905d75a9994c7bdafa2b9a35f3600",
+    "analysis/phase7j1-first-wave/run_tests.py": "0d762a2bef5e7565b271c58ced283bc175d3a34110e2bbc0ed53ccfa89683d5e",
+    "analysis/phase7j1-first-wave/SOLDIER_IMPLEMENTATION_FINDINGS.md": "8f7d92efb43da947d3c29457ce7e0e3c0acc97383510a329612cdbfe011661a2",
+    "analysis/phase7j1-first-wave/soldier_source_hashes.json": "b684091fee8fb6f9cebbcacbc577982d9436cc8d79e607ccfaaedcd25d770619",
+    "analysis/phase7j1-first-wave/SOL_IMPLEMENTATION_HANDOFF.md": "479bcab61394c57f8216c2eb418c85985ed64b4b14240e634244b29fce739aea",
+    "analysis/phase7j1-first-wave/source_hashes.json": "118a12cabfef7633843ec087f514daca120d2bfc76f9182359b0b7271d472b53",
+    "analysis/phase7j1-first-wave/unresolved.md": "3aea2f4e854e81b48ff0d7c2596d3283f862b6a0ce1654f4182613e82eb9d855",
+    "analysis/phase7j1-first-wave/update_pins.py": "00b980369c5d0a9b149bb4114e03127b047e1a51f77aed60aab5e00f0f4ad8c8",
+    "analysis/phase7j1-first-wave/wave_movement_replay.json": "4058587e9174797eeca6380273b84e084c2a459094c3ffe652e304d9c125ad93",
+    "analysis/phase7j1-first-wave/wave_research_data.json": "e1d48ab058c7c48ac69ce16bd4cb01cb9c1c89c78d8232cdea01337471d79fb1",
+    "analysis/phase7j1-first-wave/live/client_observer.py": "0bd45300d9401a489287c89b124539a3be0b5c0df156d462a11c0b51e74306b2",
+    "analysis/phase7j1-first-wave/live/device_session.py": "97f750b5306e7438bf14c8616c2000e3b9c5fc752a20d337d4022ccc73d4e342",
+    "analysis/phase7j1-first-wave/live/enter_ui.py": "a31a42341ec02c49bf439b8ff6c0f0fd9127993190cc9e946b47c6481c7593db",
+    "analysis/phase7j1-first-wave/live/guest_proofs.py": "fdfa2a97e5debbb12b83050e9ceabaf15fa9d800fbf110821f77a13bde15c705",
+    "analysis/phase7j1-first-wave/live/observer_hashes-completion-client0.json": "6a935069b33ce5f7a1535bcb7aff7f18fadd32e897d53faa737c9314baffdf5f",
+    "analysis/phase7j1-first-wave/live/select_ui.py": "2e3e93701c4ee835d51ca353c99d379f185d8c56fe0b3d3cf360a15504fa0757",
+    "analysis/phase7j1-first-wave/tests/test_soldier_ai_combat.py": "277d739322c2400b331410df5cd6362d6524b37e1c017fbe10bb83f7394d63ef",
+    "analysis/phase7j1-first-wave/tests/test_wave_data.py": "f82e79cfd2fa67022c8495983a00aaf11eb7cd349a38b441d36f184e042fe438",
+    "analysis/phase7j1-first-wave/tests/test_wave_engagements.py": "e4af53b5a0bbb357585994ad3733323812e22bee57f39a110bd291ffec8d1633",
+    "analysis/phase7j1-first-wave/tests/test_wave_integration.py": "d73e49aa3c7dfc8a7b0cda97317e7fa14c52f1d8dd337f5e53553a01b2d15d95",
+    "analysis/phase7j1-first-wave/tests/test_wave_movement.py": "07a2ddf1fc84a2aa531f3b03555fa212809da228be503a58b1ad540d8b47f0a9",
+    "analysis/phase7j1-first-wave/tests/test_wave_projectiles.py": "8710ec6d1e20e3836ca866076ac8f1ce584ef3a3df42176a46d6b47b45a64c9f",
+    "analysis/phase7j1-first-wave/tests/test_wave_rewards.py": "74694c0029622b7ceac830c09902b3d363428d5ded21037df5200408390b5321",
+    "analysis/phase7j1-first-wave/tests/test_wave_towers.py": "5c61d3c3b00382c99c687d2a648f6807af1b28bfcd65e7a90bfd0b8edab99594",
+    "server/combat_gateway/wave_data.json": "b5227556f4524dfefc284e2bdf4894b2633bf71055f4ef43dcba203c34f1351e",
+    "server/combat_gateway/wave_rewards.py": "a631371741619970a9317034c9d518637d323c60a50dcede16547b7f0d45bbbb",
+    "server/combat_gateway/wave_sight.py": "f79c2fce002a5f02d3dd54c36dbafb9c5f6b7ccbf577fe6593b3ab8e63d3a328",
+    "server/combat_gateway/wave_spawn.py": "8cf84dff96bdb9c22840643d172da38dec346af9a7cd81515b5ccd7fbc1d2ba7",
+    "server/combat_gateway/soldier_ai.py": "3ed13d0427e3c3d6988001585072e3612a002bce6ff2ced16a71be406eb75771",
+    "server/combat_gateway/soldier_combat.py": "589757866a2ddc08aa9e5e79c3d922290cfa9186c935ee5e65877fe919ea7cc2"
+  }
+}

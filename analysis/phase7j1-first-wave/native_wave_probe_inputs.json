@@ -1,0 +1,92 @@
+{
+  "cases": [
+    {
+      "mover_faction": 1,
+      "speed": 22.0,
+      "model_radius": 2.5,
+      "sight": 100.0,
+      "name": "M6-clear-stationary-chase",
+      "start": [
+        -442.0,
+        -360.0
+      ],
+      "frames": 100,
+      "observer": {
+        "faction": 2,
+        "start": [
+          -442.0,
+          -310.0
+        ],
+        "speed": 22.0,
+        "model_radius": 2.5,
+        "sight": 100.0
+      },
+      "events": [
+        {
+          "frame": 0,
+          "kind": "target"
+        }
+      ]
+    },
+    {
+      "mover_faction": 1,
+      "speed": 22.0,
+      "model_radius": 2.5,
+      "sight": 100.0,
+      "name": "M7-clear-moving-chase",
+      "start": [
+        -442.0,
+        -390.0
+      ],
+      "frames": 140,
+      "observer": {
+        "faction": 2,
+        "start": [
+          -442.0,
+          -310.0
+        ],
+        "speed": 22.0,
+        "model_radius": 2.5,
+        "sight": 100.0
+      },
+      "events": [
+        {
+          "frame": 0,
+          "kind": "observer_move",
+          "points": [
+            {
+              "x": -442.0,
+              "z": -420.0
+            }
+          ]
+        },
+        {
+          "frame": 1,
+          "kind": "target"
+        }
+      ]
+    },
+    {
+      "mover_faction": 1,
+      "speed": 22.0,
+      "model_radius": 2.5,
+      "sight": 100.0,
+      "name": "M8-clear-location-distance",
+      "start": [
+        -442.0,
+        -390.0
+      ],
+      "frames": 100,
+      "events": [
+        {
+          "frame": 0,
+          "kind": "location",
+          "x": -442.0,
+          "z": -310.0,
+          "distance": 10.0
+        }
+      ]
+    }
+  ],
+  "buildings": 42
+}

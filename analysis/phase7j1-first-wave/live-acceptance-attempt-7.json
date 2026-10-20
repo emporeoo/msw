@@ -1,0 +1,948 @@
+{
+  "verdict": "MEASURED_GATES_INCOMPLETE",
+  "dedicated_server_parity_claimed": false,
+  "sight_eligibility": "INFERRED",
+  "capture_correspondence": {
+    "passed": true,
+    "completed_client_notifications": 655,
+    "captured_server_notifications": 716,
+    "client_records_missing_from_server_capture": [],
+    "deleted_caster_reference_resolutions": [
+      {
+        "receiver_line": 9914,
+        "source_attacker": 120,
+        "prior_delete_line": 9902,
+        "client_attacker_is_none": true
+      },
+      {
+        "receiver_line": 10991,
+        "source_attacker": 124,
+        "prior_delete_line": 10968,
+        "client_attacker_is_none": true
+      },
+      {
+        "receiver_line": 11067,
+        "source_attacker": 112,
+        "prior_delete_line": 11027,
+        "client_attacker_is_none": true
+      }
+    ]
+  },
+  "gates": {
+    "L1": {
+      "passed": false,
+      "observed_own_soldiers": [
+        {
+          "guid": 94,
+          "moving_samples": 253,
+          "distinct_positions": 8,
+          "moving_span_ms": 32585,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 8047,
+          "last_sample_tick": 48973,
+          "unit_id": 4124,
+          "receiver_create_tick": 8000,
+          "server_create_tick": 8066,
+          "source_due_ms": 8000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "lane": 1,
+          "receiver_create_line": 4784
+        },
+        {
+          "guid": 98,
+          "moving_samples": 254,
+          "distinct_positions": 9,
+          "moving_span_ms": 32680,
+          "animations": [
+            "attack1",
+            "run"
+          ],
+          "moving_and_idle_observed": false,
+          "passes_motion": false,
+          "first_sample_tick": 8221,
+          "last_sample_tick": 49052,
+          "unit_id": 4124,
+          "receiver_create_tick": 8047,
+          "server_create_tick": 8133,
+          "source_due_ms": 8000,
+          "source_position_matches": true,
+          "source_creation_within_frame": false,
+          "lane": 3,
+          "receiver_create_line": 4816
+        },
+        {
+          "guid": 102,
+          "moving_samples": 251,
+          "distinct_positions": 7,
+          "moving_span_ms": 32326,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 9205,
+          "last_sample_tick": 59929,
+          "unit_id": 4124,
+          "receiver_create_tick": 9047,
+          "server_create_tick": 9066,
+          "source_due_ms": 9000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "lane": 1,
+          "receiver_create_line": 4865
+        },
+        {
+          "guid": 106,
+          "moving_samples": 253,
+          "distinct_positions": 8,
+          "moving_span_ms": 40601,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 9205,
+          "last_sample_tick": 59929,
+          "unit_id": 4124,
+          "receiver_create_tick": 9047,
+          "server_create_tick": 9133,
+          "source_due_ms": 9000,
+          "source_position_matches": true,
+          "source_creation_within_frame": false,
+          "lane": 3,
+          "receiver_create_line": 4885
+        },
+        {
+          "guid": 112,
+          "moving_samples": 247,
+          "distinct_positions": 6,
+          "moving_span_ms": 40081,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 10159,
+          "last_sample_tick": 91244,
+          "unit_id": 4125,
+          "receiver_create_tick": 10000,
+          "server_create_tick": 10066,
+          "source_due_ms": 10000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "lane": 1,
+          "receiver_create_line": 4957
+        },
+        {
+          "guid": 116,
+          "moving_samples": 250,
+          "distinct_positions": 7,
+          "moving_span_ms": 50417,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 10159,
+          "last_sample_tick": 70671,
+          "unit_id": 4125,
+          "receiver_create_tick": 10113,
+          "server_create_tick": 10133,
+          "source_due_ms": 10000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "lane": 3,
+          "receiver_create_line": 4982
+        },
+        {
+          "guid": 120,
+          "moving_samples": 254,
+          "distinct_positions": 8,
+          "moving_span_ms": 49997,
+          "animations": [
+            "attack1",
+            "run"
+          ],
+          "moving_and_idle_observed": false,
+          "passes_motion": false,
+          "first_sample_tick": 11137,
+          "last_sample_tick": 70928,
+          "unit_id": 4125,
+          "receiver_create_tick": 11000,
+          "server_create_tick": 11066,
+          "source_due_ms": 11000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "lane": 1,
+          "receiver_create_line": 5034
+        },
+        {
+          "guid": 124,
+          "moving_samples": 251,
+          "distinct_positions": 8,
+          "moving_span_ms": 60339,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 11137,
+          "last_sample_tick": 90613,
+          "unit_id": 4125,
+          "receiver_create_tick": 11045,
+          "server_create_tick": 11133,
+          "source_due_ms": 11000,
+          "source_position_matches": true,
+          "source_creation_within_frame": false,
+          "lane": 3,
+          "receiver_create_line": 5057
+        },
+        {
+          "guid": 132,
+          "moving_samples": 174,
+          "distinct_positions": 59,
+          "moving_span_ms": 22068,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": true,
+          "first_sample_tick": 13148,
+          "last_sample_tick": 43454,
+          "unit_id": 4041,
+          "receiver_create_tick": 13000,
+          "server_create_tick": 13066,
+          "source_due_ms": 13000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "lane": 2,
+          "receiver_create_line": 5177
+        },
+        {
+          "guid": 136,
+          "moving_samples": 188,
+          "distinct_positions": 73,
+          "moving_span_ms": 41688,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": true,
+          "first_sample_tick": 14058,
+          "last_sample_tick": 55887,
+          "unit_id": 4041,
+          "receiver_create_tick": 14000,
+          "server_create_tick": 14066,
+          "source_due_ms": 14000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "lane": 2,
+          "receiver_create_line": 5229
+        },
+        {
+          "guid": 140,
+          "moving_samples": 202,
+          "distinct_positions": 86,
+          "moving_span_ms": 48825,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": true,
+          "first_sample_tick": 15114,
+          "last_sample_tick": 66649,
+          "unit_id": 4042,
+          "receiver_create_tick": 15000,
+          "server_create_tick": 15066,
+          "source_due_ms": 15000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "lane": 2,
+          "receiver_create_line": 5287
+        },
+        {
+          "guid": 144,
+          "moving_samples": 201,
+          "distinct_positions": 88,
+          "moving_span_ms": 48020,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": true,
+          "first_sample_tick": 16082,
+          "last_sample_tick": 71734,
+          "unit_id": 4042,
+          "receiver_create_tick": 15947,
+          "server_create_tick": 16066,
+          "source_due_ms": 16000,
+          "source_position_matches": true,
+          "source_creation_within_frame": false,
+          "lane": 2,
+          "receiver_create_line": 5350
+        }
+      ],
+      "complete_observed_lanes": [],
+      "timing": "Source due/create ticks and matching client creation packets; client/server clock offset is not assumed.",
+      "visual_claim": "Original receiver/model samples only; video review is separate."
+    },
+    "L2": {
+      "passed": true,
+      "reveals": [
+        {
+          "guid": 92,
+          "created_hidden": true,
+          "enter_line": 6584,
+          "refresh_line": 6584,
+          "motion": {
+            "guid": 92,
+            "moving_samples": 16,
+            "distinct_positions": 4,
+            "moving_span_ms": 2063,
+            "animations": [
+              "attack1",
+              "run"
+            ],
+            "moving_and_idle_observed": false,
+            "passes_motion": false,
+            "first_sample_tick": 38743,
+            "last_sample_tick": 48973
+          },
+          "passed": true
+        },
+        {
+          "guid": 96,
+          "created_hidden": true,
+          "enter_line": 6606,
+          "refresh_line": 6606,
+          "motion": {
+            "guid": 96,
+            "moving_samples": 16,
+            "distinct_positions": 4,
+            "moving_span_ms": 2027,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 38874,
+            "last_sample_tick": 49152
+          },
+          "passed": true
+        },
+        {
+          "guid": 100,
+          "created_hidden": true,
+          "enter_line": 6641,
+          "refresh_line": 6641,
+          "motion": {
+            "guid": 100,
+            "moving_samples": 17,
+            "distinct_positions": 3,
+            "moving_span_ms": 2115,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 39416,
+            "last_sample_tick": 59929
+          },
+          "passed": true
+        },
+        {
+          "guid": 104,
+          "created_hidden": true,
+          "enter_line": 6656,
+          "refresh_line": 6656,
+          "motion": {
+            "guid": 104,
+            "moving_samples": 18,
+            "distinct_positions": 4,
+            "moving_span_ms": 10241,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 39565,
+            "last_sample_tick": 59929
+          },
+          "passed": true
+        },
+        {
+          "guid": 110,
+          "created_hidden": true,
+          "enter_line": 6689,
+          "refresh_line": 6689,
+          "motion": {
+            "guid": 110,
+            "moving_samples": 17,
+            "distinct_positions": 2,
+            "moving_span_ms": 10357,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 39883,
+            "last_sample_tick": 71099
+          },
+          "passed": true
+        },
+        {
+          "guid": 114,
+          "created_hidden": true,
+          "enter_line": 6705,
+          "refresh_line": 6705,
+          "motion": {
+            "guid": 114,
+            "moving_samples": 24,
+            "distinct_positions": 3,
+            "moving_span_ms": 21254,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 40000,
+            "last_sample_tick": 70502
+          },
+          "passed": true
+        },
+        {
+          "guid": 118,
+          "created_hidden": true,
+          "enter_line": 6752,
+          "refresh_line": 6752,
+          "motion": {
+            "guid": 118,
+            "moving_samples": 18,
+            "distinct_positions": 3,
+            "moving_span_ms": 51037,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 40519,
+            "last_sample_tick": 91700
+          },
+          "passed": true
+        },
+        {
+          "guid": 122,
+          "created_hidden": true,
+          "enter_line": 6752,
+          "refresh_line": 6752,
+          "motion": {
+            "guid": 122,
+            "moving_samples": 18,
+            "distinct_positions": 3,
+            "moving_span_ms": 50334,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 40519,
+            "last_sample_tick": 90853
+          },
+          "passed": true
+        },
+        {
+          "guid": 130,
+          "created_hidden": true,
+          "enter_line": 6013,
+          "refresh_line": 6013,
+          "motion": {
+            "guid": 130,
+            "moving_samples": 37,
+            "distinct_positions": 37,
+            "moving_span_ms": 4427,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": true,
+            "first_sample_tick": 30789,
+            "last_sample_tick": 43454
+          },
+          "passed": true
+        },
+        {
+          "guid": 134,
+          "created_hidden": true,
+          "enter_line": 6057,
+          "refresh_line": 6057,
+          "motion": {
+            "guid": 134,
+            "moving_samples": 36,
+            "distinct_positions": 36,
+            "moving_span_ms": 12574,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": true,
+            "first_sample_tick": 31815,
+            "last_sample_tick": 50391
+          },
+          "passed": true
+        },
+        {
+          "guid": 138,
+          "created_hidden": true,
+          "enter_line": 6109,
+          "refresh_line": 6109,
+          "motion": {
+            "guid": 138,
+            "moving_samples": 20,
+            "distinct_positions": 20,
+            "moving_span_ms": 2487,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 32729,
+            "last_sample_tick": 60335
+          },
+          "passed": true
+        },
+        {
+          "guid": 142,
+          "created_hidden": true,
+          "enter_line": 6175,
+          "refresh_line": 6175,
+          "motion": {
+            "guid": 142,
+            "moving_samples": 26,
+            "distinct_positions": 26,
+            "moving_span_ms": 10595,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": true,
+            "first_sample_tick": 33794,
+            "last_sample_tick": 55268
+          },
+          "passed": true
+        }
+      ]
+    },
+    "L3": {
+      "passed": true,
+      "completed_attack_loops": 122,
+      "completed_soldier_damage_batches": 233,
+      "sampled_attack_animation_guids": [
+        92,
+        94,
+        96,
+        98,
+        100,
+        102,
+        104,
+        106,
+        110,
+        112,
+        114,
+        116,
+        118,
+        120,
+        122,
+        124,
+        130,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        144
+      ],
+      "completed_soldier_deaths": [
+        {
+          "victim": 132,
+          "attacker": 142,
+          "die_line": 7117,
+          "delete_line": 7139
+        },
+        {
+          "victim": 130,
+          "attacker": 144,
+          "die_line": 7133,
+          "delete_line": 7143
+        },
+        {
+          "victim": 94,
+          "attacker": 118,
+          "die_line": 7695,
+          "delete_line": 7719
+        },
+        {
+          "victim": 92,
+          "attacker": 120,
+          "die_line": 7707,
+          "delete_line": 7723
+        },
+        {
+          "victim": 98,
+          "attacker": 96,
+          "die_line": 7771,
+          "delete_line": 7776
+        },
+        {
+          "victim": 96,
+          "attacker": 124,
+          "die_line": 7792,
+          "delete_line": 7806
+        },
+        {
+          "victim": 136,
+          "attacker": 138,
+          "die_line": 8563,
+          "delete_line": 8569
+        },
+        {
+          "victim": 106,
+          "attacker": 122,
+          "die_line": 8959,
+          "delete_line": 9006
+        },
+        {
+          "victim": 104,
+          "attacker": 124,
+          "die_line": 8967,
+          "delete_line": 9010
+        },
+        {
+          "victim": 102,
+          "attacker": 118,
+          "die_line": 8979,
+          "delete_line": 9014
+        },
+        {
+          "victim": 100,
+          "attacker": 120,
+          "die_line": 8987,
+          "delete_line": 9018
+        },
+        {
+          "victim": 138,
+          "attacker": 140,
+          "die_line": 9075,
+          "delete_line": 9085
+        },
+        {
+          "victim": 114,
+          "attacker": 116,
+          "die_line": 9832,
+          "delete_line": 9836
+        },
+        {
+          "victim": 116,
+          "attacker": 122,
+          "die_line": 9860,
+          "delete_line": 9865
+        },
+        {
+          "victim": 120,
+          "attacker": 118,
+          "die_line": 9897,
+          "delete_line": 9902
+        },
+        {
+          "victim": 110,
+          "attacker": 120,
+          "die_line": 9914,
+          "delete_line": 9918
+        },
+        {
+          "victim": 124,
+          "attacker": 122,
+          "die_line": 10963,
+          "delete_line": 10968
+        },
+        {
+          "victim": 122,
+          "attacker": 124,
+          "die_line": 10991,
+          "delete_line": 10997
+        },
+        {
+          "victim": 112,
+          "attacker": 118,
+          "die_line": 11021,
+          "delete_line": 11027
+        },
+        {
+          "victim": 118,
+          "attacker": 112,
+          "die_line": 11067,
+          "delete_line": 11074
+        }
+      ]
+    },
+    "L4": {
+      "passed": true,
+      "exact_human_last_hits": [
+        {
+          "victim": 134,
+          "unit_id": 4039,
+          "attacker": 11,
+          "killer_kind": "hero",
+          "tick": 50466,
+          "receiver_line": 8011,
+          "source_gold": 38,
+          "source_exp": 52,
+          "hero_count": 1,
+          "expected_gold": 38,
+          "receiver_gold_delta": 38,
+          "expected_exp": 52,
+          "server_exp_grant": 52,
+          "receiver_exp": 140.0,
+          "server_post_exp": 140.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.99309836532751,
+          "exact_source_reward": true
+        },
+        {
+          "victim": 142,
+          "unit_id": 4040,
+          "attacker": 11,
+          "killer_kind": "hero",
+          "tick": 55400,
+          "receiver_line": 8489,
+          "source_gold": 33,
+          "source_exp": 39,
+          "hero_count": 1,
+          "expected_gold": 33,
+          "receiver_gold_delta": 33,
+          "expected_exp": 39,
+          "server_exp_grant": 39,
+          "receiver_exp": 14.0,
+          "server_post_exp": 14.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.995233018067903,
+          "exact_source_reward": true
+        }
+      ],
+      "reward_candidates": [
+        {
+          "victim": 130,
+          "unit_id": 4039,
+          "attacker": 144,
+          "killer_kind": "soldier",
+          "tick": 43533,
+          "receiver_line": 7133,
+          "source_gold": 38,
+          "source_exp": 52,
+          "hero_count": 1,
+          "expected_gold": 24,
+          "receiver_gold_delta": 24,
+          "expected_exp": 52,
+          "server_exp_grant": 52,
+          "receiver_exp": 67.0,
+          "server_post_exp": 67.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 32.79240774746362,
+          "exact_source_reward": true
+        },
+        {
+          "victim": 134,
+          "unit_id": 4039,
+          "attacker": 11,
+          "killer_kind": "hero",
+          "tick": 50466,
+          "receiver_line": 8011,
+          "source_gold": 38,
+          "source_exp": 52,
+          "hero_count": 1,
+          "expected_gold": 38,
+          "receiver_gold_delta": 38,
+          "expected_exp": 52,
+          "server_exp_grant": 52,
+          "receiver_exp": 140.0,
+          "server_post_exp": 140.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.99309836532751,
+          "exact_source_reward": true
+        },
+        {
+          "victim": 142,
+          "unit_id": 4040,
+          "attacker": 11,
+          "killer_kind": "hero",
+          "tick": 55400,
+          "receiver_line": 8489,
+          "source_gold": 33,
+          "source_exp": 39,
+          "hero_count": 1,
+          "expected_gold": 33,
+          "receiver_gold_delta": 33,
+          "expected_exp": 39,
+          "server_exp_grant": 39,
+          "receiver_exp": 14.0,
+          "server_post_exp": 14.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.995233018067903,
+          "exact_source_reward": true
+        },
+        {
+          "victim": 138,
+          "unit_id": 4040,
+          "attacker": 140,
+          "killer_kind": "soldier",
+          "tick": 60466,
+          "receiver_line": 9075,
+          "source_gold": 33,
+          "source_exp": 39,
+          "hero_count": 1,
+          "expected_gold": 21,
+          "receiver_gold_delta": 21,
+          "expected_exp": 39,
+          "server_exp_grant": 39,
+          "receiver_exp": 68.0,
+          "server_post_exp": 68.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.991412828265357,
+          "exact_source_reward": true
+        }
+      ]
+    },
+    "L5": {
+      "passed": true,
+      "exact_nearby_nonhero_shares": [
+        {
+          "victim": 130,
+          "unit_id": 4039,
+          "attacker": 144,
+          "killer_kind": "soldier",
+          "tick": 43533,
+          "receiver_line": 7133,
+          "source_gold": 38,
+          "source_exp": 52,
+          "hero_count": 1,
+          "expected_gold": 24,
+          "receiver_gold_delta": 24,
+          "expected_exp": 52,
+          "server_exp_grant": 52,
+          "receiver_exp": 67.0,
+          "server_post_exp": 67.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 32.79240774746362,
+          "exact_source_reward": true
+        },
+        {
+          "victim": 138,
+          "unit_id": 4040,
+          "attacker": 140,
+          "killer_kind": "soldier",
+          "tick": 60466,
+          "receiver_line": 9075,
+          "source_gold": 33,
+          "source_exp": 39,
+          "hero_count": 1,
+          "expected_gold": 21,
+          "receiver_gold_delta": 21,
+          "expected_exp": 39,
+          "server_exp_grant": 39,
+          "receiver_exp": 68.0,
+          "server_post_exp": 68.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.991412828265357,
+          "exact_source_reward": true
+        }
+      ],
+      "fallback": "If absent, integration-tier evidence must be disclosed separately."
+    },
+    "L6": {
+      "passed": true,
+      "observer_epoch_marker_line": 113,
+      "observer_epoch_sha256": "33106217037820e592ebe8d969b4eaa4a97af454f4314351a71375c8fa82ef13",
+      "wave_start_line": 4766,
+      "scan_end_line": 14541,
+      "error_locations": [],
+      "malformed_records": [],
+      "unmatched_receiver_entries": 0,
+      "unmatched_movement_entries": 0
+    },
+    "L7": {
+      "passed": null,
+      "status": "SEPARATE_CLEANUP_AND_INTEGRITY_RECORD_REQUIRED"
+    }
+  },
+  "all_live_requirements_complete": false,
+  "remaining_review": "Video review and L7 integrity are separate; L5 may require explicit integration fallback.",
+  "raw_sha256": {
+    "client-runtime.txt": "5a8b677315b9dfc0795b7051406926b38fa5348968d1551fb9d41324e8785693",
+    "events.jsonl": "18e2b855a786cdf0b6b239f2b5c18622539fd8c61d975f7bf8f29df60b256d9a",
+    "server-wave.jsonl": "80a014352a470c4b2330c11cb5a2a122dbe2358ccfe1a4af7c31b8bd3966cb21"
+  },
+  "raw_location": "private/live/attempt-7"
+}

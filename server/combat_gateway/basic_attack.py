@@ -124,6 +124,12 @@ class BasicAttack:
                 reach=DATA['distance'], defaults=DATA['defaults'])
         from .combat_damage import HeroState
         hero_target = isinstance(target, HeroState)
+        wave_target = target is not None and engine.wave_units.get(target.guid) is target
+        if wave_target:
+            if (target.faction == hero.faction or target.is_dead or target.health <= 0
+                    or target.guid not in engine.mapper_units
+                    or not engine.wave_visible(hero.faction, target)):
+                raise UnsupportedCombat('unsupported wave attack target')
         if hero_target:
             from .combat_damage import HERO_COMBAT
             if (engine.heroes.get(target.guid) is not target
@@ -132,7 +138,7 @@ class BasicAttack:
                     or target.is_dead or target.health <= 0 or not target.attributes.matches(target)
                     or target.model_radius != HERO_COMBAT['heroes'][str(target.unit_id)]['model_radius']):
                 raise UnsupportedCombat('unsupported hero attack target')
-        elif (target is None or target is not engine.target or engine.units.get(target.guid) is not target
+        elif not wave_target and (target is None or target is not engine.target or engine.units.get(target.guid) is not target
                 or (target.unit_id, target.unit_type, target.sub_type, target.level,
                     target.actor_guid, target.faction, target.max_health) != (4039, 4, 42, 0, 0, 2, 1226)
                 or target.is_dead or target.health <= 0 or target.guid not in engine.mapper_units):
@@ -155,7 +161,7 @@ class BasicAttack:
             raise UnsupportedCombat('invalid attack numeric state')
         if hero_target:
             engine._hero_death_state(hero, target)
-        else:
+        elif not wave_target:
             engine._reward_state(hero, target, level_transition=True)
         distance = max(0, math.hypot(hero.x - target.x, hero.z - target.z) - target.model_radius)
         if hero_target and not at_hit:
@@ -221,7 +227,8 @@ class BasicAttack:
         hero = engine.heroes[guid]
         from .combat_damage import HeroState
         # Phase 7I-1: ``MoveToUnit`` chases a building victim exactly like a hero victim.
-        chaseable = isinstance(target, HeroState) or getattr(target, 'tower_target', False)
+        chaseable = (isinstance(target, HeroState) or getattr(target, 'tower_target', False)
+                     or target is not None and engine.wave_units.get(target.guid) is target)
         in_range = self.validate(hero, target, check_range=not chaseable)
         if chaseable and (not in_range or guid in self.chase):
             goal = DATA['distance'] * .7 + target.model_radius

@@ -1,0 +1,11 @@
+{
+  "attempt": 2,
+  "stage": "guest login",
+  "waves_started": false,
+  "result": "RETRY",
+  "cause": "The timed entry helper pressed Enter Game after guest fallback had already started login. Client log shows a second DoEnterGame immediately after AccountAvatar creation, closing the first TCP session.",
+  "correction": "Use screenshot-confirmed original UI actions and wait for existing retained-guest proof before further entry input.",
+  "personal_account_selected": false,
+  "original_client_wave_proof": false,
+  "cleanup_record": "live/device_integrity-attempt-2.json"
+}

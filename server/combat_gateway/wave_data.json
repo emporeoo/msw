@@ -1,0 +1,2076 @@
+{
+  "ai": {
+    "1003": {
+      "code": {
+        "main": "soldier_ai"
+      },
+      "name": "\u5c0f\u5175\u901a\u7528AI"
+    }
+  },
+  "anims": {
+    "4": {
+      "attack1": {
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            2,
+            "hit",
+            414,
+            ""
+          ],
+          [
+            3,
+            "pturn",
+            476,
+            ""
+          ],
+          [
+            4,
+            "break",
+            576,
+            ""
+          ],
+          [
+            5,
+            "end",
+            1000,
+            ""
+          ]
+        ],
+        "len": 1000
+      },
+      "die": {
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            2,
+            "end",
+            1200,
+            ""
+          ]
+        ],
+        "len": 1200
+      },
+      "idle": {
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            1,
+            "end",
+            1333,
+            ""
+          ]
+        ],
+        "len": 1333
+      },
+      "run": {
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            1,
+            "end",
+            933,
+            ""
+          ]
+        ],
+        "len": 933
+      }
+    },
+    "5": {
+      "attack1": {
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            2,
+            "missile",
+            256,
+            ""
+          ],
+          [
+            3,
+            "pturn",
+            349,
+            ""
+          ],
+          [
+            4,
+            "break",
+            449,
+            ""
+          ],
+          [
+            5,
+            "end",
+            1000,
+            ""
+          ]
+        ],
+        "len": 1000
+      },
+      "die": {
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            2,
+            "end",
+            1433,
+            ""
+          ]
+        ],
+        "len": 1433
+      },
+      "idle": {
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            1,
+            "end",
+            1333,
+            ""
+          ]
+        ],
+        "len": 1333
+      },
+      "run": {
+        "events": [
+          [
+            0,
+            "start",
+            0,
+            ""
+          ],
+          [
+            1,
+            "end",
+            1000,
+            ""
+          ]
+        ],
+        "len": 1000
+      }
+    }
+  },
+  "anims_active_equals_base": true,
+  "combat_vx_time": 8000,
+  "constants": {
+    "AI_SOLDIER_ATK_MODE_2": true,
+    "SOLDIER_HATE_TIME": 2000,
+    "ai_frame_divisor": 5,
+    "ai_tick_ms": 300,
+    "attack_trigger_tick_ms": 100,
+    "direct_kill_health_ratio": 0.2,
+    "lane_queue_start_index": 0,
+    "leash_check_ms": 1500,
+    "leash_distance": 60,
+    "reward_distance": 103,
+    "sight_fade_ms": 350,
+    "sight_refresh_ms": 100
+  },
+  "event_name": "5v5_marvel",
+  "events": [
+    {
+      "ai_id": 1003,
+      "due_ms": 8000,
+      "event": "5v5_marvel",
+      "event_id": 2001,
+      "faction": 1,
+      "init_spawn_time": 0,
+      "pos": [
+        -415,
+        315,
+        -347
+      ],
+      "spawn_diff": 30,
+      "spawn_times": -1,
+      "super_minion_id": 4126,
+      "super_minion_trigger": 4068,
+      "unit_id": 4124,
+      "way_point_id": 1
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 9000,
+      "event": "5v5_marvel",
+      "event_id": 2002,
+      "faction": 1,
+      "init_spawn_time": 1,
+      "pos": [
+        -415,
+        315,
+        -347
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4124,
+      "way_point_id": 1
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 10000,
+      "event": "5v5_marvel",
+      "event_id": 2003,
+      "faction": 1,
+      "init_spawn_time": 2,
+      "pos": [
+        -415,
+        315,
+        -347
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4125,
+      "way_point_id": 1
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 11000,
+      "event": "5v5_marvel",
+      "event_id": 2004,
+      "faction": 1,
+      "init_spawn_time": 3,
+      "pos": [
+        -415,
+        315,
+        -347
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4125,
+      "way_point_id": 1
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 13000,
+      "event": "5v5_marvel",
+      "event_id": 2007,
+      "faction": 1,
+      "init_spawn_time": 5,
+      "pos": [
+        -344,
+        0,
+        -344
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 1,
+      "super_minion_id": 4043,
+      "super_minion_trigger": 4061,
+      "unit_id": 4041,
+      "way_point_id": 2
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 14000,
+      "event": "5v5_marvel",
+      "event_id": 2008,
+      "faction": 1,
+      "init_spawn_time": 6,
+      "pos": [
+        -344,
+        0,
+        -344
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 1,
+      "unit_id": 4041,
+      "way_point_id": 2
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 15000,
+      "event": "5v5_marvel",
+      "event_id": 2009,
+      "faction": 1,
+      "init_spawn_time": 7,
+      "pos": [
+        -344,
+        0,
+        -344
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 1,
+      "unit_id": 4042,
+      "way_point_id": 2
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 16000,
+      "event": "5v5_marvel",
+      "event_id": 2010,
+      "faction": 1,
+      "init_spawn_time": 8,
+      "pos": [
+        -344,
+        0,
+        -344
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 1,
+      "unit_id": 4042,
+      "way_point_id": 2
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 8000,
+      "event": "5v5_marvel",
+      "event_id": 2017,
+      "faction": 1,
+      "init_spawn_time": 0,
+      "pos": [
+        -347,
+        45,
+        -415
+      ],
+      "spawn_diff": 30,
+      "spawn_times": -1,
+      "super_minion_id": 4126,
+      "super_minion_trigger": 4074,
+      "unit_id": 4124,
+      "way_point_id": 3
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 9000,
+      "event": "5v5_marvel",
+      "event_id": 2018,
+      "faction": 1,
+      "init_spawn_time": 1,
+      "pos": [
+        -347,
+        45,
+        -415
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4124,
+      "way_point_id": 3
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 10000,
+      "event": "5v5_marvel",
+      "event_id": 2019,
+      "faction": 1,
+      "init_spawn_time": 2,
+      "pos": [
+        -347,
+        45,
+        -415
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4125,
+      "way_point_id": 3
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 11000,
+      "event": "5v5_marvel",
+      "event_id": 2020,
+      "faction": 1,
+      "init_spawn_time": 3,
+      "pos": [
+        -347,
+        45,
+        -415
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4125,
+      "way_point_id": 3
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 8000,
+      "event": "5v5_marvel",
+      "event_id": 2023,
+      "faction": 2,
+      "init_spawn_time": 0,
+      "pos": [
+        347,
+        225,
+        415
+      ],
+      "spawn_diff": 30,
+      "spawn_times": -1,
+      "super_minion_id": 4127,
+      "super_minion_trigger": 4065,
+      "unit_id": 4122,
+      "way_point_id": 1
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 9000,
+      "event": "5v5_marvel",
+      "event_id": 2024,
+      "faction": 2,
+      "init_spawn_time": 1,
+      "pos": [
+        347,
+        225,
+        415
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4122,
+      "way_point_id": 1
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 10000,
+      "event": "5v5_marvel",
+      "event_id": 2025,
+      "faction": 2,
+      "init_spawn_time": 2,
+      "pos": [
+        347,
+        225,
+        415
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4123,
+      "way_point_id": 1
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 11000,
+      "event": "5v5_marvel",
+      "event_id": 2026,
+      "faction": 2,
+      "init_spawn_time": 3,
+      "pos": [
+        347,
+        225,
+        415
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4123,
+      "way_point_id": 1
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 13000,
+      "event": "5v5_marvel",
+      "event_id": 2029,
+      "faction": 2,
+      "init_spawn_time": 5,
+      "pos": [
+        344,
+        250,
+        344
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 1,
+      "super_minion_id": 4044,
+      "super_minion_trigger": 4053,
+      "unit_id": 4039,
+      "way_point_id": 2
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 14000,
+      "event": "5v5_marvel",
+      "event_id": 2030,
+      "faction": 2,
+      "init_spawn_time": 6,
+      "pos": [
+        344,
+        250,
+        344
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 1,
+      "unit_id": 4039,
+      "way_point_id": 2
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 15000,
+      "event": "5v5_marvel",
+      "event_id": 2031,
+      "faction": 2,
+      "init_spawn_time": 7,
+      "pos": [
+        344,
+        250,
+        344
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 1,
+      "unit_id": 4040,
+      "way_point_id": 2
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 16000,
+      "event": "5v5_marvel",
+      "event_id": 2032,
+      "faction": 2,
+      "init_spawn_time": 8,
+      "pos": [
+        344,
+        250,
+        344
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 1,
+      "unit_id": 4040,
+      "way_point_id": 2
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 8000,
+      "event": "5v5_marvel",
+      "event_id": 2039,
+      "faction": 2,
+      "init_spawn_time": 0,
+      "pos": [
+        415,
+        150,
+        347
+      ],
+      "spawn_diff": 30,
+      "spawn_times": -1,
+      "super_minion_id": 4127,
+      "super_minion_trigger": 4071,
+      "unit_id": 4122,
+      "way_point_id": 3
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 9000,
+      "event": "5v5_marvel",
+      "event_id": 2040,
+      "faction": 2,
+      "init_spawn_time": 1,
+      "pos": [
+        415,
+        150,
+        347
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4122,
+      "way_point_id": 3
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 10000,
+      "event": "5v5_marvel",
+      "event_id": 2041,
+      "faction": 2,
+      "init_spawn_time": 2,
+      "pos": [
+        415,
+        150,
+        347
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4123,
+      "way_point_id": 3
+    },
+    {
+      "ai_id": 1003,
+      "due_ms": 11000,
+      "event": "5v5_marvel",
+      "event_id": 2042,
+      "faction": 2,
+      "init_spawn_time": 3,
+      "pos": [
+        415,
+        150,
+        347
+      ],
+      "spawn_diff": 30,
+      "spawn_times": 10,
+      "unit_id": 4123,
+      "way_point_id": 3
+    }
+  ],
+  "hero_sight": {
+    "1001": 135.0,
+    "1002": 135.0,
+    "1004": 135.0,
+    "1013": 135.0,
+    "1018": 135.0
+  },
+  "level": 0,
+  "map_name": "pvp_5v5_match_pre_com",
+  "max_waves": 1,
+  "origin": {
+    "evidence": "CONFIRMED source reconstruction; no dedicated-server parity claim",
+    "reader": "hash-gated restricted AST literal/arithmetic; recovered code never executed",
+    "sources": {
+      "AIProto": {
+        "path": "recovered-client/original/py/54ff167e.py",
+        "sha256": "2464485977217429fa45ea598df299193d851be18b9b3fbe7b002aeaedae6886"
+      },
+      "AnimSkDataProto_active": {
+        "path": "analysis/phase7j1-first-wave/private/active-source/88bd78fe/AnimSkDataProto.py",
+        "sha256": "73f064d1f770b2c17da3359e7668880fc6e6d340458572e37e27db8da8440fc7"
+      },
+      "AnimSkDataProto_base": {
+        "path": "recovered-client/original/py/88bd78fe.py",
+        "sha256": "050ba9bcd0a41bd437faa5c992663767c164249a32694d182523bd18fa5de9cb"
+      },
+      "ExpGoldShareProto": {
+        "path": "recovered-client/original/py/6419e6df.py",
+        "sha256": "271f183ea0def028cefd51910c879b55f78f2b691ef79f9a8b880325e7327948"
+      },
+      "MapEventProto_sub_5v5": {
+        "path": "recovered-client/original/py/32d4e442.py",
+        "sha256": "168e63049d2517faa7db32b3764a077250728630e22a0dca443522399898c933"
+      },
+      "MapEventProto_sub_dld": {
+        "path": "recovered-client/original/py/2a16bb47.py",
+        "sha256": "3beef01e03d4ca081d5b649df098f49a3f418b118fcf8b46fc4eef6c015d323e"
+      },
+      "MapEventProto_sub_newbie": {
+        "path": "recovered-client/original/py/2bf19c40.py",
+        "sha256": "71c944cfd7255b857895350c11633286b6cffca57e3500c2a0962defbdd25ab7"
+      },
+      "MapEventProto_sub_test": {
+        "path": "recovered-client/original/py/8b25979e.py",
+        "sha256": "9473a82907932558f64cf53a5be8416c1d5459bec702974c228eb9bc8543e49d"
+      },
+      "MapInfoProto": {
+        "path": "recovered-client/original/py/02cb45cc.py",
+        "sha256": "6f092ecf02fa6beb28e22624488537f8a8bbffe2ce3493ea445a1ff5039a349f"
+      },
+      "MapRuleProto": {
+        "path": "recovered-client/original/py/d1454dd4.py",
+        "sha256": "1353b4142b79f358c5483e7698ff6c722cce5ec0aa80cf0cc60b226fa565669f"
+      },
+      "MapUnitExpProto": {
+        "path": "recovered-client/original/py/47d4bd29.py",
+        "sha256": "33de4d4d2f668afd0285e6488693fd8d3aef708a686eba78c96482b46b2917e2"
+      },
+      "MapUnitGoldProto": {
+        "path": "recovered-client/original/py/bf801c07.py",
+        "sha256": "534f8eb4ce32af69078025d17cdf649ed5770b1ce4fa09e58ffe46319fc57a21"
+      },
+      "MapUnitProto": {
+        "path": "recovered-client/original/py/8f9ea8a0.py",
+        "sha256": "6d170ed790ed347ae211f44b0f97fede6810e84c647561bb1409d2b588f3cd38"
+      },
+      "MapUnitSpellProto_active": {
+        "path": "analysis/phase7j1-first-wave/private/active-source/480f4d08/MapUnitSpellProto.py",
+        "sha256": "edd2d787bd0d1588da4c1979a5a5e917d5e35d84192d7d268c69bb1b32d1090f"
+      },
+      "MapUnitSpellProto_base": {
+        "path": "recovered-client/original/py/480f4d08.py",
+        "sha256": "130663c086c82d24b16d5324de53f07dbf429b5bcfd4f33f95a0eed5019f9369"
+      },
+      "code:ai_comp": {
+        "path": "recovered-client/original/py/ab306e84.py",
+        "sha256": "9dc4d7dfe2bffbb398eb94bb22509c9d51ff9faf03d0c020cb696347c19119b6"
+      },
+      "code:ai_system(P4)": {
+        "path": "dump/script-decoder/p4-folded-constants-v1/original/py/1c5f43ae.py",
+        "sha256": "a0f6641c6831043f5956bcbb2f852bed3b582540f07b412831d21d1d84e696c1"
+      },
+      "code:api_func": {
+        "path": "recovered-client/original/py/d01ff6bd.py",
+        "sha256": "0e91e45c02f3da8002531286b9551e217f53999fd4c69e38f280903e30dd888b"
+      },
+      "code:building_system": {
+        "path": "recovered-client/original/py/1a331826.py",
+        "sha256": "17e20113acd83cecf2f1a7f613aca4d500ffd7d1b7ff56772db48a9dd90fd903"
+      },
+      "code:bullet_system": {
+        "path": "recovered-client/original/py/688b555f.py",
+        "sha256": "ed3cbde7db89222b0d79162e3c07690aff47788417584f829d070d05612bc52f"
+      },
+      "code:cmd_system": {
+        "path": "recovered-client/original/py/6618fc92.py",
+        "sha256": "5be58d90d5594746f2b14880ca15f109d52ca732fc87fb677978b784d385d5be"
+      },
+      "code:combat_env": {
+        "path": "recovered-client/original/py/49a0d5ef.py",
+        "sha256": "7abeca645351b2af5695a12f744c9cc38bd2f78d30255c4e3baf1e5d23de75a4"
+      },
+      "code:combat_update": {
+        "path": "recovered-client/original/py/61ccb70a.py",
+        "sha256": "596f6302fef568d05a0a273776450ea2cdbd432c965ab9637c7c5ac83535ef66"
+      },
+      "code:consts(active)": {
+        "path": "recovered-client/runtime-3.23.1327/d52f40e4/consts.py",
+        "sha256": "4bfb1c605f082a60382e0aeb166e16f3a3bf92ca90d3463534a52b236e867eb6"
+      },
+      "code:map_spawn_component": {
+        "path": "recovered-client/original/py/037393b6.py",
+        "sha256": "111442e0663d1db1da3a02bc6573e4a14b7ff0147537373ccbc26b1547e2d6e9"
+      },
+      "code:move_system": {
+        "path": "recovered-client/original/py/32acf5e0.py",
+        "sha256": "0eaef58eacce9a078bd13fd44671f7b3febcff14de27bde17035986966f0c304"
+      },
+      "code:soldier_ai": {
+        "path": "recovered-client/original/py/7d9b9e3f.py",
+        "sha256": "6a0a9f2d6fc0967f52f344ab1926536c185389b453216e1d6cf37c318b569c93"
+      },
+      "code:soldier_atk": {
+        "path": "recovered-client/original/py/cd2eae89.py",
+        "sha256": "315095eafe41e55216f3569134dcfcfa7c811f65e13866e65cd1f88b6a53e99c"
+      },
+      "code:soldier_event_notify(client)": {
+        "path": "recovered-client/original/py/eeeec4e9.py",
+        "sha256": "1550b74347d1c43895a9ebf5dcd7cfe80b2371f346f483666af2b9409a87016b"
+      },
+      "code:soldier_nodes": {
+        "path": "recovered-client/original/py/6026da12.py",
+        "sha256": "a351ea8dce07cddfeff7333e322461698209337dd725ec0cfad1d09544cf970a"
+      },
+      "code:spawn_soldier_event": {
+        "path": "recovered-client/original/py/419d053a.py",
+        "sha256": "b0ed43a84f9e0a63ef363889bd166993043e4d8caa72383286d9a4997b8bd083"
+      },
+      "code:spell_notify(client)": {
+        "path": "recovered-client/original/py/4734ca0b.py",
+        "sha256": "f6c86086b7948399bcc3af8ab8bf39d06c12ec68544e2accb02e04ff12d708e0"
+      },
+      "code:switches(active)": {
+        "path": "recovered-client/runtime-3.23.1327/9a11f3f6/switches.py",
+        "sha256": "6a5c383e08d1ed9ac2c047c3cfe2b4f66c92f8a77f2d4df13d951d7f525161e2"
+      },
+      "code:trigger_system": {
+        "path": "recovered-client/original/py/2a7b0d3f.py",
+        "sha256": "3c20acbd6fd3e566e2b11516687717e3d23dcb73f23fcc6a573cecb6ef63f280"
+      },
+      "code:unit_notify(client)": {
+        "path": "recovered-client/original/py/01913d0a.py",
+        "sha256": "996e199d100940d70c421b3e01c37787f902991e7da30593aa87f56aeef1f9a2"
+      },
+      "code:unit_system(P4)": {
+        "path": "dump/script-decoder/p4-folded-constants-v1/original/py/6832c884.py",
+        "sha256": "f306fdc68f361a075af72780a747d5f29642f452e4a9377bda147408c1e2741f"
+      },
+      "literal-helper": {
+        "path": "analysis/phase7i1-tower-combat/extract_tower_data.py",
+        "sha256": "a617ce91116c6287f096f3a09507f55775dd541fe1a795b10069737a2366b1e2"
+      },
+      "production-consts3": {
+        "path": "recovered-client/runtime-3.23.1327/cce81169/consts3.py",
+        "sha256": "ab58a55ec568367bbd4bcb4b744cf65b6db60db8d384710f6d66a646cf5ed3d8"
+      },
+      "production-hero-active": {
+        "path": "analysis/phase7c4-loading-boundary/private/active-source/e4d49ebc/HeroUnitProto.py",
+        "sha256": "52a82d46fa038f72c4bf3a5ff8b4df0c01a9264d9d62f5be73efaf16cfe8ad6e"
+      },
+      "production-hero-base": {
+        "path": "recovered-client/original/py/e4d49ebc.py",
+        "sha256": "59db4c1535856c9fbe8c5c17f9f42a65a4c29322a7c350d389b3b29ec3fef458"
+      },
+      "production-research-reader": {
+        "path": "analysis/phase7j1-first-wave/extract_wave_research.py",
+        "sha256": "42de46cdedf14604654e254c0dc5e5de16f42afc3b8bb17d6d0f2e8183e8624d"
+      },
+      "waypoint_5v5_marvel": {
+        "path": "recovered-client/original/py/18282fa3.py",
+        "sha256": "349c0f2eda7f93bf926e92b87c473f9e72ecc9f27d9dd8d0cdfbdbe165f99d87"
+      }
+    }
+  },
+  "priorities": {
+    "1": 60,
+    "3": 50,
+    "41": 30,
+    "42": 30,
+    "43": 10,
+    "44": 30,
+    "6": 40,
+    "61": 70,
+    "8": 55
+  },
+  "rewards": {
+    "4039": {
+      "exp": 52,
+      "gold": 38
+    },
+    "4040": {
+      "exp": 39,
+      "gold": 33
+    },
+    "4041": {
+      "exp": 52,
+      "gold": 38
+    },
+    "4042": {
+      "exp": 39,
+      "gold": 33
+    },
+    "4122": {
+      "exp": 52,
+      "gold": 38
+    },
+    "4123": {
+      "exp": 39,
+      "gold": 33
+    },
+    "4124": {
+      "exp": 52,
+      "gold": 38
+    },
+    "4125": {
+      "exp": 39,
+      "gold": 33
+    }
+  },
+  "scheduling_deviation": "Only the first firing of events with init_spawn_time < spawn_diff.",
+  "shares": {
+    "11": {
+      "hero_num": 1,
+      "kill_ratio": 1.0,
+      "reward_type": "exp",
+      "share_ratio": 1.0,
+      "unit_type": 4
+    },
+    "12": {
+      "hero_num": 2,
+      "kill_ratio": 0.65,
+      "reward_type": "exp",
+      "share_ratio": 0.65,
+      "unit_type": 4
+    },
+    "13": {
+      "hero_num": 3,
+      "kill_ratio": 0.43,
+      "reward_type": "exp",
+      "share_ratio": 0.43,
+      "unit_type": 4
+    },
+    "14": {
+      "hero_num": 4,
+      "kill_ratio": 0.32,
+      "reward_type": "exp",
+      "share_ratio": 0.32,
+      "unit_type": 4
+    },
+    "15": {
+      "hero_num": 5,
+      "kill_ratio": 0.26,
+      "reward_type": "exp",
+      "share_ratio": 0.26,
+      "unit_type": 4
+    },
+    "16": {
+      "hero_num": 1,
+      "kill_ratio": 1.0,
+      "reward_type": "gold",
+      "share_ratio": 0.65,
+      "unit_type": 4
+    },
+    "17": {
+      "hero_num": 2,
+      "kill_ratio": 0.85,
+      "reward_type": "gold",
+      "share_ratio": 0.35,
+      "unit_type": 4
+    },
+    "18": {
+      "hero_num": 3,
+      "kill_ratio": 0.55,
+      "reward_type": "gold",
+      "share_ratio": 0.275,
+      "unit_type": 4
+    },
+    "19": {
+      "hero_num": 4,
+      "kill_ratio": 0.45,
+      "reward_type": "gold",
+      "share_ratio": 0.22,
+      "unit_type": 4
+    },
+    "20": {
+      "hero_num": 5,
+      "kill_ratio": 0.3,
+      "reward_type": "gold",
+      "share_ratio": 0.2,
+      "unit_type": 4
+    }
+  },
+  "spell_formulas": {
+    "203900": {
+      "ai_distance": {
+        "lambda": "lambda distance: 40.0"
+      },
+      "anim_name": "attack1",
+      "code": "soldier_atk",
+      "damage": [
+        {
+          "base": {
+            "lambda": "lambda level: 1"
+          },
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1.4"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "base": {
+            "lambda": "lambda level: 1"
+          },
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.85"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "base": {
+            "lambda": "lambda level: 1"
+          },
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.5"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        }
+      ],
+      "distance": 12.0,
+      "name": "\u8fd1\u6218\u5c0f\u5175\u666e\u653b",
+      "select": {
+        "faction": 1
+      },
+      "spell_type": 1,
+      "target_type": 2
+    },
+    "204000": {
+      "ai_distance": {
+        "lambda": "lambda distance: 65.0"
+      },
+      "anim_name": "attack1",
+      "code": "soldier_atk",
+      "damage": [
+        {
+          "base": {
+            "lambda": "lambda level: 1"
+          },
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 1"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "base": {
+            "lambda": "lambda level: 1"
+          },
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.85"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "base": {
+            "lambda": "lambda level: 1"
+          },
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.5"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        }
+      ],
+      "distance": 55.0,
+      "missile": [
+        {
+          "distance": {
+            "lambda": "lambda distance: 55.0"
+          },
+          "speed": 60.0,
+          "type": 3
+        }
+      ],
+      "missile_sfx": [
+        {
+          "attach": "missile",
+          "id": 90049,
+          "scale": 0.2
+        }
+      ],
+      "name": "\u8fdc\u7a0b\u5c0f\u5175\u666e\u653b",
+      "select": {
+        "faction": 1
+      },
+      "spell_type": 1,
+      "target_type": 2
+    },
+    "204303": {
+      "active": false,
+      "code": "soldier_enhance",
+      "name": "\u63a8\u8fdb\u4f18\u52bf\u5175\u7ebf\u5f3a\u5316",
+      "spell_type": 2
+    }
+  },
+  "spells": {
+    "203900": {
+      "ai_distance": 40.0,
+      "anim_name": "attack1",
+      "code": "soldier_atk",
+      "damage": [
+        {
+          "base": 1,
+          "self_bonus": [
+            {
+              "power": 1.4,
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "base": 1,
+          "self_bonus": [
+            {
+              "power": 0.85,
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "base": 1,
+          "self_bonus": [
+            {
+              "power": 0.5,
+              "source": 20
+            }
+          ],
+          "type": 1
+        }
+      ],
+      "distance": 12.0,
+      "name": "\u8fd1\u6218\u5c0f\u5175\u666e\u653b",
+      "select": {
+        "faction": 1
+      },
+      "spell_type": 1,
+      "target_type": 2
+    },
+    "204000": {
+      "ai_distance": 65.0,
+      "anim_name": "attack1",
+      "code": "soldier_atk",
+      "damage": [
+        {
+          "base": 1,
+          "self_bonus": [
+            {
+              "power": 1,
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "base": 1,
+          "self_bonus": [
+            {
+              "power": 0.85,
+              "source": 20
+            }
+          ],
+          "type": 1
+        },
+        {
+          "base": 1,
+          "self_bonus": [
+            {
+              "power": 0.5,
+              "source": 20
+            }
+          ],
+          "type": 1
+        }
+      ],
+      "distance": 55.0,
+      "missile": [
+        {
+          "distance": 55.0,
+          "speed": 60.0,
+          "type": 3
+        }
+      ],
+      "missile_sfx": [
+        {
+          "attach": "missile",
+          "id": 90049,
+          "scale": 0.2
+        }
+      ],
+      "name": "\u8fdc\u7a0b\u5c0f\u5175\u666e\u653b",
+      "select": {
+        "faction": 1
+      },
+      "spell_type": 1,
+      "target_type": 2
+    },
+    "204303": {
+      "active": false,
+      "code": "soldier_enhance",
+      "name": "\u63a8\u8fdb\u4f18\u52bf\u5175\u7ebf\u5f3a\u5316",
+      "spell_type": 2
+    }
+  },
+  "spells_active_equals_base": true,
+  "unit_templates": {
+    "4039": {
+      "base": {
+        "10": 4,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "2": 122600,
+        "6": {
+          "0": false,
+          "1": 0
+        },
+        "7": 2,
+        "8": 42
+      },
+      "mods": {
+        "1": 24000,
+        "14": 22000,
+        "15": 0,
+        "6": 1226000,
+        "8": 0,
+        "9": 0
+      },
+      "summoner_spells": []
+    },
+    "4040": {
+      "base": {
+        "10": 4,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "2": 76500,
+        "6": {
+          "0": false,
+          "1": 0
+        },
+        "7": 2,
+        "8": 41
+      },
+      "mods": {
+        "1": 60000,
+        "14": 22000,
+        "15": 0,
+        "6": 765000,
+        "8": 0,
+        "9": 0
+      },
+      "summoner_spells": []
+    },
+    "4041": {
+      "base": {
+        "10": 4,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "2": 122600,
+        "6": {
+          "0": false,
+          "1": 0
+        },
+        "7": 2,
+        "8": 42
+      },
+      "mods": {
+        "1": 24000,
+        "14": 22000,
+        "15": 0,
+        "6": 1226000,
+        "8": 0,
+        "9": 0
+      },
+      "summoner_spells": []
+    },
+    "4042": {
+      "base": {
+        "10": 4,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "2": 76500,
+        "6": {
+          "0": false,
+          "1": 0
+        },
+        "7": 2,
+        "8": 41
+      },
+      "mods": {
+        "1": 60000,
+        "14": 22000,
+        "15": 0,
+        "6": 765000,
+        "8": 0,
+        "9": 0
+      },
+      "summoner_spells": []
+    },
+    "4122": {
+      "base": {
+        "10": 4,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "2": 122600,
+        "6": {
+          "0": false,
+          "1": 0
+        },
+        "7": 2,
+        "8": 42
+      },
+      "mods": {
+        "1": 24000,
+        "14": 22000,
+        "15": 0,
+        "6": 1226000,
+        "8": 0,
+        "9": 0
+      },
+      "summoner_spells": []
+    },
+    "4123": {
+      "base": {
+        "10": 4,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "2": 76500,
+        "6": {
+          "0": false,
+          "1": 0
+        },
+        "7": 2,
+        "8": 41
+      },
+      "mods": {
+        "1": 60000,
+        "14": 22000,
+        "15": 0,
+        "6": 765000,
+        "8": 0,
+        "9": 0
+      },
+      "summoner_spells": []
+    },
+    "4124": {
+      "base": {
+        "10": 4,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "2": 122600,
+        "6": {
+          "0": false,
+          "1": 0
+        },
+        "7": 2,
+        "8": 42
+      },
+      "mods": {
+        "1": 24000,
+        "14": 22000,
+        "15": 0,
+        "6": 1226000,
+        "8": 0,
+        "9": 0
+      },
+      "summoner_spells": []
+    },
+    "4125": {
+      "base": {
+        "10": 4,
+        "12": null,
+        "17": 0,
+        "18": 0,
+        "2": 76500,
+        "6": {
+          "0": false,
+          "1": 0
+        },
+        "7": 2,
+        "8": 41
+      },
+      "mods": {
+        "1": 60000,
+        "14": 22000,
+        "15": 0,
+        "6": 765000,
+        "8": 0,
+        "9": 0
+      },
+      "summoner_spells": []
+    }
+  },
+  "units": {
+    "4039": {
+      "atk1": 203900,
+      "attack_sight": 55.0,
+      "attr": {
+        "atk_speed": 1.25,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "attrs": {
+        "atk_damage": 24,
+        "atk_speed": 1.25,
+        "max_health": 1226,
+        "mgc_resist": 0,
+        "phy_armor": 0,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "head_y": 17,
+      "icon": 60406,
+      "lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: int(24 + 0.5 * int(level / 2) * 2)"
+        },
+        "max_health": {
+          "lambda": "lambda level: min(4346, int(1226 + 19.5 * int(level / 2) * 2))"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 0"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 0"
+        }
+      },
+      "level": 0,
+      "loc_radius": 1.5,
+      "model_id": 4,
+      "model_radius": 2.5,
+      "name": "\u8fd1\u6218\u5175",
+      "permission": true,
+      "radius": 3.0,
+      "replace_id": 4113,
+      "sight": 100.0,
+      "spells": [
+        204303
+      ],
+      "sub_type": 42,
+      "template": {
+        "base": {
+          "10": 4,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "2": 122600,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "7": 2,
+          "8": 42
+        },
+        "mods": {
+          "1": 24000,
+          "14": 22000,
+          "15": 0,
+          "6": 1226000,
+          "8": 0,
+          "9": 0
+        },
+        "summoner_spells": []
+      },
+      "unit_type": 4
+    },
+    "4040": {
+      "atk1": 204000,
+      "attack_sight": 55.0,
+      "attr": {
+        "atk_speed": 0.667,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "attrs": {
+        "atk_damage": 60,
+        "atk_speed": 0.667,
+        "max_health": 765,
+        "mgc_resist": 0,
+        "phy_armor": 0,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "head_y": 17,
+      "icon": 60406,
+      "lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: int(60 + 1 * int(level / 2) * 2)"
+        },
+        "max_health": {
+          "lambda": "lambda level: min(2133, int(765 + 21 * int(level / 2) * 2))"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 0"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 0"
+        }
+      },
+      "level": 0,
+      "loc_radius": 1.5,
+      "model_id": 5,
+      "model_radius": 2.5,
+      "name": "\u8fdc\u7a0b\u5175",
+      "permission": true,
+      "radius": 3.0,
+      "replace_id": 4114,
+      "sight": 100.0,
+      "spells": [
+        204303
+      ],
+      "sub_type": 41,
+      "template": {
+        "base": {
+          "10": 4,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "2": 76500,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "7": 2,
+          "8": 41
+        },
+        "mods": {
+          "1": 60000,
+          "14": 22000,
+          "15": 0,
+          "6": 765000,
+          "8": 0,
+          "9": 0
+        },
+        "summoner_spells": []
+      },
+      "unit_type": 4
+    },
+    "4041": {
+      "atk1": 203900,
+      "attack_sight": 55.0,
+      "attr": {
+        "atk_speed": 1.25,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "attrs": {
+        "atk_damage": 24,
+        "atk_speed": 1.25,
+        "max_health": 1226,
+        "mgc_resist": 0,
+        "phy_armor": 0,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "head_y": 17,
+      "icon": 60399,
+      "lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: int(24 + 0.5 * int(level / 2) * 2)"
+        },
+        "max_health": {
+          "lambda": "lambda level: min(4346, int(1226 + 19.5 * int(level / 2) * 2))"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 0"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 0"
+        }
+      },
+      "level": 0,
+      "loc_radius": 1.5,
+      "model_id": 4,
+      "model_radius": 2.5,
+      "name": "\u8fd1\u6218\u5175",
+      "permission": true,
+      "radius": 3.0,
+      "replace_id": 4115,
+      "sight": 100.0,
+      "spells": [
+        204303
+      ],
+      "sub_type": 42,
+      "template": {
+        "base": {
+          "10": 4,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "2": 122600,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "7": 2,
+          "8": 42
+        },
+        "mods": {
+          "1": 24000,
+          "14": 22000,
+          "15": 0,
+          "6": 1226000,
+          "8": 0,
+          "9": 0
+        },
+        "summoner_spells": []
+      },
+      "unit_type": 4
+    },
+    "4042": {
+      "atk1": 204000,
+      "attack_sight": 55.0,
+      "attr": {
+        "atk_speed": 0.667,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "attrs": {
+        "atk_damage": 60,
+        "atk_speed": 0.667,
+        "max_health": 765,
+        "mgc_resist": 0,
+        "phy_armor": 0,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "head_y": 17,
+      "icon": 60399,
+      "lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: int(60 + 1 * int(level / 2) * 2)"
+        },
+        "max_health": {
+          "lambda": "lambda level: min(2133, int(765 + 21 * int(level / 2) * 2))"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 0"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 0"
+        }
+      },
+      "level": 0,
+      "loc_radius": 1.5,
+      "model_id": 5,
+      "model_radius": 2.5,
+      "name": "\u8fdc\u7a0b\u5175",
+      "permission": true,
+      "radius": 3.0,
+      "replace_id": 4116,
+      "sight": 100.0,
+      "spells": [
+        204303
+      ],
+      "sub_type": 41,
+      "template": {
+        "base": {
+          "10": 4,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "2": 76500,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "7": 2,
+          "8": 41
+        },
+        "mods": {
+          "1": 60000,
+          "14": 22000,
+          "15": 0,
+          "6": 765000,
+          "8": 0,
+          "9": 0
+        },
+        "summoner_spells": []
+      },
+      "unit_type": 4
+    },
+    "4122": {
+      "atk1": 203900,
+      "attack_sight": 55.0,
+      "attr": {
+        "atk_speed": 1.25,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "attrs": {
+        "atk_damage": 24,
+        "atk_speed": 1.25,
+        "max_health": 1226,
+        "mgc_resist": 0,
+        "phy_armor": 0,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "head_y": 17,
+      "icon": 60406,
+      "lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: int(24 + 0.5 * int(level / 2) * 2)"
+        },
+        "max_health": {
+          "lambda": "lambda level: min(4346, int(1226 + 19.5 * int(level / 2) * 2))"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 0"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 0"
+        }
+      },
+      "level": 0,
+      "loc_radius": 1.5,
+      "model_id": 4,
+      "model_radius": 2.5,
+      "name": "\u8fd1\u6218\u5175",
+      "permission": true,
+      "radius": 3.0,
+      "replace_id": 4136,
+      "sight": 100.0,
+      "spells": [
+        204303
+      ],
+      "sub_type": 42,
+      "template": {
+        "base": {
+          "10": 4,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "2": 122600,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "7": 2,
+          "8": 42
+        },
+        "mods": {
+          "1": 24000,
+          "14": 22000,
+          "15": 0,
+          "6": 1226000,
+          "8": 0,
+          "9": 0
+        },
+        "summoner_spells": []
+      },
+      "unit_type": 4
+    },
+    "4123": {
+      "atk1": 204000,
+      "attack_sight": 55.0,
+      "attr": {
+        "atk_speed": 0.667,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "attrs": {
+        "atk_damage": 60,
+        "atk_speed": 0.667,
+        "max_health": 765,
+        "mgc_resist": 0,
+        "phy_armor": 0,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "head_y": 17,
+      "icon": 60406,
+      "lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: int(60 + 1 * int(level / 2) * 2)"
+        },
+        "max_health": {
+          "lambda": "lambda level: min(2133, int(765 + 21 * int(level / 2) * 2))"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 0"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 0"
+        }
+      },
+      "level": 0,
+      "loc_radius": 1.5,
+      "model_id": 5,
+      "model_radius": 2.5,
+      "name": "\u8fdc\u7a0b\u5175",
+      "permission": true,
+      "radius": 3.0,
+      "replace_id": 4137,
+      "sight": 100.0,
+      "spells": [
+        204303
+      ],
+      "sub_type": 41,
+      "template": {
+        "base": {
+          "10": 4,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "2": 76500,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "7": 2,
+          "8": 41
+        },
+        "mods": {
+          "1": 60000,
+          "14": 22000,
+          "15": 0,
+          "6": 765000,
+          "8": 0,
+          "9": 0
+        },
+        "summoner_spells": []
+      },
+      "unit_type": 4
+    },
+    "4124": {
+      "atk1": 203900,
+      "attack_sight": 55.0,
+      "attr": {
+        "atk_speed": 1.25,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "attrs": {
+        "atk_damage": 24,
+        "atk_speed": 1.25,
+        "max_health": 1226,
+        "mgc_resist": 0,
+        "phy_armor": 0,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "head_y": 17,
+      "icon": 60399,
+      "lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: int(24 + 0.5 * int(level / 2) * 2)"
+        },
+        "max_health": {
+          "lambda": "lambda level: min(4346, int(1226 + 19.5 * int(level / 2) * 2))"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 0"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 0"
+        }
+      },
+      "level": 0,
+      "loc_radius": 1.5,
+      "model_id": 4,
+      "model_radius": 2.5,
+      "name": "\u8fd1\u6218\u5175",
+      "permission": true,
+      "radius": 3.0,
+      "replace_id": 4138,
+      "sight": 100.0,
+      "spells": [
+        204303
+      ],
+      "sub_type": 42,
+      "template": {
+        "base": {
+          "10": 4,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "2": 122600,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "7": 2,
+          "8": 42
+        },
+        "mods": {
+          "1": 24000,
+          "14": 22000,
+          "15": 0,
+          "6": 1226000,
+          "8": 0,
+          "9": 0
+        },
+        "summoner_spells": []
+      },
+      "unit_type": 4
+    },
+    "4125": {
+      "atk1": 204000,
+      "attack_sight": 55.0,
+      "attr": {
+        "atk_speed": 0.667,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "attrs": {
+        "atk_damage": 60,
+        "atk_speed": 0.667,
+        "max_health": 765,
+        "mgc_resist": 0,
+        "phy_armor": 0,
+        "scale": 1.0,
+        "speed": 22.0
+      },
+      "head_y": 17,
+      "icon": 60399,
+      "lambda": {
+        "atk_damage": {
+          "lambda": "lambda level: int(60 + 1 * int(level / 2) * 2)"
+        },
+        "max_health": {
+          "lambda": "lambda level: min(2133, int(765 + 21 * int(level / 2) * 2))"
+        },
+        "mgc_resist": {
+          "lambda": "lambda level: 0"
+        },
+        "phy_armor": {
+          "lambda": "lambda level: 0"
+        }
+      },
+      "level": 0,
+      "loc_radius": 1.5,
+      "model_id": 5,
+      "model_radius": 2.5,
+      "name": "\u8fdc\u7a0b\u5175",
+      "permission": true,
+      "radius": 3.0,
+      "replace_id": 4139,
+      "sight": 100.0,
+      "spells": [
+        204303
+      ],
+      "sub_type": 41,
+      "template": {
+        "base": {
+          "10": 4,
+          "12": null,
+          "17": 0,
+          "18": 0,
+          "2": 76500,
+          "6": {
+            "0": false,
+            "1": 0
+          },
+          "7": 2,
+          "8": 41
+        },
+        "mods": {
+          "1": 60000,
+          "14": 22000,
+          "15": 0,
+          "6": 765000,
+          "8": 0,
+          "9": 0
+        },
+        "summoner_spells": []
+      },
+      "unit_type": 4
+    }
+  },
+  "waypoints": {
+    "1": [
+      [
+        -429.33,
+        -349.07
+      ],
+      [
+        -440.19,
+        -195.13
+      ],
+      [
+        -440.19,
+        -57.58
+      ],
+      [
+        -424.86,
+        208.23
+      ],
+      [
+        -416.53,
+        277.95
+      ],
+      [
+        -360.33,
+        361.59
+      ],
+      [
+        -277.95,
+        416.53
+      ],
+      [
+        -208.23,
+        424.86
+      ],
+      [
+        57.58,
+        440.19
+      ],
+      [
+        195.13,
+        440.19
+      ],
+      [
+        349.07,
+        429.33
+      ]
+    ],
+    "2": [
+      [
+        -351,
+        -351
+      ],
+      [
+        -275,
+        -275
+      ],
+      [
+        -84,
+        -84
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        84,
+        84
+      ],
+      [
+        275,
+        275
+      ],
+      [
+        351,
+        351
+      ]
+    ],
+    "3": [
+      [
+        -349.07,
+        -429.33
+      ],
+      [
+        -195.13,
+        -440.19
+      ],
+      [
+        -57.58,
+        -440.19
+      ],
+      [
+        208.23,
+        -424.86
+      ],
+      [
+        277.95,
+        -416.53
+      ],
+      [
+        361.59,
+        -360.33
+      ],
+      [
+        416.53,
+        -277.95
+      ],
+      [
+        424.86,
+        -208.23
+      ],
+      [
+        440.19,
+        57.58
+      ],
+      [
+        440.19,
+        195.13
+      ],
+      [
+        429.33,
+        349.07
+      ]
+    ]
+  }
+}

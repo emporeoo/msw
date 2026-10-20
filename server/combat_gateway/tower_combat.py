@@ -34,6 +34,7 @@ from dataclasses import dataclass, field
 import json
 import math
 from pathlib import Path
+import re
 
 from .building_entities import unit_ref
 from .combat_damage import UnsupportedCombat
@@ -193,6 +194,7 @@ class TowerSpell:
     attacks: int = 0
     hits: int = 0
     last_damage: dict | None = None
+    bd_state_guid: int | None = None
 
 
 @dataclass
@@ -389,14 +391,40 @@ class TowerCombat:
             if self.structures is not None:
                 self.structures.update(now)
             self._refresh_enemy_sets(heroes)           # ``UpdateFrame_Trigger``
-            for guid in sorted(self.spells):           # ``UpdateFrame_Buildings``
-                spell = self.spells[guid]
-                if self._record(guid).get('is_dead') or not spell.total_enemy_set:
-                    continue
-                if now >= spell.cd_time:
-                    self._update_tower(spell, guid, now)
-                spell.hate_heroes.clear()
+            self._update_buildings(now)
             return self.results
+
+    def advance_bullets(self, now):
+        with self.lock:
+            if not self.closed and not self.combat.game_over:
+                self._advance_bullets(now)
+
+    def advance_timers(self, now):
+        with self.lock:
+            if not self.closed and not self.combat.game_over:
+                self._run_timers(now)
+                if self.structures is not None:
+                    self.structures.update(now)
+
+    def refresh_triggers(self, heroes):
+        with self.lock:
+            if not self.closed and not self.combat.game_over:
+                self.frame_count += 1
+                self._refresh_enemy_sets(heroes)
+
+    def update_buildings(self, now):
+        with self.lock:
+            if not self.closed and not self.combat.game_over:
+                self._update_buildings(now)
+
+    def _update_buildings(self, now):
+        for guid in sorted(self.spells):
+            spell = self.spells[guid]
+            if self._record(guid).get('is_dead') or not spell.total_enemy_set:
+                continue
+            if now >= spell.cd_time:
+                self._update_tower(spell, guid, now)
+            spell.hate_heroes.clear()
 
     def _update_tower(self, spell, guid, now):
         target = self._find_attack_target(spell)
@@ -453,6 +481,16 @@ class TowerCombat:
                     if self._within(spell, record, hero):
                         spell.total_enemy_set[hero['guid']] = hero
                         spell.hero_enemy_set[hero['guid']] = hero
+                for soldier in self.combat.wave_units.values():
+                    if soldier.faction == record['faction'] or soldier.is_dead or soldier.health <= 0:
+                        continue
+                    row = dict(guid=soldier.guid, faction=soldier.faction, x=soldier.x,
+                               z=soldier.z, unit_type=4, sub_type=soldier.sub_type)
+                    if self._within(spell, record, row):
+                        spell.total_enemy_set[soldier.guid] = row
+                        spell.soldier_enemy_set[soldier.guid] = row
+            if self.combat.waves is not None:
+                self._soldier_defense_state(spell)
             if spell.target_guid is not None and spell.target_guid not in spell.total_enemy_set:
                 spell.target_guid = None
             if had_enemies and not spell.total_enemy_set:
@@ -469,12 +507,14 @@ class TowerCombat:
         are represented by the hero's selectability flags, and ``IsInSightOfByFaction`` by
         the pinned ``sight_day`` distance on this no-fog map; both are INFERRED proxies.
         """
-        hero = self.combat.heroes.get(unit['guid'])
+        hero = self.combat.heroes.get(unit['guid']) or self.combat.wave_units.get(unit['guid'])
         if hero is None or hero.is_dead or hero.health <= 0:
             return False
         if (hero.no_select or not hero.selectable or hero.immune_attack_select
                 or hero.immune_spell_select or hero.in_different_space):
             return False
+        if hero.guid in self.combat.wave_units:
+            return self.combat.wave_visible(self._record(spell.tower_guid)['faction'], hero)
         record = self._record(spell.tower_guid)
         mapper = self.buildings.mapper_buildings.get(spell.tower_guid) or {}
         sight = float(mapper.get('sight_day') or 0.0)
@@ -490,15 +530,23 @@ class TowerCombat:
         """
         record = self._record(spell.tower_guid)
         heroes = spell.hero_enemy_set
-        if not heroes:
+        soldiers = spell.soldier_enemy_set
+        if not heroes and not soldiers:
             return None
         if spell.target_guid in heroes and self._can_select(spell, heroes[spell.target_guid]):
             return heroes[spell.target_guid]
         for guid in spell.hate_heroes:
             if guid in heroes and self._can_select(spell, heroes[guid]):
                 return heroes[guid]
-        # ``soldier_enemy_set`` is always empty in 7I-1, so the source falls through to the
-        # nearest selectable hero.
+        if soldiers:
+            if spell.target_guid in soldiers and self._can_select(spell, soldiers[spell.target_guid]):
+                return soldiers[spell.target_guid]
+            candidates = [row for row in soldiers.values() if self._can_select(spell, row)]
+            if not candidates:
+                return None
+            return min(candidates, key=lambda row: (
+                -CONSTS['SELECT_SOLDIER_PRIORITY'].get(str(row['sub_type']), CONSTS['DEFAULT_PRIORITY']),
+                (row['x'] - record['x']) ** 2 + (row['z'] - record['z']) ** 2))
         best, best_distance = None, 0.0
         for guid in sorted(heroes):
             hero = heroes[guid]
@@ -538,7 +586,7 @@ class TowerCombat:
 
     def _start_fire(self, spell, target, now):
         """``StartFire``: cooldown then a smart-guided bullet."""
-        hero = self.combat.heroes.get(target['guid'])
+        hero = self.combat.heroes.get(target['guid']) or self.combat.wave_units.get(target['guid'])
         if hero is None or hero.is_dead:
             return
         self._start_cooldown(spell, now)
@@ -587,7 +635,7 @@ class TowerCombat:
             if bullet.due > now:
                 remaining.append(bullet)
                 continue
-            hero = self.combat.heroes.get(bullet.target_guid)
+            hero = self.combat.heroes.get(bullet.target_guid) or self.combat.wave_units.get(bullet.target_guid)
             spell = self.spells.get(bullet.tower_guid)
             if (hero is None or hero.is_dead or spell is None
                     or self._record(bullet.tower_guid).get('is_dead')):
@@ -605,6 +653,9 @@ class TowerCombat:
 
     def _missile_hit(self, spell, hero, bullet, now):
         """``MissileHitCallback`` for a hero victim."""
+        if hero.guid in self.combat.wave_units:
+            self._soldier_missile_hit(spell, hero, bullet, now)
+            return
         protos = self.spell_row(spell.tower_guid)['damage']
         ratio = spell.stack.ratio
         main, addition = self.tower_damage(spell, hero, protos[DAMAGE_PROTO_INDEX_HERO],
@@ -621,6 +672,61 @@ class TowerCombat:
         # ``Action_AddBuffByIndex(spell.caster, spell, 0)``: one more stack after the hit.
         spell.stack.add(now)
         self.results.append(entry)
+
+    def _soldier_defense_state(self, spell):
+        soldier_in = bool(spell.soldier_enemy_set)
+        if spell.bd_damage_reduce and spell.weak_defense_attr != soldier_in:
+            spell.weak_defense_attr = soldier_in
+            org, calc = 1000, int(self.damage_reduce(spell.tower_guid, self.combat.tick) * 1000)
+            packed = org if org == calc else (org, calc)
+            self.combat.events.append(('NotifyUnitMod', notify_frame(
+                unit_ref(spell.tower_guid), {30: packed}, 260)))
+        if not self.is_tower(spell.tower_guid):
+            return
+        active = not soldier_in and bool(spell.hero_enemy_set)
+        if active == spell.is_in_bd_state:
+            return
+        spell.is_in_bd_state = active
+        buff_id = self.spell_row(spell.tower_guid)['buff_id'][2]
+        if active:
+            spell.bd_state_guid = self.buildings.guids.allocate()
+            self.combat.events.append(('NotifyAddBuff', notify_frame(
+                unit_ref(spell.tower_guid), unit_ref(spell.tower_guid), buff_id,
+                spell.bd_state_guid, -self.combat.tick, 0, 1, spell.spell_id, False, None, 661)))
+        else:
+            self.combat.events.append(('NotifyDelBuff', notify_frame(
+                unit_ref(spell.tower_guid), buff_id, spell.bd_state_guid,
+                unit_ref(spell.tower_guid), 662)))
+            spell.bd_state_guid = None
+
+    def _soldier_missile_hit(self, spell, soldier, bullet, now):
+        index = CONSTS['DAMAGE_PROTO_INDEX'][str(soldier.sub_type)]
+        proto = self.spell_row(spell.tower_guid)['damage'][index]
+        row = self.row(spell.tower_guid)
+        damage = sum(self._soldier_bonus(part, row, soldier, now)
+                     for part in proto.get('target_bonus', ()))
+        damage += sum(self._soldier_bonus(part, row, soldier, now)
+                      for part in proto.get('self_bonus', ()))
+        amount = max(int(max(damage, 1) * (1 - calc_victim_resist(soldier.armor, row.pene_phy_percent))), 1)
+        entry = dict(event='hit', tower=spell.tower_guid, victim=soldier.guid, tick=now,
+                     bullet=bullet.guid, proto_index=index, stack=0, ratio=1,
+                     damage=amount, main=amount, addition=0)
+        spell.stack.amount, spell.stack.expires = 0, None
+        spell.hits += 1
+        spell.last_damage = entry
+        if not self.combat.game_over:
+            entry['result'] = self.combat.apply_tower_damage(spell, soldier, amount)
+        self.results.append(entry)
+
+    def _soldier_bonus(self, part, row, soldier, now):
+        node = part['power']
+        power = calc_soldier_power(node, now) if isinstance(node, dict) else float(node)
+        source = int(part['source'])
+        if source == -50:
+            return soldier.max_health * power
+        if source == 20:
+            return row.attack_damage * power
+        raise UnsupportedTower('unsupported soldier tower bonus')
 
     # -- damage model ------------------------------------------------------
 
@@ -775,10 +881,16 @@ class TowerCombat:
                 raise UnsupportedTower('protected building destruction')
             if target.sub_type == 61 and self.combat.match_end is None:
                 raise UnsupportedTower('base destruction requires match-end ownership')
-            attacker = self.combat.heroes.get(attacker_guid)
+            attacker = self.combat.heroes.get(attacker_guid) or self.combat.wave_units.get(attacker_guid)
+            detached = (self.combat.soldier_combat.trusted_caster(attacker_guid)
+                        if self.combat.waves is not None else None)
+            attacker = attacker or detached
             if (self.targets.get(target.guid) is not target or attacker is None
-                    or attacker.is_tower or attacker.faction == target.faction):
+                    or getattr(attacker, 'is_tower', False) or attacker.faction == target.faction):
                 raise UnsupportedTower('unsupported tower destruction attacker or target')
+            if self.combat.wave_units.get(attacker_guid) is attacker or detached is attacker:
+                self.buildings.combat_attackers = dict(self.combat.wave_units)
+                self.buildings.combat_attackers[attacker_guid] = attacker
             gold_infos, exp_infos = self._settle_destruction(target, attacker)
             self.results.append(dict(event='tower_killed', tower=target.guid,
                                      attacker=attacker_guid, tick=self.combat.tick))
@@ -821,8 +933,9 @@ class TowerCombat:
                        if not h.is_dead and h.faction != target.faction
                        and math.hypot(h.x - target.x, h.z - target.z) <= radius)
         assists.discard(attacker.guid)
-        attacker.destroy_building_count += 1
-        attacker.kill_any_unit_cnt += 1
+        if attacker.guid in self.combat.heroes:
+            attacker.destroy_building_count += 1
+            attacker.kill_any_unit_cnt += 1
         for guid in assists:
             self.combat.heroes[guid].assist_building_count += 1
         self.faction_kill_building_info[attacker.faction] += 1
@@ -902,6 +1015,18 @@ class TowerCombat:
                 self.structures = None
             self.faction_kill_building_info = {1: 0, 2: 0}
             self.combat = self.buildings = None
+
+
+def calc_soldier_power(node, now):
+    text = node['lambda']
+    match = re.fullmatch(
+        r'lambda level: ([\d.]+) if core_env.total_tick_time < (\d+) else max\('
+        r'([\d.]+), ([\d.]+) - ([\d.]+) \* int\(\(core_env.total_tick_time - '
+        r'(\d+)\) / (\d+)\) / (\d+)\)', text)
+    if match is None:
+        return calc_lambda(node, None)
+    opening, boundary, floor, base, step, origin, period, divisor = map(float, match.groups())
+    return opening if now < boundary else max(floor, base - step * int((now - origin) / period) / divisor)
 
 
 def calc_victim_resist(victim_resist, pene_percent, pene=0.0):

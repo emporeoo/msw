@@ -1,0 +1,1148 @@
+{
+  "status": "READY FOR OPUS REVIEW",
+  "full_wave_objective": 24,
+  "spawned_in_final_run": 24,
+  "sixteen_unit_fallback_used": false,
+  "dedicated_server_parity_claimed": false,
+  "final_live_record": "live-acceptance-final-1.json",
+  "all_L1_to_L6_live": true,
+  "L5_integration_fallback_needed": false,
+  "L7": true,
+  "final_production_matches_full_suite": true,
+  "tested_production_sha256": {
+    "server/combat_gateway/ai_movement.py": "4cc90bb4537c43339624a295486e5caa9ec7b87b0861472858959156c98e4af9",
+    "server/combat_gateway/basic_attack.py": "18981ad8ea6341f59469464ec3626d2855937557e0a6f9c8ba9c40fc473fbcea",
+    "server/combat_gateway/building_entities.py": "b5019472dfc343f9002f0fb8254f61343f9e8a227ac956d841b5502475fa82fd",
+    "server/combat_gateway/combat_damage.py": "d405c25821a27a5617128d1618fd174b141ebbd752e7fb7d4c04199c3c059f1a",
+    "server/combat_gateway/match_runtime.py": "d6e68c7e14ae133b879db1b7a41ff0cfa5dcbfdef241e6c0aaaff12e9f951561",
+    "server/combat_gateway/paired_match.py": "3de18d4f76fa7a3b261c13c5410974b17b28322f8956dbc8ad6d3c2bb5b922b2",
+    "server/combat_gateway/README.md": "83a0161ba05c6d9066d4f34d1558718f83d25ef0536c1d78e80141c7da1819d1",
+    "server/combat_gateway/server.py": "475f8af10a0103fe258b462a9bef95945318bc47c1ce972e5bfdf9d4e61e7e09",
+    "server/combat_gateway/static_world.py": "12023de3a67c46601f54174a42e723cac2f3a1160a77136c538e110a286f5dc7",
+    "server/combat_gateway/tower_combat.py": "11d69539ed708faf3921b232de6773aae378a05063a1792a2b2358b4939ff7b0",
+    "server/combat_gateway/wave_data.json": "b5227556f4524dfefc284e2bdf4894b2633bf71055f4ef43dcba203c34f1351e",
+    "server/combat_gateway/wave_rewards.py": "a631371741619970a9317034c9d518637d323c60a50dcede16547b7f0d45bbbb",
+    "server/combat_gateway/wave_sight.py": "f79c2fce002a5f02d3dd54c36dbafb9c5f6b7ccbf577fe6593b3ab8e63d3a328",
+    "server/combat_gateway/wave_spawn.py": "e04a902c92d76190d65683a79af3b2a577745465234c661da47485daae4ec412",
+    "server/combat_gateway/soldier_ai.py": "14b0027a17b22f33f37ad86d966ca47ed02daeeebae4676d80c0728378109672",
+    "server/combat_gateway/soldier_combat.py": "589757866a2ddc08aa9e5e79c3d922290cfa9186c935ee5e65877fe919ea7cc2"
+  },
+  "tests": {
+    "run": 918,
+    "successful": 917,
+    "expected_failure": "N1",
+    "other_failures_errors_skips": 0
+  },
+  "native": {
+    "new_cases": 10,
+    "new_frames": 2650,
+    "exact_new_cases": 6,
+    "old_exact_cases": 11,
+    "old_exact_own_records": 34,
+    "residuals": "NATIVE_FINDINGS.md and wave_movement_replay.json"
+  },
+  "gate_evidence": {
+    "L1": {
+      "passed": true,
+      "observed_own_soldiers": [
+        {
+          "guid": 94,
+          "moving_samples": 253,
+          "distinct_positions": 8,
+          "moving_span_ms": 32585,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 8047,
+          "last_sample_tick": 48973,
+          "unit_id": 4124,
+          "receiver_create_tick": 8000,
+          "server_create_tick": 8066,
+          "source_due_ms": 8000,
+          "source_position_matches": true,
+          "source_creation_within_frame": false,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 103.58590316900518,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              70.340101243346,
+              106.85939026006963
+            ],
+            "within_one_67ms_frame": false
+          },
+          "lane": 1,
+          "receiver_create_line": 4784
+        },
+        {
+          "guid": 98,
+          "moving_samples": 254,
+          "distinct_positions": 9,
+          "moving_span_ms": 32680,
+          "animations": [
+            "attack1",
+            "run"
+          ],
+          "moving_and_idle_observed": false,
+          "passes_motion": false,
+          "first_sample_tick": 8221,
+          "last_sample_tick": 49052,
+          "unit_id": 4124,
+          "receiver_create_tick": 8047,
+          "server_create_tick": 8133,
+          "source_due_ms": 8000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 28.62601089873351,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              -4.619791026925668,
+              31.899497989797965
+            ],
+            "within_one_67ms_frame": true
+          },
+          "lane": 3,
+          "receiver_create_line": 4816
+        },
+        {
+          "guid": 102,
+          "moving_samples": 251,
+          "distinct_positions": 7,
+          "moving_span_ms": 32326,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 9205,
+          "last_sample_tick": 59929,
+          "unit_id": 4124,
+          "receiver_create_tick": 9047,
+          "server_create_tick": 9066,
+          "source_due_ms": 9000,
+          "source_position_matches": true,
+          "source_creation_within_frame": false,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 82.77196311973967,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              49.52616119408049,
+              86.04545021080412
+            ],
+            "within_one_67ms_frame": false
+          },
+          "lane": 1,
+          "receiver_create_line": 4865
+        },
+        {
+          "guid": 106,
+          "moving_samples": 253,
+          "distinct_positions": 8,
+          "moving_span_ms": 40601,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 9205,
+          "last_sample_tick": 59929,
+          "unit_id": 4124,
+          "receiver_create_tick": 9047,
+          "server_create_tick": 9133,
+          "source_due_ms": 9000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 29.01094628032297,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              -4.234855645336211,
+              32.28443337138742
+            ],
+            "within_one_67ms_frame": true
+          },
+          "lane": 3,
+          "receiver_create_line": 4885
+        },
+        {
+          "guid": 112,
+          "moving_samples": 247,
+          "distinct_positions": 6,
+          "moving_span_ms": 40081,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 10159,
+          "last_sample_tick": 91244,
+          "unit_id": 4125,
+          "receiver_create_tick": 10000,
+          "server_create_tick": 10066,
+          "source_due_ms": 10000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 32.24296378903091,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              -1.0028381366282701,
+              35.51645088009536
+            ],
+            "within_one_67ms_frame": true
+          },
+          "lane": 1,
+          "receiver_create_line": 4957
+        },
+        {
+          "guid": 116,
+          "moving_samples": 250,
+          "distinct_positions": 7,
+          "moving_span_ms": 50417,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 10159,
+          "last_sample_tick": 70671,
+          "unit_id": 4125,
+          "receiver_create_tick": 10113,
+          "server_create_tick": 10133,
+          "source_due_ms": 10000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 59.16699599765707,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              25.92119407199789,
+              62.44048308872152
+            ],
+            "within_one_67ms_frame": true
+          },
+          "lane": 3,
+          "receiver_create_line": 4982
+        },
+        {
+          "guid": 120,
+          "moving_samples": 254,
+          "distinct_positions": 8,
+          "moving_span_ms": 49997,
+          "animations": [
+            "attack1",
+            "run"
+          ],
+          "moving_and_idle_observed": false,
+          "passes_motion": false,
+          "first_sample_tick": 11137,
+          "last_sample_tick": 70928,
+          "unit_id": 4125,
+          "receiver_create_tick": 11000,
+          "server_create_tick": 11066,
+          "source_due_ms": 11000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 16.125942231155932,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              -17.119859694503248,
+              19.399429322220385
+            ],
+            "within_one_67ms_frame": true
+          },
+          "lane": 1,
+          "receiver_create_line": 5034
+        },
+        {
+          "guid": 124,
+          "moving_samples": 251,
+          "distinct_positions": 8,
+          "moving_span_ms": 60339,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": false,
+          "first_sample_tick": 11137,
+          "last_sample_tick": 90613,
+          "unit_id": 4125,
+          "receiver_create_tick": 11045,
+          "server_create_tick": 11133,
+          "source_due_ms": 11000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 37.144107816857286,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              3.898305891198106,
+              40.41759490792174
+            ],
+            "within_one_67ms_frame": true
+          },
+          "lane": 3,
+          "receiver_create_line": 5057
+        },
+        {
+          "guid": 132,
+          "moving_samples": 174,
+          "distinct_positions": 59,
+          "moving_span_ms": 22068,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": true,
+          "first_sample_tick": 13148,
+          "last_sample_tick": 43454,
+          "unit_id": 4041,
+          "receiver_create_tick": 13000,
+          "server_create_tick": 13066,
+          "source_due_ms": 13000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 17.47594070911873,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              -15.769861216540448,
+              20.749427800183184
+            ],
+            "within_one_67ms_frame": true
+          },
+          "lane": 2,
+          "receiver_create_line": 5177
+        },
+        {
+          "guid": 136,
+          "moving_samples": 188,
+          "distinct_positions": 73,
+          "moving_span_ms": 41688,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": true,
+          "first_sample_tick": 14058,
+          "last_sample_tick": 55887,
+          "unit_id": 4041,
+          "receiver_create_tick": 14000,
+          "server_create_tick": 14066,
+          "source_due_ms": 14000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 40.6041164387716,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              7.358314513112418,
+              43.87760352983605
+            ],
+            "within_one_67ms_frame": true
+          },
+          "lane": 2,
+          "receiver_create_line": 5229
+        },
+        {
+          "guid": 140,
+          "moving_samples": 202,
+          "distinct_positions": 86,
+          "moving_span_ms": 48825,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": true,
+          "first_sample_tick": 15114,
+          "last_sample_tick": 66649,
+          "unit_id": 4042,
+          "receiver_create_tick": 15000,
+          "server_create_tick": 15066,
+          "source_due_ms": 15000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 24.85095214797184,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              -8.394849777687341,
+              28.124439239036292
+            ],
+            "within_one_67ms_frame": true
+          },
+          "lane": 2,
+          "receiver_create_line": 5287
+        },
+        {
+          "guid": 144,
+          "moving_samples": 201,
+          "distinct_positions": 88,
+          "moving_span_ms": 48020,
+          "animations": [
+            "attack1",
+            "idle",
+            "run"
+          ],
+          "moving_and_idle_observed": true,
+          "passes_motion": true,
+          "first_sample_tick": 16082,
+          "last_sample_tick": 71734,
+          "unit_id": 4042,
+          "receiver_create_tick": 15947,
+          "server_create_tick": 16066,
+          "source_due_ms": 16000,
+          "source_position_matches": true,
+          "source_creation_within_frame": true,
+          "wall_receipt_timing": {
+            "receipt_minus_emission_ms": 25.571950915036723,
+            "device_minus_host_interval_ms": [
+              -3.273487091064453,
+              33.24580192565918
+            ],
+            "calibrated_receipt_interval_ms": [
+              -7.673851010622457,
+              28.845438006101176
+            ],
+            "within_one_67ms_frame": true
+          },
+          "lane": 2,
+          "receiver_create_line": 5350
+        }
+      ],
+      "complete_observed_lanes": [
+        2
+      ],
+      "timing": "Source trace and exact matching packet; wall receipt calibrated by an independent host/device clock bracket. Device log prefix uses UTC+8. Simulation tick is reported separately, not treated as a receipt clock.",
+      "visual_claim": "Original receiver/model samples only; video review is separate."
+    },
+    "L2": {
+      "passed": true,
+      "reveals": [
+        {
+          "guid": 92,
+          "created_hidden": true,
+          "enter_line": 6584,
+          "refresh_line": 6584,
+          "motion": {
+            "guid": 92,
+            "moving_samples": 16,
+            "distinct_positions": 4,
+            "moving_span_ms": 2063,
+            "animations": [
+              "attack1",
+              "run"
+            ],
+            "moving_and_idle_observed": false,
+            "passes_motion": false,
+            "first_sample_tick": 38743,
+            "last_sample_tick": 48973
+          },
+          "passed": true
+        },
+        {
+          "guid": 96,
+          "created_hidden": true,
+          "enter_line": 6606,
+          "refresh_line": 6606,
+          "motion": {
+            "guid": 96,
+            "moving_samples": 16,
+            "distinct_positions": 4,
+            "moving_span_ms": 2027,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 38874,
+            "last_sample_tick": 49152
+          },
+          "passed": true
+        },
+        {
+          "guid": 100,
+          "created_hidden": true,
+          "enter_line": 6641,
+          "refresh_line": 6641,
+          "motion": {
+            "guid": 100,
+            "moving_samples": 17,
+            "distinct_positions": 3,
+            "moving_span_ms": 2115,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 39416,
+            "last_sample_tick": 59929
+          },
+          "passed": true
+        },
+        {
+          "guid": 104,
+          "created_hidden": true,
+          "enter_line": 6656,
+          "refresh_line": 6656,
+          "motion": {
+            "guid": 104,
+            "moving_samples": 18,
+            "distinct_positions": 4,
+            "moving_span_ms": 10241,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 39565,
+            "last_sample_tick": 59929
+          },
+          "passed": true
+        },
+        {
+          "guid": 110,
+          "created_hidden": true,
+          "enter_line": 6689,
+          "refresh_line": 6689,
+          "motion": {
+            "guid": 110,
+            "moving_samples": 17,
+            "distinct_positions": 2,
+            "moving_span_ms": 10357,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 39883,
+            "last_sample_tick": 71099
+          },
+          "passed": true
+        },
+        {
+          "guid": 114,
+          "created_hidden": true,
+          "enter_line": 6705,
+          "refresh_line": 6705,
+          "motion": {
+            "guid": 114,
+            "moving_samples": 24,
+            "distinct_positions": 3,
+            "moving_span_ms": 21254,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 40000,
+            "last_sample_tick": 70502
+          },
+          "passed": true
+        },
+        {
+          "guid": 118,
+          "created_hidden": true,
+          "enter_line": 6752,
+          "refresh_line": 6752,
+          "motion": {
+            "guid": 118,
+            "moving_samples": 18,
+            "distinct_positions": 3,
+            "moving_span_ms": 51037,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 40519,
+            "last_sample_tick": 91700
+          },
+          "passed": true
+        },
+        {
+          "guid": 122,
+          "created_hidden": true,
+          "enter_line": 6752,
+          "refresh_line": 6752,
+          "motion": {
+            "guid": 122,
+            "moving_samples": 18,
+            "distinct_positions": 3,
+            "moving_span_ms": 50334,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 40519,
+            "last_sample_tick": 90853
+          },
+          "passed": true
+        },
+        {
+          "guid": 130,
+          "created_hidden": true,
+          "enter_line": 6013,
+          "refresh_line": 6013,
+          "motion": {
+            "guid": 130,
+            "moving_samples": 37,
+            "distinct_positions": 37,
+            "moving_span_ms": 4427,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": true,
+            "first_sample_tick": 30789,
+            "last_sample_tick": 43454
+          },
+          "passed": true
+        },
+        {
+          "guid": 134,
+          "created_hidden": true,
+          "enter_line": 6057,
+          "refresh_line": 6057,
+          "motion": {
+            "guid": 134,
+            "moving_samples": 36,
+            "distinct_positions": 36,
+            "moving_span_ms": 12574,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": true,
+            "first_sample_tick": 31815,
+            "last_sample_tick": 50391
+          },
+          "passed": true
+        },
+        {
+          "guid": 138,
+          "created_hidden": true,
+          "enter_line": 6109,
+          "refresh_line": 6109,
+          "motion": {
+            "guid": 138,
+            "moving_samples": 20,
+            "distinct_positions": 20,
+            "moving_span_ms": 2487,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": false,
+            "first_sample_tick": 32729,
+            "last_sample_tick": 60335
+          },
+          "passed": true
+        },
+        {
+          "guid": 142,
+          "created_hidden": true,
+          "enter_line": 6175,
+          "refresh_line": 6175,
+          "motion": {
+            "guid": 142,
+            "moving_samples": 26,
+            "distinct_positions": 26,
+            "moving_span_ms": 10595,
+            "animations": [
+              "attack1",
+              "idle",
+              "run"
+            ],
+            "moving_and_idle_observed": true,
+            "passes_motion": true,
+            "first_sample_tick": 33794,
+            "last_sample_tick": 55268
+          },
+          "passed": true
+        }
+      ]
+    },
+    "L3": {
+      "passed": true,
+      "completed_attack_loops": 122,
+      "completed_soldier_damage_batches": 233,
+      "sampled_attack_animation_guids": [
+        92,
+        94,
+        96,
+        98,
+        100,
+        102,
+        104,
+        106,
+        110,
+        112,
+        114,
+        116,
+        118,
+        120,
+        122,
+        124,
+        130,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        144
+      ],
+      "completed_soldier_deaths": [
+        {
+          "victim": 132,
+          "attacker": 142,
+          "die_line": 7117,
+          "delete_line": 7139
+        },
+        {
+          "victim": 130,
+          "attacker": 144,
+          "die_line": 7133,
+          "delete_line": 7143
+        },
+        {
+          "victim": 94,
+          "attacker": 118,
+          "die_line": 7695,
+          "delete_line": 7719
+        },
+        {
+          "victim": 92,
+          "attacker": 120,
+          "die_line": 7707,
+          "delete_line": 7723
+        },
+        {
+          "victim": 98,
+          "attacker": 96,
+          "die_line": 7771,
+          "delete_line": 7776
+        },
+        {
+          "victim": 96,
+          "attacker": 124,
+          "die_line": 7792,
+          "delete_line": 7806
+        },
+        {
+          "victim": 136,
+          "attacker": 138,
+          "die_line": 8563,
+          "delete_line": 8569
+        },
+        {
+          "victim": 106,
+          "attacker": 122,
+          "die_line": 8959,
+          "delete_line": 9006
+        },
+        {
+          "victim": 104,
+          "attacker": 124,
+          "die_line": 8967,
+          "delete_line": 9010
+        },
+        {
+          "victim": 102,
+          "attacker": 118,
+          "die_line": 8979,
+          "delete_line": 9014
+        },
+        {
+          "victim": 100,
+          "attacker": 120,
+          "die_line": 8987,
+          "delete_line": 9018
+        },
+        {
+          "victim": 138,
+          "attacker": 140,
+          "die_line": 9075,
+          "delete_line": 9085
+        },
+        {
+          "victim": 114,
+          "attacker": 116,
+          "die_line": 9832,
+          "delete_line": 9836
+        },
+        {
+          "victim": 116,
+          "attacker": 122,
+          "die_line": 9860,
+          "delete_line": 9865
+        },
+        {
+          "victim": 120,
+          "attacker": 118,
+          "die_line": 9897,
+          "delete_line": 9902
+        },
+        {
+          "victim": 110,
+          "attacker": 120,
+          "die_line": 9914,
+          "delete_line": 9918
+        },
+        {
+          "victim": 124,
+          "attacker": 122,
+          "die_line": 10963,
+          "delete_line": 10968
+        },
+        {
+          "victim": 122,
+          "attacker": 124,
+          "die_line": 10991,
+          "delete_line": 10997
+        },
+        {
+          "victim": 112,
+          "attacker": 118,
+          "die_line": 11021,
+          "delete_line": 11027
+        },
+        {
+          "victim": 118,
+          "attacker": 112,
+          "die_line": 11067,
+          "delete_line": 11074
+        }
+      ]
+    },
+    "L4": {
+      "passed": true,
+      "exact_human_last_hits": [
+        {
+          "victim": 134,
+          "unit_id": 4039,
+          "attacker": 11,
+          "killer_kind": "hero",
+          "tick": 50466,
+          "receiver_line": 8011,
+          "source_gold": 38,
+          "source_exp": 52,
+          "hero_count": 1,
+          "expected_gold": 38,
+          "receiver_gold_delta": 38,
+          "expected_exp": 52,
+          "server_exp_grant": 52,
+          "receiver_exp": 140.0,
+          "server_post_exp": 140.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.99309836532751,
+          "exact_source_reward": true
+        },
+        {
+          "victim": 142,
+          "unit_id": 4040,
+          "attacker": 11,
+          "killer_kind": "hero",
+          "tick": 55400,
+          "receiver_line": 8489,
+          "source_gold": 33,
+          "source_exp": 39,
+          "hero_count": 1,
+          "expected_gold": 33,
+          "receiver_gold_delta": 33,
+          "expected_exp": 39,
+          "server_exp_grant": 39,
+          "receiver_exp": 14.0,
+          "server_post_exp": 14.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.995233018067903,
+          "exact_source_reward": true
+        }
+      ],
+      "reward_candidates": [
+        {
+          "victim": 130,
+          "unit_id": 4039,
+          "attacker": 144,
+          "killer_kind": "soldier",
+          "tick": 43533,
+          "receiver_line": 7133,
+          "source_gold": 38,
+          "source_exp": 52,
+          "hero_count": 1,
+          "expected_gold": 24,
+          "receiver_gold_delta": 24,
+          "expected_exp": 52,
+          "server_exp_grant": 52,
+          "receiver_exp": 67.0,
+          "server_post_exp": 67.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 32.79240774746362,
+          "exact_source_reward": true
+        },
+        {
+          "victim": 134,
+          "unit_id": 4039,
+          "attacker": 11,
+          "killer_kind": "hero",
+          "tick": 50466,
+          "receiver_line": 8011,
+          "source_gold": 38,
+          "source_exp": 52,
+          "hero_count": 1,
+          "expected_gold": 38,
+          "receiver_gold_delta": 38,
+          "expected_exp": 52,
+          "server_exp_grant": 52,
+          "receiver_exp": 140.0,
+          "server_post_exp": 140.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.99309836532751,
+          "exact_source_reward": true
+        },
+        {
+          "victim": 142,
+          "unit_id": 4040,
+          "attacker": 11,
+          "killer_kind": "hero",
+          "tick": 55400,
+          "receiver_line": 8489,
+          "source_gold": 33,
+          "source_exp": 39,
+          "hero_count": 1,
+          "expected_gold": 33,
+          "receiver_gold_delta": 33,
+          "expected_exp": 39,
+          "server_exp_grant": 39,
+          "receiver_exp": 14.0,
+          "server_post_exp": 14.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.995233018067903,
+          "exact_source_reward": true
+        },
+        {
+          "victim": 138,
+          "unit_id": 4040,
+          "attacker": 140,
+          "killer_kind": "soldier",
+          "tick": 60466,
+          "receiver_line": 9075,
+          "source_gold": 33,
+          "source_exp": 39,
+          "hero_count": 1,
+          "expected_gold": 21,
+          "receiver_gold_delta": 21,
+          "expected_exp": 39,
+          "server_exp_grant": 39,
+          "receiver_exp": 68.0,
+          "server_post_exp": 68.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.991412828265357,
+          "exact_source_reward": true
+        }
+      ]
+    },
+    "L5": {
+      "passed": true,
+      "exact_nearby_nonhero_shares": [
+        {
+          "victim": 130,
+          "unit_id": 4039,
+          "attacker": 144,
+          "killer_kind": "soldier",
+          "tick": 43533,
+          "receiver_line": 7133,
+          "source_gold": 38,
+          "source_exp": 52,
+          "hero_count": 1,
+          "expected_gold": 24,
+          "receiver_gold_delta": 24,
+          "expected_exp": 52,
+          "server_exp_grant": 52,
+          "receiver_exp": 67.0,
+          "server_post_exp": 67.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 32.79240774746362,
+          "exact_source_reward": true
+        },
+        {
+          "victim": 138,
+          "unit_id": 4040,
+          "attacker": 140,
+          "killer_kind": "soldier",
+          "tick": 60466,
+          "receiver_line": 9075,
+          "source_gold": 33,
+          "source_exp": 39,
+          "hero_count": 1,
+          "expected_gold": 21,
+          "receiver_gold_delta": 21,
+          "expected_exp": 39,
+          "server_exp_grant": 39,
+          "receiver_exp": 68.0,
+          "server_post_exp": 68.0,
+          "exp_ratio": 1.0,
+          "exp_pool_bonus": 0,
+          "pool_independently_verified": true,
+          "human_distance_previous_frame": 19.991412828265357,
+          "exact_source_reward": true
+        }
+      ],
+      "fallback": "If absent, integration-tier evidence must be disclosed separately."
+    },
+    "L6": {
+      "passed": true,
+      "observer_epoch_marker_line": 113,
+      "observer_epoch_sha256": "33106217037820e592ebe8d969b4eaa4a97af454f4314351a71375c8fa82ef13",
+      "wave_start_line": 4766,
+      "scan_end_line": 17819,
+      "error_locations": [],
+      "malformed_records": [],
+      "unmatched_receiver_entries": 0,
+      "unmatched_movement_entries": 0
+    }
+  },
+  "integrity": "integrity-final-1.json",
+  "services": "service-after.json",
+  "videos": {
+    "5": {
+      "remote_file_created_by_this_run": true,
+      "capture_start_wall": 1792504536.3821554,
+      "duration": 180,
+      "video_sha256": "e5a7b9f444834de351e1b3133d7b541894a66f6cb1049f2a5c1ac931c68898b5",
+      "own_remote_video_removed_after_verified_pull": true
+    },
+    "6": {
+      "remote_file_created_by_this_run": true,
+      "capture_start_wall": 1792505054.297743,
+      "duration": 180,
+      "video_sha256": "5d8887cf7fba2cac4ee9e428294175af85a80d56bee843a78103f7989a7ca626",
+      "own_remote_video_removed_after_verified_pull": true
+    },
+    "7": {
+      "remote_file_created_by_this_run": true,
+      "capture_start_wall": 1792505726.4736476,
+      "duration": 180,
+      "video_sha256": "d3a3262ac1a3431ee1fb7279b0a2f937a372bb661a48ee7f2eda051e6c586060",
+      "own_remote_video_removed_after_verified_pull": true
+    }
+  },
+  "visual_review": {
+    "reviewer": "Implementing agent; independent Opus review pending",
+    "method": "Viewed actual client screenshots and ffmpeg-extracted video contact sheets; model samples supply per-unit motion counts.",
+    "spawn": "Attempt 6: own mid-lane soldiers emerge individually and walk past the original base/tower, followed by genuine rocker movement.",
+    "combat": "Attempt 7: blue/red soldiers at mid, ranged shots, falling HP, death disappearance and visible +24; genuine normal attacks after source 45 seconds.",
+    "observations_private": [
+      "private/live/attempt-6/spawn-contact.png",
+      "private/live/attempt-7/video-contact.png",
+      "private/live/attempt-7/combat-contact.png"
+    ],
+    "limitations": "Performance notice covered upper-left until dismissed; combat remained visible. Not every video frame manually inspected."
+  },
+  "optional_live": {
+    "tower_attacking_soldiers": true,
+    "tower_guid": 38,
+    "completed_tower_damage_batches": 7,
+    "final_deaths_by_kind": {
+      "soldier": 20,
+      "hero": 2,
+      "tower": 2
+    },
+    "soldiers_attacking_human": "Integration tier only; no positive live HP-loss observation.",
+    "mid_lane": "Live receiver/model motion and engagement; home spawn video in additional run."
+  },
+  "tooling_correction": "Initial attempt-7 L1 compared simulation clocks and failed. Independent epoch brackets bound actual log receipt against source emission within unchanged 67 ms limit. No clock adjusted; diagnostic preserved.",
+  "no_stage_commit_push": true,
+  "no_database_reset": true,
+  "native_and_gameplay_sessions_restored": 9
+}
