@@ -1,0 +1,119 @@
+{
+  "items": {
+    "1001": {
+      "cost": 235,
+      "sell_ratio": 0.6,
+      "type": 1,
+      "sub_items": [],
+      "attrs": [
+        {
+          "id": 1001,
+          "name": "atk_damage",
+          "field": "val",
+          "value": 20.0
+        }
+      ]
+    },
+    "1004": {
+      "cost": 865,
+      "sell_ratio": 0.6,
+      "type": 1,
+      "sub_items": [
+        1001
+      ],
+      "attrs": [
+        {
+          "id": 1001,
+          "name": "atk_damage",
+          "field": "val",
+          "value": 80.0
+        }
+      ]
+    },
+    "1011": {
+      "cost": 800,
+      "sell_ratio": 0.6,
+      "type": 1,
+      "sub_items": [
+        1001,
+        1029
+      ],
+      "attrs": [
+        {
+          "id": 1001,
+          "name": "atk_damage",
+          "field": "val",
+          "value": 35.0
+        },
+        {
+          "id": 1003,
+          "name": "max_health",
+          "field": "val",
+          "value": 400.0
+        }
+      ]
+    },
+    "1027": {
+      "cost": 180,
+      "sell_ratio": 0.6,
+      "type": 3,
+      "sub_items": [],
+      "attrs": [
+        {
+          "id": 1009,
+          "name": "phy_armor",
+          "field": "val",
+          "value": 45.0
+        }
+      ]
+    },
+    "1029": {
+      "cost": 300,
+      "sell_ratio": 0.6,
+      "type": 3,
+      "sub_items": [],
+      "attrs": [
+        {
+          "id": 1003,
+          "name": "max_health",
+          "field": "val",
+          "value": 300.0
+        }
+      ]
+    },
+    "1030": {
+      "cost": 760,
+      "sell_ratio": 0.6,
+      "type": 3,
+      "sub_items": [
+        1029
+      ],
+      "attrs": [
+        {
+          "id": 1003,
+          "name": "max_health",
+          "field": "val",
+          "value": 760.0
+        }
+      ]
+    },
+    "1031": {
+      "cost": 480,
+      "sell_ratio": 0.6,
+      "type": 3,
+      "sub_items": [
+        1027
+      ],
+      "attrs": [
+        {
+          "id": 1009,
+          "name": "phy_armor",
+          "field": "val",
+          "value": 120.0
+        }
+      ]
+    }
+  },
+  "slots": 6,
+  "active_blob_sha256": "06e46222dd9b934866eb43294db1844dbf6654104f792ec4dfb5d3eaf55d8659"
+}

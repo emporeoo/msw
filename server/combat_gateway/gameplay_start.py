@@ -175,6 +175,8 @@ class GameplayStart:
             from .attack_input import receive
             request = receive(frame, self.movement, combat)
         if request is None and self.movement is not None:
+            request = combat.equipment.receive(frame, self.movement)
+        if request is None and self.movement is not None:
             # S6: steering intent is match state, so apply it under the match lock.
             with (combat.lock if combat is not None else nullcontext()):
                 if combat is not None and combat.heroes[self.movement.unit_guid].is_dead:

@@ -69,7 +69,7 @@ def build_result(context, tick, failed_faction, start_seconds):
             g=hero.total_gold, md=hero.damage_made, ksc=hero.kill_soldier_cnt,
             win=faction != failed_faction, is_win=faction != failed_faction,
             slot=actor.position - 1, hs=member.get(14, 0),
-            equipments=[], summoner_spells=deepcopy(STARTUP_DATA['unit_templates'][str(hero.unit_id)]['summoner_spells']),
+            equipments=combat.equipment.result_slots(hero.guid), summoner_spells=deepcopy(STARTUP_DATA['unit_templates'][str(hero.unit_id)]['summoner_spells']),
             hero_achievement={},
             kda=0.0, score=2.2, gpm=int(hero.total_gold / minutes))
         # With no hero kills/assists/resources, CalcHeroScore reaches its 2.2 floor.

@@ -1,12 +1,9 @@
 """Source-derived per-hero attribute mods and level growth (Phase 7G-2B).
 
-The model mirrors the recovered client's ``ModComplexType`` for the only fields
-this milestone can change: ``org`` and ``pct``. ``val``, ``pctr``, ``min``,
-``max``, ``pct_extra`` and ``ratio`` are never touched by ``HeroUnitProto.lv``
-growth or by the supported salary/level-up path, so the effective value is the
-source ``UpdateResult`` expression with those terms absent:
+The model mirrors ``ModComplexType`` for level growth and flat equipment stats.
+Unsupported modifier branches remain absent:
 
-    org * (1 + pct)
+    (org + val) * (1 + pct)
 
 Level growth adds ``c * (0.7025 + 0.0175 * (2 * level - 3))`` to ``org`` for a
 plain attribute key and to ``pct`` for a ``_pct`` key, exactly as
@@ -17,7 +14,7 @@ from dataclasses import dataclass
 LEVEL_GROWTH_OFFSET = 0.7025
 LEVEL_GROWTH_SLOPE = 0.0175
 
-FIELDS = ('org', 'pct')
+FIELDS = ('org', 'pct', 'val')
 
 
 def growth_factor(level):
@@ -41,12 +38,13 @@ class AttrMod:
     """One attribute's supported ``ModComplexType`` fields."""
     org: float = 0.0
     pct: float = 0.0
+    val: float = 0.0
 
     @property
     def result(self):
         if self.pct:
-            return (self.org + 0.0) * (1 + self.pct)
-        return self.org + 0.0
+            return (self.org + self.val) * (1 + self.pct)
+        return self.org + self.val
 
     def add(self, field_name, value):
         if field_name not in FIELDS:

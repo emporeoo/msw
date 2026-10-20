@@ -1,5 +1,30 @@
 # Bounded combat startup, movement, melee attack and structures
 
+## EQ-1: bounded equipment candidate
+
+Online 496/497 now support exactly 1001,1004,1011,1027,1029,1030,1031. Buy,
+composition and sell use six match-local slots, authoritative gold, flat attack/armor/HP,
+the existing match lock/journal and modifier flush. Other items fail closed. Dead heroes
+may buy/sell as in recovered source; OVER/teardown refuses mutations. No SQL, bots,
+passives, actives, hall inventory or reconnect support is added.
+
+265 carries inventory/gold; 261 supplies stats. Equipment HP changes send an immediate
+255 with explicit True before 265. The historical economy 255 contract remains unchanged.
+Final results copy six slots for units that transacted; untouched units retain historical
+empty [] results. Original-client staged proof covers 1001 -> 1004 -> sell, two real
+193-damage hits, 1029 HP receivers and its results icon. See the
+[EQ-1 report](../../analysis/phase-eq1-equipment-core/REPORT.md) and
+[review entry point](../../analysis/phase-eq1-equipment-core/REVIEW_PACKAGE.md).
+
+Current full runner, with retained PostgreSQL running:
+
+```powershell
+.\.venv\Scripts\python.exe analysis/phase-eq1-equipment-core/run_tests.py review-new-label
+```
+
+Use a fresh label. Older commands below are historical; the new runner preserves all
+fourteen already approved successor slots and adds no historical replacements.
+
 ## Phase 7I-2: protection, wells and base victory (reviewed and corrected candidate)
 
 Ordinary single/paired world startup enables the source placement graph. Same-lane
@@ -22,7 +47,7 @@ balance, result-statistics parity and native trigger/flight/sight boundaries rem
 See [report](../../analysis/phase7i2-structure-victory/REPORT.md) and
 [limits](../../analysis/phase7i2-structure-victory/unresolved.md).
 
-Current full runner, with the retained PostgreSQL cluster running:
+Historical 7I-2 runner, superseded by EQ-1 above:
 
 ```powershell
 .\.venv\Scripts\python.exe analysis/phase7i2-structure-victory/run_tests.py review-new-label

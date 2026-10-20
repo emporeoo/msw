@@ -1,0 +1,209 @@
+{
+  "phase": "EQ-1",
+  "verdict": "PASS",
+  "evidence_tier": "CONFIRMED original-client staged online mechanism",
+  "early_496": "capture-before-production.json; actual bound actor 1 / unit 11 confirmed",
+  "incoming": [
+    {
+      "method": 7,
+      "opcode": 496,
+      "unit_ext": 43,
+      "unit_guid": 11,
+      "argument": 1001,
+      "frame_sha256": "c17138888fb68b6f5cc80f1e10360a71888a4ddc5c38bed23e3b15662d65a360"
+    },
+    {
+      "method": 7,
+      "opcode": 496,
+      "unit_ext": 43,
+      "unit_guid": 11,
+      "argument": 1004,
+      "frame_sha256": "27f12cd564c7f63fed7b3955c30e382b203b479f9d92119cd38274d0d85ac276"
+    },
+    {
+      "method": 7,
+      "opcode": 497,
+      "unit_ext": 43,
+      "unit_guid": 11,
+      "argument": 0,
+      "frame_sha256": "fef3ddb24e136ca9707f96e714400b1a2eaa40d02f06fb910ff1aa7f573c8750"
+    },
+    {
+      "method": 7,
+      "opcode": 496,
+      "unit_ext": 43,
+      "unit_guid": 11,
+      "argument": 1029,
+      "frame_sha256": "43576a9537210631525f115bb3c35335e85f5a83b59bdc85a2750627c33df4fe"
+    }
+  ],
+  "original_receiver_completed": {
+    "245": 62,
+    "255": 81,
+    "261": 12,
+    "265": 4,
+    "252": 2,
+    "230": 1
+  },
+  "python_tracebacks": 0,
+  "observer_errors": 0,
+  "changes": [
+    {
+      "item": 1001,
+      "level": 2,
+      "gold_notice": 951,
+      "attack_before_261": 106.48,
+      "attack_after_261": 126.48,
+      "max_hp_before_261": 2322.88,
+      "max_hp_after_261": 2322.88,
+      "health_after_261": 2322.88,
+      "slots": [
+        1001,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "item": 1004,
+      "level": 3,
+      "gold_notice": 582,
+      "attack_before_261": 133.275,
+      "attack_after_261": 193.275,
+      "max_hp_before_261": 2514.65,
+      "max_hp_after_261": 2514.65,
+      "health_after_261": 2514.65,
+      "slots": [
+        1004,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "item": 0,
+      "level": 6,
+      "gold_notice": 2104.0,
+      "attack_before_261": 215.55,
+      "attack_after_261": 135.55,
+      "max_hp_before_261": 3143.3,
+      "max_hp_after_261": 3143.3,
+      "health_after_261": 3143.3,
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "item": 1029,
+      "level": 8,
+      "gold_notice": 2596,
+      "attack_before_261": 151.975,
+      "attack_after_261": 151.975,
+      "max_hp_before_261": 3606.85,
+      "max_hp_after_261": 3906.85,
+      "health_after_261": 3906.85,
+      "slots": [
+        1029,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "equipment_hp_notice": {
+    "opcode": 255,
+    "explicit_play_anim": true,
+    "order": [
+      255,
+      265,
+      261
+    ]
+  },
+  "real_melee": {
+    "caster_level": 3,
+    "base_attack": 113.275,
+    "equipment_attack": 80,
+    "effective_attack": 193.275,
+    "hit_damage": [
+      193,
+      193
+    ],
+    "target_hp": [
+      1226,
+      1033,
+      840
+    ],
+    "original_client_input": true,
+    "injected_damage": false
+  },
+  "results": {
+    "original_230_completed": true,
+    "equipments": [
+      1029,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "score": 2.200000047683716,
+    "reason": 5,
+    "real_ui_surrender": true,
+    "icon_visually_verified": true,
+    "hall_allocation_released": true
+  },
+  "staging": {
+    "test_only_positions": true,
+    "test_only_hp": false,
+    "test_only_initial_gold": 1000,
+    "stationary_target": 4039,
+    "prerequisite_deaths_staged": [],
+    "target_hp_set_to_one_before_actual_melee_hit": [],
+    "ally_12_initial_half_health": false,
+    "enemy_16_initial_friendly_well_position": false,
+    "attack_input_injected": false,
+    "victory_helper_called": false,
+    "production_damage_amount_modified": false
+  },
+  "restoration": {
+    "attempts": 3,
+    "documents_each": 113,
+    "all_identical": true,
+    "retained_guest_unchanged": true
+  },
+  "limitations": [
+    "Only 1001/1004/1029 live; other four items integration-tier.",
+    "No two-client live run; paired gateways and opposing-faction cursors are integration-tier.",
+    "Partial-health proportional scaling is integration-tier; live HP purchase was at full health.",
+    "Live hero levels advanced naturally; level-1 120/180 is integration-tier.",
+    "Application replay intent is indistinguishable from legitimate repeated buys without a transaction ID.",
+    "No original dedicated-server parity claim."
+  ],
+  "private_evidence_sha256": {
+    "events.jsonl": "8b441115dd5deeff9a2b2adaf38665dc9f0dc50a5e3d4c92a9d24982b5c66ab4",
+    "runtime-final.txt": "872bd732bf37d3d7571e969fcbe4ea952907a847945f113d93f483776e8c050b",
+    "equipment-states.jsonl": "4b3c7daa69ba89d3d4b11e3917172206dfe3ee2178164e59832c33b03dd2f72b"
+  },
+  "screenshot_sha256": {
+    "saber-bought.png": "5b1fdcaf526da4ef4c8a3289e0c7381f79c6076e857c35dfefdc93bde01fa0dd",
+    "ebony-bought.png": "4c39d268342dca5f04f2329e31b1371aebc8c5a0856fb0185f444e0f43c32b9f",
+    "equipped-hit.png": "0af69afdfcde53434fdffe32a91849e5045ff857332eecd3ecd4de452a73ef50",
+    "sell-detail.png": "cb269bddff3ad870c4038dbec1039ce6a7ada60f8e3e4c4b435a07f2af990ce7",
+    "ebony-sold.png": "3274e34e4a9338129f6753a4df230544fb45e287bee156d386298fd15667b619",
+    "hp-bought.png": "167ab32376566aaf36479ab4468080e99eeacb917d596bf13b16e9b7a826c491",
+    "result-with-equipment.png": "c3e7534adc91b35562ada34c2132352537dd4262aabdaf1924990f3655a8c2bb",
+    "result-equipment-table.png": "62e587980607a1ec97dfa1c671b5aab2d64a1b048ee1d9baf5e4bd824199d604",
+    "hall-final.png": "6452cea6c5d7493b1e79e63b31708e1c31bc9cd4d79f2946ed838884699c3656"
+  }
+}

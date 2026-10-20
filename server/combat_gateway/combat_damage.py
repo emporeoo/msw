@@ -292,6 +292,8 @@ class CombatDamage:
         self.reborn_frames = 0
         # Phase 7I-1: tower combat shares this lock, journal and GUID allocator.
         self.towers = None
+        from .equipment import Equipment
+        self.equipment = Equipment(self)
 
     def _open(self):
         if self.closed:
@@ -1193,6 +1195,7 @@ class CombatDamage:
     def close(self):
         with self.lock:
             self.closed = True
+            self.equipment.close()
             if self.runtime is not None:
                 self.runtime.close()
             if self.towers is not None and not self.towers.closed:

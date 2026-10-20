@@ -1,102 +1,87 @@
 # MSW revival analysis handoff
 
-Updated: 2026-10-19. Workspace: `D:\projects\superwar`.
+Updated: 2026-10-20. Workspace: `D:\projects\superwar`.
 Rules: [CLAUDE.md](CLAUDE.md). Milestones: [ROADMAP.md](ROADMAP.md).
 
 ## Current state
 
-**Phase 7I-2 is independently reviewed, with the owner-authorized F1/F2 correction
-applied; it awaits owner acceptance.**
+**EQ-1 equipment core: independent Opus review SOUND WITH EXPLICIT DEFERRALS; ready
+for owner acceptance as a bounded milestone. No code, pin or golden change was needed.**
+Review rerun: 814/813/N1 (`tests-opus-independent-review-1.json`), pins v3 unchanged.
+[Final review](analysis/phase-eq1-equipment-core/FINAL_REVIEW.md).
 
-- Final review: [SOUND](analysis/phase7i2-structure-victory/FINAL_REVIEW.md) as a bounded
-  mechanism milestone.
-- 7I-1 was explicitly owner-accepted in this chat and is committed at
-  `3b47b2a0936a527c448855bd562278973ee9361b`, branch main.
-- The 7I-2 candidate is unstaged and uncommitted. No commit, push or later phase was
-  authorized or performed.
+Entry was clean main at `85d3942f81d40b368d89e82aa9fdc680f12de4dd`. 7I-2 is committed
+by the owner at `b5602c1`, followed by P4 repair at `85d3942`. Earlier uncommitted-state
+prose was stale. EQ-1 remains unstaged/uncommitted; this task performed no Git writes.
 
-The candidate adds source-derived structure protection/unlocks, well attacks/healing,
-base damage/regeneration and KILL_BASE through the existing match runtime and results
-path. Spell 10016 is confirmed: permanent .2 faction-1 building damage reduction.
-One dead same-lane tier-3 tower unlocks its base; all three lanes are not required.
+Exactly 1001,1004,1011,1027,1029,1030,1031 support buy/compose/sell, six slots,
+authoritative gold/attack/armor/HP and final result equipment through the existing match
+lock, runtime, model and journal. Unsupported equipment fails closed. Dead purchases
+follow source; OVER/teardown refuses mutations. No SQL, passives, actives, bots or hall
+inventory was added. Master Phase 7 M1-M9 is unchanged.
 
-The correction does two things
-([addendum](analysis/phase7i2-structure-victory/SCOPING_ADDENDUM_v1.md)):
+CONFIRMED original-client staged online proof:
 
-- It protects the 12 BUILDING_FLAG pedestals that have a predecessor.
-- It sends the protection buff's 661/662 notices.
+- Authentic 496 before production edits; real 1001 -> 1004 -> sell/497, plus 1029.
+- 265/261 stat separation and 255/265/261 HP order; zero Python receiver exceptions.
+- Two real 193-damage melee hits at level 3: base attack 113.275 plus item attack 80.
+- Real surrender/results show Bloodstone in its slot; LeaveCombatGame releases the
+  allocation and returns to the hall team UI. Score remains 2.2.
 
-Full suite: **795 run / 794 successful / N1 sole expected failure**, real PostgreSQL, no
-exclusions ([record](analysis/phase7i2-structure-victory/tests-correction-final.json)).
+Initial position/gold and one stationary full-HP 4039 target are explicitly staged.
+Levels advance naturally. Four other items, partial-health scaling, dead purchases and
+paired gateway delivery remain integration-tier. No dedicated-server parity claim.
 
-- Active pins: v7. All 1,700 historical analysis/test paths are unchanged.
-- The nine owner-authorized 7I-2 slots now run the v2 successor bodies, and the five
-  7H-2 slots are unchanged.
-- The current-world seal is v2; v1 is preserved.
-- The old stream seal reproduces only under explicitly disclosed component isolation.
+Entry baseline: 795/794/N1. Development-2: 812/811/N1, pins v1. All 1,825 historical
+analysis/test/tool paths unchanged. Final pins v3 include 19 new tests and five unfiltered
+equipment goldens. All fifteen 7I-2 v2 scenarios and inherited component seals reproduce
+unchanged. No new historical supersession or exclusion was authorized.
 
-CONFIRMED original-client staged proof: real client attacks killed 24 -> 25 -> 26 ->
-base 34, original protection/462/230 receivers completed, WIN and results rendered,
-hall return and a fresh entered allocation worked on one gateway. Well attack/heal
-receivers passed. A protected tower refused client selection. HP 1 was staged immediately
-before actual objective hits; no prerequisite deaths or victory outcome were injected.
-Natural full-health match balance and skeletal result-statistics parity are unproved.
+Final full suite: **814 run / 813 successful / N1 sole expected failure**, real
+PostgreSQL, zero failures/errors/skips/exclusions/unexpected successes. Record:
+`analysis/phase-eq1-equipment-core/tests-final-2.json`.
 
-The correction live run (`correction-1`) confirmed:
-
-- the original receivers completed all 669/661;
-- the client `buff_info_dict` and immunity state were correct;
-- the unlock order 670/662 for tower 25 and pedestal 49 on tower 24's death.
-
-F3 (no default immunities on the client) stays excluded and carried.
-
-[Report](analysis/phase7i2-structure-victory/REPORT.md),
-[final review](analysis/phase7i2-structure-victory/FINAL_REVIEW.md),
-[live proof](analysis/phase7i2-structure-victory/live-proof.json),
-[correction live proof](analysis/phase7i2-structure-victory/live-proof-correction-1.json),
-[limits](analysis/phase7i2-structure-victory/unresolved.md).
+[Report](analysis/phase-eq1-equipment-core/REPORT.md),
+[review entry point](analysis/phase-eq1-equipment-core/REVIEW_PACKAGE.md),
+[frozen scope](analysis/phase-eq1-equipment-core/SCOPING.md),
+[live proof](analysis/phase-eq1-equipment-core/live-proof.json),
+[limits](analysis/phase-eq1-equipment-core/unresolved.md).
 
 ## Next action
 
-Owner acceptance decision on the corrected 7I-2 candidate. Then the owner performs any Git
-staging, commit or push. Do not start 7J. Unrelated untracked `analysis/research/` is
-outside this candidate.
+Owner decision: accept EQ-1 as bounded milestone; separately decide M10. Review
+deferrals R1 (untouched results []) and R2 (literal HP expression) are EQ-2 notes.
+No EQ-2, 7J or 7K. Owner alone stages/commits/pushes. Protected historical contract
+changes require an exact proposal and explicit owner approval.
 
 ## Retained environment and operations
 
-- Exact ARM64 image: `63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f`.
-  No new native probe was needed. Headless read-only arm64-final only; interactive
-  Ghidra is ARMv7. Client native is a stand-in, not original dedicated-server evidence.
+- ARM64: `63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f`.
+  No native probe required/rerun. Read-only headless arm64-final only; interactive
+  Ghidra is ARMv7. Client native is a stand-in, never dedicated-server evidence.
 - MuMu primary `adb connect 127.0.0.1:16384`, secondary `16416`.
-  - All nine attempts and the correction run restored everything byte-identically: 113
-    document hashes, config, packages and NPK checks.
-  - The retained guest is unchanged, the overlay is removed and the app is stopped.
-  - Raw evidence is ignored/private.
-- PostgreSQL was running at entry and is left healthy/running: **2 accounts / 2 players**,
-  schema/migrations and full retained row fingerprints unchanged. No reset or SQL
-  settlement. Test gateway stopped; combat ports are no longer held by this task.
-- Latest full runner, using a fresh label and real retained PostgreSQL:
-  `.venv\Scripts\python.exe analysis/phase7i2-structure-victory/run_tests.py <fresh-label>`.
-  Never run an older phase runner against this candidate.
-- The original venv interpreter repair remains in place. See
-  [dependencies](analysis/phase7g2b-economy-leveling/closure/DEPENDENCIES.md),
-  [database operations](server/persistence/README.md),
-  [combat operations](server/combat_gateway/README.md),
-  [hall operations](server/dev_gateway/README.md) and
-  [device overlays](dev-overrides/README.md).
+- All three attempts restored 113 documents each, configs, packages and NPKs identically.
+  Retained guest unchanged; app stopped; overlays removed. Raw evidence ignored/private.
+  Local gateway stopped; combat ports released.
+- PostgreSQL was stopped at entry, started without reset and is stopped again with data
+  retained. Final fingerprints: 2 accounts / 2 players plus migrations unchanged.
+- Latest full runner, with retained PostgreSQL running and a fresh label:
+  `.venv\Scripts\python.exe analysis/phase-eq1-equipment-core/run_tests.py <fresh-label>`.
+  Never run an older phase runner for this candidate.
+- Original venv repair retained. Operations: [database](server/persistence/README.md),
+  [combat](server/combat_gateway/README.md), [hall](server/dev_gateway/README.md),
+  [overlays](dev-overrides/README.md).
 
 ## Carried gates
 
-- N1 intro-disconnect expected failure; F2 WAN backpressure; F4 simultaneous selection.
-- UDP/KCP loss/reorder/redundancy, reconnect/state reconstruction and external
-  SendGameLoaded parity. Movement remains TCP.
-- D1-D3 trace reset/push-out/target-bound movement, door-68 OBB parity and fresh
-  dynamic registry ownership before authentic collision mutation.
-- INFERRED bullet flight, sight, polled native triggers and building-assist boundary.
-- Accurate result KDA/objective statistics, tower level-up over time, natural full-health
-  structure chains, arbitrary geometry/effects, full fog/AOI and concurrent production matches.
-- 7H-2 dedicated live chase-cancellation check and source 200 ms rocker early-clear nuance.
-- Stock capture boundary remains 180 s; only phase-local observation windows changed.
-- 7G-2B F1 cooldown UI rescale omission remains owner-accepted to 7K.
-
-Detailed qualifications and evidence tiers belong in the phase report and unresolved file.
+- N1, F2 WAN, F4; UDP/KCP, reconnect and external SendGameLoaded parity. Movement is TCP.
+- D1-D3/door-68 OBB/fresh registry; inferred bullet/sight/trigger/building-assist edges.
+- Natural full-health structure balance, accurate result statistics, tower level-up over
+  time, arbitrary effects, full fog/AOI and concurrent production matches.
+- 7H-2 live chase cancellation and 200 ms rocker nuance; stock capture boundary 180 s;
+  7G-2B cooldown UI limitation to 7K.
+- 7I-2 F3/default immunities; old economy 255 trailing-default discrepancy; 7G-1 score/P4
+  erratum. New equipment-only 255 explicitly includes True.
+- EQ-1 cannot identify replay intent in identical 496 messages without an ID. Valid
+  duplicate buys remain allowed. Broader equipment and other limits are in unresolved.
+  Phase 8 progression/settlement remains separate.
