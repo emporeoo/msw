@@ -871,3 +871,21 @@ chase, sight eligibility, trigger edges and core missile travel retain explicit
 INFERRED bounds. It does not claim original dedicated-server parity. Wave 2 and
 later, crowding and computer-hero AI remain outside this switch. See
 [7J-1 evidence](../../analysis/phase7j1-first-wave/REPORT.md).
+
+## Continuous waves (7J-2)
+
+Add `--waves --wave-schedule continuous` with `--stage move` and verified mapper
+assets to run the source 30-second schedule on all lanes. Continuous mode includes
+per-wave levels, stats and rewards, speed scaling, siege soldiers from wave 10,
+and lane-specific super soldiers after the enemy tier-3 tower dies. It compacts
+fully drained event journals using absolute consumer cursors, and only once every
+human lane has bound, so a late paired peer still replays from the start. Evidence output may
+use a fresh directory inside `analysis/phase7j2-continuous-waves/private/`.
+
+The equivalent API is `CombatDamage(..., waves_enabled=True,
+wave_schedule='continuous')` or `combat.enable_waves(schedule='continuous')`
+before the match advances. `--waves` alone retains the accepted single first wave;
+waves remain off by default. The production combat capture window remains 180 seconds.
+The phase-local live driver extends its own window for evidence. Tower level-up,
+crowding, full native sight/pathfinding and computer-hero AI remain carried limits.
+See [7J-2 evidence](../../analysis/phase7j2-continuous-waves/REPORT.md).

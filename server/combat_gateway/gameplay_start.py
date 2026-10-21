@@ -130,6 +130,7 @@ class GameplayStart:
                 self.movement, self.faction, intro_layers=self.intro_layers,
                 fountain=self.fountain, wall_origin=self._wall_start_ms,
                 assets=self.mapper_assets)
+            self.journal_cursor = runtime.journal_base
 
     def update(self, session, hall, now_ms):
         self.check_owner(session, hall)

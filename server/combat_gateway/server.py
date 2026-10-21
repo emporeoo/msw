@@ -25,7 +25,11 @@ def main():
     cli.add_argument('--observation', type=float, default=900)
     cli.add_argument('--mapper-assets', type=Path)
     cli.add_argument('--waves', action='store_true', help='enable the source first wave (24 soldiers, one pass)')
+    cli.add_argument('--wave-schedule', choices=('first', 'continuous'), default='first',
+                     help='continuous requires --waves; first preserves the accepted one-pass schedule')
     args = cli.parse_args()
+    if args.wave_schedule == 'continuous' and not args.waves:
+        cli.error('--wave-schedule continuous requires --waves')
     address = ipaddress.IPv4Address(args.bind)
     if not address.is_private:
         cli.error('bind must be private LAN or loopback')
@@ -34,7 +38,7 @@ def main():
         cli.error('invalid ports or bounded observation duration')
     out = args.out.resolve()
     roots = [ROOT / ('analysis/' + phase + '/private') for phase in
-             ('phase7j1-first-wave', 'phase7b-combat-login', 'phase7c1-battle-bootstrap', 'phase7c2-hero-select', 'phase7c3-hero-confirm', 'phase7c4-loading-boundary', 'phase7c5-map-init-boundary', 'phase7c6-startup-map-init', 'phase7c7-pre228-startup', 'phase7c8-sync', 'phase7c9-collision-replication')]
+             ('phase7j2-continuous-waves', 'phase7j1-first-wave', 'phase7b-combat-login', 'phase7c1-battle-bootstrap', 'phase7c2-hero-select', 'phase7c3-hero-confirm', 'phase7c4-loading-boundary', 'phase7c5-map-init-boundary', 'phase7c6-startup-map-init', 'phase7c7-pre228-startup', 'phase7c8-sync', 'phase7c9-collision-replication')]
     if not any(out.is_relative_to(private) and out != private for private in roots):
         cli.error('out must be a new directory inside Phase 7B or 7C private evidence')
     if args.stage == 'move' and args.mapper_assets is None:
@@ -47,6 +51,7 @@ def main():
     bridge = GuestBridge(args.project_guest_device)
     def factory(hall, emit, save):
         hall.waves_enabled = args.waves
+        hall.wave_schedule = args.wave_schedule
         return CombatGateway(str(address), args.combat_port, hall, emit, save, args.stage, assets)
     return hall_server.run(str(address), args.port, out, args.duration, args.observation, 'live-client',
         account_avatar=True, become_player=True, hall_bootstrap=True,

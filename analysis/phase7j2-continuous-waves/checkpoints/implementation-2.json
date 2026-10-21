@@ -1,0 +1,29 @@
+{
+  "status": "FINAL_LIVE_VALIDATION",
+  "tests": {
+    "run": 976,
+    "successful": 975,
+    "expected_failure": "N1",
+    "record": "tests-final-2.json"
+  },
+  "performance": {
+    "passed": true,
+    "record": "performance-final-v2.json"
+  },
+  "first_wave_v3_byte_identical": true,
+  "production_frozen": true,
+  "attempt1_restored": true,
+  "attempt2": {
+    "first_generation_over_tick": 393200,
+    "level1_last_hit": {
+      "gold": 39,
+      "exp": 57,
+      "tick": 66800
+    },
+    "special_models_visually_reviewed": true,
+    "second_generation_unstaged": true,
+    "observer_between_match_error": "sample referenced unloaded visual_env; guard repaired for next fresh session",
+    "live_health_gate_passed": false
+  },
+  "next": "Finish genuine surrender at428s, requeue, restore, then verify repaired observer in fresh session."
+}

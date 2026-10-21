@@ -221,7 +221,7 @@ class ActionContext:
 
 
 class CombatDamage:
-    def __init__(self, heroes, human_guids, guids, *, waves_enabled=False):
+    def __init__(self, heroes, human_guids, guids, *, waves_enabled=False, wave_schedule='first'):
         from .basic_attack import BasicAttack, DATA as ATTACK
         from .static_world import DATA as STARTUP
         self.lock = RLock()
@@ -264,6 +264,8 @@ class CombatDamage:
         self.mapper_units = {}
         self.contexts = {}
         self.events = []
+        self.event_base = 0
+        self.event_consumers = {}
         self.event_factions = {}
         self.event_recipients = {}
         self.scheduled = []
@@ -299,10 +301,14 @@ class CombatDamage:
         self.waves = None
         self.wave_units = {}
         if waves_enabled:
-            self.enable_waves()
+            self.enable_waves(schedule=wave_schedule)
+        elif wave_schedule != 'first':
+            raise UnsupportedCombat('continuous schedule requires waves')
 
-    def enable_waves(self):
+    def enable_waves(self, *, schedule='first'):
         if self.waves is not None:
+            if self.waves.schedule != schedule:
+                raise UnsupportedCombat('wave schedule already selected')
             return
         if self.tick or self.closed:
             raise UnsupportedCombat('waves must be enabled at match construction')
@@ -313,7 +319,9 @@ class CombatDamage:
         self.wave_sight = WaveSight(self)
         self.soldier_combat = SoldierCombat(self)
         self.soldier_ai = SoldierAI(self, self.soldier_combat)
-        self.waves = WaveSpawn(self, max_waves=1)
+        self.waves = WaveSpawn(self, max_waves=1, schedule=schedule)
+        if self.waves.scheduler is not None and self.towers is not None:
+            self.towers.buildings.building_die_subscribers.append(self.waves.scheduler.on_building_die)
 
     def wave_visible(self, faction, unit):
         return self.waves is not None and self.wave_sight.visible(faction, unit)
@@ -343,6 +351,8 @@ class CombatDamage:
             if self.towers._pre_die_list(victim.guid):
                 return dict(applied=False, reason='protected building')
             base *= self.towers.damage_reduce(victim.guid, self.tick)
+        if self.waves.scheduler is not None and victim.unit_type != 1:
+            base *= getattr(attacker, 'enhance_ratio', 1.0)
         amount = max(int(max(base, 1) * (1 - calc_victim_resist(victim.armor, 1.0))), 1)
         if isinstance(victim, HeroState) and amount >= victim.health:
             self._tower_death_state(victim)
@@ -1222,6 +1232,8 @@ class CombatDamage:
                 self.events.append(('NotifyDelUnit', notify_frame(unit_ref(guid), OP_DEL)))
                 self.units.pop(guid, None)
                 self.wave_units.pop(guid, None)
+                if self.continuous_waves and self.towers is not None:
+                    self.towers.buildings.combat_attackers.pop(guid, None)
             work, self.scheduled = self.scheduled, []
             for due, event_id, context, victim, base, options in sorted(work, key=lambda row: row[0]):
                 if due > now:
@@ -1238,6 +1250,8 @@ class CombatDamage:
             # ``UpdateFrame_Buildings`` runs before the damage flush, so a tower hit in this
             # frame is replicated by this frame's 252/253 exactly like any other damage.
             if self.waves is not None:
+                if self.waves.scheduler is not None:
+                    self.waves.scheduler.advance_passives(now)
                 self.soldier_combat.advance_bullets(now)
                 if self.towers is not None:
                     self.towers.advance_bullets(now)
@@ -1264,16 +1278,78 @@ class CombatDamage:
             self._drain_deaths()
             if self.waves is not None:
                 self.soldier_combat.damage_contexts.clear()
+            self._trim_diagnostics()
 
-    def frames_since(self, cursor, faction=None):
+    @property
+    def continuous_waves(self):
+        return self.waves is not None and getattr(self.waves, 'schedule', None) == 'continuous'
+
+    def register_event_consumer(self, consumer, cursor=None):
         with self.lock:
-            if type(cursor) is not int or not 0 <= cursor <= len(self.events):
-                raise UnsupportedCombat('invalid combat event cursor')
-            return len(self.events), [event for index, event in enumerate(self.events[cursor:], cursor)
-                                     if index not in self.event_recipients
-                                     and (faction is None or self.event_factions.get(index) in (None, faction))]
+            cursor = self.event_base if cursor is None else cursor
+            self._check_event_cursor(cursor)
+            self.event_consumers.setdefault(consumer, cursor)
+            return self.event_consumers[consumer]
 
-    def events_since(self, cursor):
+    def unregister_event_consumer(self, consumer):
+        with self.lock:
+            self.event_consumers.pop(consumer, None)
+            self._compact_events()
+
+    def _check_event_cursor(self, cursor):
+        if type(cursor) is not int or not self.event_base <= cursor <= self.event_base + len(self.events):
+            raise UnsupportedCombat('invalid combat event cursor')
+
+    def _compact_events(self):
+        if not self.continuous_waves:
+            return
+        through = min(self.event_consumers.values(), default=self.event_base + len(self.events))
+        count = through - self.event_base
+        if count <= 0:
+            return
+        del self.events[:count]
+        # Producers attach scope to the next local list index before appending.
+        for scopes in (self.event_factions, self.event_recipients):
+            retained = {index - count: value for index, value in scopes.items() if index >= count}
+            scopes.clear()
+            scopes.update(retained)
+        self.event_base = through
+
+    def _trim_diagnostics(self):
+        if not self.continuous_waves:
+            return
+        targets = self.towers.targets if self.towers is not None else {}
+        if self.towers is not None:
+            attackers = self.towers.buildings.combat_attackers
+            for guid in list(attackers):
+                if self.wave_units.get(guid) is not attackers[guid]:
+                    attackers.pop(guid)
+        registered = set(self.heroes) | set(self.units) | set(targets)
+        for unit in (*self.heroes.values(), *self.units.values(), *targets.values()):
+            history = getattr(unit, 'be_attacked', None)
+            if history:
+                # Deleted missile casters can leave attribution after their deletion frame.
+                for guid in history.keys() - registered:
+                    history.pop(guid)
+        for owner in (self, self.attacks, self.towers, self.soldier_ai,
+                      self.soldier_combat, self.waves):
+            for name in ('deaths', 'results', 'trace'):
+                rows = getattr(owner, name, None)
+                if isinstance(rows, list):
+                    del rows[:-2048]
+
+    def frames_since(self, cursor, faction=None, *, consumer=None):
+        with self.lock:
+            self._check_event_cursor(cursor)
+            start, end = cursor - self.event_base, self.event_base + len(self.events)
+            rows = [event for index, event in enumerate(self.events[start:], start)
+                    if index not in self.event_recipients
+                    and (faction is None or self.event_factions.get(index) in (None, faction))]
+            self.event_consumers[('frames', faction) if consumer is None else consumer] = end
+            self._compact_events()
+            return end, rows
+
+    def events_since(self, cursor, *, consumer=None):
         """Unfiltered copy for the match journal: (audience, name, frame).
 
         ``audience`` is ``None`` for a match-global notification, a faction
@@ -1281,12 +1357,15 @@ class CombatDamage:
         single-owner notification such as 92 ``NotifySpellLvState``.
         """
         with self.lock:
-            if type(cursor) is not int or not 0 <= cursor <= len(self.events):
-                raise UnsupportedCombat('invalid combat event cursor')
-            return len(self.events), [
+            self._check_event_cursor(cursor)
+            start, end = cursor - self.event_base, self.event_base + len(self.events)
+            rows = [
                 (('RECIPIENT', self.event_recipients[index]) if index in self.event_recipients
                  else self.event_factions.get(index), name, frame)
-                for index, (name, frame) in enumerate(self.events[cursor:], cursor)]
+                for index, (name, frame) in enumerate(self.events[start:], start)]
+            self.event_consumers[('events',) if consumer is None else consumer] = end
+            self._compact_events()
+            return end, rows
 
     def gold_rows(self):
         with self.lock:
@@ -1335,6 +1414,8 @@ class CombatDamage:
             self.mapper_units.clear()
             self.contexts.clear()
             self.events.clear()
+            self.event_base = 0
+            self.event_consumers.clear()
             self.event_factions.clear()
             self.event_recipients.clear()
             self.attacks.close()

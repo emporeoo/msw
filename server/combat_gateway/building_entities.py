@@ -55,6 +55,7 @@ class BuildingEntities:
         self.cures = {}
         self.building_spell_dict = {}
         self.on_building_die = None
+        self.building_die_subscribers = []
         self.combat_attackers = {}
         self.events = []
         self.pending_delete = []
@@ -210,6 +211,8 @@ class BuildingEntities:
                     self._emit('NotifyShowTowerCureCd', notify_frame([cure], False, True, 362))
             if self.on_building_die is not None:
                 self.on_building_die(tower_id)
+            for callback in self.building_die_subscribers:
+                callback(tower_id)
             self._death_remove(tower_id, attacker, source['sub_type'], gold_infos, exp_infos)
             if source['sub_type'] == 61:
                 self.pending_delete = [(tick, guid) for tick, guid in self.pending_delete
@@ -227,6 +230,7 @@ class BuildingEntities:
         with self.lock:
             self.closed = True
             self.units.clear()
+            self.building_die_subscribers.clear()
             self.mapper_buildings.clear()
             self.delay.clear()
             self.cures.clear()

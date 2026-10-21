@@ -11,7 +11,7 @@ so there is no second competing simulation lock. It owns:
 * the only :class:`FrameLoop` for the match, on the accepted 15 Hz integer grid;
 * the per-frame phase order and the 500/1000 ms accumulators;
 * one *lane* per bound human unit, keyed by unit GUID;
-* an ordered append-only journal of ``(frame_index, scope, name, frame)``.
+* an ordered journal of ``(frame_index, scope, name, frame)``.
 
 Sessions hold a reference to the runtime and their own journal cursor. They do
 not simulate, and they only send after the runtime returns, outside every
@@ -72,14 +72,16 @@ class MatchRuntime:
     # Source phase start thresholds: a phase only accumulates from total >= start.
     PHASE_START = dict(phase_500_1=100, phase_500_2=200, phase_500_3=300)
 
-    def __init__(self, combat, origin_ms, *, lifecycle=None, gold_rows=(), multi_tick_times=1, waves_enabled=False):
+    def __init__(self, combat, origin_ms, *, lifecycle=None, gold_rows=(), multi_tick_times=1, waves_enabled=False, wave_schedule='first'):
         if type(origin_ms) is not int or origin_ms < 0:
             raise ValueError('match runtime requires an integer gameplay origin')
         self.combat = combat
         if waves_enabled:
             if combat is None:
                 raise ValueError('waves require a combat owner')
-            combat.enable_waves()
+            combat.enable_waves(schedule=wave_schedule)
+        elif wave_schedule != 'first':
+            raise ValueError('continuous schedule requires waves')
         self.lifecycle = lifecycle
         self.lock = combat.lock if combat is not None else RLock()
         self.start_ms = origin_ms
@@ -89,6 +91,10 @@ class MatchRuntime:
         self.lanes = {}
         self.fanned_layers = set()
         self.journal = []
+        self.journal_base = 0
+        self.journal_consumers = {}
+        # Human units whose lane has registered (or departed) at least once.
+        self.bound_humans = set()
         self.lifecycle_cursor = 0
         self.combat_cursor = 0
         self.match_end_cursor = 0
@@ -105,6 +111,8 @@ class MatchRuntime:
         self.frames_advanced = 0
         self.lag_ms = 0
         self.closed = False
+        if combat is not None:
+            combat.register_event_consumer(self, 0)
 
     # -- ownership ---------------------------------------------------------
 
@@ -119,11 +127,17 @@ class MatchRuntime:
             lane = Lane(movement.unit_guid, movement.actor_guid, faction, movement,
                         intro_layers, fountain, wall_origin, assets)
             self.lanes[movement.unit_guid] = lane
+            self.journal_consumers.setdefault(('lane', movement.unit_guid), self.journal_base)
+            self.bound_humans.add(movement.unit_guid)
             return lane
 
     def unregister_lane(self, unit_guid):
         with self.lock:
-            return self.lanes.pop(unit_guid, None) is not None
+            removed = self.lanes.pop(unit_guid, None) is not None
+            self.journal_consumers.pop(('lane', unit_guid), None)
+            self.bound_humans.add(unit_guid)
+            self._compact_journal()
+            return removed
 
     # -- clock -------------------------------------------------------------
 
@@ -379,7 +393,7 @@ class MatchRuntime:
     def _copy_combat(self):
         if self.combat is None:
             return
-        self.combat_cursor, events = self.combat.events_since(self.combat_cursor)
+        self.combat_cursor, events = self.combat.events_since(self.combat_cursor, consumer=self)
         for audience, name, frame in events:
             self._append(_scope(audience), name, frame)
 
@@ -395,15 +409,49 @@ class MatchRuntime:
         self._copy_lifecycle()
         self._copy_combat()
 
-    def drain(self, cursor, faction=None, unit_guid=None):
+    @property
+    def continuous_waves(self):
+        return (self.combat is not None and self.combat.waves is not None
+                and getattr(self.combat.waves, 'schedule', None) == 'continuous')
+
+    def register_consumer(self, consumer, cursor=None):
+        """Register a recorder before advancing; return its starting absolute cursor."""
+        with self.lock:
+            cursor = self.journal_base if cursor is None else cursor
+            if type(cursor) is not int or not self.journal_base <= cursor <= self.journal_base + len(self.journal):
+                raise ValueError('invalid match journal cursor')
+            self.journal_consumers.setdefault(consumer, cursor)
+            return self.journal_consumers[consumer]
+
+    def unregister_consumer(self, consumer):
+        with self.lock:
+            self.journal_consumers.pop(consumer, None)
+            self._compact_journal()
+
+    def _compact_journal(self):
+        if not self.continuous_waves:
+            return
+        # A lane that binds late starts at the journal base. Until every human lane has
+        # bound, keep the whole journal so a late peer replays it from 0, as in first-wave mode.
+        if any(hero.human and guid not in self.bound_humans
+               for guid, hero in self.combat.heroes.items()):
+            return
+        through = min(self.journal_consumers.values(), default=self.journal_base + len(self.journal))
+        count = through - self.journal_base
+        if count > 0:
+            del self.journal[:count]
+            self.journal_base = through
+
+    def drain(self, cursor, faction=None, unit_guid=None, *, consumer=None):
         """Return this recipient's authorized frames after ``cursor``."""
         with self.lock:
             if self.closed:
                 raise ValueError('match runtime is closed')
-            if type(cursor) is not int or not 0 <= cursor <= len(self.journal):
+            end = self.journal_base + len(self.journal)
+            if type(cursor) is not int or not self.journal_base <= cursor <= end:
                 raise ValueError('invalid match journal cursor')
             frames = []
-            for _, scope, name, frame in self.journal[cursor:]:
+            for _, scope, name, frame in self.journal[cursor - self.journal_base:]:
                 kind = scope[0]
                 if kind == 'ALL':
                     frames.append((name, frame))
@@ -412,7 +460,12 @@ class MatchRuntime:
                         frames.append((name, frame))
                 elif unit_guid is not None and scope[1] == unit_guid:
                     frames.append((name, frame))
-            return len(self.journal), frames
+            if consumer is None:
+                consumer = (('lane', unit_guid) if unit_guid in self.lanes
+                            else ('observer', faction, unit_guid))
+            self.journal_consumers[consumer] = end
+            self._compact_journal()
+            return end, frames
 
     def gold_rows(self):
         if self.combat is not None:
@@ -449,6 +502,11 @@ class MatchRuntime:
                     self.combat.waves.close()
             self.lanes.clear()
             self.journal.clear()
+            self.journal_base = 0
+            self.journal_consumers.clear()
+            self.bound_humans.clear()
+            if self.combat is not None:
+                self.combat.unregister_event_consumer(self)
             self.lifecycle_cursor = self.combat_cursor = self.match_end_cursor = 0
             self.combat = self.lifecycle = None
 

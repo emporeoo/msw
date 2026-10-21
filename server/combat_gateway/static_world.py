@@ -125,12 +125,14 @@ class StaticWorld:
             self.combat = shared.bind_combat(
                 self.heroes, humans, origin_ms=origin_ms,
                 multi_tick_times=session.startup.multi_tick_times,
-                waves_enabled=getattr(hall, 'waves_enabled', False))
+                waves_enabled=getattr(hall, 'waves_enabled', False),
+                wave_schedule=getattr(hall, 'wave_schedule', 'first'))
         elif self.combat is None:
             from .combat_damage import CombatDamage
             from .match_runtime import MatchRuntime
             self.combat = CombatDamage(self.heroes, humans, self.lifecycle.guids,
-                                       waves_enabled=getattr(hall, 'waves_enabled', False))
+                                       waves_enabled=getattr(hall, 'waves_enabled', False),
+                wave_schedule=getattr(hall, 'wave_schedule', 'first'))
             self.combat.attacks.world = self.lifecycle
             self.combat.runtime = MatchRuntime(
                 self.combat, origin_ms, lifecycle=self.lifecycle,

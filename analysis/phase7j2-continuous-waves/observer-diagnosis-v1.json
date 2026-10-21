@@ -1,0 +1,12 @@
+{
+  "issue": "Original passive observer continued sampling after visual scene unload",
+  "production_bug": false,
+  "first_game_over_tick": 393200,
+  "error_text": "AttributeError: NoneType has no attribute total_tick_time",
+  "time_location": "After original results flow unloads visual_env; no receiver or movement-handler exception",
+  "correction": "sample only when tracked and visual_env is not None",
+  "prior_observer_sha256": "7b94554e249e4b7cfd4a966e3e5b8aaa0217403d0531645997e9e44cf7831a49",
+  "corrected_source_sha256": "7744b5ba14bd4767770abff5c76e71637a1be7711da5b8a172104c1c7c8a6911",
+  "prior_attempt_health_gate": "FAIL, preserved",
+  "next_verification": "Fresh restored device session required; never re-label old observer logs clean"
+}

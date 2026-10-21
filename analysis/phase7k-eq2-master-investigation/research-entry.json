@@ -1,0 +1,42 @@
+{
+  "assignment": "Phase 7 hero kits and in-match equipment master investigation (research and scoping only)",
+  "date": "2026-10-21",
+  "baseline": {
+    "head": "213347257fbb61f8634431d24cfa44169bc39489",
+    "head_subject": "Complete 7J-1",
+    "branch": "main",
+    "index_entries": 0,
+    "established_behaviour_read_from": "git show HEAD:<path> (committed 7J-1), never the working tree"
+  },
+  "concurrent_work": {
+    "owner": "Sol (7J-2, in progress)",
+    "uncommitted_production_files_observed_read_only": [
+      "server/combat_gateway/README.md", "server/combat_gateway/basic_attack.py",
+      "server/combat_gateway/building_entities.py", "server/combat_gateway/combat_damage.py",
+      "server/combat_gateway/gameplay_start.py", "server/combat_gateway/match_economy.py",
+      "server/combat_gateway/match_runtime.py", "server/combat_gateway/paired_match.py",
+      "server/combat_gateway/server.py", "server/combat_gateway/soldier_combat.py",
+      "server/combat_gateway/static_world.py", "server/combat_gateway/tower_combat.py",
+      "server/combat_gateway/wave_rewards.py", "server/combat_gateway/wave_spawn.py",
+      "server/combat_gateway/wave_schedule.py (new)", "server/combat_gateway/wave_schedule_data.json (new)"
+    ],
+    "also_uncommitted_not_used_as_evidence": [
+      "HANDOFF.md", "ROADMAP.md", "analysis/phase7-pve-clash-audit/", "analysis/phase7j2-continuous-waves/",
+      "analysis/phase7j1-first-wave/golden_wave_v3*.json"
+    ],
+    "interference": "none: no gateway, runner, database, port, device, ADB or MuMu use; no Git write"
+  },
+  "changes": {
+    "added": "analysis/phase7k-eq2-master-investigation/ only",
+    "private_ignored": "analysis/phase7k-eq2-master-investigation/private/ (decoded active overlays, file index); covered by .gitignore analysis/**/private/",
+    "modified_existing_files": [],
+    "git_writes": "none (no stage, commit, push, reset, clean, branch switch or config change)"
+  },
+  "method": {
+    "recovered_code": "read as text and parsed with ast or regex only; never imported or executed",
+    "active_overlays": "201 gameplay entries of the installed 3.23.1327 updater decoded as data with tools/msw_script_decoder.py into private/ (201/201 success)",
+    "resolution_order": "active-1327 overlay > P4 folded-constant repaired base > published base",
+    "native": "no Ghidra, no headless arm64-final, no device probe; native dependencies identified from call sites only",
+    "tests": "no project test runner was executed (research-only, no production change)"
+  }
+}

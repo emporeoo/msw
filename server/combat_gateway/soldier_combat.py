@@ -8,6 +8,7 @@ from .building_entities import unit_ref
 from .hero_select import notify_frame
 
 DATA = json.loads(Path(__file__).with_name('wave_data.json').read_text(encoding='utf-8'))
+CONTINUOUS = json.loads(Path(__file__).with_name('wave_schedule_data.json').read_text(encoding='utf-8'))
 
 
 def timing(attack_speed):
@@ -18,18 +19,18 @@ def timing(attack_speed):
 
 
 def attack_distance(unit):
-    return DATA['spells'][str(unit.atk_spell)]['distance']
+    return CONTINUOUS['spells'][str(unit.atk_spell)]['distance']
 
 
 def damage_amount(attacker, target):
     index = 2 if target.unit_type == 1 else 1 if target.unit_type == 6 else 0
-    row = DATA['spells'][str(attacker.atk_spell)]['damage'][index]
+    row = CONTINUOUS['spells'][str(attacker.atk_spell)]['damage'][index]
     return row['base'] + sum(bonus['power'] * attacker.attack_damage for bonus in row['self_bonus'])
 
 
 def animation(unit):
-    row = DATA['units'][str(unit.unit_id)]
-    return {event[1]: event[2] for event in DATA['anims'][str(row['model_id'])]['attack1']['events']}
+    row = CONTINUOUS['units'][str(unit.unit_id)]
+    return {event[1]: event[2] for event in CONTINUOUS['anims'][str(row['model_id'])]['attack1']['events']}
 
 
 @dataclass
@@ -70,9 +71,9 @@ class SoldierCombat:
 
     def register(self, unit):
         if (unit.guid not in self.combat.wave_units or self.combat.wave_units[unit.guid] is not unit
-                or str(unit.unit_id) not in DATA['units']
-                or unit.sub_type not in (41, 42) or unit.faction not in (1, 2)
-                or unit.atk_spell != (203900 if unit.sub_type == 42 else 204000)
+                or str(unit.unit_id) not in CONTINUOUS['units']
+                or unit.sub_type not in (41, 42, 43, 44) or unit.faction not in (1, 2)
+                or unit.atk_spell != CONTINUOUS['units'][str(unit.unit_id)]['atk1']
                 or not math.isfinite(unit.attack_speed) or unit.attack_speed <= 0):
             raise ValueError('unsupported wave soldier attack')
         self.units[unit.guid] = unit
@@ -112,7 +113,7 @@ class SoldierCombat:
             self.loops[unit.guid] = target.guid
             self.loop_counts[unit.guid] = 5
         self.loop_counts[unit.guid] -= 1
-        ranged = unit.sub_type == 41
+        ranged = bool(CONTINUOUS['spells'][str(unit.atk_spell)].get('missile'))
         self.casts[unit.guid] = Cast(unit, target, now, rate, animation(unit)['missile' if ranged else 'hit'], ranged)
         self.cooldowns[unit.guid] = now + cooldown
         self.timers[unit.guid] = now + cooldown
@@ -155,7 +156,7 @@ class SoldierCombat:
                     magic = self.magic_guids[guid]
                     self.magic_guids[guid] += 1
                     # 7I-1 straight-line flight reconstruction; native timing is UNKNOWN.
-                    speed = DATA['spells'][str(cast.unit.atk_spell)]['missile'][0]['speed']
+                    speed = CONTINUOUS['spells'][str(cast.unit.atk_spell)]['missile'][0]['speed']
                     flight = math.hypot(cast.target.x - cast.unit.x, cast.target.z - cast.unit.z) / speed * 1000
                     self.missiles.append(Missile(magic, cast.unit, cast.target, now + flight))
                     self.results.append(dict(event='missile', guid=guid, target=cast.target.guid,

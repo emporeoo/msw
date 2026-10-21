@@ -1,0 +1,3933 @@
+{
+ "NotifyAIControlState": {
+  "opcode": 643,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 4,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/ai_action.py",
+   "gcore/systems/ai_system.py",
+   "gcore/systems/autocard_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAIMovement": {
+  "opcode": 6,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/move_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAchievementBroadcast": {
+  "opcode": 381,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/achievement_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyActiveEmotionData": {
+  "opcode": 592,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAddBlockWallClipFx": {
+  "opcode": 404,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAddChangeModelInfo": {
+  "opcode": 383,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAddEffectAction": {
+  "opcode": 666,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/buff_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAddHeroHeadByGuid": {
+  "opcode": 1114,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/mieba_spl_snap.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyAddImmune": {
+  "opcode": 669,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/immune_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyAddRadiusObstacle": {
+  "opcode": 136,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/obstacle_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyAddRectangleObstacle": {
+  "opcode": 81,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/obstacle_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAddSightSpot": {
+  "opcode": 280,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAddUnitDieDissolve": {
+  "opcode": 368,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAllUnitSalaryExp": {
+  "opcode": 366,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/exp_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyAnimJumpToEvent": {
+  "opcode": 194,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyAnimationPartLoop": {
+  "opcode": 192,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAtkTowerWarn": {
+  "opcode": 471,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/boom_tower.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAutoCardPause": {
+  "opcode": 1900,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/autocard_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAutoCardSetSpeedRateReply": {
+  "opcode": 1902,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/autocard_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAutoCardTickTimeSync": {
+  "opcode": 1906,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/autocard_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyAutoCardUnitRage": {
+  "opcode": 1904,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/autocard_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyBatchCreateBullets": {
+  "opcode": 603,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/bullet_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyBestPlayerInfo": {
+  "opcode": 1418,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/entities/combat_game.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyBigBossPath": {
+  "opcode": 565,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/event_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyBindUnitModel": {
+  "opcode": 321,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyBloodBarAnim": {
+  "opcode": 550,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyBloodbarAddRightUnitHead": {
+  "opcode": 415,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyBloodbarChangeEquip": {
+  "opcode": 422,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyBloodbarDelRightUnitHead": {
+  "opcode": 416,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyBufferResVisible": {
+  "opcode": 571,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/ylwf_buff.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyBuildingStartDelayShow": {
+  "opcode": 350,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/building_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyBuildingStopDelayShow": {
+  "opcode": 351,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/building_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyBulletFxScaleChange": {
+  "opcode": 135,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyBuxiuhaokeSwitchStage": {
+  "opcode": null,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/buxiuhaoke_passive.py"
+  ],
+  "number_present_in_committed_gateway": null
+ },
+ "NotifyCanPlayHit": {
+  "opcode": 198,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCancelAnimStatusIgnore": {
+  "opcode": 196,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCenterPromptWithoutMinimap": {
+  "opcode": 346,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 4,
+  "spell_scripts": 4,
+  "example": [
+   "gcore/spells/monster_shield.py",
+   "gcore/spells/monster_sight.py",
+   "gcore/spells/monster_speed.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyChangeTransparentMode": {
+  "opcode": 369,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCheckMove": {
+  "opcode": 29,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyClientDoChengRang": {
+  "opcode": 585,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/like_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyClientDoLike": {
+  "opcode": 577,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/like_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyClientLikeEventData": {
+  "opcode": 576,
+  "kinds": [
+   "NotifyAll",
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/like_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyClientShoppingStatus": {
+  "opcode": 575,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/components/statistic_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCloneUnitVisual": {
+  "opcode": 283,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCloseMiebaBroadcast": {
+  "opcode": 1116,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/mieba_spl_snap.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCombatText": {
+  "opcode": 254,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCombineCreateFxTypeHit": {
+  "opcode": 58,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/sfx_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCombineUnitMod": {
+  "opcode": 261,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/mod_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCommonPromptByLang": {
+  "opcode": 547,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/combat_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyConfirmBanHero": {
+  "opcode": 1404,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_core_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyConfirmSelectHero": {
+  "opcode": 1406,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_core_comp.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCreateActor": {
+  "opcode": 222,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/actor_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCreateBlockWall": {
+  "opcode": 402,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/region_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCreateBullet": {
+  "opcode": 601,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/bullet_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCreateCaptureBar": {
+  "opcode": 131,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCreateFxTypeHit": {
+  "opcode": 56,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/drop_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCreateFxTypeHitBySpell": {
+  "opcode": 80,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCreateFxTypeLine": {
+  "opcode": 54,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCreateFxTypeLoc": {
+  "opcode": 51,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCreateGrass": {
+  "opcode": 325,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/grass_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCreatePet": {
+  "opcode": 239,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCreatePointSfx": {
+  "opcode": 70,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/sfx_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCreateRectSight": {
+  "opcode": 285,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCreateSubModel": {
+  "opcode": 301,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCreateSubModelWithAni": {
+  "opcode": 389,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCreateSummon": {
+  "opcode": 310,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/summon_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyCreateTeleportPortal": {
+  "opcode": 330,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/region_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCreateUnit": {
+  "opcode": 245,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyCreateUnitCrossSight": {
+  "opcode": 284,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyDamage": {
+  "opcode": 253,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/damage_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyDamageList": {
+  "opcode": 252,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/damage_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyDefendBossBroadcast": {
+  "opcode": 1118,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/fenghuangnv_passive_defend.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyDelBulletBloodThirsty": {
+  "opcode": 607,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/bullet_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyDelEffectAction": {
+  "opcode": 667,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/buff_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyDelImmune": {
+  "opcode": 670,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/immune_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyDelObstacle": {
+  "opcode": 82,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/obstacle_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyDelPet": {
+  "opcode": 243,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyDelUnit": {
+  "opcode": 249,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyDelayDelUnit": {
+  "opcode": 390,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyDelayRebornGrass": {
+  "opcode": 357,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyDeleteCaptureBar": {
+  "opcode": 133,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyDestroyBullet": {
+  "opcode": 602,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/bullet_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyDestroyFxByGuid": {
+  "opcode": 57,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyDestroyPointSfx": {
+  "opcode": 72,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/sfx_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyDestroyZhenjinTips": {
+  "opcode": 570,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/ylwf_collect.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyDriveMove": {
+  "opcode": 25,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py",
+   "gcore/systems/move_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyEagleEyeActive": {
+  "opcode": 671,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/components/vision_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyEnableAI": {
+  "opcode": 641,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/ai_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyEnterBaiGuiYeXing": {
+  "opcode": null,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": null
+ },
+ "NotifyExtraSpellDisableInCoolDown": {
+  "opcode": 159,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyFacingTarget": {
+  "opcode": 16,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/move_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyFactionCooldown": {
+  "opcode": 583,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyFallingStone": {
+  "opcode": 540,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 2,
+  "example": [
+   "gcore/spells/big_boss_passive2.py",
+   "gcore/spells/big_boss_summon_spl1.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyFobiddenChat": {
+  "opcode": 313,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyFollowMove": {
+  "opcode": 1203,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyFollowSfxVisible": {
+  "opcode": 64,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyFoolsday": {
+  "opcode": 399,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/entities/combat_game.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyForbidMove": {
+  "opcode": 50,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyForbidUpgradeSpell": {
+  "opcode": 354,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyForceAI": {
+  "opcode": 642,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/ai_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyForceFaceTarget": {
+  "opcode": 282,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyForcePlayAnim": {
+  "opcode": 186,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py",
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyForgotExtraSpell": {
+  "opcode": 123,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyFxScaleChange": {
+  "opcode": 149,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyGameOver": {
+  "opcode": 230,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 5,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/ai_system.py",
+   "gcore/systems/autocard_system.py",
+   "gcore/systems/combat_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyGamePause": {
+  "opcode": 231,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/combat_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyGoldExpStatics": {
+  "opcode": 342,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/dynamic_data_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyHelpSelectHeroCancel": {
+  "opcode": 1421,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_core_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyHelpSelectHeroRequest": {
+  "opcode": 1410,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_core_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyHelpSelectHeroSuccess": {
+  "opcode": 1411,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_core_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyHeroInteractChat": {
+  "opcode": 417,
+  "kinds": [
+   "NotifyAll",
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/hero_interact_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyImitationTarget": {
+  "opcode": 526,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyInitMapVisual": {
+  "opcode": 409,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/map_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyInitMiebaBroadcast": {
+  "opcode": 1113,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/mieba_spl_snap.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyLearnBuffSpell": {
+  "opcode": 156,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyLearnExtraSpell": {
+  "opcode": 122,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyLoadBank": {
+  "opcode": 901,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/worldview_sound_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyLockPositionTeleport": {
+  "opcode": 533,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 2,
+  "example": [
+   "gcore/spells/fhk_spl3_common.py",
+   "gcore/spells/shamo_spl4.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyLockRotation": {
+  "opcode": 31,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyMahjongInfo": {
+  "opcode": 117,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyMiebaGemBar": {
+  "opcode": 1109,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/mieba_gem_util.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyMiebaGemNode": {
+  "opcode": 1110,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/mieba_gem_util.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyMiniMapHealTag": {
+  "opcode": 541,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/monster_shield.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyMirrorMove": {
+  "opcode": 42,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyModUnitMissileMaxNum": {
+  "opcode": 405,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyModUnitMissileNum": {
+  "opcode": 275,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyModelChangeScale": {
+  "opcode": 279,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyModelHeightChangeContinually": {
+  "opcode": 49,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyModelShaderGradual": {
+  "opcode": 340,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyModifyBulletFramerate": {
+  "opcode": 605,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/bullet_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyModifyBulletSfx": {
+  "opcode": 619,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/bullet_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyModifyEffectDuration": {
+  "opcode": 668,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/buff_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyModifyEquipment": {
+  "opcode": 265,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py",
+   "gcore/systems/equip_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyMonsterLevelUp": {
+  "opcode": 267,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyMonsterSpawnEventOB": {
+  "opcode": 539,
+  "kinds": [
+   "NotifyWatch"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/entities/game_editor_event.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyOccupyResWarning": {
+  "opcode": 536,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/ylwf_collect.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyOpenNormalState": {
+  "opcode": 343,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyPauseGameResult": {
+  "opcode": 315,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/combat_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyPickShijuzhihun": {
+  "opcode": 474,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/big_boss_passive.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyPlaceResWarning": {
+  "opcode": 538,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/ylwf_collect.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyPlayAnimHalf": {
+  "opcode": 191,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyPlayPetSpellImpl": {
+  "opcode": 182,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyPlaySpellImpl": {
+  "opcode": 183,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyPlayerCombatCancelCheckResult": {
+  "opcode": 1427,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_combat_cancel_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyPlayerCombatCancelPreCheckResult": {
+  "opcode": 1426,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_combat_cancel_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyPlayerCombatCancelResult": {
+  "opcode": 1428,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_combat_cancel_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyPostEvent": {
+  "opcode": 900,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py",
+   "gcore/systems/worldview_sound_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyPostUnitSound": {
+  "opcode": 904,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyPromoteParallelSpell": {
+  "opcode": 87,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyQuanshuiStatus": {
+  "opcode": 408,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/trigger_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyReceiveBeforeCombatDisplayHero": {
+  "opcode": 555,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/entities/combat_game.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyRecoverAllSysPolygonObstacle": {
+  "opcode": 160,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/obstacle_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyRegistAnimStatus": {
+  "opcode": 187,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyRegisterAnimHackInfo": {
+  "opcode": 200,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyRegisterLeaveCombatAnim": {
+  "opcode": 400,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/components/anim_comp.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyRegisterUnitFakeReborn": {
+  "opcode": 364,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyRegisterUnitReborn": {
+  "opcode": 251,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyReleaseSummon": {
+  "opcode": 311,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/summon_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyRemoveBlockWall": {
+  "opcode": 403,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/region_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyRemoveChangeModelInfo": {
+  "opcode": 384,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyRemoveGrass": {
+  "opcode": 326,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyRemoveHeroHeadByGuid": {
+  "opcode": 1115,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/mieba_spl_snap.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyRemoveSightSpot": {
+  "opcode": 281,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyRemoveSubModel": {
+  "opcode": 300,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyRemoveSysPolygonObstacle": {
+  "opcode": 141,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/obstacle_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyRemoveTeleportPortal": {
+  "opcode": 331,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/region_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyRemoveUnitModel": {
+  "opcode": 307,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyReplaceBloodBarColor": {
+  "opcode": 412,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyReplaceBloodBarPath": {
+  "opcode": 411,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyReplaceHeadUnitId": {
+  "opcode": 413,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyResetPointSfx": {
+  "opcode": 71,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/sfx_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySelectHero": {
+  "opcode": 1405,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_core_comp.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySelectHeroInfo": {
+  "opcode": 1407,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/entities/combat_game.py",
+   "gcore/system_components/hero_select_other_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySendRecord": {
+  "opcode": 1416,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_other_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyServerDoChengRang": {
+  "opcode": 586,
+  "kinds": [
+   "NotifyServer"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/components/like_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyServerDoLike": {
+  "opcode": 578,
+  "kinds": [
+   "NotifyServer"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/components/like_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetAnimStatusIgnore": {
+  "opcode": 195,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetBloodBarDisplay": {
+  "opcode": 277,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py",
+   "gcore/systems/autocard_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetBubbleVisible": {
+  "opcode": 1501,
+  "kinds": [
+   "NotifyAll",
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/hero_interact_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetBulletBloodThirsty": {
+  "opcode": 606,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/bullet_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetBulletRegInfo": {
+  "opcode": 604,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/bullet_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetBulletSpeedRate": {
+  "opcode": 617,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/bullet_action.py",
+   "gcore/systems/region_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetCaptureBarPara": {
+  "opcode": 132,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetCasterNonCost": {
+  "opcode": 106,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetCenterAcc": {
+  "opcode": 38,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetCircleMoveParam": {
+  "opcode": 41,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetDifferentSpaceInfo": {
+  "opcode": 387,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/sfx_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetDriveMaxSpeed": {
+  "opcode": 39,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetDriveMoveDirection": {
+  "opcode": 157,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetDriver": {
+  "opcode": 27,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetForbidEquipEffect": {
+  "opcode": 348,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetFxEnablePortal": {
+  "opcode": 68,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetHeadMissleList": {
+  "opcode": 418,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetHeadMissleState": {
+  "opcode": 276,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetInSightGrassId": {
+  "opcode": 329,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetMapperUnitObstacle": {
+  "opcode": 21,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetModelHeight": {
+  "opcode": 48,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetModelPosition": {
+  "opcode": 3,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/sfx_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetMovingSfxForceVisible": {
+  "opcode": 63,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetParentTile": {
+  "opcode": 4,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetResBarColor": {
+  "opcode": 548,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetResSupportCount": {
+  "opcode": 527,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/ylwf_collect.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetShadowVisible": {
+  "opcode": 303,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetShieldAwake": {
+  "opcode": 288,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetSocketSfxObjVisible": {
+  "opcode": 69,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetTakeOverStatus": {
+  "opcode": 345,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/components/statistic_comp.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetTargetAllSfxTransparence": {
+  "opcode": 73,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/sfx_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetTeammateEquipRecommend": {
+  "opcode": 598,
+  "kinds": [
+   "NotifyServer"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/components/equip_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetUnitActor": {
+  "opcode": 244,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetUnitBloodBarYHead": {
+  "opcode": 316,
+  "kinds": [
+   "NotifyAll",
+   "NotifyFaction"
+  ],
+  "modules": 6,
+  "spell_scripts": 5,
+  "example": [
+   "gcore/action/unit_action.py",
+   "gcore/spells/gewen_spl2.py",
+   "gcore/spells/jingqiduizhang_spl4.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetUnitDifferentSpaceSelectValueKeys": {
+  "opcode": 385,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/select_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetUnitFollow": {
+  "opcode": 294,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetUnitOrientation": {
+  "opcode": 278,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 3,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/action/unit_action.py",
+   "gcore/spells/sight_summon_passive.py",
+   "gcore/systems/move_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetUnitOrientationWithMove": {
+  "opcode": 34,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetUnitRestrictedArea": {
+  "opcode": 386,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetUnitSelectValueKeys": {
+  "opcode": 356,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/select_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetUnitSight": {
+  "opcode": 295,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetUnitSubType": {
+  "opcode": 318,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetUnitTimeRate": {
+  "opcode": 334,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/region_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetUnitVisible": {
+  "opcode": 293,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySetWeaponScale": {
+  "opcode": 341,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySetWeaponVisible": {
+  "opcode": 324,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySfxGhostAttack": {
+  "opcode": 23,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySfxGhostDie": {
+  "opcode": 24,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySfxGhostWalking": {
+  "opcode": 22,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyShareSight": {
+  "opcode": 104,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py",
+   "gcore/systems/buff_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyShiJuAttackTower": {
+  "opcode": 478,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/monster_summon.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyShowCommonProgress": {
+  "opcode": 467,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyShowGamingMvp": {
+  "opcode": 1500,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/gaming_mvp_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyShowHeroHeadDeadSfxByGuids": {
+  "opcode": 1117,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/mieba_spl_snap.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyShowTowerCureCd": {
+  "opcode": 362,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySlideMove": {
+  "opcode": 46,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySoldierEvent": {
+  "opcode": 472,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySoldierLevelUp": {
+  "opcode": 266,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySpecialAnim": {
+  "opcode": 190,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySpellAmount": {
+  "opcode": 91,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/components/spell_comp.py",
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySpellCanRotate": {
+  "opcode": 306,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySpellEnd": {
+  "opcode": 84,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySpellLvState": {
+  "opcode": 92,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySpellMainCast": {
+  "opcode": 116,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySpellReduceCooldown": {
+  "opcode": 89,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySpellStart": {
+  "opcode": 85,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStartBounceMove": {
+  "opcode": 1200,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/move_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyStartBounceMoveFall": {
+  "opcode": 1202,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/move_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStartCombatVX": {
+  "opcode": 388,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/combat_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyStartGameGo": {
+  "opcode": 228,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/combat_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyStartKnockMove": {
+  "opcode": 9,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStartLoading": {
+  "opcode": 225,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/bases/notify_manager.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyStartRegionTimeSlow": {
+  "opcode": 332,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/region_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStartTrackKnockMove": {
+  "opcode": 35,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStopAnimationPartLoop": {
+  "opcode": 193,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStopDriveMove": {
+  "opcode": 26,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStopFollowMove": {
+  "opcode": 1204,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStopForceMove": {
+  "opcode": 10,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/move_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStopMirrorMove": {
+  "opcode": 43,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStopNormalMove": {
+  "opcode": 1,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/move_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyStopRegionTimeSlow": {
+  "opcode": 333,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/region_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyStopSlideMove": {
+  "opcode": 47,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySubModelAtkTarget": {
+  "opcode": 299,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySubModelPlayAnimation": {
+  "opcode": 197,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySubModelVisible": {
+  "opcode": 302,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySummonAction": {
+  "opcode": 312,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/summon/base_summon.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySummonBigBoss": {
+  "opcode": 567,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/create_big_boss_summon.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySwitchControlUnit": {
+  "opcode": 525,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py",
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySyncSpellRockerDir": {
+  "opcode": 153,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifySysMsgOnGemGet": {
+  "opcode": 1111,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/mieba_gem_util.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifySysMsgOnGemLose": {
+  "opcode": 1112,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/mieba_gem_util.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyTeamSurrender": {
+  "opcode": 237,
+  "kinds": [
+   "NotifyAll",
+   "NotifyFaction"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/ai_system.py",
+   "gcore/systems/surrender_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyTeammateEquipRecommendOpenSetting": {
+  "opcode": 599,
+  "kinds": [
+   "NotifyServer"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/components/equip_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyTeleport": {
+  "opcode": 2,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyTickTimeSync": {
+  "opcode": 235,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/combat_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyTownPortalStatus": {
+  "opcode": 466,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 2,
+  "example": [
+   "gcore/spells/common_town_portal.py",
+   "gcore/spells/summoner_chuansong.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyTranslateBulletTo": {
+  "opcode": 618,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/region_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUIChangeSpell": {
+  "opcode": 140,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUIIceValue": {
+  "opcode": 142,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUIKillBossEvent": {
+  "opcode": 463,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/statistic_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUIKillHeroEvent": {
+  "opcode": 461,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/statistic_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUIKillTowerEvent": {
+  "opcode": 462,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/statistic_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUIPassengerGetOff": {
+  "opcode": 113,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUIPassengerGetOn": {
+  "opcode": 112,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUIPlayDice": {
+  "opcode": 115,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUIShowGouTou": {
+  "opcode": 114,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUISpellCooldown": {
+  "opcode": 88,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUISwitchSpell": {
+  "opcode": 94,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUltraSpellAdd": {
+  "opcode": 125,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnbindUnitModel": {
+  "opcode": 322,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUnitAnimRate": {
+  "opcode": 263,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUnitCure": {
+  "opcode": 259,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/cure_system.py",
+   "gcore/systems/trigger_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitDie": {
+  "opcode": 248,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py",
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitExp": {
+  "opcode": 258,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/exp_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitGold": {
+  "opcode": 271,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUnitHealth": {
+  "opcode": 255,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 3,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/events/event_actions.py",
+   "gcore/systems/mod_system.py",
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitLevel": {
+  "opcode": 262,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/exp_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitMana": {
+  "opcode": 256,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/mod_system.py",
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitMaxRes": {
+  "opcode": 335,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/mod_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUnitMod": {
+  "opcode": 260,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 3,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py",
+   "gcore/events/event_actions.py",
+   "gcore/systems/building_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitModelSetSfxUseState": {
+  "opcode": 367,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUnitReborn": {
+  "opcode": 247,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/unit_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitResource": {
+  "opcode": 257,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/mod_system.py",
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitSetInVisibleInfo": {
+  "opcode": 358,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/trigger_action.py",
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitSight": {
+  "opcode": 143,
+  "kinds": [
+   "NotifyAll",
+   "NotifyFaction"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/entities/autocard_grass_event.py",
+   "gcore/systems/mapper_system.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnitTransparentValue": {
+  "opcode": 287,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUnitVisible": {
+  "opcode": 269,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnregistAnimStatus": {
+  "opcode": 188,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py",
+   "gcore/systems/spell_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUnregisterAnimHackInfo": {
+  "opcode": 201,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyUnregisterLeaveCombatAnim": {
+  "opcode": 401,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/components/anim_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUpdateActivityData": {
+  "opcode": 1300,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/act_foolsday_spl.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUpdateBounceMovePara": {
+  "opcode": 1201,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/move_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUpdateKuileiStatus": {
+  "opcode": 242,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUpdateLineSfx": {
+  "opcode": 55,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/sfx_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUpdatePetCombat": {
+  "opcode": 423,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyUpdatePetMode": {
+  "opcode": 241,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/unit_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyVisionBlown": {
+  "opcode": 238,
+  "kinds": [
+   "NotifyAll",
+   "NotifyFaction"
+  ],
+  "modules": 2,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/spell_action.py",
+   "gcore/components/vision_comp.py"
+  ],
+  "number_present_in_committed_gateway": true
+ },
+ "NotifyVisualMapComp": {
+  "opcode": 304,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/map_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyVsHeroAchievementByFaction": {
+  "opcode": 561,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/entities/combat_game.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyWantBanHero": {
+  "opcode": 1408,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_core_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyWantSelectHero": {
+  "opcode": 1409,
+  "kinds": [
+   "NotifyFaction"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/system_components/hero_select_core_comp.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyWatchAIMovement": {
+  "opcode": 7,
+  "kinds": [
+   "NotifyWatch"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/move_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyWatchStartHeroSelect": {
+  "opcode": 1401,
+  "kinds": [
+   "NotifyWatch"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/hero_select_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyWatchStartLoading": {
+  "opcode": 224,
+  "kinds": [
+   "NotifyWatch"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/systems/combat_system.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyWayPointMove": {
+  "opcode": 44,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 0,
+  "example": [
+   "gcore/action/move_action.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyZhenjinBattleTips": {
+  "opcode": 569,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/ylwf_collect.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyZhenjinBroadcast": {
+  "opcode": 572,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/ylwf_collect.py"
+  ],
+  "number_present_in_committed_gateway": false
+ },
+ "NotifyZhenjinModelAnimation": {
+  "opcode": 199,
+  "kinds": [
+   "NotifyAll"
+  ],
+  "modules": 1,
+  "spell_scripts": 1,
+  "example": [
+   "gcore/spells/ylwf_collect.py"
+  ],
+  "number_present_in_committed_gateway": false
+ }
+}

@@ -1,0 +1,76 @@
+{
+  "phase": "7J-2",
+  "version": 1,
+  "authorization": "PHASE7J2_DEEPSEEK_IMPLEMENTATION_HANDOFF.md and owner Sol assignment",
+  "superseded": {
+    "server/combat_gateway/basic_attack.py": {
+      "original_sha256": "18981ad8ea6341f59469464ec3626d2855937557e0a6f9c8ba9c40fc473fbcea",
+      "resulting_sha256": "aa436d43bef97e53362ec6d132f34cbfae8a10a2143b88613a3810d7c356c49a",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/building_entities.py": {
+      "original_sha256": "b5019472dfc343f9002f0fb8254f61343f9e8a227ac956d841b5502475fa82fd",
+      "resulting_sha256": "ba8cbc572c6e39d375d570c05824e9162508fe706cc2d8450001ae6add14ab91",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/combat_damage.py": {
+      "original_sha256": "d405c25821a27a5617128d1618fd174b141ebbd752e7fb7d4c04199c3c059f1a",
+      "resulting_sha256": "ad20bf00fe8ac18651513d1dff42c613e16941843d05f5a60cc3953b3a0c1c69",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/gameplay_start.py": {
+      "original_sha256": "09c17a7486eef2ec17151940e22f37282bbd7b5643d4a2b25a1da4816b59a91f",
+      "resulting_sha256": "523cc57ade6a8d0944556f0ffbfa135d6caafde208312a5d98616e301ebd860c",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/match_economy.py": {
+      "original_sha256": "4387f0cfcd2bd8f844cbfcb30b17cc1f223b2b2b00295bf0b1affd5043124337",
+      "resulting_sha256": "9125f41b2c7b7484719528098678aeeb4c277525998619ffd15748dcb4f4daf7",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/match_runtime.py": {
+      "original_sha256": "d6e68c7e14ae133b879db1b7a41ff0cfa5dcbfdef241e6c0aaaff12e9f951561",
+      "resulting_sha256": "f7b41eb17dfacf88ce5a5a2111e409bf85b2698f08123aefce7b9242d53be102",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/paired_match.py": {
+      "original_sha256": "3de18d4f76fa7a3b261c13c5410974b17b28322f8956dbc8ad6d3c2bb5b922b2",
+      "resulting_sha256": "162f3b4763e532eaf28dcbd9ca48fbf40d4d644d7ad44ad9b96d65d41b43fe41",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/server.py": {
+      "original_sha256": "475f8af10a0103fe258b462a9bef95945318bc47c1ce972e5bfdf9d4e61e7e09",
+      "resulting_sha256": "838c4e72006fd032597b6fdfca6f28aed225ef0c08ddd7907506dfc8324d0081",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/soldier_combat.py": {
+      "original_sha256": "0892840fb18bcd668ec212cb2c896db49661ed5602e7ef341d368b150006da8e",
+      "resulting_sha256": "3c995c2ead1bb65286b2d4494f657a7bf7ebf7b305ad2133f572fbfa625cfc76",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/static_world.py": {
+      "original_sha256": "12023de3a67c46601f54174a42e723cac2f3a1160a77136c538e110a286f5dc7",
+      "resulting_sha256": "dfabb8645562ff1481639c48aff52670ca0e25686dbd53a7e75e506afb0da53f",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/tower_combat.py": {
+      "original_sha256": "11d69539ed708faf3921b232de6773aae378a05063a1792a2b2358b4939ff7b0",
+      "resulting_sha256": "c9de4d9902b6bed6b62f1371dc20eda77c29182bc6c67877b7669ecc30940810",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/wave_rewards.py": {
+      "original_sha256": "a631371741619970a9317034c9d518637d323c60a50dcede16547b7f0d45bbbb",
+      "resulting_sha256": "3860798432beb6bb7b4f5bf05356e879d15c30383a2c05694fdd581fc4fc9406",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    },
+    "server/combat_gateway/wave_spawn.py": {
+      "original_sha256": "e04a902c92d76190d65683a79af3b2a577745465234c661da47485daae4ec412",
+      "resulting_sha256": "98f0e80c8c4bd10d99e164c53629afead63ae7955e4920b7eab3bcb7712dec28",
+      "reason": "7J-2 opt-in continuous schedule, source scaling/passives and bounded match lifetime; first/no-wave paths preserved."
+    }
+  },
+  "pins": {
+    "server/combat_gateway/wave_schedule.py": "4a5285117882844c164712504692aa202304f458ba28125f9e2d36b85ffadc62",
+    "server/combat_gateway/wave_schedule_data.json": "cd0af410d05b7fb9a98b5bcef0ac3fd805e367de0e4351b49006aa274842e558"
+  }
+}

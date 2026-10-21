@@ -1,0 +1,402 @@
+{
+ "note": "Resolution: active-1327 overlay > base-p4 > base. Every scanned spell script is pinned individually in data/spell_scripts.json (sha256 field).",
+ "scanned_spell_scripts": 1241,
+ "scanned_active_overlay_scripts": 38,
+ "cited": {
+  "game_data/HeroUnitProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/e4d49ebc/HeroUnitProto.py",
+   "tier": "active-1327",
+   "sha256": "2dfa06725598539e5772fbda096934cc178cb8df55d507d1bf2931c51cbeb324"
+  },
+  "game_data/OpenHeroProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/cb8790bc/OpenHeroProto.py",
+   "tier": "active-1327",
+   "sha256": "064a7066bcbdd4d08c7d0b491e989d65926f6ed7b9064a596d2ef7212c58f7a2"
+  },
+  "game_data/MapHeroListProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/d1a5db7a/MapHeroListProto.py",
+   "tier": "active-1327",
+   "sha256": "29898e028eaf98b45b2bbe14b14700d6d7ace358c6832ff9c1092941cc5f3c5a"
+  },
+  "game_data/MapHeroSelectProto.py": {
+   "path": "recovered-client/original/py/caec1538.py",
+   "tier": "base",
+   "sha256": "4bbd94807c08c56cf1a96ad3a4f4263972a987591f11501286485f5378c5eb7e"
+  },
+  "game_data/MatchIdProto.py": {
+   "path": "recovered-client/original/py/054d4d1a.py",
+   "tier": "base",
+   "sha256": "8164c0ba35f5e595c9e76ea596a194c20f9daa70903493cbf5117b0ca0609812"
+  },
+  "game_data/MapInfoProto.py": {
+   "path": "recovered-client/original/py/02cb45cc.py",
+   "tier": "base",
+   "sha256": "6f092ecf02fa6beb28e22624488537f8a8bbffe2ce3493ea445a1ff5039a349f"
+  },
+  "game_data/HeroSpellProto.py": {
+   "path": "recovered-client/original/py/0efc1434.py",
+   "tier": "base",
+   "sha256": "e3ce03edbfbd669a4c2495e41c5c540c22fdbea6b52185c6a4a902ab6e7431d9"
+  },
+  "game_data/SummonerProto.py": {
+   "path": "recovered-client/original/py/34a98a4f.py",
+   "tier": "base",
+   "sha256": "aca4d6e1d129eee75a1ddacbb8a3ffd91c4695d69725bcca09b2fbedb2112408"
+  },
+  "game_data/TalentProto.py": {
+   "path": "recovered-client/original/py/b002c483.py",
+   "tier": "base",
+   "sha256": "c9b6e214f9daec7864d81b0f2dcd403f39127ef6a5a88fad1626f0dfd11839b8"
+  },
+  "game_data/TalentDefaultConfigProto.py": {
+   "path": "recovered-client/original/py/cfb86eb1.py",
+   "tier": "base",
+   "sha256": "e7bbce18e4d1d09f0970b63394920ee680415bda8259650fd9964e00ba63f918"
+  },
+  "game_data/TalentSlotProto.py": {
+   "path": "recovered-client/original/py/64393aa0.py",
+   "tier": "base",
+   "sha256": "b0871f8f74411388622815ff923787ad034697b1e3c3d9f500330fe131eefc3e"
+  },
+  "game_data/EquipProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/7e211f6b/EquipProto.py",
+   "tier": "active-1327",
+   "sha256": "6ae4b82db72f6f4ed2bc03aead4d0d8a2da7645db51e4a2a1fdd3fe8a6eb6b98"
+  },
+  "game_data/AttrProto.py": {
+   "path": "recovered-client/original/py/3054e21d.py",
+   "tier": "base",
+   "sha256": "dcc5f070c8fc0dfa4f1442945abe1f6a81c1116430041a1c269f31e64777f58e"
+  },
+  "game_data/equipSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/d1425e92/equipSpellProto.py",
+   "tier": "active-1327",
+   "sha256": "4a06b391b6640f458ac218d8b8d79cfa910469fa44faa1e68d1a6fe0941d6cab"
+  },
+  "game_data/equipBuffProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/8c6fb876/equipBuffProto.py",
+   "tier": "active-1327",
+   "sha256": "2d6aa61b262f6208b6ab6ea3af73d78e645b0d6de455c3dd88fb1c43b87e71f7"
+  },
+  "game_data/AnimSkDataProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/88bd78fe/AnimSkDataProto.py",
+   "tier": "active-1327",
+   "sha256": "73f064d1f770b2c17da3359e7668880fc6e6d340458572e37e27db8da8440fc7"
+  },
+  "game_data/AIHeroParamProto.py": {
+   "path": "recovered-client/original/py/ed55160b.py",
+   "tier": "base",
+   "sha256": "9cba1b6ab19e08f9bbf1bec82edeebb8138608e7b14c1af159a0f262fa668357"
+  },
+  "game_data/AISplParamProto.py": {
+   "path": "recovered-client/original/py/a6d6ffbc.py",
+   "tier": "base",
+   "sha256": "d6edd76afc451f01b15394683c74f78420bf6cc7c55950a5a5c0ef0d816a1860"
+  },
+  "game_data/UBAISplParamProto.py": {
+   "path": "recovered-client/original/py/1e91d75d.py",
+   "tier": "base",
+   "sha256": "f644f329b94ad4d7e2f1a52811efb7bc1adb4cbd3a9a4508e9bb02698418559c"
+  },
+  "game_data/proto_list.py": {
+   "path": "dump/script-decoder/p4-folded-constants-v1/original/py/20810738.py",
+   "tier": "base-p4",
+   "sha256": "d55ee0db987e64d3a05596b8e29b72e18377b6894e83c05f786b63a53d8caadc"
+  },
+  "game_data_langs/en/HeroUnitProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/40a8299c/HeroUnitProto.py",
+   "tier": "active-1327",
+   "sha256": "96cb1697cfbb23078e7455e5b20ab6c8b5dfee7dba676a811c21de59e993a70f"
+  },
+  "game_data_langs/en/EquipProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/1e1efb79/EquipProto.py",
+   "tier": "active-1327",
+   "sha256": "b344c7635634b182ea5fc7cc70363489522ee461434c4985499f54192f048447"
+  },
+  "both/data_consts.py": {
+   "path": "dump/script-decoder/p4-folded-constants-v1/original/py/b437f241.py",
+   "tier": "base-p4",
+   "sha256": "e874c8a6ec0829b72dc55fda95faf36b9fae8d5bfe356a7508c07b2e25ab6ee5"
+  },
+  "both/consts.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/d52f40e4/consts.py",
+   "tier": "active-1327",
+   "sha256": "6b9b3df677f26ad5f13292328d5da035534f3156f67de66df042ce6e31c4d5c9"
+  },
+  "both/opcode.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/2268c82d/opcode.py",
+   "tier": "active-1327",
+   "sha256": "149bc38226d4884d462696f5a28576035c45b0e6383c14d17d14ff5451ad9c50"
+  },
+  "both/data/data_main.py": {
+   "path": "recovered-client/original/py/59227f1e.py",
+   "tier": "base",
+   "sha256": "e74b025c2fb89ef987721c211ba3513470b421c0b0077a108ce0bbb1757a1c93"
+  },
+  "both/data/data_components/spell_comp.py": {
+   "path": "recovered-client/original/py/78da4bef.py",
+   "tier": "base",
+   "sha256": "807537143f87f9af861bed2822053951a2ee5186b21317dde186b28a9b257db9"
+  },
+  "both/data/data_components/equip_comp.py": {
+   "path": "dump/script-decoder/p4-folded-constants-v1/original/py/94ae9f2d.py",
+   "tier": "base-p4",
+   "sha256": "e6913baf5d6f3832782db096b2805b0a62011dee0926794c613f2ff928cb46b5"
+  },
+  "gcore/combat_env.py": {
+   "path": "recovered-client/original/py/49a0d5ef.py",
+   "tier": "base",
+   "sha256": "7abeca645351b2af5695a12f744c9cc38bd2f78d30255c4e3baf1e5d23de75a4"
+  },
+  "gvisual/visual_env.py": {
+   "path": "recovered-client/original/py/a7bb5b37.py",
+   "tier": "base",
+   "sha256": "56c15a30cf05d7461268c7df82336dadd9259d53a9acf936e83f9ebc77848e51"
+  },
+  "gcore/bases/notify.py": {
+   "path": "recovered-client/original/py/5c357121.py",
+   "tier": "base",
+   "sha256": "59308a532f9c318cab0401128d259e990506179aec25d3c4f771c05a8bf7d6fe"
+  },
+  "gcore/bases/notify_manager.py": {
+   "path": "recovered-client/original/py/85a212ac.py",
+   "tier": "base",
+   "sha256": "011f84abe2813948c85caa97f0ad9608cb4bf139622796201f22b56f0d852e29"
+  },
+  "gcore/action_env.py": {
+   "path": "recovered-client/original/py/513af1f4.py",
+   "tier": "base",
+   "sha256": "5709d689b55f2d3ec388932100765fd632b2b89bbcce6944b0bdb0db81d748ff"
+  },
+  "gcore/systems/spell_system.py": {
+   "path": "dump/script-decoder/p4-folded-constants-v1/original/py/a5e7d797.py",
+   "tier": "base-p4",
+   "sha256": "649e83893dbb9b5490437dcf4d13f41e4cf9dece982b973e11305f0e73f12d48"
+  },
+  "gcore/components/spell_comp.py": {
+   "path": "recovered-client/original/py/f3484e0b.py",
+   "tier": "base",
+   "sha256": "cf89176aab9f390888dc27403727d5887713a75519a160fe68047a679bf382b7"
+  },
+  "gcore/entities/spell.py": {
+   "path": "recovered-client/original/py/598332bf.py",
+   "tier": "base",
+   "sha256": "eddcbee9dcb6b6403f8152cf94de198c183d6f51869304e35ae48cc25f51e225"
+  },
+  "gcore/systems/damage_system.py": {
+   "path": "recovered-client/original/py/977033b8.py",
+   "tier": "base",
+   "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a"
+  },
+  "gcore/action/damage_action.py": {
+   "path": "recovered-client/original/py/0e910edd.py",
+   "tier": "base",
+   "sha256": "f1ac1fddfff92a87ff62f5af28f7c914ea53b16a1315c97635ae920c730a989c"
+  },
+  "gcore/systems/buff_system.py": {
+   "path": "recovered-client/original/py/3bf1b4b8.py",
+   "tier": "base",
+   "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f"
+  },
+  "gcore/components/buff_comp.py": {
+   "path": "recovered-client/original/py/8468b8d5.py",
+   "tier": "base",
+   "sha256": "db1364c7701730f41488dbca679d8ddbc400a28a56a4bed50dbde4a32eac0650"
+  },
+  "gcore/entities/buff.py": {
+   "path": "recovered-client/original/py/22e8e966.py",
+   "tier": "base",
+   "sha256": "7e2c8d5afc8e90093d4fc714f2f8f56390b1494da822aa7ed39ab1348c2bde79"
+  },
+  "gcore/systems/buff_cb_system.py": {
+   "path": "recovered-client/original/py/b20a7b09.py",
+   "tier": "base",
+   "sha256": "92da67f262f4a12c3b1df2693486e72ffdbfbcc093c45ab8cdb4af58a515a2de"
+  },
+  "gcore/systems/mod_system.py": {
+   "path": "dump/script-decoder/p4-folded-constants-v1/original/py/51b65e1b.py",
+   "tier": "base-p4",
+   "sha256": "94f72d9e1302f77d7b3afb7a0c82c4b4f4812d820c7f3c4b1de1fa51102b6642"
+  },
+  "gcore/bases/mod_data.py": {
+   "path": "recovered-client/original/py/84b05cb8.py",
+   "tier": "base",
+   "sha256": "c341ae8e83a06a81c1f0b9bb67b2192aa74a3d3d96a562dcb30ff6232d417172"
+  },
+  "gcore/components/mod_comp.py": {
+   "path": "recovered-client/original/py/0fed64ac.py",
+   "tier": "base",
+   "sha256": "a03b81619782aa041f7979531732ef25b8a4cf9d15b5e385d7c232f4529a0ce9"
+  },
+  "gcore/events/attr_trigger.py": {
+   "path": "dump/script-decoder/p4-folded-constants-v1/original/py/4bf6b2f4.py",
+   "tier": "base-p4",
+   "sha256": "4216204488469a4650b74322d364bad2b0b1897cac8cc18408937a9e00956177"
+  },
+  "gcore/systems/select_system.py": {
+   "path": "recovered-client/original/py/8abb5d16.py",
+   "tier": "base",
+   "sha256": "2433882c6fb863f7ae5b108d3b8488741d2697c8b1981b3d1faf81344248552a"
+  },
+  "gcore/systems/bullet_system.py": {
+   "path": "recovered-client/original/py/688b555f.py",
+   "tier": "base",
+   "sha256": "ed3cbde7db89222b0d79162e3c07690aff47788417584f829d070d05612bc52f"
+  },
+  "gcore/entities/bullet.py": {
+   "path": "recovered-client/original/py/62fca218.py",
+   "tier": "base",
+   "sha256": "e9432dd052802435cd210d4a031ed4cf3d747b984ed9b17cc93cc8e791f253b9"
+  },
+  "gcore/system_components/bullet_mapper_comp.py": {
+   "path": "recovered-client/original/py/00bb18f5.py",
+   "tier": "base",
+   "sha256": "c5138f4d04dc4352cda8ad1c2b06c7ca250bd580fb91e48dfca17c7127e4f88c"
+  },
+  "gcore/systems/move_system.py": {
+   "path": "recovered-client/original/py/32acf5e0.py",
+   "tier": "base",
+   "sha256": "0eaef58eacce9a078bd13fd44671f7b3febcff14de27bde17035986966f0c304"
+  },
+  "gcore/entities/force_move.py": {
+   "path": "recovered-client/original/py/ba2252c1.py",
+   "tier": "base",
+   "sha256": "f107e6497f3eb14f6f3ef90e77130d30f9a3a5d920a52e038da1c91cc75df70b"
+  },
+  "gcore/action/move_action.py": {
+   "path": "recovered-client/original/py/9883da5b.py",
+   "tier": "base",
+   "sha256": "d1505f3fa50d5689752ec3d8bfe6746f06d92de73bbb9fd995fa7e8e99a48345"
+  },
+  "gcore/systems/trigger_system.py": {
+   "path": "recovered-client/original/py/2a7b0d3f.py",
+   "tier": "base",
+   "sha256": "3c20acbd6fd3e566e2b11516687717e3d23dcb73f23fcc6a573cecb6ef63f280"
+  },
+  "gcore/systems/obstacle_system.py": {
+   "path": "recovered-client/original/py/ae02d991.py",
+   "tier": "base",
+   "sha256": "5ae818ca8b0f9f3252e5d6afa1fb61b3db53127f4bc1fe5120c65594265d5dc7"
+  },
+  "gcore/systems/equip_system.py": {
+   "path": "recovered-client/original/py/099b639a.py",
+   "tier": "base",
+   "sha256": "60003dbbd595894a0213685269d145bf879dd305e9362de03b768da7619e4272"
+  },
+  "gcore/components/equip_comp.py": {
+   "path": "recovered-client/original/py/954f93ef.py",
+   "tier": "base",
+   "sha256": "ddd158a9a9f8bf2de3a8674317a4d0fabb181dbfa9f9bdbf4a7cd5353167c817"
+  },
+  "gcore/systems/unit_system.py": {
+   "path": "dump/script-decoder/p4-folded-constants-v1/original/py/6832c884.py",
+   "tier": "base-p4",
+   "sha256": "f306fdc68f361a075af72780a747d5f29642f452e4a9377bda147408c1e2741f"
+  },
+  "gcore/entities/combat_member.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/7bb86ac7/combat_member.py",
+   "tier": "active-1327",
+   "sha256": "41688f1dbf50fadcf20bb4c35b30151298e11be70a7717687682b98fc32e9bc0"
+  },
+  "gcore/entities/actor.py": {
+   "path": "recovered-client/original/py/01a1e2ec.py",
+   "tier": "base",
+   "sha256": "a627f1ccc945b67cee5fc1b0d51c479e95aa05ec79f3cdbd4b46cfac3bc6f027"
+  },
+  "gcore/systems/talent_system.py": {
+   "path": "recovered-client/original/py/987f3ff8.py",
+   "tier": "base",
+   "sha256": "e37cd97c21bddaa93bb275da270ede4223e659ff0f7498910d0e0842db34f3b5"
+  },
+  "gcore/notifys/visual_notify.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/85d433af/visual_notify.py",
+   "tier": "active-1327",
+   "sha256": "e71af5e3ed0bbbd37deaf134479eb3f1ec4d67bd3759f2d8e6cd27f6bb88c13d"
+  },
+  "gcore/notifys/move_notify.py": {
+   "path": "recovered-client/original/py/ba7dd511.py",
+   "tier": "base",
+   "sha256": "65044d17bf477b5c0f68899ea30acd8db7476dba15dafbbd394bebf0ea39f714"
+  },
+  "gcore/notifys/unit_notify.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/01913d0a/unit_notify.py",
+   "tier": "active-1327",
+   "sha256": "97ee937996aa2dbe6bafbb845d06cfc2e0f5de4f011fd137dc59e27c3e0b24f0"
+  },
+  "gcore/spells/meiguoduizhang_spl1.py": {
+   "path": "recovered-client/original/py/bd3b1ef4.py",
+   "tier": "base",
+   "sha256": "d23caa29c7e8039aabc3a286d9f0db6143596f1a22df51cbe9cbb6d560f07d23"
+  },
+  "gcore/spells/meiguoduizhang_spl2.py": {
+   "path": "recovered-client/original/py/e3ab06bd.py",
+   "tier": "base",
+   "sha256": "2efe74ccb4aea3cfc627e1d78a7b040ad2384cb02c6b7dd1322387cd8f1746c3"
+  },
+  "gcore/spells/meiguoduizhang_spl3.py": {
+   "path": "recovered-client/original/py/bcde4bc7.py",
+   "tier": "base",
+   "sha256": "397001ead66b3448604e080f4a87f715171d5f1919b7e68dda43dbeb328cdb2d"
+  },
+  "gcore/spells/meiguoduizhang_passive.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/6702b516/meiguoduizhang_passive.py",
+   "tier": "active-1327",
+   "sha256": "2d15eb264a29f18794845c2c4f5535570c20df4d7ac2541a516fa82c5ed6ac3b"
+  },
+  "gcore/spells/meiguoduizhang_shield_util.py": {
+   "path": "recovered-client/original/py/7c1ee455.py",
+   "tier": "base",
+   "sha256": "6b3dac23b0da4618bdf897d6e285bd2054f0321dbbf17ec9a008b93657e638ef"
+  },
+  "gcore/spells/common_close_atk.py": {
+   "path": "recovered-client/original/py/7640e35a.py",
+   "tier": "base",
+   "sha256": "620fde5e8e6404e813fee46492277c1fd1eb90f6ccab1f19ac9df9999460b9ce"
+  },
+  "gcore/spells/common_ranged_atk.py": {
+   "path": "recovered-client/original/py/d2d196f1.py",
+   "tier": "base",
+   "sha256": "c0ef7fca6871b6f1533b26fc9b8c56ea69d88bbd18e82e1f992b77211d72d3d2"
+  },
+  "gcore/spells/common_town_portal.py": {
+   "path": "recovered-client/original/py/862f3428.py",
+   "tier": "base",
+   "sha256": "179480ac20ac74427c81b59c726bc85384f4358b7e83ea6b88c282589b75fb6f"
+  },
+  "gcore/spells/eqp_dianjin.py": {
+   "path": "recovered-client/original/py/02de8483.py",
+   "tier": "base",
+   "sha256": "fbd167794235bfaa3eebfd45f42545d0797c6ff6f794ea7b204a554b33ee65f0"
+  },
+  "gcore/spells/eqp_zhongshang1_passive.py": {
+   "path": "recovered-client/original/py/0108d103.py",
+   "tier": "base",
+   "sha256": "33129fc01fed701f5b70834047c8714b4f363c58430a6559cba6103ecc62ca85"
+  },
+  "gcore/spells/summoner_shanxian.py": {
+   "path": "recovered-client/original/py/b70ec316.py",
+   "tier": "base",
+   "sha256": "1e8bd5a58e03f47449f5ffeb5c33405234d469cbb9245ad59775140978c1c4fa"
+  },
+  "gcore/spells/summoner_zhiliao.py": {
+   "path": "recovered-client/original/py/9ef03344.py",
+   "tier": "base",
+   "sha256": "78139f077bc83d2436146e2d1daec84dd3d08ffd8397e22f948182ba13c8778f"
+  },
+  "analysis/phase7i1-tower-combat/extract_tower_data.py": {
+   "path": "analysis/phase7i1-tower-combat/extract_tower_data.py",
+   "tier": "project",
+   "sha256": "a617ce91116c6287f096f3a09507f55775dd541fe1a795b10069737a2366b1e2"
+  },
+  "analysis/runtime-alignment/updated_script_diff.json": {
+   "path": "analysis/runtime-alignment/updated_script_diff.json",
+   "tier": "project",
+   "sha256": "1a4a402240a32dfefd83ef2c08fba8ef8d95260851b19bf831436b33d01d0283"
+  },
+  "dev-overrides/src/practice_observe.py": {
+   "path": "dev-overrides/src/practice_observe.py",
+   "tier": "project",
+   "sha256": "450beb25d996f30dd921482d86dcf2907aaa6ed385ef868a96674a70c66a732c"
+  }
+ }
+}

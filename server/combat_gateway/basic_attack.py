@@ -146,7 +146,10 @@ class BasicAttack:
         if (engine.game_over or engine.is_no_die or hero.layer or target.layer
                 or hero.in_different_space or target.in_different_space):
             raise UnsupportedCombat('unsupported attack space or game state')
-        if ((not hero_target and (target.model_radius != DATA['model_radius'] or target.armor != DATA['armor']))
+        scaled_wave = wave_target and engine.waves.scheduler is not None
+        expected_radius = engine.waves.data['units'][str(target.unit_id)]['model_radius'] if scaled_wave else DATA['model_radius']
+        expected_armor = engine.waves.data['units'][str(target.unit_id)]['levels'][target.level]['attrs']['phy_armor'] if scaled_wave else DATA['armor']
+        if ((not hero_target and (target.model_radius != expected_radius or target.armor != expected_armor))
                 or hero.modifiers != DATA['defaults'] or target.modifiers != DATA['defaults']
                 or hero.active_combat_effects or target.active_combat_effects
                 or target.shield or target.health_callbacks or target.fatal_proxy or target.before_kill_proxy

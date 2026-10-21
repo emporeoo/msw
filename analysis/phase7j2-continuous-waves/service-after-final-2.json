@@ -1,0 +1,47 @@
+{
+  "phase": "7J-2",
+  "db_rows_unchanged": true,
+  "db_migrations_unchanged": true,
+  "db_entry_state_restored": true,
+  "database_entry_running": false,
+  "database_after_running": false,
+  "database_before": {
+    "accounts": {
+      "count": 2,
+      "sha256": "a1012a94e64f27968fcdeb996061de00350f3d2f6f9494a4baea808d726ce5d7"
+    },
+    "players": {
+      "count": 2,
+      "sha256": "af33382467b9ce09182045a9e8fcffe2b03c3a81c3affd206d3ad772be6dd99f"
+    },
+    "schema_migrations": {
+      "count": 1,
+      "sha256": "72f2db045f6cb511e9c9db917dd7d6315deee757eafb5632fc1c0bdc7a0002ee"
+    }
+  },
+  "database_after": {
+    "accounts": {
+      "count": 2,
+      "sha256": "a1012a94e64f27968fcdeb996061de00350f3d2f6f9494a4baea808d726ce5d7"
+    },
+    "players": {
+      "count": 2,
+      "sha256": "af33382467b9ce09182045a9e8fcffe2b03c3a81c3affd206d3ad772be6dd99f"
+    },
+    "schema_migrations": {
+      "count": 1,
+      "sha256": "72f2db045f6cb511e9c9db917dd7d6315deee757eafb5632fc1c0bdc7a0002ee"
+    }
+  },
+  "database_reset": false,
+  "gateways_stopped": true,
+  "ports_free": true,
+  "gateway_ports_free": {
+    "22104": true,
+    "22105": true
+  },
+  "after_regression_record": "tests-final-6.json",
+  "regression_record_sha256": "53ad4b718d51322c1efc7f2ab574c360dcdd04c5f4e8638dbb1bce2f0d7d3e8d",
+  "previous_service_record": "service-after.json",
+  "previous_service_record_sha256": "b99df027a78a8c8824810e0250823570b2b7a462d3add567f622c44a7b0142b8"
+}

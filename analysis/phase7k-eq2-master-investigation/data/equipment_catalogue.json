@@ -1,0 +1,6781 @@
+{
+ "sources": {
+  "equip": {
+   "path": "analysis\\phase7k-eq2-master-investigation\\private\\active-source\\7e211f6b\\EquipProto.py",
+   "tier": "active-1327",
+   "sha256": "6ae4b82db72f6f4ed2bc03aead4d0d8a2da7645db51e4a2a1fdd3fe8a6eb6b98"
+  },
+  "attr": {
+   "path": "recovered-client\\original\\py\\3054e21d.py",
+   "tier": "base",
+   "sha256": "dcc5f070c8fc0dfa4f1442945abe1f6a81c1116430041a1c269f31e64777f58e"
+  }
+ },
+ "items": {
+  "500": {
+   "name": "治疗组件",
+   "nickname": "恢复道具",
+   "type": 7,
+   "gold": 0,
+   "sell_gold": 0.0,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": false,
+   "eq1": false,
+   "attrs": [],
+   "passive_meta": [],
+   "effects": [
+    {
+     "spell": 500062,
+     "code": "eqp_tianfu_cookie",
+     "lines": 61,
+     "active": true,
+     "cooldown": 15000,
+     "events": [
+      "ON_TAKE_ADDITION_DAMAGE",
+      "ON_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuff",
+      "Action_DelBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1001": {
+   "name": "军用佩刀",
+   "nickname": "物理攻击",
+   "type": 1,
+   "gold": 235,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": true,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 20.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1002": {
+   "name": "小型手枪",
+   "nickname": "攻速",
+   "type": 1,
+   "gold": 200,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1003": {
+   "name": "武士锤",
+   "nickname": "暴击",
+   "type": 1,
+   "gold": 300,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1004": {
+   "name": "乌木剑",
+   "nickname": "物理攻击",
+   "type": 1,
+   "gold": 865,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1001
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": true,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 80.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1005": {
+   "name": "天光匕首",
+   "nickname": "攻速",
+   "type": 1,
+   "gold": 665,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1002
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.3,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1006": {
+   "name": "战神残剑",
+   "nickname": "攻击冷却",
+   "type": 1,
+   "gold": 675,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1001
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 45.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.05,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f战神残剑#n"
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1007": {
+   "name": "亚卡箭",
+   "nickname": "攻速暴击",
+   "type": 1,
+   "gold": 845,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1002,
+    1003
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1012,
+     "name": "speed",
+     "field": "pct",
+     "value": 0.05,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f急速#n"
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1010": {
+   "name": "处刑利刃",
+   "nickname": "攻击能量抗性",
+   "type": 1,
+   "gold": 865,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1001,
+    1028
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 40.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1010,
+     "name": "mgc_resist",
+     "field": "val",
+     "value": 105.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1011": {
+   "name": "深渊阔斧",
+   "nickname": "攻击生命",
+   "type": 1,
+   "gold": 800,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1001,
+    1029
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": true,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 35.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 400.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1014": {
+   "name": "赤骨短刀",
+   "nickname": "普攻吸血",
+   "type": 1,
+   "gold": 590,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1001
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 25.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1027,
+     "name": "atk_vamp",
+     "field": "val",
+     "value": 0.12,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1015": {
+   "name": "巨龙之息",
+   "nickname": "物理穿透",
+   "type": 1,
+   "gold": 865,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1001
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 40.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1021,
+     "name": "pene_phy_percent",
+     "field": "pctr",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f破甲#n"
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1016": {
+   "name": "芬里厄之牙",
+   "nickname": "减治疗",
+   "type": 1,
+   "gold": 525,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1001
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 25.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400102,
+     "code": "eqp_zhongshang1_passive",
+     "lines": 32,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1017": {
+   "name": "核电能源",
+   "nickname": "能量回复",
+   "type": 2,
+   "gold": 75,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1008,
+     "name": "mana_regen",
+     "field": "pct",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1018": {
+   "name": "卢恩符文",
+   "nickname": "能量强度",
+   "type": 2,
+   "gold": 240,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 40.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1019": {
+   "name": "长明宝钻",
+   "nickname": "能量强度",
+   "type": 2,
+   "gold": 600,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1018
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 100.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1020": {
+   "name": "分裂炸弹",
+   "nickname": "冷却",
+   "type": 2,
+   "gold": 490,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1018
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 65.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.05,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1021": {
+   "name": "金乌法杖",
+   "nickname": "能量穿透",
+   "type": 2,
+   "gold": 865,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1018
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 60.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1023,
+     "name": "pene_spell_percent",
+     "field": "pctr",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1022": {
+   "name": "守序之盒",
+   "nickname": "能量物防",
+   "type": 2,
+   "gold": 800,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1018,
+    1027
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 60.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 110.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1023": {
+   "name": "冰霜灵球",
+   "nickname": "能量回复",
+   "type": 2,
+   "gold": 450,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1018,
+    1017
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1008,
+     "name": "mana_regen",
+     "field": "pct",
+     "value": 0.5,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1024": {
+   "name": "西索恩残页",
+   "nickname": "能量萃取",
+   "type": 2,
+   "gold": 640,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1018,
+    1029
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 40.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 300.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1029,
+     "name": "spell_vamp",
+     "field": "val",
+     "value": 0.18,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f被动-西索恩残页#n"
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1025": {
+   "name": "电磁火炮",
+   "nickname": "百分比伤害",
+   "type": 2,
+   "gold": 875,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1018,
+    1029
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 65.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 400.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "折磨",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400141,
+     "code": "eqp_yixiena",
+     "lines": 32,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_DealDamage"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1027": {
+   "name": "作战服",
+   "nickname": "物理防御",
+   "type": 3,
+   "gold": 180,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": true,
+   "attrs": [
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 45.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1028": {
+   "name": "防护手套",
+   "nickname": "能量抗性",
+   "type": 3,
+   "gold": 300,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1010,
+     "name": "mgc_resist",
+     "field": "val",
+     "value": 75.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1029": {
+   "name": "龙血石",
+   "nickname": "生命",
+   "type": 3,
+   "gold": 300,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": true,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 300.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1030": {
+   "name": "无畏水晶",
+   "nickname": "生命",
+   "type": 3,
+   "gold": 760,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1029
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": true,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 760.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1031": {
+   "name": "合金盾牌",
+   "nickname": "物理防御",
+   "type": 3,
+   "gold": 480,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1027
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": true,
+   "attrs": [
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 120.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1032": {
+   "name": "隔离目镜",
+   "nickname": "能量抗性",
+   "type": 3,
+   "gold": 480,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1028
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1010,
+     "name": "mgc_resist",
+     "field": "val",
+     "value": 120.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1033": {
+   "name": "高分子护手",
+   "nickname": "生命冷却",
+   "type": 3,
+   "gold": 500,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1029
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 400.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.05,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1034": {
+   "name": "烈风肩甲",
+   "nickname": "范围伤害",
+   "type": 3,
+   "gold": 500,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1029
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 400.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "烧甲",
+     "priority": 1
+    },
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400046,
+     "code": "eqp_xianji",
+     "lines": 63,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_DIE",
+      "ON_UNIT_REBORN"
+     ],
+     "actions": [
+      "Action_CreateBindSfxBySpell",
+      "Action_DealDamage",
+      "Action_DestroyFxByGuid",
+      "Action_SelectTarget"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400100,
+     "code": "eqp_jianliaojia",
+     "lines": 28,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1035": {
+   "name": "百战护臂",
+   "nickname": "普攻强化",
+   "type": 3,
+   "gold": 735,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1029
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 400.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.05,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "重击",
+     "priority": 4
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400156,
+     "code": "eqp_zhouren_common",
+     "lines": 16,
+     "active": false,
+     "cooldown": null,
+     "events": [],
+     "actions": [],
+     "native": [],
+     "buff_codes": [
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1036": {
+   "name": "耀日胸甲",
+   "nickname": "反伤",
+   "type": 3,
+   "gold": 525,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1027
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 105.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "反伤",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400032,
+     "code": "eqp_fanshang",
+     "lines": 33,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_DealDamage"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1039": {
+   "name": "拂晓指环",
+   "nickname": "生命回复",
+   "type": 3,
+   "gold": 450,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1029
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 400.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1007,
+     "name": "health_regen",
+     "field": "pct",
+     "value": 0.5,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1040": {
+   "name": "便携猎枪",
+   "nickname": "打野",
+   "type": 4,
+   "gold": 300,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [],
+   "passive_meta": [
+    {
+     "only": "打野",
+     "priority": 1
+    },
+    {
+     "only": "赏金",
+     "priority": 0
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400052,
+     "code": "eqp_dayedao",
+     "lines": 106,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_FINAL_BEFORE_MAKE_DAMAGE",
+      "ON_KILL_UNIT",
+      "ON_MAKE_DAMAGE",
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddExp",
+      "Action_DelBuff",
+      "Action_RegistRebuildSpell",
+      "Action_RunSpellCode",
+      "Action_UnregistRebuildSpell"
+     ],
+     "native": [],
+     "buff_codes": [
+      "callback",
+      "damage"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400190,
+     "code": "eqp_dev_buff",
+     "lines": 45,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_SubscribeGlobalEvent",
+      "Action_UnsubscribeGlobalEvent"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [
+    10001,
+    10002
+   ],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1041": {
+   "name": "突击猎枪",
+   "nickname": "打野",
+   "type": 7,
+   "gold": 535,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": false,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1007,
+     "name": "health_regen",
+     "field": "pct",
+     "value": 1.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "打野",
+     "priority": 1
+    },
+    {
+     "only": "赏金",
+     "priority": 0
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400052,
+     "code": "eqp_dayedao",
+     "lines": 106,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_FINAL_BEFORE_MAKE_DAMAGE",
+      "ON_KILL_UNIT",
+      "ON_MAKE_DAMAGE",
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddExp",
+      "Action_DelBuff",
+      "Action_RegistRebuildSpell",
+      "Action_RunSpellCode",
+      "Action_UnregistRebuildSpell"
+     ],
+     "native": [],
+     "buff_codes": [
+      "callback",
+      "damage"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400191,
+     "code": "eqp_dev_buff",
+     "lines": 45,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_SubscribeGlobalEvent",
+      "Action_UnsubscribeGlobalEvent"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [
+    10001,
+    10002
+   ],
+   "gtx": false,
+   "auto_buy_only": [
+    1040
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1042": {
+   "name": "量子步枪",
+   "nickname": "物理攻击",
+   "type": 4,
+   "gold": 1700,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1040,
+    1001,
+    1006
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 300.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 70.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "打野",
+     "priority": 1
+    },
+    {
+     "only": "狂野生长",
+     "priority": 1
+    },
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400052,
+     "code": "eqp_dayedao",
+     "lines": 106,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_FINAL_BEFORE_MAKE_DAMAGE",
+      "ON_KILL_UNIT",
+      "ON_MAKE_DAMAGE",
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddExp",
+      "Action_DelBuff",
+      "Action_RegistRebuildSpell",
+      "Action_RunSpellCode",
+      "Action_UnregistRebuildSpell"
+     ],
+     "native": [],
+     "buff_codes": [
+      "callback",
+      "damage"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400192,
+     "code": "eqp_dev_buff",
+     "lines": 45,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_SubscribeGlobalEvent",
+      "Action_UnsubscribeGlobalEvent"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400196,
+     "code": "eqp_liangzi",
+     "lines": 81,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_GetBuffByIndex",
+      "Action_ResetBuffDurationByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx",
+      "shield"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [
+    10001,
+    10002
+   ],
+   "gtx": true,
+   "auto_buy_only": [
+    1040,
+    1041,
+    1042,
+    1043,
+    1044,
+    1045
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1043": {
+   "name": "火神怒焰",
+   "nickname": "生命",
+   "type": 4,
+   "gold": 1700,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1040,
+    1031,
+    1035
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 700.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 90.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.05,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1007,
+     "name": "health_regen",
+     "field": "pct",
+     "value": 1.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "打野",
+     "priority": 1
+    },
+    {
+     "only": "狂野生长",
+     "priority": 1
+    },
+    {
+     "only": "重击",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400052,
+     "code": "eqp_dayedao",
+     "lines": 106,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_FINAL_BEFORE_MAKE_DAMAGE",
+      "ON_KILL_UNIT",
+      "ON_MAKE_DAMAGE",
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddExp",
+      "Action_DelBuff",
+      "Action_RegistRebuildSpell",
+      "Action_RunSpellCode",
+      "Action_UnregistRebuildSpell"
+     ],
+     "native": [],
+     "buff_codes": [
+      "callback",
+      "damage"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400193,
+     "code": "eqp_dev_buff",
+     "lines": 45,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_SubscribeGlobalEvent",
+      "Action_UnsubscribeGlobalEvent"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400197,
+     "code": "eqp_huoshen",
+     "lines": 136,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ATK_DAMAGE",
+      "ON_CAST_SPELL"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AdditionDamage",
+      "Action_CreateBindSfxBySpell",
+      "Action_CreateHitSfxBySpell",
+      "Action_DealDamage",
+      "Action_DelBuffByIndex",
+      "Action_DestroyFxByGuid",
+      "Action_GetBuffByIndex",
+      "Action_HasBuffByIndex",
+      "Action_SelectTarget"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [
+    10001,
+    10002
+   ],
+   "gtx": true,
+   "auto_buy_only": [
+    1040,
+    1041,
+    1042,
+    1043,
+    1044,
+    1045
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1044": {
+   "name": "以太之光",
+   "nickname": "能量强度",
+   "type": 4,
+   "gold": 1700,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1040,
+    1018,
+    1025
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 400.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 100.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1007,
+     "name": "health_regen",
+     "field": "pct",
+     "value": 1.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "打野",
+     "priority": 1
+    },
+    {
+     "only": "狂野生长",
+     "priority": 1
+    },
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400052,
+     "code": "eqp_dayedao",
+     "lines": 106,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_FINAL_BEFORE_MAKE_DAMAGE",
+      "ON_KILL_UNIT",
+      "ON_MAKE_DAMAGE",
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddExp",
+      "Action_DelBuff",
+      "Action_RegistRebuildSpell",
+      "Action_RunSpellCode",
+      "Action_UnregistRebuildSpell"
+     ],
+     "native": [],
+     "buff_codes": [
+      "callback",
+      "damage"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400194,
+     "code": "eqp_dev_buff",
+     "lines": 45,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_SubscribeGlobalEvent",
+      "Action_UnsubscribeGlobalEvent"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400152,
+     "code": "eqp_yixiena",
+     "lines": 32,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_DealDamage"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [
+    10001,
+    10002
+   ],
+   "gtx": true,
+   "auto_buy_only": [
+    1040,
+    1041,
+    1042,
+    1043,
+    1044,
+    1045
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1045": {
+   "name": "连珠步枪",
+   "nickname": "攻速",
+   "type": 4,
+   "gold": 1700,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1040,
+    1001,
+    1005
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 25.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.05,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1007,
+     "name": "health_regen",
+     "field": "pct",
+     "value": 1.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "打野",
+     "priority": 1
+    },
+    {
+     "only": "狂野生长",
+     "priority": 1
+    },
+    {
+     "only": "破败",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400052,
+     "code": "eqp_dayedao",
+     "lines": 106,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_FINAL_BEFORE_MAKE_DAMAGE",
+      "ON_KILL_UNIT",
+      "ON_MAKE_DAMAGE",
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddExp",
+      "Action_DelBuff",
+      "Action_RegistRebuildSpell",
+      "Action_RunSpellCode",
+      "Action_UnregistRebuildSpell"
+     ],
+     "native": [],
+     "buff_codes": [
+      "callback",
+      "damage"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400195,
+     "code": "eqp_dev_buff",
+     "lines": 45,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_SubscribeGlobalEvent",
+      "Action_UnsubscribeGlobalEvent"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400198,
+     "code": "eqp_lianzhu",
+     "lines": 49,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ATK_EFFECT_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DealDamage"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [
+    10001,
+    10002
+   ],
+   "gtx": true,
+   "auto_buy_only": [
+    1040,
+    1041,
+    1042,
+    1043,
+    1044,
+    1045
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1046": {
+   "name": "轻便跑鞋",
+   "nickname": "移速",
+   "type": 5,
+   "gold": 200,
+   "sell_gold": 0.6,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1011,
+     "name": "speed",
+     "field": "val",
+     "value": 25.0,
+     "py_arg": 0.1,
+     "mutex": "#ca2762f迅捷#n"
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1047": {
+   "name": "行军靴",
+   "nickname": "物理防御",
+   "type": 5,
+   "gold": 735,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1046,
+    1027
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1011,
+     "name": "speed",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 0.1,
+     "mutex": "#ca2762f迅捷#n"
+    },
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 90.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400093,
+     "code": "eqp_add_buff",
+     "lines": 16,
+     "active": false,
+     "cooldown": null,
+     "events": [],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1046
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1048": {
+   "name": "防护靴",
+   "nickname": "能量抗性",
+   "type": 5,
+   "gold": 735,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1046,
+    1028
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1011,
+     "name": "speed",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 0.1,
+     "mutex": "#ca2762f迅捷#n"
+    },
+    {
+     "id": 1010,
+     "name": "mgc_resist",
+     "field": "val",
+     "value": 75.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1030,
+     "name": "control_reduce",
+     "field": "pctr",
+     "value": 0.3,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f被动-防护靴#n"
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1046
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1049": {
+   "name": "英灵战靴",
+   "nickname": "能量穿透",
+   "type": 5,
+   "gold": 735,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1046
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1011,
+     "name": "speed",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 0.1,
+     "mutex": "#ca2762f迅捷#n"
+    },
+    {
+     "id": 1022,
+     "name": "pene_spell",
+     "field": "val",
+     "value": 45.0,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f被动-英灵战靴#n"
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1046
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1050": {
+   "name": "狂猎胫甲",
+   "nickname": "攻速",
+   "type": 5,
+   "gold": 735,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1046,
+    1002
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1011,
+     "name": "speed",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 0.1,
+     "mutex": "#ca2762f迅捷#n"
+    },
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1046
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1051": {
+   "name": "遥感靴",
+   "nickname": "冷却",
+   "type": 5,
+   "gold": 600,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1046
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1011,
+     "name": "speed",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 0.1,
+     "mutex": "#ca2762f迅捷#n"
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f被动-遥感靴#n"
+    },
+    {
+     "id": 1062,
+     "name": "summoner_spell_cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f被动-遥感靴#n"
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1046
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1052": {
+   "name": "火箭靴",
+   "nickname": "脱战加速",
+   "type": 5,
+   "gold": 600,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1046
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1011,
+     "name": "speed",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 0.1,
+     "mutex": "#ca2762f迅捷#n"
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400044,
+     "code": "eqp_youmeng",
+     "lines": 45,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_SWITCH_COMBAT_STATUS"
+     ],
+     "actions": [
+      "Action_AddBuff",
+      "Action_DelBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1046
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1053": {
+   "name": "神盾局徽章",
+   "nickname": "辅助",
+   "type": 6,
+   "gold": 265,
+   "sell_gold": 0.0,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1007,
+     "name": "health_regen",
+     "field": "pct",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1008,
+     "name": "mana_regen",
+     "field": "pct",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 160.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "辅助1",
+     "priority": 1
+    },
+    {
+     "only": "辅助2",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400099,
+     "code": "eqp_assist_gold",
+     "lines": 81,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_GET_EQP_ASSIST_GOLD",
+      "ON_SUPPORT_KILL_UNIT",
+      "ON_UNIT_LV_UP"
+     ],
+     "actions": [
+      "Action_AddExp",
+      "Action_SelectAllFriendHero"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400135,
+     "code": "eqp_dianjin",
+     "lines": 91,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuff",
+      "Action_AdditionDamage"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1054": {
+   "name": "复仇者勋章",
+   "nickname": "辅助",
+   "type": 6,
+   "gold": 565,
+   "sell_gold": 0.0,
+   "sub_item": [
+    1053,
+    1017
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1007,
+     "name": "health_regen",
+     "field": "pct",
+     "value": 0.5,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1008,
+     "name": "mana_regen",
+     "field": "pct",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 300.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "辅助1",
+     "priority": 1
+    },
+    {
+     "only": "辅助2",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400099,
+     "code": "eqp_assist_gold",
+     "lines": 81,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_GET_EQP_ASSIST_GOLD",
+      "ON_SUPPORT_KILL_UNIT",
+      "ON_UNIT_LV_UP"
+     ],
+     "actions": [
+      "Action_AddExp",
+      "Action_SelectAllFriendHero"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400135,
+     "code": "eqp_dianjin",
+     "lines": 91,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuff",
+      "Action_AdditionDamage"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [
+    1053
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1055": {
+   "name": "医疗箱",
+   "nickname": "治疗强化",
+   "type": 6,
+   "gold": 535,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1017
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1008,
+     "name": "mana_regen",
+     "field": "pct",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1053,
+     "name": "heal_shield_enhance",
+     "field": "pct",
+     "value": 0.08,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f被动-治愈#n"
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "反蓝",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400022,
+     "code": "eqp_nvshen_jingwei",
+     "lines": 32,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_CAST_SPELL"
+     ],
+     "actions": [],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1056": {
+   "name": "暮光神剑",
+   "nickname": "暴击伤害",
+   "type": 1,
+   "gold": 2400,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1004,
+    1003,
+    1003
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 160.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "狂热厄火",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400111,
+     "code": "eqp_baojiqianghua",
+     "lines": 35,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_MAKE_DAMAGE"
+     ],
+     "actions": [],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1057": {
+   "name": "长空叠影",
+   "nickname": "普攻增伤",
+   "type": 1,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1007,
+    1005
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 65.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400172,
+     "code": "eqp_nuyikuangji",
+     "lines": 45,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ATK_EFFECT_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DealDamage",
+      "Action_DelBuffByIndex",
+      "Action_HasBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1058": {
+   "name": "无声猎手",
+   "nickname": "范围伤害",
+   "type": 1,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1006,
+    1003
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 85.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400157,
+     "code": "eqp_diandao",
+     "lines": 78,
+     "active": false,
+     "cooldown": 6000,
+     "events": [
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_CreateLineSfxBySpell",
+      "Action_DealDamage",
+      "Action_DestroyFxByGuid",
+      "Action_SelectTarget"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1059": {
+   "name": "女武神长弓",
+   "nickname": "百分比伤害",
+   "type": 1,
+   "gold": 2135,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1005,
+    1014
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 60.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.35,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1027,
+     "name": "atk_vamp",
+     "field": "val",
+     "value": 0.14,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "破败",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400137,
+     "code": "eqp_fanquchanggong_passive",
+     "lines": 28,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ATK_EFFECT_DAMAGE"
+     ],
+     "actions": [
+      "Action_DealDamage"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1060": {
+   "name": "风暴战斧",
+   "nickname": "降低物防",
+   "type": 1,
+   "gold": 1850,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1011,
+    1033
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 900.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 70.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400118,
+     "code": "eqp_diepojia",
+     "lines": 59,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1061": {
+   "name": "雷神之锤",
+   "nickname": "减速减治疗",
+   "type": 1,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1011,
+    1016
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 90.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 500.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400048,
+     "code": "eqp_zuanshixingchenji_passive",
+     "lines": 47,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ATK_DAMAGE",
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1062": {
+   "name": "泰坦荣耀",
+   "nickname": "主动免控",
+   "type": 1,
+   "gold": 2115,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1011,
+    1006
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 100.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 500.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.05,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [
+    {
+     "spell": 410004,
+     "code": "common_add_buff",
+     "lines": 14,
+     "active": true,
+     "cooldown": 90000,
+     "events": [],
+     "actions": [
+      "Action_AddBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1063": {
+   "name": "霍芬德圣剑",
+   "nickname": "能量抗性",
+   "type": 1,
+   "gold": 1950,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1010,
+    1004
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 120.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1010,
+     "name": "mgc_resist",
+     "field": "val",
+     "value": 150.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400159,
+     "code": "eqp_fakangdun1",
+     "lines": 56,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_CAL_HEALTH"
+     ],
+     "actions": [
+      "Action_AddBuff",
+      "Action_AddBuffByIndex",
+      "Action_DealDamage",
+      "Action_DelBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "damage",
+      "sfx",
+      "shield"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1064": {
+   "name": "永恒之枪",
+   "nickname": "物理穿透",
+   "type": 1,
+   "gold": 2300,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1015,
+    1004,
+    1003
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 70.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400177,
+     "code": "eqp_yonghengzhiqiang",
+     "lines": 43,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1065": {
+   "name": "胜利战刃",
+   "nickname": "吸血护盾",
+   "type": 1,
+   "gold": 2300,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1014,
+    1004,
+    1003
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 85.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1027,
+     "name": "atk_vamp",
+     "field": "val",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400158,
+     "code": "eqp_daxixue1",
+     "lines": 62,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_VAMPIRE_CURE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_CreateBindSfxBySpell",
+      "Action_ModifyBuffShieldValue"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx",
+      "shield"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1066": {
+   "name": "永夜主宰",
+   "nickname": "普攻强化",
+   "type": 1,
+   "gold": 2100,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1004,
+    1035
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 500.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 100.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.05,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "重击",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400160,
+     "code": "eqp_yaoguangyisu",
+     "lines": 64,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ATK_DAMAGE",
+      "ON_CAST_SPELL"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AdditionDamage",
+      "Action_CreateHitSfxBySpell",
+      "Action_DelBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1067": {
+   "name": "弑神剑",
+   "nickname": "强力攻击",
+   "type": 1,
+   "gold": 2075,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1004,
+    1105
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 120.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1020,
+     "name": "pene_phy",
+     "field": "val",
+     "value": 70.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400116,
+     "code": "eqp_pugongzhansha",
+     "lines": 80,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ASSIST_KILL",
+      "ON_ATK_DAMAGE",
+      "ON_BEFORE_MAKE_DAMAGE",
+      "ON_KILL_UNIT"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_CreateHitSfxBySpell",
+      "Action_DealDamage",
+      "Action_DelBuff"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1068": {
+   "name": "寒光双刃",
+   "nickname": "物理伤害",
+   "type": 1,
+   "gold": 2100,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1105,
+    1006
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 120.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1012,
+     "name": "speed",
+     "field": "pct",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f疾速#n"
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400138,
+     "code": "eqp_chengzhangfaqiang",
+     "lines": 28,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_LV_UP"
+     ],
+     "actions": [
+      "Action_AddBuff",
+      "Action_DelBuff",
+      "Action_ModifyBuffAmount"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1069": {
+   "name": "不朽亡刃",
+   "nickname": "触发护盾",
+   "type": 1,
+   "gold": 2000,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1011,
+    1011
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 1000.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 70.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400161,
+     "code": "eqp_datianshi_hudun1",
+     "lines": 49,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_CreateBindSfxBySpell"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx",
+      "shield"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1070": {
+   "name": "光辉神铠",
+   "nickname": "范围伤害",
+   "type": 3,
+   "gold": 1850,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1034,
+    1031
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 900.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 180.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "烧甲",
+     "priority": 0
+    },
+    {
+     "only": "冰甲",
+     "priority": 0
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400047,
+     "code": "eqp_xianji",
+     "lines": 63,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_DIE",
+      "ON_UNIT_REBORN"
+     ],
+     "actions": [
+      "Action_CreateBindSfxBySpell",
+      "Action_DealDamage",
+      "Action_DestroyFxByGuid",
+      "Action_SelectTarget"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400169,
+     "code": "eqp_zhenjinzhanjiajianliao",
+     "lines": 25,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1071": {
+   "name": "碎星战衣",
+   "nickname": "普攻强化",
+   "type": 3,
+   "gold": 2100,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1035,
+    1096
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 900.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 190.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "重击",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400148,
+     "code": "eqp_zhouren_tank",
+     "lines": 65,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ATK_DAMAGE",
+      "ON_CAST_SPELL"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AdditionDamage",
+      "Action_CreateHitSfxBySpell",
+      "Action_DelBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1072": {
+   "name": "悬浮斗篷",
+   "nickname": "抵挡技能",
+   "type": 3,
+   "gold": 1835,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1032,
+    1033
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 700.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1010,
+     "name": "mgc_resist",
+     "field": "val",
+     "value": 160.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400167,
+     "code": "eqp_nvyao",
+     "lines": 95,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_DEBUFF",
+      "ON_BEFORE_KNOCK_UP",
+      "ON_KNOCK_DOWN",
+      "ON_UNIT_REBORN"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddCombatText",
+      "Action_DelBuffByIndex",
+      "Action_HasBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1073": {
+   "name": "妖精假面",
+   "nickname": "双抗",
+   "type": 3,
+   "gold": 2050,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1032,
+    1031
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 160.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1010,
+     "name": "mgc_resist",
+     "field": "val",
+     "value": 160.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400180,
+     "code": "eqp_shibanjia_passive",
+     "lines": 41,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_SWITCH_COMBAT_STATUS",
+      "ON_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_GetBuffAmountByIndex",
+      "Action_HasBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400181,
+     "code": "eqp_shibanjia_spl",
+     "lines": 35,
+     "active": true,
+     "cooldown": 60000,
+     "events": [
+      "ON_SHIELD_BREAK"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_BatchAddBuffByIndex",
+      "Action_SelectTarget"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx",
+      "shield"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1074": {
+   "name": "梅金腰带",
+   "nickname": "生命恢复",
+   "type": 3,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1030,
+    1039
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 1600.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1051,
+     "name": "heal_factor",
+     "field": "pct",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400132,
+     "code": "eqp_tuozhanhuixue",
+     "lines": 58,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "callback",
+      "damage"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1075": {
+   "name": "振金战甲",
+   "nickname": "物防反伤",
+   "type": 3,
+   "gold": 2000,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1036,
+    1030
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 210.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 800.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "反伤",
+     "priority": 0
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400031,
+     "code": "eqp_fanshang_zhenjinzhanjia",
+     "lines": 44,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_CreateBindSfxBySpell",
+      "Action_DealDamage"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1076": {
+   "name": "美队之盾",
+   "nickname": "物防减伤",
+   "type": 3,
+   "gold": 2100,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1030,
+    1031
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 1000.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 200.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400133,
+     "code": "eqp_baojimianshang",
+     "lines": 44,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_TAKE_DAMAGE",
+      "ON_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1077": {
+   "name": "死神幻影",
+   "nickname": "能量护盾",
+   "type": 3,
+   "gold": 2050,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1032,
+    1030
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 1000.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1010,
+     "name": "mgc_resist",
+     "field": "val",
+     "value": 200.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400164,
+     "code": "eqp_sishenhuanying",
+     "lines": 29,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_SWITCH_COMBAT_STATUS"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx",
+      "shield"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1078": {
+   "name": "瓦图姆魔杖",
+   "nickname": "能量强度",
+   "type": 2,
+   "gold": 2400,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1019,
+    1019
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 240.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1042,
+     "name": "abt_power",
+     "field": "pct",
+     "value": 0.35,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f被动-瓦图姆魔杖#n"
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1079": {
+   "name": "宇宙立方",
+   "nickname": "范围伤害",
+   "type": 2,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1020,
+    1019
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 210.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1012,
+     "name": "speed",
+     "field": "pct",
+     "value": 0.07,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400123,
+     "code": "eqp_yanchishanghai",
+     "lines": 41,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_CreateLocSfxBySpell",
+      "Action_DealDamage",
+      "Action_SelectTarget"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1080": {
+   "name": "神行飞翼",
+   "nickname": "主动位移",
+   "type": 2,
+   "gold": 1725,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1020,
+    1033
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 150.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 500.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [
+    {
+     "spell": 400127,
+     "code": "eqp_tanshe",
+     "lines": 13,
+     "active": true,
+     "cooldown": 45000,
+     "events": [],
+     "actions": [
+      "Action_CreateBindSfxBySpell",
+      "Action_ForceMove"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1081": {
+   "name": "心灵权杖",
+   "nickname": "能量穿透",
+   "type": 2,
+   "gold": 2225,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1020,
+    1021
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 180.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1023,
+     "name": "pene_spell_percent",
+     "field": "pctr",
+     "value": 0.4,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400179,
+     "code": "eqp_dafachuan",
+     "lines": 40,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_SWITCH_COMBAT_STATUS"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1082": {
+   "name": "远古冬棺",
+   "nickname": "减速减治疗",
+   "type": 2,
+   "gold": 1875,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1019,
+    1100
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 150.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 700.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {},
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400125,
+     "code": "eqp_fanweijiansu",
+     "lines": 70,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddTriggerCircle",
+      "Action_CreateLocSfxBySpell",
+      "Action_DelBuff_Launcher",
+      "Action_GetBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400105,
+     "code": "eqp_bingzhang",
+     "lines": 34,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1083": {
+   "name": "电弧反应堆",
+   "nickname": "能量回复",
+   "type": 2,
+   "gold": 1875,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1023,
+    1020
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 150.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1008,
+     "name": "mana_regen",
+     "field": "pct",
+     "value": 1.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400134,
+     "code": "eqp_jishahuilan",
+     "lines": 73,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ASSIST_KILL",
+      "ON_BEFORE_MAKE_DAMAGE",
+      "ON_KILL_UNIT"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DealDamage",
+      "Action_ModifyAttr",
+      "Action_ReduceCooldown"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1084": {
+   "name": "绝境病毒",
+   "nickname": "普攻强化",
+   "type": 2,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1035,
+    1019
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 150.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 600.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "重击",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400147,
+     "code": "eqp_zhouren_common",
+     "lines": 16,
+     "active": false,
+     "cooldown": null,
+     "events": [],
+     "actions": [],
+     "native": [],
+     "buff_codes": [
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1085": {
+   "name": "阿戈摩托之眼",
+   "nickname": "主动免疫",
+   "type": 2,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1022,
+    1019
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 160.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 120.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [
+    {
+     "spell": 410001,
+     "code": "eqp_ningzhi",
+     "lines": 15,
+     "active": true,
+     "cooldown": 90000,
+     "events": [],
+     "actions": [
+      "Action_AddBuff",
+      "Action_RunSpellCode"
+     ],
+     "native": [],
+     "buff_codes": [
+      "effect",
+      "sfx"
+     ],
+     "buff_effects": [
+      "golden"
+     ],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1086": {
+   "name": "反物质炮",
+   "nickname": "能量萃取",
+   "type": 2,
+   "gold": 2080,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1020,
+    1024
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 150.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 500.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1029,
+     "name": "spell_vamp",
+     "field": "val",
+     "value": 0.38,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f被动-反物质炮#n"
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1087": {
+   "name": "黑暗神书",
+   "nickname": "百分比伤害",
+   "type": 2,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1019,
+    1025
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 170.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 500.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400165,
+     "code": "eqp_landeli",
+     "lines": 78,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_MAKE_DAMAGE",
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DealDamage"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1088": {
+   "name": "宝石棱镜",
+   "nickname": "群体护盾",
+   "type": 6,
+   "gold": 1400,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1054,
+    1027,
+    1028
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 80.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1010,
+     "name": "mgc_resist",
+     "field": "val",
+     "value": 80.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1008,
+     "name": "mana_regen",
+     "field": "pct",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.05,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 400.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "辅助1",
+     "priority": 1
+    },
+    {
+     "only": "辅助2",
+     "priority": 1
+    },
+    {
+     "only": "光环",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400099,
+     "code": "eqp_assist_gold",
+     "lines": 81,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_GET_EQP_ASSIST_GOLD",
+      "ON_SUPPORT_KILL_UNIT",
+      "ON_UNIT_LV_UP"
+     ],
+     "actions": [
+      "Action_AddExp",
+      "Action_SelectAllFriendHero"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400135,
+     "code": "eqp_dianjin",
+     "lines": 91,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuff",
+      "Action_AdditionDamage"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400201,
+     "code": "eqp_tongyongguanghuan",
+     "lines": 91,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_LV_UP",
+      "ON_UNIT_REBORN"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddTriggerUnit",
+      "Action_DelBuffByIndex",
+      "Action_DelBuff_Launcher",
+      "Action_FilterSelectTarget",
+      "Action_GetBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400202,
+     "code": "eqp_lengjing",
+     "lines": 85,
+     "active": true,
+     "cooldown": 60000,
+     "events": [
+      "ON_DAMAGE_BEFORE_MOD_SHIELD"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_CreateLineSfxBySpell",
+      "Action_DealDamage",
+      "Action_DelBuffByIndex",
+      "Action_DestroyFxByGuid",
+      "Action_GetBuffByIndex",
+      "Action_SelectTarget"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx",
+      "shield"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [
+    1053,
+    1054,
+    1088,
+    1089,
+    1091
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1089": {
+   "name": "强化血清",
+   "nickname": "群体强化",
+   "type": 6,
+   "gold": 1600,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1054,
+    1033
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 60.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1008,
+     "name": "mana_regen",
+     "field": "pct",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 40.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 400.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "辅助1",
+     "priority": 1
+    },
+    {
+     "only": "辅助2",
+     "priority": 1
+    },
+    {
+     "only": "光环",
+     "priority": 1
+    },
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400099,
+     "code": "eqp_assist_gold",
+     "lines": 81,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_GET_EQP_ASSIST_GOLD",
+      "ON_SUPPORT_KILL_UNIT",
+      "ON_UNIT_LV_UP"
+     ],
+     "actions": [
+      "Action_AddExp",
+      "Action_SelectAllFriendHero"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400135,
+     "code": "eqp_dianjin",
+     "lines": 91,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuff",
+      "Action_AdditionDamage"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400203,
+     "code": "eqp_tongyongguanghuan",
+     "lines": 91,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_LV_UP",
+      "ON_UNIT_REBORN"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddTriggerUnit",
+      "Action_DelBuffByIndex",
+      "Action_DelBuff_Launcher",
+      "Action_FilterSelectTarget",
+      "Action_GetBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400204,
+     "code": "eqp_xueqing",
+     "lines": 147,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ADD_DEBUFF",
+      "ON_TAKE_DAMAGE",
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_BatchAddBuffByIndex",
+      "Action_DealDamage",
+      "Action_DelBuffByIndex",
+      "Action_GetBuffByIndex",
+      "Action_HasBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [
+    1053,
+    1054,
+    1088,
+    1089,
+    1091
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1091": {
+   "name": "再生摇篮",
+   "nickname": "治疗强化",
+   "type": 6,
+   "gold": 1650,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1055,
+    1020,
+    1054
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 100.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1008,
+     "name": "mana_regen",
+     "field": "pct",
+     "value": 0.5,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 400.0,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f被动-再生摇篮#n"
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "辅助1",
+     "priority": 1
+    },
+    {
+     "only": "辅助2",
+     "priority": 1
+    },
+    {
+     "only": "光环",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400099,
+     "code": "eqp_assist_gold",
+     "lines": 81,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_GET_EQP_ASSIST_GOLD",
+      "ON_SUPPORT_KILL_UNIT",
+      "ON_UNIT_LV_UP"
+     ],
+     "actions": [
+      "Action_AddExp",
+      "Action_SelectAllFriendHero"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400135,
+     "code": "eqp_dianjin",
+     "lines": 91,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuff",
+      "Action_AdditionDamage"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400199,
+     "code": "eqp_tongyongguanghuan",
+     "lines": 91,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_LV_UP",
+      "ON_UNIT_REBORN"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddTriggerUnit",
+      "Action_DelBuffByIndex",
+      "Action_DelBuff_Launcher",
+      "Action_FilterSelectTarget",
+      "Action_GetBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400200,
+     "code": "eqp_yaolan",
+     "lines": 137,
+     "active": true,
+     "cooldown": 90000,
+     "events": [
+      "ON_BEFORE_MAKE_SHEILD",
+      "ON_MAKE_CURE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_CreateLocSfxBySpell",
+      "Action_DelBuffByIndex",
+      "Action_HasBuffByIndex",
+      "Action_ReduceCooldown",
+      "Action_ResetBuffDurationByIndex",
+      "Action_SelectTarget"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [
+    1053,
+    1054,
+    1088,
+    1089,
+    1091
+   ],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1092": {
+   "name": "负频手环",
+   "nickname": "护甲冷却",
+   "type": 3,
+   "gold": 1900,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1096,
+    1031
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 240.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1079,
+     "name": "all_vamp",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "震波",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400170,
+     "code": "eqp_gangmaohoubei",
+     "lines": 53,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_CreateBindSfxBySpell",
+      "Action_DealDamage",
+      "Action_SelectTarget"
+     ],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1093": {
+   "name": "暗影斗篷",
+   "nickname": "叠层魔抗",
+   "type": 3,
+   "gold": 2020,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1032,
+    1033
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 950.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1010,
+     "name": "mgc_resist",
+     "field": "val",
+     "value": 210.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400171,
+     "code": "eqp_diecengmokang",
+     "lines": 50,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_TAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_CreateBindSfxBySpell",
+      "Action_DestroyFxByGuid",
+      "Action_GetBuffAmountByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1095": {
+   "name": "死侍火箭炮",
+   "nickname": "暴击加速",
+   "type": 1,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1005,
+    1007
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 75.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400173,
+     "code": "eqp_fengnu",
+     "lines": 62,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_AFTER_MODIFY_ATTR",
+      "ON_ATK_EFFECT_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_CreateLocatingRingSfxBySpell",
+      "Action_DelBuffByIndex",
+      "Action_DestroyFxByGuid",
+      "Action_HasBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1096": {
+   "name": "超智头盔",
+   "nickname": "护甲冷却",
+   "type": 3,
+   "gold": 560,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1027,
+    1027
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1009,
+     "name": "phy_armor",
+     "field": "val",
+     "value": 90.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1097": {
+   "name": "银槲弯刀",
+   "nickname": "触发护盾",
+   "type": 1,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1005,
+    1007
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 65.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.25,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400174,
+     "code": "eqp_yinhuwandao",
+     "lines": 34,
+     "active": false,
+     "cooldown": 90000,
+     "events": [
+      "ON_DAMAGE_BEFORE_MOD_SHIELD"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_HasBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx",
+      "shield"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1098": {
+   "name": "审判之鹰",
+   "nickname": "减治疗",
+   "type": 1,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1016,
+    1015,
+    1003
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 60.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1021,
+     "name": "pene_phy_percent",
+     "field": "pctr",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f破甲#n"
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400175,
+     "code": "eqp_shenpanzhiying",
+     "lines": 27,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1099": {
+   "name": "守门人号角",
+   "nickname": "护甲冷却",
+   "type": 1,
+   "gold": 2000,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1011,
+    1006
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 700.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400176,
+     "code": "eqp_shoumenrenhaojiao",
+     "lines": 171,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_LV_UP"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_AddTriggerUnit",
+      "Action_DelBuffByIndex",
+      "Action_DelTrigger",
+      "Action_FindUnit",
+      "Action_GetEnterUnitList",
+      "Action_HasBuffByIndex",
+      "Action_RegistRebuildSpell",
+      "Action_RunSpellCode",
+      "Action_UnregistRebuildSpell",
+      "Action_UpdateTriggerImmediately"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 2
+  },
+  "1100": {
+   "name": "脉冲手雷",
+   "nickname": "减治疗",
+   "type": 2,
+   "gold": 525,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1018
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400104,
+     "code": "eqp_bingzhang",
+     "lines": 34,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  },
+  "1101": {
+   "name": "不朽烈焰",
+   "nickname": "普攻强化",
+   "type": 2,
+   "gold": 2080,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1005,
+    1020
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 150.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.4,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400178,
+     "code": "eqp_buxiulieyan",
+     "lines": 27,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ATK_EFFECT_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DealDamage"
+     ],
+     "native": [],
+     "buff_codes": [
+      "callback",
+      "damage",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1102": {
+   "name": "游猎之眼",
+   "nickname": "暴击转攻速",
+   "type": 1,
+   "gold": 750,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1001,
+    1002
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 20.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "狂热厄火",
+     "priority": 0
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400182,
+     "code": "eqp_yangdao_passive",
+     "lines": 78,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_AFTER_MODIFY_ATTR"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1103": {
+   "name": "战术准星",
+   "nickname": "攻速穿透",
+   "type": 1,
+   "gold": 2400,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1102,
+    1004,
+    1018
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1013,
+     "name": "atk_speed",
+     "field": "pct",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 100.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "狂热厄火",
+     "priority": 0
+    },
+    {
+     "only": "战术准心",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400182,
+     "code": "eqp_yangdao_passive",
+     "lines": 78,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_AFTER_MODIFY_ATTR"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuff"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400183,
+     "code": "eqp_feiteng",
+     "lines": 70,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ATK_EFFECT_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DealDamage",
+      "Action_DelBuffByIndex",
+      "Action_HasBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1104": {
+   "name": "奥丁之剑",
+   "nickname": "技能暴击",
+   "type": 1,
+   "gold": 2400,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1006,
+    1004,
+    1003
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 130.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.15,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1025,
+     "name": "crit",
+     "field": "val",
+     "value": 0.2,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "狂热厄火",
+     "priority": 1
+    },
+    {
+     "only": "重击",
+     "priority": 1
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400184,
+     "code": "eqp_xunren_passive",
+     "lines": 32,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_MAKE_DAMAGE"
+     ],
+     "actions": [],
+     "native": [],
+     "buff_codes": [],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    },
+    {
+     "spell": 400185,
+     "code": "eqp_zhouren_baoji",
+     "lines": 81,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_ATK_DAMAGE",
+      "ON_CAST_SPELL"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DealDamage",
+      "Action_DelBuff",
+      "Action_ReduceCooldown"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1105": {
+   "name": "恐惧弯刀",
+   "nickname": "物理穿透",
+   "type": 1,
+   "gold": 660,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1001,
+    1001
+   ],
+   "tree_depth": 1,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 45.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1020,
+     "name": "pene_phy",
+     "field": "val",
+     "value": 35.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1106": {
+   "name": "黑曜巨斧",
+   "nickname": "物理穿透",
+   "type": 1,
+   "gold": 1850,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1105,
+    1006
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 90.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1020,
+     "name": "pene_phy",
+     "field": "val",
+     "value": 60.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400186,
+     "code": "eqp_heiyaojufu",
+     "lines": 106,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_MAKE_DAMAGE",
+      "ON_UNIT_REBORN"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_GetBuffByIndex",
+      "Action_HasBuffByIndex",
+      "Action_ModifyAttr",
+      "Action_ModifyBuffShieldValue",
+      "Action_ResetBuffDurationByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx",
+      "shield"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1107": {
+   "name": "碳纳钢刀",
+   "nickname": "物理穿透",
+   "type": 1,
+   "gold": 1925,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1105,
+    1011
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1003,
+     "name": "max_health",
+     "field": "val",
+     "value": 500.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 90.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1020,
+     "name": "pene_phy",
+     "field": "val",
+     "value": 50.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400154,
+     "code": "eqp_linken",
+     "lines": 87,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_BEFORE_DEBUFF",
+      "ON_BEFORE_KNOCK_UP"
+     ],
+     "actions": [
+      "Action_AddBuff",
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex",
+      "Action_HasBuffByIndex",
+      "Action_HasLearnSpell"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1108": {
+   "name": "石中剑",
+   "nickname": "物理穿透",
+   "type": 1,
+   "gold": 2300,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1006,
+    1015
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 120.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1021,
+     "name": "pene_phy_percent",
+     "field": "pctr",
+     "value": 0.3,
+     "py_arg": 1.0,
+     "mutex": "#ca2762f破甲#n"
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400188,
+     "code": "eqp_shizhongjian",
+     "lines": 60,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DealDamage",
+      "Action_HasBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx",
+      "shield"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1109": {
+   "name": "圣甲虫",
+   "nickname": "物理穿透",
+   "type": 1,
+   "gold": 2075,
+   "sell_gold": 0.6,
+   "sub_item": [
+    1105,
+    1006
+   ],
+   "tree_depth": 2,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 110.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1020,
+     "name": "pene_phy",
+     "field": "val",
+     "value": 70.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1024,
+     "name": "cd_reduce",
+     "field": "val",
+     "value": 0.1,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {}
+   ],
+   "effects": [
+    {
+     "spell": 400189,
+     "code": "eqp_shengjiachong",
+     "lines": 89,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_CAST_SPELL",
+      "ON_MAKE_DAMAGE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DealDamage",
+      "Action_DelBuffByIndex",
+      "Action_HasBuffByIndex",
+      "Action_HasLearnSpell"
+     ],
+     "native": [],
+     "buff_codes": [
+      "attr",
+      "effect",
+      "sfx"
+     ],
+     "buff_effects": [
+      "silence"
+     ],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": true,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": 1
+  },
+  "1159": {
+   "name": "至黑朽刃",
+   "nickname": "共生体",
+   "type": 1,
+   "gold": 1400,
+   "sell_gold": 0.0,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": true,
+   "eq1": false,
+   "attrs": [
+    {
+     "id": 1002,
+     "name": "abt_power",
+     "field": "val",
+     "value": 360.0,
+     "py_arg": 1.0,
+     "mutex": null
+    },
+    {
+     "id": 1001,
+     "name": "atk_damage",
+     "field": "val",
+     "value": 270.0,
+     "py_arg": 1.0,
+     "mutex": null
+    }
+   ],
+   "passive_meta": [
+    {
+     "only": "至黑朽刃",
+     "priority": 2
+    }
+   ],
+   "effects": [
+    {
+     "spell": 400168,
+     "code": "eqp_curse",
+     "lines": 28,
+     "active": false,
+     "cooldown": null,
+     "events": [
+      "ON_UNIT_DIE"
+     ],
+     "actions": [
+      "Action_AddBuffByIndex",
+      "Action_DelBuffByIndex"
+     ],
+     "native": [],
+     "buff_codes": [
+      "sfx"
+     ],
+     "buff_effects": [],
+     "missing_proto": false,
+     "missing_script": false
+    }
+   ],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [
+    2
+   ],
+   "equip_type": null
+  },
+  "2000": {
+   "name": "装备残骸",
+   "nickname": "无法出售",
+   "type": 8,
+   "gold": 0,
+   "sell_gold": 0.0,
+   "sub_item": [],
+   "tree_depth": 0,
+   "buyable": false,
+   "eq1": false,
+   "attrs": [],
+   "passive_meta": [],
+   "effects": [],
+   "summoner_spell": [],
+   "gtx": false,
+   "auto_buy_only": [],
+   "extra_type": [],
+   "equip_type": null
+  }
+ }
+}

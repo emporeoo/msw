@@ -1,0 +1,798 @@
+{
+ "batch_size": 12,
+ "tail_threshold": 17,
+ "batches": [
+  {
+   "group": "AI-ungated",
+   "index": 1,
+   "heroes": [
+    {
+     "hero": "1014",
+     "en": "Scarlet Witch",
+     "residual": 1,
+     "lines": 291,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1042",
+     "en": "Ronan",
+     "residual": 1,
+     "lines": 321,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1060",
+     "en": "Polaris",
+     "residual": 1,
+     "lines": 551,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1007",
+     "en": "Thor",
+     "residual": 1,
+     "lines": 640,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1031",
+     "en": "Storm",
+     "residual": 2,
+     "lines": 610,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1022",
+     "en": "Cull Obsidian",
+     "residual": 3,
+     "lines": 345,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1016",
+     "en": "Black Panther",
+     "residual": 3,
+     "lines": 435,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1030",
+     "en": "Angel",
+     "residual": 3,
+     "lines": 508,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1025",
+     "en": "Lady Sif",
+     "residual": 3,
+     "lines": 751,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1061",
+     "en": "Gambit",
+     "residual": 4,
+     "lines": 354,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1013",
+     "en": "Quicksilver",
+     "residual": 5,
+     "lines": 383,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1062",
+     "en": "War Machine",
+     "residual": 5,
+     "lines": 408,
+     "gated": "",
+     "pay": false
+    }
+   ],
+   "script_lines": 5597
+  },
+  {
+   "group": "AI-ungated",
+   "index": 2,
+   "heroes": [
+    {
+     "hero": "1035",
+     "en": "Colossus",
+     "residual": 5,
+     "lines": 558,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1026",
+     "en": "Executioner",
+     "residual": 6,
+     "lines": 432,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1004",
+     "en": "Hawkeye",
+     "residual": 7,
+     "lines": 329,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1029",
+     "en": "Iceman",
+     "residual": 7,
+     "lines": 512,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1075",
+     "en": "Namor",
+     "residual": 7,
+     "lines": 572,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1041",
+     "en": "Rocket Raccoon",
+     "residual": 8,
+     "lines": 368,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1028",
+     "en": "Beast",
+     "residual": 8,
+     "lines": 513,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1044",
+     "en": "Mantis",
+     "residual": 9,
+     "lines": 529,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1006",
+     "en": "Hulk",
+     "residual": 11,
+     "lines": 515,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1019",
+     "en": "Corvus Glaive",
+     "residual": 12,
+     "lines": 1021,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1057",
+     "en": "Phoenix",
+     "residual": 15,
+     "lines": 1277,
+     "gated": "",
+     "pay": true
+    }
+   ],
+   "script_lines": 6626
+  },
+  {
+   "group": "AI-gated",
+   "index": 1,
+   "heroes": [
+    {
+     "hero": "1048",
+     "en": "The Thing",
+     "residual": 5,
+     "lines": 424,
+     "gated": "F17",
+     "pay": false
+    },
+    {
+     "hero": "1015",
+     "en": "Vision",
+     "residual": 6,
+     "lines": 470,
+     "gated": "F20",
+     "pay": false
+    },
+    {
+     "hero": "1034",
+     "en": "Magneto",
+     "residual": 8,
+     "lines": 758,
+     "gated": "F20 F24",
+     "pay": false
+    },
+    {
+     "hero": "1055",
+     "en": "Hela",
+     "residual": 9,
+     "lines": 531,
+     "gated": "F19",
+     "pay": false
+    },
+    {
+     "hero": "1018",
+     "en": "Cloak & Dagger",
+     "residual": 11,
+     "lines": 532,
+     "gated": "F19",
+     "pay": false
+    },
+    {
+     "hero": "1058",
+     "en": "Sandman",
+     "residual": 11,
+     "lines": 717,
+     "gated": "F17",
+     "pay": false
+    },
+    {
+     "hero": "1002",
+     "en": "Iron Man",
+     "residual": 15,
+     "lines": 793,
+     "gated": "F20",
+     "pay": false
+    },
+    {
+     "hero": "1040",
+     "en": "Groot",
+     "residual": 16,
+     "lines": 457,
+     "gated": "F19",
+     "pay": false
+    }
+   ],
+   "script_lines": 4682
+  },
+  {
+   "group": "human-ungated",
+   "index": 1,
+   "heroes": [
+    {
+     "hero": "1094",
+     "en": "Thena",
+     "residual": 1,
+     "lines": 397,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1005",
+     "en": "Black Widow",
+     "residual": 2,
+     "lines": 500,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1092",
+     "en": "Ikaris",
+     "residual": 2,
+     "lines": 712,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1106",
+     "en": "Wenwu",
+     "residual": 3,
+     "lines": 356,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1066",
+     "en": "Shang-Chi",
+     "residual": 3,
+     "lines": 445,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1065",
+     "en": "Jubilee",
+     "residual": 3,
+     "lines": 490,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1087",
+     "en": "Wave",
+     "residual": 3,
+     "lines": 509,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1053",
+     "en": "Iron Fist",
+     "residual": 3,
+     "lines": 527,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1020",
+     "en": "Proxima Midnight",
+     "residual": 3,
+     "lines": 596,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1033",
+     "en": "Wolverine",
+     "residual": 4,
+     "lines": 619,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1114",
+     "en": "Mighty Thor",
+     "residual": 4,
+     "lines": 784,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1098",
+     "en": "War Tiger",
+     "residual": 5,
+     "lines": 320,
+     "gated": "",
+     "pay": false
+    }
+   ],
+   "script_lines": 6255
+  },
+  {
+   "group": "human-ungated",
+   "index": 2,
+   "heroes": [
+    {
+     "hero": "1037",
+     "en": "Pixie",
+     "residual": 5,
+     "lines": 367,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1010",
+     "en": "Winter Soldier",
+     "residual": 5,
+     "lines": 402,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1024",
+     "en": "Heimdall",
+     "residual": 5,
+     "lines": 666,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1036",
+     "en": "Deadpool",
+     "residual": 5,
+     "lines": 666,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1047",
+     "en": "Human Torch",
+     "residual": 6,
+     "lines": 452,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1067",
+     "en": "Blade",
+     "residual": 6,
+     "lines": 643,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1072",
+     "en": "Psylocke",
+     "residual": 7,
+     "lines": 530,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1097",
+     "en": "Luna Snow",
+     "residual": 7,
+     "lines": 554,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1074",
+     "en": "Drax",
+     "residual": 7,
+     "lines": 727,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1086",
+     "en": "Taskmaster",
+     "residual": 7,
+     "lines": 788,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1008",
+     "en": "Falcon",
+     "residual": 8,
+     "lines": 815,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1027",
+     "en": "Cyclops",
+     "residual": 8,
+     "lines": 839,
+     "gated": "",
+     "pay": false
+    }
+   ],
+   "script_lines": 7449
+  },
+  {
+   "group": "human-ungated",
+   "index": 3,
+   "heroes": [
+    {
+     "hero": "1089",
+     "en": "Moonstar",
+     "residual": 9,
+     "lines": 613,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1039",
+     "en": "Gamora",
+     "residual": 9,
+     "lines": 1129,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1077",
+     "en": "Juggernaut",
+     "residual": 10,
+     "lines": 459,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1032",
+     "en": "Emma Frost",
+     "residual": 10,
+     "lines": 634,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1046",
+     "en": "Invisible Woman",
+     "residual": 10,
+     "lines": 1142,
+     "gated": "",
+     "pay": false
+    },
+    {
+     "hero": "1090",
+     "en": "Professor X",
+     "residual": 11,
+     "lines": 548,
+     "gated": "",
+     "pay": false
+    }
+   ],
+   "script_lines": 4525
+  },
+  {
+   "group": "human-gated",
+   "index": 1,
+   "heroes": [
+    {
+     "hero": "1009",
+     "en": "Captain Marvel",
+     "residual": 2,
+     "lines": 404,
+     "gated": "F21",
+     "pay": false
+    },
+    {
+     "hero": "1052",
+     "en": "Daredevil",
+     "residual": 6,
+     "lines": 412,
+     "gated": "F20",
+     "pay": false
+    },
+    {
+     "hero": "1049",
+     "en": "Black Bolt",
+     "residual": 8,
+     "lines": 911,
+     "gated": "F17",
+     "pay": false
+    },
+    {
+     "hero": "1063",
+     "en": "Ghost",
+     "residual": 9,
+     "lines": 669,
+     "gated": "F20",
+     "pay": false
+    },
+    {
+     "hero": "1084",
+     "en": "Squirrel Girl",
+     "residual": 9,
+     "lines": 874,
+     "gated": "F20",
+     "pay": false
+    },
+    {
+     "hero": "1070",
+     "en": "Adam Warlock",
+     "residual": 10,
+     "lines": 611,
+     "gated": "F24",
+     "pay": false
+    },
+    {
+     "hero": "1118",
+     "en": "America",
+     "residual": 10,
+     "lines": 864,
+     "gated": "F20",
+     "pay": false
+    },
+    {
+     "hero": "1012",
+     "en": "Wasp",
+     "residual": 11,
+     "lines": 581,
+     "gated": "F17",
+     "pay": false
+    },
+    {
+     "hero": "1064",
+     "en": "Green Goblin",
+     "residual": 11,
+     "lines": 705,
+     "gated": "F19 F20",
+     "pay": false
+    },
+    {
+     "hero": "1038",
+     "en": "Star-Lord",
+     "residual": 12,
+     "lines": 484,
+     "gated": "F19",
+     "pay": false
+    },
+    {
+     "hero": "1045",
+     "en": "Mister Fantastic",
+     "residual": 12,
+     "lines": 753,
+     "gated": "F19 F20 F21",
+     "pay": false
+    },
+    {
+     "hero": "1017",
+     "en": "Black Knight",
+     "residual": 12,
+     "lines": 1132,
+     "gated": "F21",
+     "pay": false
+    }
+   ],
+   "script_lines": 8400
+  },
+  {
+   "group": "human-gated",
+   "index": 2,
+   "heroes": [
+    {
+     "hero": "1051",
+     "en": "Crystal & Lockjaw",
+     "residual": 12,
+     "lines": 1179,
+     "gated": "F19",
+     "pay": false
+    },
+    {
+     "hero": "1122",
+     "en": "Ghost-Spider",
+     "residual": 12,
+     "lines": 1270,
+     "gated": "F20",
+     "pay": true
+    },
+    {
+     "hero": "1021",
+     "en": "Ebony Maw",
+     "residual": 12,
+     "lines": 1621,
+     "gated": "F19",
+     "pay": false
+    },
+    {
+     "hero": "1059",
+     "en": "Venom",
+     "residual": 14,
+     "lines": 579,
+     "gated": "F21 F24",
+     "pay": false
+    },
+    {
+     "hero": "1082",
+     "en": "Ghost Rider",
+     "residual": 14,
+     "lines": 892,
+     "gated": "F19",
+     "pay": false
+    },
+    {
+     "hero": "1011",
+     "en": "Ant-Man",
+     "residual": 14,
+     "lines": 1126,
+     "gated": "F21",
+     "pay": false
+    },
+    {
+     "hero": "1069",
+     "en": "Ancient One",
+     "residual": 16,
+     "lines": 1088,
+     "gated": "F19 F20",
+     "pay": false
+    },
+    {
+     "hero": "1054",
+     "en": "Thanos",
+     "residual": 16,
+     "lines": 1412,
+     "gated": "F19 F24",
+     "pay": true
+    }
+   ],
+   "script_lines": 9167
+  },
+  {
+   "group": "unique-mechanics-tail",
+   "index": 1,
+   "heroes": [
+    {
+     "hero": "1056",
+     "en": "Doctor Strange",
+     "residual": 17,
+     "lines": 722,
+     "gated": "",
+     "benefit_ai": false,
+     "pay": false
+    },
+    {
+     "hero": "1043",
+     "en": "Yondu",
+     "residual": 17,
+     "lines": 778,
+     "gated": "F21",
+     "benefit_ai": false,
+     "pay": false
+    },
+    {
+     "hero": "1093",
+     "en": "Sersi",
+     "residual": 20,
+     "lines": 861,
+     "gated": "F17 F20",
+     "benefit_ai": false,
+     "pay": false
+    },
+    {
+     "hero": "1073",
+     "en": "Magik",
+     "residual": 20,
+     "lines": 917,
+     "gated": "F17 F20 F21",
+     "benefit_ai": false,
+     "pay": false
+    },
+    {
+     "hero": "1023",
+     "en": "Loki",
+     "residual": 21,
+     "lines": 756,
+     "gated": "F24",
+     "benefit_ai": false,
+     "pay": false
+    },
+    {
+     "hero": "1003",
+     "en": "Spider-Man",
+     "residual": 22,
+     "lines": 1616,
+     "gated": "F20",
+     "benefit_ai": false,
+     "pay": false
+    },
+    {
+     "hero": "1121",
+     "en": "Hulkbuster",
+     "residual": 22,
+     "lines": 1750,
+     "gated": "",
+     "benefit_ai": false,
+     "pay": true
+    },
+    {
+     "hero": "1071",
+     "en": "Mysterio",
+     "residual": 24,
+     "lines": 975,
+     "gated": "F19 F20 F21",
+     "benefit_ai": false,
+     "pay": false
+    },
+    {
+     "hero": "1100",
+     "en": "Black Cat",
+     "residual": 34,
+     "lines": 2012,
+     "gated": "F17 F20",
+     "benefit_ai": false,
+     "pay": false
+    }
+   ],
+   "script_lines": 10387
+  }
+ ]
+}

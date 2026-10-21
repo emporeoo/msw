@@ -15,10 +15,17 @@ def validate(combat, attacker, victim, context=None):
             or combat.wave_units.get(victim.guid) is not victim
             or combat.units.get(victim.guid) is not victim):
         raise UnsupportedCombat('unregistered wave reward victim')
-    row = DATA['units'].get(str(victim.unit_id))
+    data = combat.waves.data
+    row = data['units'].get(str(victim.unit_id))
+    continuous = combat.waves.scheduler is not None
+    level_ok = type(victim.level) is int and 0 <= victim.level <= 50
+    expected_health = (row['levels'][victim.level]['attrs']['max_health']
+                       if continuous and row is not None and level_ok else row['attrs']['max_health'] if row else None)
+    if continuous and getattr(victim, 'super_enhanced', False):
+        expected_health *= 1.3
     if (row is None or victim.unit_type != 4 or victim.sub_type != row['sub_type']
-            or victim.level != 0 or victim.actor_guid != 0 or victim.layer != 0
-            or victim.faction not in (1, 2) or victim.max_health != row['attrs']['max_health']
+            or (not level_ok if continuous else victim.level != 0) or victim.actor_guid != 0 or victim.layer != 0
+            or victim.faction not in (1, 2) or victim.max_health != expected_health
             or victim.fake_dead or victim.reward_proxy or victim.before_kill_proxy
             or victim.fatal_proxy or victim.in_different_space):
         raise UnsupportedCombat('unsupported wave reward victim state')
@@ -32,11 +39,12 @@ def validate(combat, attacker, victim, context=None):
                 or not attacker.attributes.matches(attacker)):
             raise UnsupportedCombat('wave reward hero identity changed')
     elif attacker.unit_type == 4:
-        source = DATA['units'].get(str(attacker.unit_id))
+        source = data['units'].get(str(attacker.unit_id))
         launched = combat.soldier_combat.authorizes_context(context, attacker, victim)
         if (not launched and (combat.wave_units.get(attacker.guid) is not attacker
                              or combat.units.get(attacker.guid) is not attacker) or source is None
-                or attacker.sub_type != source['sub_type'] or attacker.level != 0
+                or attacker.sub_type != source['sub_type']
+                or (type(attacker.level) is not int or not 0 <= attacker.level <= 50 if continuous else attacker.level != 0)
                 or attacker.actor_guid != 0 or attacker.layer != 0):
             raise UnsupportedCombat('wave reward soldier identity changed')
     elif attacker.unit_type == 6:
@@ -96,7 +104,8 @@ def settle(combat, attacker, victim, context):
         if killer_hero and attacker in nearby:
             nearby.remove(attacker)
         count = len(nearby) + int(killer_hero)
-        reward = DATA['rewards'][str(victim.unit_id)]
+        reward = (combat.waves.data['units'][str(victim.unit_id)]['levels'][victim.level]['reward']
+                  if combat.waves.scheduler is not None else DATA['rewards'][str(victim.unit_id)])
         gold_infos, exp_infos, grants = {}, {}, []
         pool_added = 0
         if count == 0:
@@ -134,6 +143,9 @@ def settle(combat, attacker, victim, context):
         victim.status = 1
         victim.credited_killer = attacker.guid
         removed = combat.mapper_units.pop(victim.guid, None) is not None
+        if combat.waves.scheduler is not None:
+            combat.waves.scheduler.remove(victim.guid)
+        combat.economy.mod_queue.pop(victim.guid, None)
         combat.soldier_ai.remove(victim.guid)
         combat.soldier_combat.remove(victim.guid)
         combat.wave_sight.remove(victim.guid)

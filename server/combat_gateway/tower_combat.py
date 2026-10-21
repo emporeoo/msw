@@ -273,6 +273,8 @@ class TowerCombat:
         self.started_at = 0
         self.faction_kill_building_info = {1: 0, 2: 0}
         self.structures = None
+        if combat.waves is not None and combat.waves.scheduler is not None:
+            buildings.building_die_subscribers.append(combat.waves.scheduler.on_building_die)
 
     # -- construction and source start-up -----------------------------------
 

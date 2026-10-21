@@ -37,13 +37,13 @@ class PairedMatch:
         # Entities whose hall loop has exited; their owner thread can no longer run callbacks.
         self.departed = set()
 
-    def bind_combat(self, heroes, human_guids, *, origin_ms=None, multi_tick_times=1, waves_enabled=False):
+    def bind_combat(self, heroes, human_guids, *, origin_ms=None, multi_tick_times=1, waves_enabled=False, wave_schedule='first'):
         from .combat_damage import CombatDamage
         from .match_runtime import MatchRuntime
         with self.lock:
             if self.combat is None:
                 self.combat = CombatDamage(heroes, human_guids, self.building_entities.guids,
-                                           waves_enabled=waves_enabled)
+                                           waves_enabled=waves_enabled, wave_schedule=wave_schedule)
                 self.combat.attacks.world = self.building_entities
                 origin = self.gameplay_ms if origin_ms is None else origin_ms
                 if origin is None:

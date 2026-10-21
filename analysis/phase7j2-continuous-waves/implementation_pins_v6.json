@@ -1,0 +1,122 @@
+{
+  "phase": "7J-2",
+  "version": 6,
+  "authorization": "Owner request naming Sol and PHASE7J2_DEEPSEEK_IMPLEMENTATION_HANDOFF.md",
+  "baseline_head": "213347257fbb61f8634431d24cfa44169bc39489",
+  "superseded": {
+    "server/combat_gateway/basic_attack.py": {
+      "original_sha256": "18981ad8ea6341f59469464ec3626d2855937557e0a6f9c8ba9c40fc473fbcea",
+      "resulting_sha256": "aa436d43bef97e53362ec6d132f34cbfae8a10a2143b88613a3810d7c356c49a",
+      "reason": "Validate scaled and special soldier radius/armour from the continuous source rows."
+    },
+    "server/combat_gateway/building_entities.py": {
+      "original_sha256": "b5019472dfc343f9002f0fb8254f61343f9e8a227ac956d841b5502475fa82fd",
+      "resulting_sha256": "ba8cbc572c6e39d375d570c05824e9162508fe706cc2d8450001ae6add14ab91",
+      "reason": "Preserve the structure callback, then fan out death to the super-minion subscriber."
+    },
+    "server/combat_gateway/combat_damage.py": {
+      "original_sha256": "d405c25821a27a5617128d1618fd174b141ebbd752e7fb7d4c04199c3c059f1a",
+      "resulting_sha256": "ad20bf00fe8ac18651513d1dff42c613e16941843d05f5a60cc3953b3a0c1c69",
+      "reason": "Opt-in wave schedule, one-frame passives, make-damage ratio, absolute event drains and continuous cleanup."
+    },
+    "server/combat_gateway/gameplay_start.py": {
+      "original_sha256": "09c17a7486eef2ec17151940e22f37282bbd7b5643d4a2b25a1da4816b59a91f",
+      "resulting_sha256": "523cc57ade6a8d0944556f0ffbfa135d6caafde208312a5d98616e301ebd860c",
+      "reason": "Start newly registered consumers at the retained absolute journal base."
+    },
+    "server/combat_gateway/match_economy.py": {
+      "original_sha256": "4387f0cfcd2bd8f844cbfcb30b17cc1f223b2b2b00295bf0b1affd5043124337",
+      "resulting_sha256": "9125f41b2c7b7484719528098678aeeb4c277525998619ffd15748dcb4f4daf7",
+      "reason": "Reuse the existing combined 261 flush for living soldier speed and permanent attribute mods."
+    },
+    "server/combat_gateway/match_runtime.py": {
+      "original_sha256": "d6e68c7e14ae133b879db1b7a41ff0cfa5dcbfdef241e6c0aaaff12e9f951561",
+      "resulting_sha256": "f7b41eb17dfacf88ce5a5a2111e409bf85b2698f08123aefce7b9242d53be102",
+      "reason": "Opt-in schedule construction and absolute consumer-aware journal compaction."
+    },
+    "server/combat_gateway/paired_match.py": {
+      "original_sha256": "3de18d4f76fa7a3b261c13c5410974b17b28322f8956dbc8ad6d3c2bb5b922b2",
+      "resulting_sha256": "162f3b4763e532eaf28dcbd9ca48fbf40d4d644d7ad44ad9b96d65d41b43fe41",
+      "reason": "Propagate the continuous opt-in to the single shared combat owner."
+    },
+    "server/combat_gateway/server.py": {
+      "original_sha256": "475f8af10a0103fe258b462a9bef95945318bc47c1ce972e5bfdf9d4e61e7e09",
+      "resulting_sha256": "838c4e72006fd032597b6fdfca6f28aed225ef0c08ddd7907506dfc8324d0081",
+      "reason": "Expose --wave-schedule continuous only with --waves and accept phase-local private output."
+    },
+    "server/combat_gateway/soldier_combat.py": {
+      "original_sha256": "0892840fb18bcd668ec212cb2c896db49661ed5602e7ef341d368b150006da8e",
+      "resulting_sha256": "3c995c2ead1bb65286b2d4494f657a7bf7ebf7b305ad2133f572fbfa625cfc76",
+      "reason": "Use all source soldier spell/animation rows and derive ranged attacks from missile metadata."
+    },
+    "server/combat_gateway/static_world.py": {
+      "original_sha256": "12023de3a67c46601f54174a42e723cac2f3a1160a77136c538e110a286f5dc7",
+      "resulting_sha256": "dfabb8645562ff1481639c48aff52670ca0e25686dbd53a7e75e506afb0da53f",
+      "reason": "Propagate the selected schedule through single and paired construction."
+    },
+    "server/combat_gateway/tower_combat.py": {
+      "original_sha256": "11d69539ed708faf3921b232de6773aae378a05063a1792a2b2358b4939ff7b0",
+      "resulting_sha256": "c9de4d9902b6bed6b62f1371dc20eda77c29182bc6c67877b7669ecc30940810",
+      "reason": "Attach the continuous super-minion subscriber without replacing structure protection."
+    },
+    "server/combat_gateway/wave_rewards.py": {
+      "original_sha256": "a631371741619970a9317034c9d518637d323c60a50dcede16547b7f0d45bbbb",
+      "resulting_sha256": "3860798432beb6bb7b4f5bf05356e879d15c30383a2c05694fdd581fc4fc9406",
+      "reason": "Validate levels 0-50 and settle per-level rewards, including siege and super soldiers."
+    },
+    "server/combat_gateway/wave_spawn.py": {
+      "original_sha256": "e04a902c92d76190d65683a79af3b2a577745465234c661da47485daae4ec412",
+      "resulting_sha256": "4a6d00edd5c4488109bd5ca2c5fbf923df312c0bdc579389f94b7630c4a2e79c",
+      "reason": "Reuse accepted queues with level-aware creation, source mods, 472, speed and passive initialization."
+    }
+  },
+  "pins": {
+    "analysis/phase7j1-first-wave/golden_wave_v3.json": "a30f76957fd9447a315f766f8783ae4a90aaa85d5b3f2d8484ff06aef63b1e42",
+    "analysis/phase7j1-first-wave/golden_wave_v3_replay.json": "49f3ad02e5eb48b40fdaefa74d00c91a70e5034fe3ed26975761256886ed22d2",
+    "analysis/phase7j2-continuous-waves/derive_7j2_research.py": "1e1af83c34aee23d34d362048401e67c136fbc033ba0a3e1c622da2c7fc9f42a",
+    "analysis/phase7j2-continuous-waves/evaluate_live_continuous.py": "8052a73b607be5abd1f6577613639c13e9a6f3f76442227c74002b11422daa7b",
+    "analysis/phase7j2-continuous-waves/extract_wave_schedule_data.py": "07b9ba65e380490ae89ed833f867ef7644cccd219e28a8fa900fc8de8dfc4479",
+    "analysis/phase7j2-continuous-waves/final_integrity.py": "2976942852fec5a286b3279b9022e902ccddbf9583431b93bcfddbcf620ce801",
+    "analysis/phase7j2-continuous-waves/fixture.py": "0606f14ad38297c1c8731aac2c92e5e656e7e7aeae44e436d5240fa51bc6192a",
+    "analysis/phase7j2-continuous-waves/golden_continuous.py": "17ee388e15f42805a1e6d1024ba04d2e2fbe416131ce50c3ed33de17cd11a463",
+    "analysis/phase7j2-continuous-waves/golden_continuous_v1.json": "37a0c34883240968a347bcc1abd4265ef1897f6b81fce7102f2a35d2b31c0e51",
+    "analysis/phase7j2-continuous-waves/golden_continuous_v1_replay.json": "6598febd0cb8aa69bdd33a56015dd811faa5659b92d4a3b8ca00f3bc932c4bf7",
+    "analysis/phase7j2-continuous-waves/implementation-entry.json": "7dcaeca084443e77a4903005f288b24bf81f56fa77c9e14a2663df1ae583ba78",
+    "analysis/phase7j2-continuous-waves/live/attack_controls.py": "7254de45f679be2363f7924237a657390f31b0bc94f45f52ca095a94821433c6",
+    "analysis/phase7j2-continuous-waves/live/camera_hold.py": "6e80946dc67af8aa5e71b3d9641a04c686bcce1333ceb2d2e0791b883b0d0563",
+    "analysis/phase7j2-continuous-waves/live/client_observer.py": "7744b5ba14bd4767770abff5c76e71637a1be7711da5b8a172104c1c7c8a6911",
+    "analysis/phase7j2-continuous-waves/live/clock_bracket.py": "08f208afbb2d00baaf577af5e5bb191189f1ae30dd0711e9adcf3c2ef31427c2",
+    "analysis/phase7j2-continuous-waves/live/device_session.py": "731cdb746175356e8ecfb64210a1f97c493f7f2feff6b7d46ad90d14fca723f3",
+    "analysis/phase7j2-continuous-waves/live/enter_ui.py": "a31a42341ec02c49bf439b8ff6c0f0fd9127993190cc9e946b47c6481c7593db",
+    "analysis/phase7j2-continuous-waves/live/guest_proofs.py": "2b5ed8524efcdd19562f4fdbc46ee147cf8a9f754ae7e1164aa64dd6ec43ed36",
+    "analysis/phase7j2-continuous-waves/live/record_continuous.py": "c8e83e364f50bf0e49a1ec99351d9b94fe14ea35cc6ed452b3fdfeef82658b9c",
+    "analysis/phase7j2-continuous-waves/live/select_ui.py": "b06d110404fc96f39046078bfbbace93e0e72ef5d0c7aa1154b3fc7ea3486036",
+    "analysis/phase7j2-continuous-waves/live/surrender_ui.py": "dd2e46ab7bcde01e8ef2ad7c3f756b9bb1d07ed3e78b2865eaaaff4c028bf089",
+    "analysis/phase7j2-continuous-waves/live/test_tooling.py": "ff81a07b4328768c87188d62cc0076e07f62a8ee5571b1ce40ce6d131ee605e1",
+    "analysis/phase7j2-continuous-waves/live/ui_action.py": "4b68e5a70bfe4df5e59eb8a04d2fb4201b728f4fa0b1a2a4cb30327a9bab958d",
+    "analysis/phase7j2-continuous-waves/live_driver_continuous.py": "53ea82ad4b28bdb2983a7d8eedc961c44f16d5a7e006db771c3af734dc37f03e",
+    "analysis/phase7j2-continuous-waves/natural_lifetime.py": "b6ba97cbc7839ab416a5a4fccc9dfdbc70a09804b0e09155b1206a2054388997",
+    "analysis/phase7j2-continuous-waves/performance.py": "0c93051a6659cf44017f5127d23f048b68736ee05231e14581aec54476993265",
+    "analysis/phase7j2-continuous-waves/preflight.py": "2c5a360022c347339823613a245a95e0bdd55f9f5ddecdcabbfa6a4364810eb1",
+    "analysis/phase7j2-continuous-waves/publication_audit.py": "8e49202748381a46419f1d791b5ba5b17f7f6a2fe8f82e0b44511c22f971fe49",
+    "analysis/phase7j2-continuous-waves/run_tests.py": "296b2e14ee9e7cdfc893c987b9079b6f77d08f29685e754e0ea8bd61cda95873",
+    "analysis/phase7j2-continuous-waves/seal_implementation.py": "07875bb28faa79be7f3671caebef6fbb826ad563d47a086e4233764e2106da88",
+    "analysis/phase7j2-continuous-waves/source_hashes.json": "46db8b8f7f92b5a09e23a5c2b23eec56d6d9dbb836a6a410847deacb18c74c66",
+    "analysis/phase7j2-continuous-waves/tests/test_continuous_boundaries.py": "bdc1ee24b0ba0e636eb26f8584fd50f168b2bf5563c47157e0966f77f0501829",
+    "analysis/phase7j2-continuous-waves/tests/test_continuous_data.py": "7f86f119eaa0313a29e78c29a6a1b64896eff49cd7c4a4d712950a12dc01622a",
+    "analysis/phase7j2-continuous-waves/tests/test_continuous_gameplay.py": "e4f73e2216be3fc843138d7be6971aa60f06b384a9f91a989853989c87ae42f7",
+    "analysis/phase7j2-continuous-waves/tests/test_continuous_goldens.py": "b0765980bc3be07f574e6c610913fa08f643e1eb98cd05e45e455883cd73e7a0",
+    "analysis/phase7j2-continuous-waves/tests/test_continuous_retention.py": "c63577d47317b589f3f81edd5098f3cfa03f10a88482fddb16013c9d7f6d3b96",
+    "analysis/phase7j2-continuous-waves/tests/test_continuous_sessions.py": "a2e7da6bdb1c8fc8c08e79c2ceebc39a48a96a994d57df7207c08ac9cb226fa4",
+    "analysis/phase7j2-continuous-waves/wave2_research_tables.json": "9f97322a30e468a8ef93c934ecdc467b38283cea7b71aa8708e0a56c56c10ccf",
+    "server/combat_gateway/wave_schedule.py": "4a5285117882844c164712504692aa202304f458ba28125f9e2d36b85ffadc62",
+    "server/combat_gateway/wave_schedule_data.json": "cd0af410d05b7fb9a98b5bcef0ac3fd805e367de0e4351b49006aa274842e558"
+  },
+  "operational_documentation": {
+    "server/combat_gateway/README.md": {
+      "original_sha256": "20fef65dbe672a34d22fcceac95bab07a5416738e0ea53750cd60ea40d96e976",
+      "resulting_sha256": "9afa7b0cf748ad3b0c951dd9a852cc88416f507e7d81a647c7629aa6bb59ba62",
+      "reason": "Document the authorized continuous schedule switch and its operational bounds."
+    }
+  }
+}

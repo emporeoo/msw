@@ -253,6 +253,10 @@ class MatchEconomy:
         for guid in sorted(self.mod_queue):
             hero = self.combat.heroes.get(guid)
             if hero is None:
+                hero = self.combat.wave_units.get(guid)
+                if hero is not None and (hero.is_dead or hero.health <= 0):
+                    continue
+            if hero is None:
                 continue
             mods = []
             for attr in self.mod_queue[guid]:

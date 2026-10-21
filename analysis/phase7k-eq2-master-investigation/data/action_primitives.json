@@ -1,0 +1,4242 @@
+{
+ "ActionUpdatePetIsCombat": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "ActionUpdatePetMode": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementChengJieBoss1": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementChengJieBoss2": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementECure": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_a": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_assist_boss1": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_assist_boss2": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_boss1": {
+  "lines": 6,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_boss2": {
+  "lines": 6,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_burst_count": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_control_count": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_k": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_last_count": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_pdb": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementHeroCommon_shield_count": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementKillHero": {
+  "lines": 26,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementKillHeroAssist": {
+  "lines": 25,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementKillMonster": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AchievementSingleKillHero": {
+  "lines": 5,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddBlockWall": {
+  "lines": 5,
+  "module": "gcore/action/region_action.py",
+  "native": [],
+  "systems": [
+   "region_system.AddBlockWall"
+  ]
+ },
+ "Action_AddBloodbarRightUnitHead": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddBuff": {
+  "lines": 8,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.AddBuffFromProto"
+  ]
+ },
+ "Action_AddBuffByIndex": {
+  "lines": 11,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.AddBuffFromProto"
+  ]
+ },
+ "Action_AddBuffByProto": {
+  "lines": 6,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.AddBuffFromProto"
+  ]
+ },
+ "Action_AddBulletTriggerCircle": {
+  "lines": 7,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.AddBulletTriggerCircle"
+  ]
+ },
+ "Action_AddBulletTriggerRect": {
+  "lines": 13,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.AddBulletTriggerPolygon"
+  ]
+ },
+ "Action_AddCardRage": {
+  "lines": 25,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "damage_system.CalcTotalBonus",
+   "sfx_system.CombineCreateHitFx"
+  ]
+ },
+ "Action_AddCombatNumber": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddCombatText": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddEquipAttrPassiveSpell": {
+  "lines": 29,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "equip_system.LearnEquipSpellById",
+   "equip_system.ModifyAttrFromEquipment"
+  ]
+ },
+ "Action_AddEquipExAttr": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "equip_system.AddEquipExAttr"
+  ]
+ },
+ "Action_AddExSelectUnit": {
+  "lines": 9,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddExp": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "exp_system.AddUnitExp"
+  ]
+ },
+ "Action_AddHeroAchievement": {
+  "lines": 8,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": [
+   "achievement_system.BroadcastHeroAchievement"
+  ]
+ },
+ "Action_AddPieceNumber": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddPlaceResNumber": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddRadiusObstacle": {
+  "lines": 6,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.AddObstacleGroupInfo"
+  ]
+ },
+ "Action_AddRadiusObstacleGroup": {
+  "lines": 11,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.AddObstacleGroupInfo"
+  ]
+ },
+ "Action_AddRage": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddRectangleObstacle": {
+  "lines": 6,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.AddObstacleGroupInfo"
+  ]
+ },
+ "Action_AddRectangleObstacleGroup": {
+  "lines": 11,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.AddObstacleGroupInfo"
+  ]
+ },
+ "Action_AddShareSight": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddSightSpot": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddSpecialTag": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddSpellExSelectUnit": {
+  "lines": 12,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddTriggerCircle": {
+  "lines": 7,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.AddTriggerCircle"
+  ]
+ },
+ "Action_AddTriggerNearestGrass": {
+  "lines": 6,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.AddTriggerNearestGrass"
+  ]
+ },
+ "Action_AddTriggerRect": {
+  "lines": 9,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.AddTriggerPolygon"
+  ]
+ },
+ "Action_AddTriggerShield": {
+  "lines": 6,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.AddTriggerShield"
+  ]
+ },
+ "Action_AddTriggerShieldLoc": {
+  "lines": 6,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.AddTriggerShieldLoc"
+  ]
+ },
+ "Action_AddTriggerUnit": {
+  "lines": 6,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.AddTriggerUnit"
+  ]
+ },
+ "Action_AddUnitDieDissolve": {
+  "lines": 5,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AddUnitGold": {
+  "lines": 11,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "exp_system.GetExpFromType",
+   "unit_system.GetUnitGold"
+  ]
+ },
+ "Action_AddUnitSight": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "AddUnitSightByFaction"
+  ],
+  "systems": [
+   "mapper_system.AddUnitSightByFaction"
+  ]
+ },
+ "Action_AddUnitSightByFaction": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "AddUnitSightByFaction"
+  ],
+  "systems": [
+   "mapper_system.AddUnitSightByFaction"
+  ]
+ },
+ "Action_AddUnitSightByFaction2": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "AddUnitSightByFaction"
+  ],
+  "systems": [
+   "mapper_system.AddUnitSightByFaction"
+  ]
+ },
+ "Action_AdditionDamage": {
+  "lines": 22,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "damage_system.CalcTotalBonus",
+   "damage_system.DealDamage",
+   "damage_system.DoModifyHealth"
+  ]
+ },
+ "Action_AnimPartLoop": {
+  "lines": 30,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_AppendKnockTrack": {
+  "lines": 17,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "TranslateByTrack"
+  ],
+  "systems": []
+ },
+ "Action_AutoCardCastBigSpell": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "autocard_system.AutoCard_CastBigSpell"
+  ]
+ },
+ "Action_BatchAddBuff": {
+  "lines": 16,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.AddBuffFromProto"
+  ]
+ },
+ "Action_BatchAddBuffByIndex": {
+  "lines": 12,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_BatchCreateHitSfxBySpell": {
+  "lines": 7,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_BatchDelBuff": {
+  "lines": 9,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.DelBuffById"
+  ]
+ },
+ "Action_BatchDelBuffByIndex": {
+  "lines": 10,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.DelBuffById"
+  ]
+ },
+ "Action_BindCastRingToTarget": {
+  "lines": 11,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_BindUnit": {
+  "lines": 37,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetParentTileId"
+  ],
+  "systems": []
+ },
+ "Action_BindUnitModel": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_BounceMove": {
+  "lines": 21,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetParentTileId"
+  ],
+  "systems": [
+   "move_system.StartBounceMove",
+   "move_system.UpdateMovementInfo4Server"
+  ]
+ },
+ "Action_BreakChannel": {
+  "lines": 4,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.BreakChannel"
+  ]
+ },
+ "Action_CalcForceMovePosition": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CalcSpellCrit": {
+  "lines": 4,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "damage_system.CalcSpellCrit"
+  ]
+ },
+ "Action_CalcUnitRebornTime": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.CalcUnitRebornTime"
+  ]
+ },
+ "Action_CalculateDamage": {
+  "lines": 16,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "damage_system.CalcTotalBonus",
+   "damage_system._CalcVictimResist"
+  ]
+ },
+ "Action_CameraMoveto": {
+  "lines": 7,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CancelAnimStatusIgnore": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CancelChangeModel": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.CancelChangeModel"
+  ]
+ },
+ "Action_CancelSpellContext": {
+  "lines": 4,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CancelSpellForbid": {
+  "lines": 4,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.CancelSpellForbid"
+  ]
+ },
+ "Action_CancelSpellListForbid": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.CancelSpellForbid"
+  ]
+ },
+ "Action_CancelSpellListForbidFromProto": {
+  "lines": 8,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.CancelSpellForbid"
+  ]
+ },
+ "Action_CastSpell": {
+  "lines": 9,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.CastNewActionSpell"
+  ]
+ },
+ "Action_ChangeModel": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.ChangeModel"
+  ]
+ },
+ "Action_ChangeSpell": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.ChangeSpell"
+  ]
+ },
+ "Action_ChangeTransparentMode": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ChangeUnitBloodBarFaction": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ChangeUnitSight": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ChargeCastRingScaleTo": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CheckBuildingStatus": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "building_system.CheckBuildingStatus"
+  ]
+ },
+ "Action_CheckCanCastSpell": {
+  "lines": 4,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CheckForcemoveNeedResume": {
+  "lines": 6,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CircleMove": {
+  "lines": 6,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ClearDeathEnergy": {
+  "lines": 13,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "damage_system.ClearDeathEnergy",
+   "damage_system.DoModifyHealth"
+  ]
+ },
+ "Action_ClearNormalAttackCD": {
+  "lines": 12,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CloneUnit": {
+  "lines": 28,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "mod_system.ModUnitAttr",
+   "mod_system.ModifyUnitHealth",
+   "mod_system.ModifyUnitMana",
+   "unit_system.CreateServerUnit"
+  ]
+ },
+ "Action_CloseDiedSkillBtn": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CloseRebornBtn": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CommonAddBuff": {
+  "lines": 10,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CopyBreakWallToDifferentSpaceTile": {
+  "lines": 14,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.GetRemoveSysObstaclesInfoByTile",
+   "obstacle_system.RemoveSysPolygonObstacleServer"
+  ]
+ },
+ "Action_CopyEquipment": {
+  "lines": 48,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "equip_system.ForgotEquipSpell",
+   "equip_system.HandleRecommendEquipmentsAfterBuy",
+   "equip_system.LearnEquipSpell",
+   "equip_system.ModifyEquipSlot"
+  ]
+ },
+ "Action_CostResource": {
+  "lines": 17,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SpellCostResource"
+  ]
+ },
+ "Action_CreateAccGuidBullet": {
+  "lines": 21,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateAccStraightBullet": {
+  "lines": 17,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateBindSfxByFxProto": {
+  "lines": 9,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.AddSfx"
+  ]
+ },
+ "Action_CreateBindSfxBySpell": {
+  "lines": 14,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.AddSfx"
+  ]
+ },
+ "Action_CreateBindSfxBySpellNotSendToWatch": {
+  "lines": 10,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.AddSfx"
+  ]
+ },
+ "Action_CreateBullet": {
+  "lines": 30,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": [
+   "bullet_system.NotifyAndCreateBullet"
+  ]
+ },
+ "Action_CreateBulletCheckUnit": {
+  "lines": 12,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateButtonModel": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.AddBindModel"
+  ]
+ },
+ "Action_CreateCaptureBar": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateCirclePathBullet": {
+  "lines": 16,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateCrashUnitBullet": {
+  "lines": 16,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateGrass": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "grass_system.CreateGrass"
+  ]
+ },
+ "Action_CreateHitSfxBySpell": {
+  "lines": 7,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateLineSfx": {
+  "lines": 29,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.AddBindSfx"
+  ]
+ },
+ "Action_CreateLineSfxByFxProto": {
+  "lines": 9,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.AddSfx"
+  ]
+ },
+ "Action_CreateLineSfxBySpell": {
+  "lines": 10,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.AddSfx"
+  ]
+ },
+ "Action_CreateLocSfxByFxProto": {
+  "lines": 10,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.AddSfx"
+  ]
+ },
+ "Action_CreateLocSfxBySpell": {
+  "lines": 14,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.AddSfx"
+  ]
+ },
+ "Action_CreateLocSfxFactionSight": {
+  "lines": 41,
+  "module": "gcore/action/sfx_action.py",
+  "native": [
+   "IsInSightOfByPos"
+  ],
+  "systems": [
+   "sfx_system.AddLocSfx"
+  ]
+ },
+ "Action_CreateLocatingRingSfxBySpell": {
+  "lines": 17,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.AddSfx"
+  ]
+ },
+ "Action_CreatePet": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreatePhyAccBullet": {
+  "lines": 15,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreatePhyAccBulletByPos": {
+  "lines": 10,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreatePhyAccBulletBySourcePos": {
+  "lines": 17,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreatePointSfx": {
+  "lines": 7,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.CreatePointSfx"
+  ]
+ },
+ "Action_CreatePointSfxGroup": {
+  "lines": 11,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.CreatePointSfx"
+  ]
+ },
+ "Action_CreateRectSight": {
+  "lines": 10,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateSecondaryBezierBullet": {
+  "lines": 19,
+  "module": "gcore/action/bullet_action.py",
+  "native": [
+   "GetHeight"
+  ],
+  "systems": []
+ },
+ "Action_CreateSlowRegion": {
+  "lines": 7,
+  "module": "gcore/action/region_action.py",
+  "native": [],
+  "systems": [
+   "region_system.AddRadiusSlowRegion"
+  ]
+ },
+ "Action_CreateSmartGuidedBullet": {
+  "lines": 20,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateSmogArea": {
+  "lines": 12,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateSpellProgress": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateSubModel": {
+  "lines": 14,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateSubModelWithAni": {
+  "lines": 14,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateSummon": {
+  "lines": 18,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.CreateServerUnit"
+  ]
+ },
+ "Action_CreateSummon2": {
+  "lines": 18,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "summon_system.CreateSummon"
+  ]
+ },
+ "Action_CreateSummon3": {
+  "lines": 19,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.CreateServerUnit"
+  ]
+ },
+ "Action_CreateTanTanBullet": {
+  "lines": 16,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateTeleportPortal": {
+  "lines": 5,
+  "module": "gcore/action/region_action.py",
+  "native": [],
+  "systems": [
+   "region_system.AddRadiusTeleportPortal"
+  ]
+ },
+ "Action_CreateTrackBullet": {
+  "lines": 23,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CreateUnitCrossSight": {
+  "lines": 19,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "SetTrueSight"
+  ],
+  "systems": []
+ },
+ "Action_CreateWarningRing": {
+  "lines": 9,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_CustomCameraFollow": {
+  "lines": 7,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DealCure": {
+  "lines": 35,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "cure_system.DealHealthCure",
+   "cure_system.DealManaCure",
+   "damage_system.CalcTotalBonus",
+   "mod_system.ModifyUnitResource",
+   "random_system.RollChance",
+   "sfx_system.CombineCreateHitFx"
+  ]
+ },
+ "Action_DealDamage": {
+  "lines": 76,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DealDirectCure": {
+  "lines": 4,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "cure_system.DealHealthCure"
+  ]
+ },
+ "Action_DelBloodbarRightUnitHead": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DelBuff": {
+  "lines": 7,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.DelBuffById"
+  ]
+ },
+ "Action_DelBuffByIndex": {
+  "lines": 10,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.DelBuffById"
+  ]
+ },
+ "Action_DelBuffByIndexWithGroup": {
+  "lines": 7,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.DelBuffById"
+  ]
+ },
+ "Action_DelBuff_Launcher": {
+  "lines": 14,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DelBulletBloodThirsty": {
+  "lines": 5,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DelButtonModel": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.DelBindModel"
+  ]
+ },
+ "Action_DelCaptureBar": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DelObstacle": {
+  "lines": 9,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.RemoveObstacleByGroup"
+  ]
+ },
+ "Action_DelPet": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DelSpecialTag": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DelTrigger": {
+  "lines": 5,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.DelTrigger"
+  ]
+ },
+ "Action_DestroyBullet": {
+  "lines": 8,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": [
+   "bullet_system.NotifyAndDestroyBullet"
+  ]
+ },
+ "Action_DestroyFxByGuid": {
+  "lines": 9,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.DelSfx"
+  ]
+ },
+ "Action_DestroyFxByGuidNotifyOne": {
+  "lines": 11,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.DelSfx"
+  ]
+ },
+ "Action_DestroyFxByGuids": {
+  "lines": 9,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DestroyPointSfx": {
+  "lines": 5,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.DestroyPointSfx"
+  ]
+ },
+ "Action_DestroySmogArea": {
+  "lines": 11,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DestroySpellProgress": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_DispelDebuff": {
+  "lines": 7,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.DispelDebuff"
+  ]
+ },
+ "Action_DriveMove": {
+  "lines": 7,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": [
+   "move_system.UpdataDriveMove4Server"
+  ]
+ },
+ "Action_FastCastSpell": {
+  "lines": 9,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.FastCastSpell"
+  ]
+ },
+ "Action_FeignDeathUnit": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_FilterSelectTarget": {
+  "lines": 4,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.FilterSelectTarget"
+  ]
+ },
+ "Action_FindBullet": {
+  "lines": 4,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": [
+   "bullet_system.FindBullet"
+  ]
+ },
+ "Action_FindNearEnemyAttackTowers": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "building_system.GetUnitNearEnemyAttackTowers"
+  ]
+ },
+ "Action_FindTower": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "building_system.GetTowerByWayIdAndSubtype"
+  ]
+ },
+ "Action_FindUnit": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_FindUnitByType": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_FollowMove": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_FollowSfxVisible": {
+  "lines": 5,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ForbidUpgradeSpell": {
+  "lines": 10,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ForceBreakCurrentSpell": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.ForceBreakCurrentSpell"
+  ]
+ },
+ "Action_ForceBreakSpell": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.ForceBreakSpell"
+  ]
+ },
+ "Action_ForceFaceTarget": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ForceMove": {
+  "lines": 84,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetCurrentPositionInfo",
+   "GetDistanceUnitToLoc",
+   "GetDistanceUnitToUnit",
+   "GetHeight",
+   "GetParentTileId"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceUnitToLoc",
+   "mapper_system.GetDistanceUnitToUnit",
+   "move_system.UpdateMovementInfo4Server"
+  ]
+ },
+ "Action_ForcePlayAnim": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ForceSyncMoveInfo": {
+  "lines": 5,
+  "module": "gcore/action/buff_action.py",
+  "native": [
+   "SetForceSyncMovementInfo"
+  ],
+  "systems": []
+ },
+ "Action_ForgotAllPassiveSpells": {
+  "lines": 11,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.ForgotSpellById"
+  ]
+ },
+ "Action_ForgotExtraSpell": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ForgotSpellById": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.ForgotSpellById",
+   "spell_system.HasLearnSpell"
+  ]
+ },
+ "Action_FullCure": {
+  "lines": 8,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "cure_system.DealHealthCure"
+  ]
+ },
+ "Action_GenerateGhostWalkingPath": {
+  "lines": 6,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GetAllGrassInOne": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "grass_system.GetAllGrassInOne"
+  ]
+ },
+ "Action_GetAllHeros": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GetAllTowerByFaction": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "building_system.GetAllTowerByFaction"
+  ]
+ },
+ "Action_GetBuffAmount": {
+  "lines": 15,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GetBuffAmountByIndex": {
+  "lines": 13,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GetBuffByIndex": {
+  "lines": 7,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GetBuffByIndexWithGroup": {
+  "lines": 18,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GetDifferentSpaceUnits": {
+  "lines": 4,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.GetDifferentSpaceInfo"
+  ]
+ },
+ "Action_GetDirectionRoate": {
+  "lines": 13,
+  "module": "gcore/action/math_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GetDistanceUnitToLoc": {
+  "lines": 4,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetDistanceUnitToLoc"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceUnitToLoc"
+  ]
+ },
+ "Action_GetDistanceUnitToUnit": {
+  "lines": 4,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetDistanceUnitToUnit"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceUnitToUnit"
+  ]
+ },
+ "Action_GetEnemyBackRowHeroInAutoPlay": {
+  "lines": 22,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GetEnterGuidList": {
+  "lines": 4,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.GetEnterGuidList"
+  ]
+ },
+ "Action_GetEnterUnitList": {
+  "lines": 4,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.GetEnterUnitList"
+  ]
+ },
+ "Action_GetFactionWell": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "building_system.GetFactionWell"
+  ]
+ },
+ "Action_GetGrass": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "grass_system.FindGrass"
+  ]
+ },
+ "Action_GetGrasses": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "grass_system.FindGrasses"
+  ]
+ },
+ "Action_GetNearPosition": {
+  "lines": 30,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHeight",
+   "GetNearestPoint2",
+   "IsObstacle2"
+  ],
+  "systems": []
+ },
+ "Action_GetRayCastByPos": {
+  "lines": 7,
+  "module": "gcore/action/math_action.py",
+  "native": [
+   "GetHeight",
+   "RayCastByPos"
+  ],
+  "systems": []
+ },
+ "Action_GetRebornLeftTime": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GetSpellLevelBySlot": {
+  "lines": 4,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.GetSpellLevel"
+  ]
+ },
+ "Action_GhostAttack": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GhostDie": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_GhostWalking": {
+  "lines": 26,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_HandleSpellContext": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_HasBuff": {
+  "lines": 6,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_HasBuffByIndex": {
+  "lines": 7,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_HasEnemyTargetInRange": {
+  "lines": 11,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.SelectByCircle"
+  ]
+ },
+ "Action_HasLearnSpell": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.HasLearnSpell"
+  ]
+ },
+ "Action_HasRegistRebuildSpell": {
+  "lines": 4,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.HasRegistRebuildSpell"
+  ]
+ },
+ "Action_HeroAchievementSpellHit": {
+  "lines": 25,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_HookBulletArrivedCallback": {
+  "lines": 17,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ImitationTarget": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.ImitationTarget"
+  ]
+ },
+ "Action_InitFollowAIData": {
+  "lines": 11,
+  "module": "gcore/action/ai_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_InitTowerDefenseAttr": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "building_system._ModifyBuildingDefenseAttr"
+  ]
+ },
+ "Action_IntoDifferentSpace": {
+  "lines": 126,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "GetDSLayerId",
+   "UpdateRestrictedArea"
+  ],
+  "systems": [
+   "event_system.PublishGlobalEvent",
+   "mapper_system.GetDSLayerId"
+  ]
+ },
+ "Action_InvokeSpellContext": {
+  "lines": 4,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_IsHitObstacle": {
+  "lines": 4,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "IsHitObstacle"
+  ],
+  "systems": [
+   "mapper_system.IsHitObstacle"
+  ]
+ },
+ "Action_IterationExecute": {
+  "lines": 18,
+  "module": "gcore/action/code_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_Jump": {
+  "lines": 14,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetCurrentPositionInfo",
+   "InitMovementGuid",
+   "TranslateByExpression"
+  ],
+  "systems": []
+ },
+ "Action_JumpToEvent": {
+  "lines": 11,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_KiilBossCbForNextSpawn": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "event_system.PublishGlobalEvent"
+  ]
+ },
+ "Action_KillSummon": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.KillUnit"
+  ]
+ },
+ "Action_KillUnit": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.KillUnit"
+  ]
+ },
+ "Action_KnockMove": {
+  "lines": 16,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_KnockMove_One": {
+  "lines": 101,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetDistanceLocToLoc",
+   "GetHeight",
+   "GetParentTileId",
+   "RayCastByPos"
+  ],
+  "systems": [
+   "buff_system.AddBuff",
+   "mapper_system.GetDistanceLocToLoc"
+  ]
+ },
+ "Action_LearnBuffMonsterSpell": {
+  "lines": 11,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.FastCastSpell"
+  ]
+ },
+ "Action_LearnExtraSpell": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_LearnSpell": {
+  "lines": 13,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.FastCastSpell"
+  ]
+ },
+ "Action_LockModAttr": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_LockRotation": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_LoopExecute": {
+  "lines": 14,
+  "module": "gcore/action/code_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_MakeUnitEquipValidOrNot": {
+  "lines": 14,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_MirrorMove": {
+  "lines": 8,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetParentTileId"
+  ],
+  "systems": []
+ },
+ "Action_MirrorMoveNotifyOne": {
+  "lines": 10,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetParentTileId"
+  ],
+  "systems": []
+ },
+ "Action_ModelChangeScale": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ModelChangeScaleNotifyOne": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ModelHeightChangeContinually": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ModifyAttr": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "mod_system.ModUnitAttr"
+  ]
+ },
+ "Action_ModifyBuffAmount": {
+  "lines": 18,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.AddBuffFromProto",
+   "buff_system.ModifyBuffAmount"
+  ]
+ },
+ "Action_ModifyBuffAmountByIndex": {
+  "lines": 19,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.AddBuffFromProto",
+   "buff_system.ModifyBuffAmount"
+  ]
+ },
+ "Action_ModifyBuffAttrRatio": {
+  "lines": 7,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.ModifyBuffAttr"
+  ]
+ },
+ "Action_ModifyBuffShieldValue": {
+  "lines": 10,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.ModifyBuffShieldAdd",
+   "buff_system.ModifyBuffShieldDel"
+  ]
+ },
+ "Action_ModifyBuffSurroundFxSpeed": {
+  "lines": 16,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.SendBuffNotify"
+  ]
+ },
+ "Action_ModifyBulletSfx": {
+  "lines": 5,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ModifyCancelSwitchTime": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.ModifyCancelSwitchTime"
+  ]
+ },
+ "Action_ModifyCustomBullet": {
+  "lines": 15,
+  "module": "gcore/action/bullet_action.py",
+  "native": [
+   "GetBulletPos"
+  ],
+  "systems": []
+ },
+ "Action_ModifyDriveAcc": {
+  "lines": 11,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "SetDriveMovePara"
+  ],
+  "systems": []
+ },
+ "Action_ModifyDriveSpeed": {
+  "lines": 16,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetDriveSpeed",
+   "SetDriveMovePara"
+  ],
+  "systems": []
+ },
+ "Action_ModifyMaxRes": {
+  "lines": 5,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "mod_system.ModifyUnitMaxRes"
+  ]
+ },
+ "Action_ModifyMissleMaxNum": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ModifyMissleNum": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ModifyRageSpeed": {
+  "lines": 9,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ModifyResource": {
+  "lines": 7,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "mod_system.ModifyUnitResource"
+  ]
+ },
+ "Action_ModifySpecialUpgradeVisible": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ModifyUnitHealth": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "mod_system.ModifyUnitHealth"
+  ]
+ },
+ "Action_NotifyBatchCreateBullets": {
+  "lines": 6,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_NotifyBloodBarAnim": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_NotifyCameraPara": {
+  "lines": 11,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_NotifyOneSpellDuration": {
+  "lines": 8,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_NotifySetResBarColor": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_NotifySpellDuration": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_NotifyUIIceValue": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_NotifyUIPassengerGetOff": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_NotifyUIPassengerGetOn": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_NotifyUIPlayDice": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_NotifyUIShowGouTou": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_OpenNormalState": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_PauseCameraFollow": {
+  "lines": 7,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_PauseFollowAI": {
+  "lines": 7,
+  "module": "gcore/action/ai_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_PlayAnimHalf": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_PlayAnimation": {
+  "lines": 22,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_PlayMainAnimation": {
+  "lines": 41,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "damage_system.CalcSpellCrit",
+   "spell_system.CalcSpellAnimRate",
+   "spell_system.StartSpellCooldown"
+  ]
+ },
+ "Action_PlayPetAnimation": {
+  "lines": 12,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_PlaySimpleMainAnimation": {
+  "lines": 22,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "damage_system.CalcSpellCrit",
+   "spell_system.CalcSpellAnimRate",
+   "spell_system.StartSpellCooldown"
+  ]
+ },
+ "Action_PostSoundEvent": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "worldview_sound_system.AddSoundEvent"
+  ]
+ },
+ "Action_PostSoundEventToAll": {
+  "lines": 11,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "worldview_sound_system.AddSoundEvent"
+  ]
+ },
+ "Action_PostUnitSound": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_PublishGlobalEvent": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "event_system.PublishGlobalEvent"
+  ]
+ },
+ "Action_QueryGrass": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "grass_system.QueryGrass"
+  ]
+ },
+ "Action_RebornGrass": {
+  "lines": 11,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "grass_system.FindGrass",
+   "grass_system.SetGrassRebornTime"
+  ]
+ },
+ "Action_RebornUnit": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.RebornUnit"
+  ]
+ },
+ "Action_RecordPosition": {
+  "lines": 10,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RecoverAllSysPolygonObstacle": {
+  "lines": 7,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [
+   "RecoverAllSysPolygonObstacle"
+  ],
+  "systems": []
+ },
+ "Action_ReduceCooldown": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.ReduceSpellCooldown"
+  ]
+ },
+ "Action_ReduceResource": {
+  "lines": 29,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "damage_system.CalcTotalBonus",
+   "mod_system.ModifyUnitMana",
+   "sfx_system.CombineCreateHitFx"
+  ]
+ },
+ "Action_ReduceSpellAmountCooldown": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.ReduceSpellAmountCooldown"
+  ]
+ },
+ "Action_RegistAnimStatus": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RegistRebuildSpell": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.RegistRebuildSpell"
+  ]
+ },
+ "Action_RegisterAnimEvent": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RegisterAnimHackInfo": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RegisterUnitFakeReborn": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ReleaseLayerTile": {
+  "lines": 16,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RemoveAddedEquipment": {
+  "lines": 27,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "equip_system.ForgotEquipSpellById",
+   "equip_system.ModifyAttrFromEquipment"
+  ]
+ },
+ "Action_RemoveBlockWall": {
+  "lines": 5,
+  "module": "gcore/action/region_action.py",
+  "native": [],
+  "systems": [
+   "region_system.RemoveBlockWall"
+  ]
+ },
+ "Action_RemoveDriveMoveForcediraction": {
+  "lines": 13,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RemoveEquipExAttr": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "equip_system.RemoveEquipExAttr"
+  ]
+ },
+ "Action_RemoveExSelectUnit": {
+  "lines": 9,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RemoveGrass": {
+  "lines": 14,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "grass_system.RemoveGrass",
+   "grass_system.SetGrassRebornTime"
+  ]
+ },
+ "Action_RemoveShareSight": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RemoveSightSpot": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RemoveSlowRegion": {
+  "lines": 5,
+  "module": "gcore/action/region_action.py",
+  "native": [],
+  "systems": [
+   "region_system.RemoveSlowRegion"
+  ]
+ },
+ "Action_RemoveSpellExSelectUnit": {
+  "lines": 12,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RemoveSubModel": {
+  "lines": 9,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.PushDeletedSubModelData"
+  ]
+ },
+ "Action_RemoveSubModelBatch": {
+  "lines": 11,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.PushDeletedSubModelData"
+  ]
+ },
+ "Action_RemoveSysPolygonObstacle": {
+  "lines": 7,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.RemoveSysPolygonObstacleServer"
+  ]
+ },
+ "Action_RemoveTeleportPortal": {
+  "lines": 5,
+  "module": "gcore/action/region_action.py",
+  "native": [],
+  "systems": [
+   "region_system.RemoveTeleportPortal"
+  ]
+ },
+ "Action_RemoveTowerCureUnit": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RemoveUnitModel": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RemoveUnitSight": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "RemoveUnitSightByFaction"
+  ],
+  "systems": [
+   "mapper_system.RemoveUnitSightByFaction"
+  ]
+ },
+ "Action_RemoveUnitSightByFaction": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "RemoveUnitSightByFaction"
+  ],
+  "systems": [
+   "mapper_system.RemoveUnitSightByFaction"
+  ]
+ },
+ "Action_RemoveUnitSightByFaction2": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "RemoveUnitSightByFaction"
+  ],
+  "systems": [
+   "mapper_system.RemoveUnitSightByFaction"
+  ]
+ },
+ "Action_ReomveObstacleByTileId": {
+  "lines": 9,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.RemoveObstaclesByTileId"
+  ]
+ },
+ "Action_ReplaceBloodBarColor": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ReplaceBloodBarPath": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ReplaceCastSpellToTarget": {
+  "lines": 12,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ReplaceHeadUnitId": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ResetAtkIndex": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ResetBuffDuration": {
+  "lines": 12,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.OnResetBuffDuration",
+   "buff_system.ResetBuffDuration"
+  ]
+ },
+ "Action_ResetBuffDurationByIndex": {
+  "lines": 24,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.AddBuffFromProto",
+   "buff_system.DelBuffById",
+   "buff_system.OnResetBuffDuration",
+   "buff_system.ResetBuffDuration"
+  ]
+ },
+ "Action_ResetCancelSwitchTime": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.ResetCancelSwitchTime"
+  ]
+ },
+ "Action_ResetNotifyNoCacheFlag": {
+  "lines": 13,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ResetPointSfx": {
+  "lines": 5,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.ResetPointSfx"
+  ]
+ },
+ "Action_ResetSpellCooldown": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.StartSpellCooldown"
+  ]
+ },
+ "Action_RestartBuffSfx": {
+  "lines": 9,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.SendBuffNotify"
+  ]
+ },
+ "Action_RestartBuffSfxByIndex": {
+  "lines": 10,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ResumeBloodBarColor": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ResumeBloodBarPath": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ResumeForceMove": {
+  "lines": 22,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetDistanceLocToLoc"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceLocToLoc"
+  ]
+ },
+ "Action_ResumeHeadUnitId": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_RockerMove": {
+  "lines": 23,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "InitUnitTrace"
+  ],
+  "systems": []
+ },
+ "Action_RunSpellCode": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.NotifySpellCode"
+  ]
+ },
+ "Action_SelectAllEnemyHero": {
+  "lines": 6,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectAllFriendHero": {
+  "lines": 6,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectAllHero": {
+  "lines": 4,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectAwakeSpell": {
+  "lines": 9,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectBullet": {
+  "lines": 30,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.SelectBulletByCircle",
+   "select_system.SelectBulletByRectangle"
+  ]
+ },
+ "Action_SelectByDistance": {
+  "lines": 10,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.SelectByCircle"
+  ]
+ },
+ "Action_SelectFarestFactionHero": {
+  "lines": 16,
+  "module": "gcore/action/select_action.py",
+  "native": [
+   "GetDistanceUnitToUnit"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceUnitToUnit"
+  ]
+ },
+ "Action_SelectFriendHeroByLocalType": {
+  "lines": 13,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectInsightTarget": {
+  "lines": 15,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.SelectByCircle"
+  ]
+ },
+ "Action_SelectMaxHeroDamagePlayer": {
+  "lines": 12,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectMaxKdaPlayer": {
+  "lines": 20,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectMinHealthFriendHero": {
+  "lines": 17,
+  "module": "gcore/action/select_action.py",
+  "native": [
+   "GetDistanceUnitToUnit"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceUnitToUnit"
+  ]
+ },
+ "Action_SelectNearestBuilding": {
+  "lines": 23,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectNearestEnemyHero": {
+  "lines": 10,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectNearestEnemyHeroByTarget": {
+  "lines": 10,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectNearestFactionHero": {
+  "lines": 18,
+  "module": "gcore/action/select_action.py",
+  "native": [
+   "GetDistanceUnitToUnit"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceUnitToUnit"
+  ]
+ },
+ "Action_SelectNearestFriendHero": {
+  "lines": 16,
+  "module": "gcore/action/select_action.py",
+  "native": [
+   "GetDistanceUnitToUnit"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceUnitToUnit"
+  ]
+ },
+ "Action_SelectNearestTarget": {
+  "lines": 14,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.SelectByCircle"
+  ]
+ },
+ "Action_SelectPath": {
+  "lines": 10,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.SelectByPath"
+  ]
+ },
+ "Action_SelectPriorityTarget": {
+  "lines": 36,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectRangeEnemyHero": {
+  "lines": 13,
+  "module": "gcore/action/select_action.py",
+  "native": [
+   "GetDistanceUnitToUnit"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceUnitToUnit"
+  ]
+ },
+ "Action_SelectRangeFriendHero": {
+  "lines": 13,
+  "module": "gcore/action/select_action.py",
+  "native": [
+   "GetDistanceUnitToUnit"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceUnitToUnit"
+  ]
+ },
+ "Action_SelectRect": {
+  "lines": 8,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.SelectByRectangle"
+  ]
+ },
+ "Action_SelectTakeOverFriendHero": {
+  "lines": 14,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectTakeOverFriendHeroByLocalType": {
+  "lines": 20,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectTarget": {
+  "lines": 55,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "region_system.FilterClipUnits",
+   "select_system.SelectByCircle",
+   "select_system.SelectByRectangle",
+   "select_system.SelectByRing"
+  ]
+ },
+ "Action_SelectTargetByTriangle": {
+  "lines": 7,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.SelectByTriangle"
+  ]
+ },
+ "Action_SelectTargetInList": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "select_system.FilterSelectTargetList"
+  ]
+ },
+ "Action_SelectTargetWithRectLst": {
+  "lines": 14,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SelectWeakestTarget": {
+  "lines": 20,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.SelectByCircle"
+  ]
+ },
+ "Action_SelectWithMissile": {
+  "lines": 11,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": [
+   "select_system.SelectByRectangle"
+  ]
+ },
+ "Action_SetAnimRate": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetAnimStatusIgnore": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetAtkCastRingVisible": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetAtkType": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetBlockWallClipFx": {
+  "lines": 5,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetBloodbarDisplay": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetBuffAttrRatio": {
+  "lines": 10,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetBuffShieldCheckFunc": {
+  "lines": 5,
+  "module": "gcore/action/buff_action.py",
+  "native": [],
+  "systems": [
+   "buff_system.SetBuffShieldCheckFunc"
+  ]
+ },
+ "Action_SetBulletBloodThirsty": {
+  "lines": 5,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetBulletFramerate": {
+  "lines": 5,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetBulletFxScaleChange": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetBulletRegInfo": {
+  "lines": 7,
+  "module": "gcore/action/bullet_action.py",
+  "native": [
+   "SetBulletRegInfo"
+  ],
+  "systems": []
+ },
+ "Action_SetBulletSpeedRate": {
+  "lines": 5,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetCameraDiffPos": {
+  "lines": 11,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetCameraOffset": {
+  "lines": 7,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetCameraUnit": {
+  "lines": 7,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetCameraYOffset": {
+  "lines": 7,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetCanPlayHit": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetCaptureBarPara": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetCenterAcc": {
+  "lines": 8,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "SetCenterAcc"
+  ],
+  "systems": []
+ },
+ "Action_SetCircleMoveParam": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetCustomFilterFunc": {
+  "lines": 5,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetDifferentSpaceInfo": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.OnChangeSpace",
+   "trigger_system.SetDifferentSpaceChange",
+   "unit_system.SetDifferentSpaceInfo"
+  ]
+ },
+ "Action_SetDifferentSpaceVisible": {
+  "lines": 21,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetDragCoefficient": {
+  "lines": 9,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "SetDriveMovePara"
+  ],
+  "systems": []
+ },
+ "Action_SetDriveMaxSpeed": {
+  "lines": 8,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "SetDriveMaxSpeed"
+  ],
+  "systems": []
+ },
+ "Action_SetDriveMoveForcediraction": {
+  "lines": 11,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetDriver": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetExtraSpellDisableInCoolDown": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetForbidMove": {
+  "lines": 6,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": [
+   "move_system.ForbidMove"
+  ]
+ },
+ "Action_SetFxEnablePortal": {
+  "lines": 5,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetFxScaleChange": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetHeadMissleList": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetHeadMissleState": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetInSightGrassId": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetMahjongInfo": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetMainUnit": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetModelHeight": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetModelShaderGradual": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetMovingSfxForceVisible": {
+  "lines": 5,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetMyMainUnit": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetNormalAttackCount": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SetNormalAttackCount"
+  ]
+ },
+ "Action_SetNotifyNoCacheFlag": {
+  "lines": 14,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetOrientationWithMove": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetParentTile": {
+  "lines": 15,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetPauseAndPyFlow": {
+  "lines": 7,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetProgerssWithRegion": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetProgressSwitch": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetRestrictedArea": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetShadowVisible": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetShieldAwake": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetSightType": {
+  "lines": 11,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "SetUnobstructedSight"
+  ],
+  "systems": []
+ },
+ "Action_SetSocketSfxObjVisible": {
+  "lines": 6,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetSpecialAnim": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetSpellAmount": {
+  "lines": 8,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SetSpellAmount"
+  ]
+ },
+ "Action_SetSpellAmountAndLeftTime": {
+  "lines": 12,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SetSpellAmountStartTime"
+  ]
+ },
+ "Action_SetSpellCastUnit": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetSpellCost": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SetSpellCost"
+  ]
+ },
+ "Action_SetSpellDistance": {
+  "lines": 11,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetSpellForbid": {
+  "lines": 4,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SetSpellForbid"
+  ]
+ },
+ "Action_SetSpellListForbid": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SetSpellForbid"
+  ]
+ },
+ "Action_SetSpellListForbidFromProto": {
+  "lines": 8,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SetSpellForbid"
+  ]
+ },
+ "Action_SetSpellPrioritySelectArgs": {
+  "lines": 17,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetSpellSpecialTarget": {
+  "lines": 10,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetSubModelVisible": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetTakeOverStatus": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetTargetAllSfxTransparence": {
+  "lines": 5,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.SetTargetAllSfxTransparence"
+  ]
+ },
+ "Action_SetTransparentValue": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUISpellPowered": {
+  "lines": 8,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnitActor": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnitBloodBarYHead": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnitDifferentSpaceSelectValueKeys": {
+  "lines": 10,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnitFacingTarget": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "move_system.SetUnitFacingTarget"
+  ]
+ },
+ "Action_SetUnitFollow": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnitForbidBuyEquip": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "equip_system.SetUnitForbidBuyEquip"
+  ]
+ },
+ "Action_SetUnitModelVisible": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnitNoCost": {
+  "lines": 9,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnitObstacle": {
+  "lines": 7,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "SetFlying"
+  ],
+  "systems": []
+ },
+ "Action_SetUnitOrientation": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnitSelectValueKeys": {
+  "lines": 23,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnitSubType": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnitVisible": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SetUnobstructedGrassId": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "SetUnobstructedGrassId"
+  ],
+  "systems": []
+ },
+ "Action_SetWeaponScale": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.SetUnitWeaponScale"
+  ]
+ },
+ "Action_SetWeaponVisible": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.SetUnitWeaponVisible"
+  ]
+ },
+ "Action_ShapeLoopDamage": {
+  "lines": 27,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SpellShapeDamage"
+  ]
+ },
+ "Action_ShiftUnitKuileiStatus": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ShowChargeTime": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.NotifyChargeTimeLeft"
+  ]
+ },
+ "Action_ShowDiedSkillBtn": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ShowRebornBtn": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ShowTowerCureCd": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_ShowVirtualHealth": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SlideMove": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SpellActivateCountdown": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SpellBreak": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SpellEnd": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SpellEnd"
+  ]
+ },
+ "Action_StartAI": {
+  "lines": 13,
+  "module": "gcore/action/ai_action.py",
+  "native": [],
+  "systems": [
+   "ai_system.InitUnitAI"
+  ]
+ },
+ "Action_StartFollowAI": {
+  "lines": 6,
+  "module": "gcore/action/ai_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopAI": {
+  "lines": 15,
+  "module": "gcore/action/ai_action.py",
+  "native": [],
+  "systems": [
+   "building_system.NeedTowerWarnHintSet"
+  ]
+ },
+ "Action_StopAICmd": {
+  "lines": 5,
+  "module": "gcore/action/ai_action.py",
+  "native": [],
+  "systems": [
+   "move_system.StopNormalMove"
+  ]
+ },
+ "Action_StopAIMove": {
+  "lines": 6,
+  "module": "gcore/action/ai_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopAnim": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopAnimPartLoop": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopAutoAttack": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopCameraMove": {
+  "lines": 7,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopDriveMove": {
+  "lines": 9,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": [
+   "move_system.StopDriveMove4Server"
+  ]
+ },
+ "Action_StopFollowMove": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopForceMove": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": [
+   "move_system.StopForceMove"
+  ]
+ },
+ "Action_StopMirrorMove": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopProgerssWithRegion": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopRecordPosition": {
+  "lines": 11,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopSlideMove": {
+  "lines": 5,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_StopSoundEvent": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "worldview_sound_system.DelSoundEvent"
+  ]
+ },
+ "Action_SubModelAtkTarget": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SubModelPlayAnimation": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SubscribeGlobalEvent": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "event_system.SubscribeGlobalEvent"
+  ]
+ },
+ "Action_SwitchCtrlUnit": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SwitchSpell": {
+  "lines": 4,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SwitchSpell"
+  ]
+ },
+ "Action_SwitchSpells": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_SyncBreakWallToRootTile": {
+  "lines": 16,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.GetRemoveSysObstaclesInfoByTile",
+   "obstacle_system.RecoverDifferentSpaceObsServer"
+  ]
+ },
+ "Action_SyncSpellRockerDir": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_Teleport": {
+  "lines": 28,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHeight",
+   "GetNearestPoint2",
+   "IsObstacle"
+  ],
+  "systems": [
+   "move_system.TeleportToPos"
+  ]
+ },
+ "Action_TowerSwitchAttackTargetToHero": {
+  "lines": 4,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "building_system.SwitchAttackTargetToHero"
+  ]
+ },
+ "Action_TrackKnockMove_One": {
+  "lines": 55,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetParentTileId",
+   "SimpleTransport"
+  ],
+  "systems": [
+   "buff_system.AddBuff"
+  ]
+ },
+ "Action_TransferSpellToTarget": {
+  "lines": 20,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_UnBindUnit": {
+  "lines": 9,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_UnbindUnitModel": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_UnitIgnoreObstacle": {
+  "lines": 6,
+  "module": "gcore/action/unit_action.py",
+  "native": [
+   "SetFlying",
+   "SetNoObstacle"
+  ],
+  "systems": []
+ },
+ "Action_UnitModelSetSfxUseState": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_UnregistAnimStatus": {
+  "lines": 7,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_UnregistRebuildSpell": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.UnregistRebuildSpell"
+  ]
+ },
+ "Action_UnregisterAnimEvent": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_UnregisterAnimHackInfo": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_UnsubscribeGlobalEvent": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "event_system.UnsubscribeGlobalEvent"
+  ]
+ },
+ "Action_UpDownCamera": {
+  "lines": 7,
+  "module": "gcore/action/camera_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_UpdateCasterSpellProto": {
+  "lines": 30,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_UpdateKuileiStatus": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_UpdateLineSfx": {
+  "lines": 11,
+  "module": "gcore/action/sfx_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.UpdateLineSfx"
+  ]
+ },
+ "Action_UpdateTriggerImmediately": {
+  "lines": 5,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": [
+   "trigger_system.UpdateFrame_Trigger"
+  ]
+ },
+ "Action_VisionBlown": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_WalkBack": {
+  "lines": 6,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_WayPointMove": {
+  "lines": 17,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "Action_WriteAIBlackboard": {
+  "lines": 5,
+  "module": "gcore/action/ai_action.py",
+  "native": [],
+  "systems": []
+ },
+ "AddHeroCommonAchievement": {
+  "lines": 16,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "ArrivalHighestCallBack": {
+  "lines": 27,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetDistanceLocToLoc",
+   "GetHeight"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceLocToLoc"
+  ]
+ },
+ "DefaultRegAnimEvent": {
+  "lines": 30,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "FMEndCallback": {
+  "lines": 6,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "GenerateGhostWalkingPath": {
+  "lines": 23,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "GetGhostWalkingAngle": {
+  "lines": 25,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "GetMoveExpr": {
+  "lines": 43,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHeight"
+  ],
+  "systems": []
+ },
+ "GetMoveExpr2": {
+  "lines": 27,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHeight"
+  ],
+  "systems": []
+ },
+ "GetTeleportPosition": {
+  "lines": 21,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "IsObstacle",
+   "RayCast"
+  ],
+  "systems": [
+   "mapper_system.RayCast"
+  ]
+ },
+ "GhostWalkPath": {
+  "lines": 39,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHeight"
+  ],
+  "systems": []
+ },
+ "GhostWalkTarget": {
+  "lines": 30,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHeight"
+  ],
+  "systems": []
+ },
+ "NotifyBloodbarChangeEquip": {
+  "lines": 5,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": []
+ },
+ "RecordPositionGen": {
+  "lines": 20,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "SelectWeakestTarget": {
+  "lines": 15,
+  "module": "gcore/action/select_action.py",
+  "native": [],
+  "systems": []
+ },
+ "StartBindUnitForceMoveImpl": {
+  "lines": 13,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "InitMovementGuid",
+   "TranslateByBindUnit",
+   "TranslateByBindUnitWithOffset"
+  ],
+  "systems": []
+ },
+ "StartCircleMoveImp": {
+  "lines": 17,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "InitMovementGuid",
+   "SetCircleMoveRocketControl",
+   "TranslateByCircle"
+  ],
+  "systems": []
+ },
+ "StartExpressionForceMoveImpl": {
+  "lines": 32,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "StartLockTargetForceMoveImpl": {
+  "lines": 9,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "InitMovementGuid",
+   "TranslateByTarget"
+  ],
+  "systems": []
+ },
+ "StartPendularForceMoveImpl": {
+  "lines": 20,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "StartTrackForceMoveImpl": {
+  "lines": 9,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "InitMovementGuid",
+   "TranslateByTrack"
+  ],
+  "systems": []
+ },
+ "_AchieveEventOnWithKey": {
+  "lines": 13,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_AddRadiusObstacle": {
+  "lines": 8,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.AddRadiusObstacle"
+  ]
+ },
+ "_AddRectangleObstacle": {
+  "lines": 8,
+  "module": "gcore/action/obstacle_action.py",
+  "native": [],
+  "systems": [
+   "obstacle_system.AddRectengleObstacle"
+  ]
+ },
+ "_CalBulletTargetPosition": {
+  "lines": 14,
+  "module": "gcore/action/bullet_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_CalcBounceMoveAnimTime": {
+  "lines": 13,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_CalcForceMoveActualTime": {
+  "lines": 30,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_CalcForceMoveDest": {
+  "lines": 31,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHeight",
+   "GetNearestPoint2",
+   "GetPositionUnitFront",
+   "IsObstacle2",
+   "RayCastInverse"
+  ],
+  "systems": [
+   "mapper_system.GetPositionUnitFront"
+  ]
+ },
+ "_CalcNoPenetrateFMPos": {
+  "lines": 24,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHitObstacle",
+   "IsObstacle2",
+   "RayCast"
+  ],
+  "systems": [
+   "mapper_system.GetHitObstacle",
+   "mapper_system.RayCast"
+  ]
+ },
+ "_CalcNormalAttackMagicDamage": {
+  "lines": 13,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_CheckBindUnitValid": {
+  "lines": 12,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_CheckCanDamage": {
+  "lines": 7,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "damage_system._CheckCanImmune"
+  ]
+ },
+ "_CheckStartKnockMove": {
+  "lines": 54,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": [
+   "move_system.StopNormalMove",
+   "spell_system.ForceBreakCurrentSpell"
+  ]
+ },
+ "_DamageHitSfx": {
+  "lines": 6,
+  "module": "gcore/action/damage_action.py",
+  "native": [],
+  "systems": [
+   "sfx_system.CombineCreateHitFx"
+  ]
+ },
+ "_DefaulfAutoCardPauseGame": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "autocard_system.AutoCard_CastBigSpell"
+  ]
+ },
+ "_DefaultAnimEventCallback": {
+  "lines": 8,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_DefaultCanTurnInSpell": {
+  "lines": 13,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "move_system.SetUnitFacingTarget"
+  ]
+ },
+ "_DefaultPlayAnimation": {
+  "lines": 10,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_DefaultRunEnd": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_DefaultSecondCastCallback": {
+  "lines": 8,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.StartSpellCooldown"
+  ]
+ },
+ "_DefaultSpellBreak": {
+  "lines": 25,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "immune_system.DelImmune",
+   "spell_system.ForceBreakSpell",
+   "spell_system.SpellChannelEnd"
+  ]
+ },
+ "_DefaultSpellEnd": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SpellEnd"
+  ]
+ },
+ "_DefaultSpellHit": {
+  "lines": 9,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_DefaultSpellImmuneEnd": {
+  "lines": 6,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "immune_system.DelImmune"
+  ]
+ },
+ "_DefaultSpellLaunchMissile": {
+  "lines": 11,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_DefaultSpellSelectTarget": {
+  "lines": 9,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_DefaultSpellShapeGo": {
+  "lines": 5,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": [
+   "spell_system.SpellShapeGo"
+  ]
+ },
+ "_GetCurveExpr": {
+  "lines": 14,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_GetDefaultExpr": {
+  "lines": 6,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_GetForceMoveExpr": {
+  "lines": 45,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetDistanceLocToLoc"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceLocToLoc"
+  ]
+ },
+ "_GetKnockMoveTargetDir": {
+  "lines": 30,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_NotifyDriveMovePara": {
+  "lines": 10,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetCurrentPositionInfo",
+   "GetDriveMovePara",
+   "InitUnitTrace"
+  ],
+  "systems": []
+ },
+ "_OnAnimPartLoopEnd": {
+  "lines": 17,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_OnJumpNotify": {
+  "lines": 12,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_SafeRunCallback": {
+  "lines": 12,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_SafeStopAnimPartLoop": {
+  "lines": 7,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_SmogAreaCb": {
+  "lines": 23,
+  "module": "gcore/action/trigger_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_StartCircleForceMove": {
+  "lines": 13,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_StartExpressionForceMove": {
+  "lines": 31,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetDistanceLocToLoc"
+  ],
+  "systems": [
+   "mapper_system.GetDistanceLocToLoc"
+  ]
+ },
+ "_StartLockTargetForceMove": {
+  "lines": 16,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_StartPendularForceMove": {
+  "lines": 14,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_StartTrackForceMove": {
+  "lines": 16,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_TryAddBuffKillAchieve": {
+  "lines": 25,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_TryAddSpecialKillAchieve": {
+  "lines": 7,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_TryAddSpellKillAchieve": {
+  "lines": 18,
+  "module": "gcore/action/achievement_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_UnitEquipChangeEffect": {
+  "lines": 20,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "equip_system.ForgotEquipSpell",
+   "equip_system.LearnEquipSpell",
+   "equip_system.ModifyAttrFromEquipment"
+  ]
+ },
+ "_UnitPlayAnim": {
+  "lines": 19,
+  "module": "gcore/action/spell_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_YieldKillSummon": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.KillUnit"
+  ]
+ },
+ "_YieldKillUnit": {
+  "lines": 8,
+  "module": "gcore/action/unit_action.py",
+  "native": [],
+  "systems": [
+   "unit_system.KillUnit"
+  ]
+ },
+ "_calModelHeight": {
+  "lines": 19,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHeight"
+  ],
+  "systems": []
+ },
+ "_calModelHeight2": {
+  "lines": 19,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHeight"
+  ],
+  "systems": []
+ },
+ "_calModelHeightPhy": {
+  "lines": 16,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetHeight"
+  ],
+  "systems": []
+ },
+ "_doChangeClientHeight": {
+  "lines": 17,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "_doChangeServerHeight": {
+  "lines": 15,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": []
+ },
+ "mapperEventCallbackCore": {
+  "lines": 43,
+  "module": "gcore/action/move_action.py",
+  "native": [],
+  "systems": [
+   "move_system.RemoveRebuildForceMove",
+   "move_system.SetRebuildForceMove",
+   "move_system.StopBounceMove",
+   "move_system.StopForceMove",
+   "trigger_system.IsInOtherQuanshui"
+  ]
+ },
+ "modelHeightChangeContinuallyImpl": {
+  "lines": 30,
+  "module": "gcore/action/move_action.py",
+  "native": [
+   "GetCurrentHeight"
+  ],
+  "systems": []
+ }
+}

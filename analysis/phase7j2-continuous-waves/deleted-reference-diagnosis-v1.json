@@ -1,0 +1,37 @@
+{
+  "issue": "Original unit-reference decoder resolves deleted tower refs to None",
+  "server_packets": [
+    [
+      40,
+      79,
+      670
+    ],
+    [
+      40,
+      100036,
+      79,
+      40,
+      662
+    ]
+  ],
+  "client_decoded": [
+    [
+      null,
+      79,
+      670
+    ],
+    [
+      null,
+      100036,
+      79,
+      null,
+      662
+    ]
+  ],
+  "prior_delete_required": true,
+  "acceptance": "Only opcode662/670 reference slots resolve; all other fields and emitted record counts must match exactly.",
+  "production_packets_changed": false,
+  "original_decoder_still_called": true,
+  "attempt1_similar_tower": 26,
+  "new_focused_test": "live/test_tooling.py:test_deleted_buff_refs_require_prior_deletion_and_exact_remaining_fields"
+}
