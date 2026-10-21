@@ -11,6 +11,15 @@ The current preferred division of work is:
 
 These are task preferences, not fixed capability limits. Choose the agent that fits the work, and give each task a concrete scope and expected result.
 
+## Milestone execution (Phase 7)
+
+The accepted [Phase 7 master scope v2](analysis/phase7-master-scope/SCOPING_v2.md) is detailed enough
+to execute from directly. Sol independently scopes and executes each milestone from it (§18 there),
+without a separate implementation handoff by default; the owner may still ask for one. Every
+milestone ends with an independent review (`FINAL_REVIEW.md`), owner acceptance and an owner commit
+before the next begins. Owner-approval points (geometry bounds, GM classifications, the disconnect
+policy, five-client provisioning, any coverage reduction) are listed in that document.
+
 ## Delegating a task
 
 A useful task brief includes:

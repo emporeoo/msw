@@ -5,63 +5,61 @@ Rules: [CLAUDE.md](CLAUDE.md). Milestones: [ROADMAP.md](ROADMAP.md).
 
 ## Current state
 
-**Phase 7J-2: Continuous Minion Waves is independently reviewed and FIXED: READY FOR
-OWNER ACCEPTANCE.** Uncommitted.
-[Final review](analysis/phase7j2-continuous-waves/FINAL_REVIEW.md),
-[report](analysis/phase7j2-continuous-waves/REPORT.md),
-[review package](analysis/phase7j2-continuous-waves/REVIEW_PACKAGE.md).
-Explicit opt-in `--waves --wave-schedule continuous --stage move`. Default no-wave and
-first-wave modes are preserved. First-wave goldens v3/v4 are byte-identical to accepted
-v2, and continuous golden v2 is byte-identical to v1. No dedicated-server parity is claimed.
+**Phase 7J-2 (continuous minion waves) is owner-committed at `94ae3ce`** on `main`, including the
+Opus review fixes ([final review](analysis/phase7j2-continuous-waves/FINAL_REVIEW.md),
+[report](analysis/phase7j2-continuous-waves/REPORT.md)). Latest full suite:
+**983 run / 982 successful / N1 sole expected failure** (`tests-opus-review-final-2.json`, real
+retained PostgreSQL, pins v11). Original-client attempt 3 passes LW1-LW8 for the final code.
 
-The review fixed one networking defect. Continuous journal compaction dropped rows that a
-late-binding paired human lane needed, including live soldiers' creations. Compaction now
-waits until every human lane has bound. It also tightened live-evaluator deleted-caster
-matching; the verdicts are unchanged.
+**Phase 7 master scope v2 is ACCEPTED and published**
+([SCOPING_v2.md](analysis/phase7-master-scope/SCOPING_v2.md); acceptance record
+[OWNER_ACCEPTANCE.md](analysis/phase7-master-scope-revision-v1/OWNER_ACCEPTANCE.md)). It governs all
+remaining Phase 7 work; v1 ([SCOPING.md](analysis/phase7-master-scope/SCOPING.md)) is preserved.
+Target: PvE Clash Easy with exactly five humans against five Easy-grade bots, all 91 kits and all
+100 buyable items, proven on five genuine original clients. The publication changed documents only;
+it is uncommitted.
 
-**983 run / 982 successful / N1 sole expected failure**, zero others
-(`tests-opus-review-final-2.json`, real retained PostgreSQL, pins v11). Final-code
-30-minute benchmark: mean 7.787 ms, p99 27.122 ms, max 49.581 ms. Original-client
-attempt 3 passes LW1-LW8. Re-evaluation is identical, and that evidence remains valid
-for the final code because the single-human journal is byte-identical. Paired
-late-binding replay is integration tier only.
-
-Baseline is owner commit `213347257fbb61f8634431d24cfa44169bc39489` (7J-1) on `main`.
-Index empty. No staging, commit or push. 2,135 historical, 1,886 protected and
-154 frozen 7J-0 paths are preserved.
+Engine today (no dedicated-server parity claimed): match runtime, economy, hero lifecycle, organic
+basic attacks, towers and structure victory, continuous waves, EQ-1's seven items. Five heroes are
+hostable and only 1001 attacks. No skills, bots, jungle, tower levelling or five-human container yet.
 
 ## Next action
 
-The owner reviews FINAL_REVIEW.md and accepts and commits 7J-2. Do not begin 7K, EQ-2,
-jungle or matchmaking expansion until it is scoped.
+**7K-0, kit contract and oracle spike** (no production code), scoped and executed by Sol from
+[SCOPING_v2.md](analysis/phase7-master-scope/SCOPING_v2.md) §11 and §18 and the accepted
+[7K-0 outline](analysis/phase7-master-scope/7K0_OUTLINE_v2.md). Its reversible native probes,
+read-only Hero Training trace pilot and passive input capture are authorized.
+
+- 7J-3 (map-unit level timer for towers) may run beside 7K-0 (D-8). Nothing else starts until 7K-0
+  is reviewed, owner-accepted and committed.
+- 7K-0's proposed GB bounds and any GM classification need owner approval before 7K-1A uses them.
+- Five-client provisioning: planning approved; execution must be coordinated with the owner.
 
 ## Retained environment and operations
 
 - ARM64: `63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f`.
   Read-only headless arm64-final only; interactive Ghidra is ARMv7.
-- MuMu primary `adb connect 127.0.0.1:16384`, secondary `16416`.
-  All three 7J-2 sessions restored 113 documents/configs and original packages/NPKs
-  byte-identically, checked against accepted 7J-1 backup; retained guest unchanged.
-  App stopped, overlays removed, videos pulled/hash-verified, temporary copies removed.
-- Database account/player/migration fingerprints unchanged: two accounts/two players.
-  No reset. Database is stopped; both gateways are stopped (`service-after-opus-review.json`).
+- MuMu primary `adb connect 127.0.0.1:16384`, secondary `16416`. Do not alter existing instances
+  for five-client work without coordinating with the owner.
+- Last device sessions (7J-2) restored 113 documents/configs and original packages/NPKs
+  byte-identically; retained guest unchanged.
+- Database: two accounts/two players, fingerprints unchanged, never reset. Database and both gateways
+  are stopped (`service-after-opus-review.json`).
 - Latest runner, with retained PostgreSQL running and a fresh label:
   `.venv\Scripts\python.exe analysis/phase7j2-continuous-waves/run_tests.py <fresh-label>`.
-  Never run an older phase runner. Latest full record: `tests-opus-review-final-2.json`.
-  `gameplay_ui.py` needs Pillow (system Python); the venv lacks it.
-- Operations: [database](server/persistence/README.md),
-  [combat](server/combat_gateway/README.md), [hall](server/dev_gateway/README.md),
-  [overlays](dev-overrides/README.md). Raw evidence stays ignored/private.
+  Never run an older phase runner. `gameplay_ui.py` needs Pillow (system Python); the venv lacks it.
+- Operations: [database](server/persistence/README.md), [combat](server/combat_gateway/README.md),
+  [hall](server/dev_gateway/README.md), [overlays](dev-overrides/README.md). Raw evidence stays
+  ignored/private.
 
-## Carried gates
+## Carried gates (disposition in SCOPING_v2 §10)
 
-- N1, F2 WAN, F4; UDP/KCP, reconnect and external SendGameLoaded parity. Movement is TCP.
-- D1-D3/door-68 OBB/fresh registry; inferred bullet/sight/trigger/building-assist edges.
-- Full fog/AOI, crowding, natural full-health structure balance, result statistics,
-  tower level-up over time, arbitrary effects and concurrent production matches.
-- 7H-2 live chase cancellation and 200 ms rocker nuance; stock 180 s capture boundary;
-  7G-2B cooldown UI limitation to 7K. Optional fresh 7J-2 native probes were not run.
-- 7I-2 F3/default immunities; old economy 255 trailing-default discrepancy; 7G-1 score/P4
-  erratum. Equipment-only 255 explicitly includes True.
-- EQ-1 cannot identify replay intent in identical 496 messages without an ID; valid
-  duplicate buys remain allowed. Phase 8 progression/settlement remains separate.
+- N1 and F4: required in 7N-1. F2: local backlog bound in 7N-1; WAN only if five-client runs need it.
+- UDP/KCP and reconnect: outside P7-COMPLETE (D-7). Disconnect policy: open until 7N.
+- D1-D3/door-68 OBB/fresh registry: 7K-5B. Layer 0 only: C-FLY (7K-5A) and C-SPACE (tail).
+- Inferred sight/trigger/bullet edges: re-measured in 7K-0. Crowding/pathfinding: C-PATH in 7K-0.
+- Tower level-up: 7J-3. Results statistics: M13. Natural structure balance: 7N-3.
+- 7G-2B F1 cooldown UI: 7K-1A. 7I-2 F3 immunities and 255 trailing default: generic packer and
+  buff service, otherwise listed in 7P. EQ-1 replay-intent ambiguity, SendGameLoaded external
+  parity and the stock 180 s capture boundary stay carried.
+- Phase 8 (settlement, progression, ownership, talents, Classic PvP) remains separate.

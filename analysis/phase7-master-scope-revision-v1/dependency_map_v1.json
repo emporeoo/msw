@@ -1,0 +1,320 @@
+{
+ "baseline_head": "94ae3ce6f89fe05eb2ea7fc8c139a5636e30b3aa",
+ "status": "PROPOSED revision v1; not accepted; no milestone authorized",
+ "supersedes_if_accepted": [
+  "analysis/phase7-master-scope/dependency_map.json (remaining milestones only)"
+ ],
+ "milestones": [
+  {
+   "id": "7K-0",
+   "name": "Kit contract and oracle spike (no production)",
+   "depends_on": [],
+   "native": "yes",
+   "difficulty": "High",
+   "size": "M-L",
+   "note": "Data/checklist pipeline, input contract, native oracle and GX/GB/GM proposal for C-SHAPE/GUIDED/CRASH/BULLET/FORCEMOVE/KNOCK/TELEPORT/TRIGGER/SIGHT/PATH/FLY, trace pilot"
+  },
+  {
+   "id": "7J-3",
+   "name": "Map-unit level timer (towers; boss branch inert)",
+   "depends_on": [],
+   "native": "no",
+   "difficulty": "Low-medium",
+   "size": "S-M",
+   "note": "UpdateFrame_UnitLevel/BuildingLevelUp; may run beside 7K-0 (D-8)"
+  },
+  {
+   "id": "7K-1A",
+   "name": "Cast, damage, attribute, buff, hook, coroutine core; 1001 spl2+passive; recall; Flash/Heal",
+   "depends_on": [
+    "7K-0"
+   ],
+   "native": "uses 7K-0",
+   "difficulty": "Very high",
+   "size": "XL",
+   "note": "Closes 7G-2B F1; seeded RNG; speed path"
+  },
+  {
+   "id": "7K-1B",
+   "name": "Projectile, displacement, trigger, sight core; 1001 complete; summoner spells except Smite",
+   "depends_on": [
+    "7K-1A"
+   ],
+   "native": "uses 7K-0",
+   "difficulty": "Very high",
+   "size": "XL",
+   "note": "C-SIGHT, C-PATH cast range"
+  },
+  {
+   "id": "7K-2",
+   "name": "Roster shell (91 K0) and allowlists",
+   "depends_on": [
+    "7K-1A"
+   ],
+   "native": "no",
+   "difficulty": "Medium",
+   "size": "M",
+   "note": "1B preferred first"
+  },
+  {
+   "id": "7N-1",
+   "name": "N-member combat container (5 humans), F4, N1, journal replication",
+   "depends_on": [
+    "7K-2"
+   ],
+   "native": "no",
+   "difficulty": "High",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "EQ-2A",
+   "name": "Stat completion (29 items, mutex)",
+   "depends_on": [
+    "7K-1A"
+   ],
+   "native": "no",
+   "difficulty": "Medium",
+   "size": "M",
+   "note": ""
+  },
+  {
+   "id": "7K-3",
+   "name": "PvE pool batch 1 (12 core-only)",
+   "depends_on": [
+    "7K-1B",
+    "7K-2"
+   ],
+   "native": "no",
+   "difficulty": "High",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7K-4",
+   "name": "PvE pool batch 2 (11 core-only)",
+   "depends_on": [
+    "7K-3"
+   ],
+   "native": "no",
+   "difficulty": "High",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "EQ-2B",
+   "name": "Effect items (53, 4 actives)",
+   "depends_on": [
+    "7K-1B"
+   ],
+   "native": "no",
+   "difficulty": "High",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7M-1",
+   "name": "Easy goal AI core with skills (controller seam)",
+   "depends_on": [
+    "7K-4",
+    "7N-1"
+   ],
+   "native": "C-PATH from 7K-0",
+   "difficulty": "Very high",
+   "size": "XL",
+   "note": ""
+  },
+  {
+   "id": "7K-5A",
+   "name": "PvE gated: flying and summon-AI heroes (6) incl. Iron Man gtx",
+   "depends_on": [
+    "7M-1",
+    "EQ-2B"
+   ],
+   "native": "uses 7K-0 C-FLY",
+   "difficulty": "Very high",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7K-5B",
+   "name": "Obstacle gate D1-D3 plus The Thing, Sandman",
+   "depends_on": [
+    "7K-1B"
+   ],
+   "native": "yes",
+   "difficulty": "Very high",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7L",
+   "name": "Jungle, Smite, jungle items, boss levels, map components",
+   "depends_on": [
+    "7K-1B",
+    "7J-3"
+   ],
+   "native": "possibly",
+   "difficulty": "High",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7M-2",
+   "name": "Easy goal AI complete, purchasing, 32/32 pool",
+   "depends_on": [
+    "7M-1",
+    "7K-5A",
+    "7K-5B",
+    "7L"
+   ],
+   "native": "no",
+   "difficulty": "High",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "EQ-2C",
+   "name": "Support line (6 items) and reward branches",
+   "depends_on": [
+    "EQ-2B"
+   ],
+   "native": "no",
+   "difficulty": "Medium",
+   "size": "M",
+   "note": ""
+  },
+  {
+   "id": "7N-2",
+   "name": "Party, queue, matchmaking; production profile",
+   "depends_on": [
+    "7N-1"
+   ],
+   "native": "no",
+   "difficulty": "High",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7N-3",
+   "name": "Five-human acceptance (P7-PLAYABLE)",
+   "depends_on": [
+    "7M-2",
+    "7L",
+    "EQ-2C",
+    "7N-2"
+   ],
+   "native": "no",
+   "difficulty": "High",
+   "size": "M-L",
+   "note": "Needs D-2 provisioning"
+  },
+  {
+   "id": "7K-6",
+   "name": "Human ungated batch 1 (12)",
+   "depends_on": [
+    "7K-2",
+    "7N-3"
+   ],
+   "native": "no",
+   "difficulty": "High",
+   "size": "L",
+   "note": "7N-3 preferred, not required"
+  },
+  {
+   "id": "7K-7",
+   "name": "Human ungated batch 2 (12)",
+   "depends_on": [
+    "7K-6"
+   ],
+   "native": "no",
+   "difficulty": "High",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7K-8",
+   "name": "Human ungated batch 3 (6)",
+   "depends_on": [
+    "7K-7"
+   ],
+   "native": "no",
+   "difficulty": "High",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7K-G2",
+   "name": "Control, drive, special-move, different-space contracts",
+   "depends_on": [
+    "7K-1B"
+   ],
+   "native": "yes",
+   "difficulty": "Very high",
+   "size": "M-L",
+   "note": ""
+  },
+  {
+   "id": "7K-9",
+   "name": "Human gated batch 1 (12)",
+   "depends_on": [
+    "7K-G2",
+    "7K-5B"
+   ],
+   "native": "no",
+   "difficulty": "Very high",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7K-10",
+   "name": "Human gated batch 2 (8) incl. Venom curse",
+   "depends_on": [
+    "7K-9"
+   ],
+   "native": "no",
+   "difficulty": "Very high",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7K-11A",
+   "name": "Unique-mechanics tail part 1",
+   "depends_on": [
+    "7K-10"
+   ],
+   "native": "possibly",
+   "difficulty": "Very high",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7K-11B",
+   "name": "Unique-mechanics tail part 2",
+   "depends_on": [
+    "7K-11A"
+   ],
+   "native": "possibly",
+   "difficulty": "Very high",
+   "size": "L",
+   "note": ""
+  },
+  {
+   "id": "7P",
+   "name": "Final integration audit and correction",
+   "depends_on": [
+    "7K-8",
+    "7K-11B",
+    "7N-3"
+   ],
+   "native": "no new",
+   "difficulty": "High",
+   "size": "L",
+   "note": ""
+  }
+ ],
+ "checkpoints": {
+  "P7-PLAYABLE": "after 7N-3",
+  "P7-COMPLETE": "after 7P with empty or owner-decided coverage exception register"
+ }
+}

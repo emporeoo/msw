@@ -40,6 +40,14 @@ Python and the client's ARM64 native library, and must be labelled as such.
   to make something pass.
 - When a native call returns an unexpected value (for example False), explain it rather
   than ignore it.
+- Classify every new native geometry contract as **GX** (exact against the ARM64
+  `RUN_ENV_SERVER` oracle), **GB** (bounded residual) or **GM** (labelled source model).
+  - A GB bound is proposed from measured evidence and becomes an acceptance criterion only
+    after the owner approves it.
+  - GM needs explicit owner approval per primitive.
+  - Accepted contracts and their tolerances are not reclassified.
+- A documented exception, deferral or coverage-register entry is open work. Never report
+  it as completed functionality. Reducing agreed coverage needs explicit owner approval.
 
 ## Proprietary and recovered material
 
@@ -127,6 +135,7 @@ If your work changes the truth, update the canonical doc that owns that truth.
 |---|---|
 | Current technical state | HANDOFF.md |
 | Milestones | ROADMAP.md |
+| Phase 7 scope (accepted) | analysis/phase7-master-scope/SCOPING_v2.md |
 | Agent rules | CLAUDE.md |
 | Hall/login gateway operations | server/dev_gateway/README.md |
 | Combat gateway operations | server/combat_gateway/README.md |

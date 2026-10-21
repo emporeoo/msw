@@ -9,7 +9,8 @@ longer versions of this file are in git history (up to commit `e416173`).
 
 | Milestone | Status |
 |---|---|
-| 7J-2 continuous minion waves | **Independently reviewed: FIXED, READY FOR OWNER ACCEPTANCE; uncommitted.** Explicit opt-in source schedule, scaling/rewards, siege/super minions, passives and bounded retention. Review fixed late-binding paired-lane journal loss under continuous compaction and tightened live-evaluator caster matching (verdicts unchanged). 983/982/N1; first-wave v4 and continuous v2 goldens byte-identical to predecessors; original-client LW1-LW8 (attempt 3) valid for final code; 30-minute benchmark within budget (base HP staging disclosed). Restorations/DB pass. [Final review](analysis/phase7j2-continuous-waves/FINAL_REVIEW.md), [report](analysis/phase7j2-continuous-waves/REPORT.md) |
+| Phase 7 master scope v2 | **ACCEPTED by the owner and published (2026-10-21); documents only, uncommitted.** Target: PvE Clash Easy with exactly five humans against five skill-using Easy bots; all 91 kits and 100 items; five genuine original clients; 27 remaining milestones. Next: 7K-0 (7J-3 may run beside it). [Scope v2](analysis/phase7-master-scope/SCOPING_v2.md), [acceptance](analysis/phase7-master-scope-revision-v1/OWNER_ACCEPTANCE.md) |
+| 7J-2 continuous minion waves | **Independently reviewed (FIXED); owner-committed at `94ae3ce`.** Explicit opt-in source schedule, scaling/rewards, siege/super minions, passives and bounded retention. Review fixed late-binding paired-lane journal loss under continuous compaction and tightened live-evaluator caster matching (verdicts unchanged). 983/982/N1; first-wave v4 and continuous v2 goldens byte-identical to predecessors; original-client LW1-LW8 (attempt 3) valid for final code; 30-minute benchmark within budget (base HP staging disclosed). Restorations/DB pass. [Final review](analysis/phase7j2-continuous-waves/FINAL_REVIEW.md), [report](analysis/phase7j2-continuous-waves/REPORT.md) |
 | 7J-1 source first wave | **Independently reviewed, owner committed at `2133472`.** All 24 soldiers, both mid lanes; default-off first-wave cap. Review fixed death-path 128s/lost retick and three AI node deviations (golden v2). 926/925/N1; historical protections preserved. Original-client L1-L6 (attempt 7) and L2-L6 on final production (attempt 8); restorations/DB pass. Ten ARM64 oracle cases; explicit movement/sight/trigger/bullet residuals. [Final review](analysis/phase7j1-first-wave/FINAL_REVIEW.md), [report](analysis/phase7j1-first-wave/REPORT.md) |
 | 7J-0 scripted native movement fixture | **Independently reviewed: ACCEPTED (no fixes needed); committed by owner at `7810efd`.** [Final review](analysis/phase7j0-native-movement/FINAL_REVIEW.md). Owner addendum v2: all 11 trajectories/34 own WALK/STOP records exact; source-supported explicit entitlement and scoped opcode 6. Original client: three segments, 32 intermediate positions over 3.401 s, run/idle, stop within 0.6603 units, zero receiver exceptions. 826/825/N1; all five device restorations and retained DB hashes pass. Full sight/AOI and C8 observer parity remain deferred; the subsequent first wave is scoped separately in 7J-1. [Completion report](analysis/phase7j0-native-movement/COMPLETION_REPORT_2026-10-20.md), [review package](analysis/phase7j0-native-movement/COMPLETION_REVIEW_PACKAGE.md) |
 | EQ-1 seven-item equipment core | **Independently reviewed: SOUND WITH EXPLICIT DEFERRALS (no fixes needed); committed by owner at `e4279e4`.** [Final review](analysis/phase-eq1-equipment-core/FINAL_REVIEW.md). 814/813/N1, real PostgreSQL, zero exclusions; 1,825 historical paths unchanged. Authentic 496/497, real buy/compose/sell, two 193-damage hits, HP receivers and result equipment icon; all three device restorations pass. Separate owner-authorized milestone after committed 7I-2 and before 7K, independent of 7J. Master acceptance gate unchanged. [Report](analysis/phase-eq1-equipment-core/REPORT.md), [review package](analysis/phase-eq1-equipment-core/REVIEW_PACKAGE.md) |
@@ -109,7 +110,28 @@ bounded 7F-1 direct-damage milestone above. Its successor 7F-2 is complete withi
 Before any authentic collision-changing runtime object (hero-skill summon door 68, OBB): align D1/D2/D3,
 add OBB native differentials, bind a fresh registry per match.
 
-## Accepted Phase 7 direction
+## Remaining Phase 7 plan (master scope v2, accepted)
+
+Authoritative detail, gates and dependencies are in
+[SCOPING_v2.md](analysis/phase7-master-scope/SCOPING_v2.md) §3 and §11
+([dependency_map_v2.json](analysis/phase7-master-scope/dependency_map_v2.json)). Sol scopes and
+executes each milestone from it (§18); each is independently reviewed and owner-committed first.
+
+| Order | Milestones |
+|---|---|
+| 1 | **7K-0** kit contract and oracle spike (no production) — **next**; 7J-3 map-unit level timer may run beside it |
+| 2 | 7K-1A cast/damage/attribute/buff core; 7K-1B projectile/displacement/trigger/sight core (1001 kit, recall, summoner spells) |
+| 3 | 7K-2 roster shell (91 heroes); 7N-1 five-human combat container |
+| 4 | EQ-2A stat items; 7K-3, 7K-4 PvE-pool batches; EQ-2B effect items |
+| 5 | 7M-1 Easy AI with skills; 7K-5A/5B PvE-pool gated heroes; 7L jungle; 7M-2; EQ-2C; 7N-2 party/queue/matchmaking |
+| 6 | 7N-3 five-human acceptance (**P7-PLAYABLE**) |
+| 7 | 7K-6..8, 7K-G2, 7K-9/10, 7K-11A/B remaining human-pickable kits |
+| 8 | 7P final integration audit and correction (**P7-COMPLETE**) |
+
+The v1 direction below is historical. Its D-1 bot subset is superseded by v2's source-guided
+skill-using Easy AI.
+
+## Accepted Phase 7 direction (v1, historical)
 
 The owner accepted [the Phase 7 master scope](analysis/phase7-master-scope/SCOPING.md)
 and D-1's bounded computer-hero subset: lane follow, nearest valid target/basic
@@ -187,7 +209,7 @@ and integration hardening. **7I-2 is implemented, independently reviewed and cor
 (owner-authorized F1/F2), with the bounded historical-contract exceptions and staged live
 proofs described in its report, and committed at `b5602c1`. The owner separately
 authorized the bounded EQ-1 equipment core. EQ-1 does not amend the frozen master
-acceptance gate. EQ-1 is independently reviewed and committed at `e4279e4`. The owner subsequently authorized bounded 7J-0 completion, independently reviewed ACCEPTED under addendum v2 and committed at `7810efd`. The owner then authorized full 24-soldier 7J-1 end to end; it is implemented, independently reviewed (FIXED) and ready for owner final acceptance. Full sight/AOI and waves 2+ remain deferred. No EQ-2, 7J-2 or 7K work has begun.
+acceptance gate. EQ-1 is independently reviewed and committed at `e4279e4`. The owner subsequently authorized bounded 7J-0 completion, independently reviewed ACCEPTED under addendum v2 and committed at `7810efd`. The owner then authorized full 24-soldier 7J-1 end to end; it is implemented, independently reviewed (FIXED) and ready for owner final acceptance. 7J-2 was subsequently implemented, reviewed and owner-committed at `94ae3ce`, and master scope v2 was accepted. No EQ-2 or 7K work has begun.
 Phase 8 settlement, progression, history and live-service systems remain separate.
 
 The original dedicated server is unavailable, so server behaviour remains reconstructed from the

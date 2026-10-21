@@ -26,11 +26,13 @@ Established so far, at a high level:
   an opt-in development lifecycle trigger exercises conditional cure clearing and
   sight-only building release through the original client's ordinary unit notifications.
 
-Bounded authoritative damage, one organic melee basic attack and soldier rewards
-exist. One original client confirms surrender, match end, transient results,
-hall return and fresh re-queue; 7G-1 is independently reviewed with its required fixes applied. There is no general skill or full match
-engine. The original dedicated server is
-unavailable, so server behaviour is reconstructed from the client and its native library.
+Combat now has one match-owned runtime with economy, levelling, hero death and respawn,
+organic basic attacks, tower combat, structure victory, continuous minion waves and a
+seven-item equipment core. Original clients confirm surrender, base-kill victory on a
+staged structure chain, results, hall return and re-queue. There are still no hero
+skills, computer-hero behaviour, jungle or five-human matches; those are the remaining
+Phase 7 milestones. The original dedicated server is unavailable, so server behaviour is
+reconstructed from the client and its native library.
 The current technical state and the next bounded action are in HANDOFF.md and
 ROADMAP.md.
 

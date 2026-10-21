@@ -1,0 +1,117 @@
+{
+ "status": "PROPOSED revision v1",
+ "risks": [
+  {
+   "id": "R1",
+   "risk": "A core geometry contract cannot reach GX/GB",
+   "affects": "50-91 kits",
+   "severity": "very high",
+   "likelihood": "medium",
+   "mitigation": "7K-0 measures first; bounds fixed before ports; exception register; owner decision per contract"
+  },
+  {
+   "id": "R2",
+   "risk": "Golden churn while generalising damage, bullets and attributes",
+   "affects": "7K-1A/1B",
+   "severity": "high",
+   "likelihood": "medium",
+   "mitigation": "Default-off flags; adapter-first; byte-identical replay gate"
+  },
+  {
+   "id": "R3",
+   "risk": "Content volume (~62k kit lines, 3.9k item lines) and review fatigue",
+   "affects": "7K-3 onward",
+   "severity": "high",
+   "likelihood": "certain",
+   "mitigation": "Generated checklists; batches; S/I tiers; ledger-based live proofs"
+  },
+  {
+   "id": "R4",
+   "risk": "Easy AI port larger than estimated or crossing into utility AI",
+   "affects": "7M",
+   "severity": "high",
+   "likelihood": "medium",
+   "mitigation": "7M-1 preflight resolves inheritance and node closure; stop if utility subsystem is needed"
+  },
+  {
+   "id": "R5",
+   "risk": "Hero path-follow differs from soldier WALK contract",
+   "affects": "7K-1B, 7M",
+   "severity": "high",
+   "likelihood": "medium",
+   "mitigation": "Measured in 7K-0 (C-PATH)"
+  },
+  {
+   "id": "R6",
+   "risk": "Five devices / five guest identities not provisionable",
+   "affects": "7N-3, P7-COMPLETE",
+   "severity": "high",
+   "likelihood": "medium",
+   "mitigation": "Decide now (D-2); no relabelled fallback"
+  },
+  {
+   "id": "R7",
+   "risk": "Unrecovered hall/match service for party, queue, confirm",
+   "affects": "7N-2",
+   "severity": "medium-high",
+   "likelihood": "medium",
+   "mitigation": "Reconstruct from client readers; INFERRED labels; stop rule"
+  },
+  {
+   "id": "R8",
+   "risk": "Kit fan-out at five clients; performance with ten casters",
+   "affects": "7N-3, 7P",
+   "severity": "medium",
+   "likelihood": "medium",
+   "mitigation": "7N-1 early; per-recipient bounds; 7P budget"
+  },
+  {
+   "id": "R9",
+   "risk": "Obstacle mutation under the native-exact collision seal",
+   "affects": "7K-5B",
+   "severity": "high",
+   "likelihood": "medium",
+   "mitigation": "D1-D3 alignment and OBB differential first; fresh registry"
+  },
+  {
+   "id": "R10",
+   "risk": "Stealth visibility model",
+   "affects": "26 kits (4 pool)",
+   "severity": "medium",
+   "likelihood": "medium",
+   "mitigation": "C-SIGHT in 7K-0"
+  },
+  {
+   "id": "R11",
+   "risk": "Hero Training trace tier unusable",
+   "affects": "optional tier",
+   "severity": "low",
+   "likelihood": "medium",
+   "mitigation": "S/I/N/L remain sufficient"
+  },
+  {
+   "id": "R12",
+   "risk": "Port-method policy (IP)",
+   "affects": "all kits",
+   "severity": "high",
+   "likelihood": "low",
+   "mitigation": "Hand ports (D-3)"
+  },
+  {
+   "id": "R13",
+   "risk": "RNG parity unknown",
+   "affects": "crit, 36 scripts",
+   "severity": "low",
+   "likelihood": "certain",
+   "mitigation": "Seeded per match; labelled"
+  },
+  {
+   "id": "R14",
+   "risk": "Tower levelling changes accepted continuous-wave behaviour",
+   "affects": "7J-3",
+   "severity": "medium",
+   "likelihood": "certain",
+   "mitigation": "Opt-in flag; new golden successor; enhance/reward re-check"
+  }
+ ]
+}

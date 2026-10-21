@@ -1,0 +1,101 @@
+{
+ "note": "Inputs read for the Phase 7 master-scope revision v1. Recovered files were read as text only; nothing recovered was imported or executed. gcore/ai/* virtual paths come from the 7K/EQ-2 private virtual index; the other labels name the module and lines read.",
+ "project_documents": {
+  "CLAUDE.md": "bb9cdda3f16a3d2603a6846ef51b42e1b095354edcd42660e911b8c1bc239cfd",
+  "HANDOFF.md": "1f2123d5f8bf867c71e9224b8f2b1d7c3586eb5a7e53b005936d89abcb7e13b5",
+  "ROADMAP.md": "48a369d143ff7addef28774c77c0805fbf1495c34dc18ecda48e1e7485c5ec2b",
+  "ARCHITECTURE.md": "c477a6acb9814ff4d54a404a7c0094b1290560bbc99202e82706abfe2e905f95",
+  "AI_WORKFLOW.md": "d80da33272d947bc1f148edcb62db69c16bced67ca676734c4e7c54d5895eef3",
+  "analysis/phase7-master-scope/SCOPING.md": "ff0752c487d4e6114373af10b3596991b91a21c15af4cf3ac4f179813643ebce",
+  "analysis/phase7-master-scope/dependency_map.json": "fa7d5f29153f333d217127f4cab64074cc6897db8e4dc2f9a31bcd514538fef3",
+  "analysis/phase7-master-scope/risk_register.json": "1d7c3c9d33be467890d9ebdc04a2eb255fd98183b1fc87310f92e3d4d67811e1",
+  "analysis/phase7-pve-clash-audit/PHASE7_SCOPE_ADDENDUM_PROPOSED.md": "63a361341f9326966cfc6865bebfaab67b2d07a4b1cd19f415c36604fa8c02ea",
+  "analysis/phase7-pve-clash-audit/PVE_CLASH_SOURCE_AUDIT.md": "23b07ba69604fb6eb4df8311e476bd64fda3bb3ca18ce19b30cd7ae1e4553d26",
+  "analysis/phase7k-eq2-master-investigation/README.md": "0344ddf4f9805f67338d68c0d6ef03089327f290cab8bc806c1ff5cd3fe534d4",
+  "analysis/phase7k-eq2-master-investigation/PHASE7K_EQ2_PROPOSED_ROADMAP.md": "9fd9c7dcdc388375550b01730c4a8d0d3a22ecc7e6e06d2765aeb7b573c3aae6",
+  "analysis/phase7k-eq2-master-investigation/HERO_TRAINING_REUSE_AUDIT.md": "f0526215515063b62f3d448cfe9d8c05c57ee1be51ce72ab0452d4dc759b9802",
+  "analysis/phase7k-eq2-master-investigation/HERO_KITS_SOURCE_AUDIT.md": "6d81d1f8a010b433ea6cde83a8e51223c82f969e2e3d14cd359059dd7df8e4ca",
+  "analysis/phase7k-eq2-master-investigation/EQUIPMENT_SOURCE_AUDIT.md": "452db9a2afb746e30fa3d73b3f1fbc25e0a237244148f42c8b7d33f610d6ba61",
+  "analysis/phase7k-eq2-master-investigation/data/hero_kit_matrix.csv": "335153a239bddb489f194252390478da75bcc0fad8af355915a74308dcdbc44f",
+  "analysis/phase7k-eq2-master-investigation/data/hero_families.json": "e976b2bc3eadbb75446f6701c450518513429cdabb7d6bf01748e50946324f55",
+  "analysis/phase7k-eq2-master-investigation/data/proposed_batches.json": "1ab43bcc69ee52f6cdd911326cd97e45d69336af6342e8c1cb00986d0b7e7c5f",
+  "analysis/phase7k-eq2-master-investigation/data/summary.json": "225b504b55da5279041e70a9b81ea66a98eea6c1ccfe14c1a950a4ebc90495a5",
+  "analysis/phase7j2-continuous-waves/REPORT.md": "b094073c8cb987c5270c7c849dcb09ca95379fee9a11b9d72b9dfec36bb33e82",
+  "analysis/phase7j2-continuous-waves/FINAL_REVIEW.md": "0064a57e26865aa2558adf99994ef993116b348b0714ce2a06316e95b25a9e71",
+  "analysis/phase7j2-continuous-waves/unresolved.md": "b9454607175068d9bfbb9b0bdaee5bdd603fbddb965820aed7a9c8c16cc67815",
+  "analysis/phase7j2-continuous-waves/PHASE7J2_DEEPSEEK_IMPLEMENTATION_HANDOFF.md": "6a8d632ecb1d62907c037e373e7626718be39e2c70018704df9e3b786f55f06f",
+  "analysis/phase7j0-native-movement/FINAL_REVIEW.md": "b8314970eff61e846d9475d756860529241f122c6c7aeb953f6595c2b0bdd904",
+  "analysis/phase7j0-native-movement/OWNER_DECISIONS_ADDENDUM_v2.md": "67dccda5944a61a912e3fc6ead9795e4b1d84540188073a504de72177993c093",
+  "analysis/phase7j0-native-movement/CONTRACT_CONFLICT.md": "4693530029a6d6a247cd39cf8ff3cfea5697f2ea40b498971a4c9e389f36049f",
+  "analysis/phase7j0-native-movement/COMPLETION_UNRESOLVED.md": "1f9b3ff097cabc4f85b739fd80d54ae93437621f801a8684ae5e51e33e730780"
+ },
+ "recovered_text": {
+  "unit_system (UpdateFrame_UnitLevel 2287-2298, OnSoldierLevelUp 2314)": {
+   "file": "recovered-client/original/py/6832c884.py",
+   "sha256": "1b7a7747eb3de8bc0481adf8863a49cbeadc8ea567e818d21ab124c57f94cf60"
+  },
+  "building_system (BuildingLevelUp 963-978, BUILDING_DEAL_COUNT_PER_FRAME 33)": {
+   "file": "recovered-client/original/py/1a331826.py",
+   "sha256": "17e20113acd83cecf2f1a7f613aca4d500ffd7d1b7ff56772db48a9dd90fd903"
+  },
+  "both/consts.py (EUnitMaxLevel 3655-3659)": {
+   "file": "recovered-client/original/py/d52f40e4.py",
+   "sha256": "893299fbafd194a89a58f52f81c264b2e28fa4399ec4838904ca38652aacf98a"
+  },
+  "game_data/AIMapProto.py": {
+   "file": "recovered-client/original/py/d15e0a73.py",
+   "sha256": "5af87421c548667cc7d25912a0c9ef27b7701babfa229dd81cbbc26dacd4c47e"
+  },
+  "game_data/AIProto.py (1018, 1025, 5010)": {
+   "file": "recovered-client/original/py/54ff167e.py",
+   "sha256": "2464485977217429fa45ea598df299193d851be18b9b3fbe7b002aeaedae6886"
+  },
+  "game_data/SummonerProto.py": {
+   "file": "recovered-client/original/py/34a98a4f.py",
+   "sha256": "aca4d6e1d129eee75a1ddacbb8a3ffd91c4695d69725bcca09b2fbedb2112408"
+  },
+  "game_ui/dialog/hero_select/summoner_spell.py": {
+   "file": "recovered-client/original/py/038078bf.py",
+   "sha256": "550d37dfffbdc9431bfc7b194812cd5d91fdf0a7e634bd8dc4e98bdf10fdceed"
+  },
+  "action module (Action_SetParentTile)": {
+   "file": "recovered-client/original/py/240048e3.py",
+   "sha256": "e404f384b02628a6cc9c8e7e92e8c10d72c69acf7e75db0ba80291bb5998d696"
+  },
+  "gcore/ai/behavior/c_goal_fight.py": {
+   "file": "recovered-client/original/py/f033266c.py",
+   "sha256": "14b9460dc565d1f7f4b0fde72733e17983ba679d491ef031dc3b08a0985fd9fe"
+  },
+  "gcore/ai/goal_subsystem/ai_system_goal.py": {
+   "file": "recovered-client/original/py/443318d0.py",
+   "sha256": "e5a5fb1fcf9f3b9948ae66fb2f618d62898653a00dfeeaac81cfcd4a78d2c7f6"
+  },
+  "gcore/ai/aifunc/common_func.py": {
+   "file": "recovered-client/original/py/71ab5aa6.py",
+   "sha256": "b9d223eb09bfb48b298c0190492246c8331d58153e46cbaaffdf329365d7d04d"
+  },
+  "gcore/ai/ainodes/hero_nodes.py": {
+   "file": "recovered-client/original/py/ea37b013.py",
+   "sha256": "f8132488f1784d225a8cd597da0d0ceaed2d01c761f31b3b019f28dea49df39a"
+  },
+  "gcore/ai/ainodes/condition_nodes.py": {
+   "file": "recovered-client/original/py/1840f925.py",
+   "sha256": "8e238af09c45e42d4400b7090d3a53cff3a6f279b58e471ba18a60f12c7af1df"
+  }
+ },
+ "tool": {
+  "analysis/phase7-master-scope-revision-v1/tools/derive_coverage_plan.py": "a70f5737a4fd76b9efcfda692915a51f5b3db78a225f4d53c8aee7c1127dd8c1"
+ },
+ "outputs": {
+  "analysis/phase7-master-scope-revision-v1/data/contract_summary.json": "e1f7cfc8b20c2f18ce8c65d061aaa41256223023304f36d4bb1d44b0e7cb1334",
+  "analysis/phase7-master-scope-revision-v1/data/hero_contract_plan.csv": "5a4fd3e93775a988c5ee08174197fc4f4857519145c82dd50d94765342c45b76",
+  "analysis/phase7-master-scope-revision-v1/dependency_map_v1.json": "fc0fac89d53686256bd16e3e6c41b6e5e9c76dc4554d4fa376a0c4f4b9b2b01d",
+  "analysis/phase7-master-scope-revision-v1/PHASE7_MASTER_SCOPE_REVISION_v1_PROPOSED.md": "c6052e54cb42454c4694852cb9406f248664a66fb509c831089a7066fd544de1",
+  "analysis/phase7-master-scope-revision-v1/PHASE7K0_IMPLEMENTATION_HANDOFF_OUTLINE.md": "2bb5465cf9d3353bbc397fc69ff42ea8d8d9724cdac14fd0866c45ff9f86a710",
+  "analysis/phase7-master-scope-revision-v1/README.md": "d7a94b456e62ba03366503c35768f8ccc7eac5638baa5218e7445b0360eb8b17",
+  "analysis/phase7-master-scope-revision-v1/research-entry.json": "27cd590bf34fddf163d3a700a796da48a191e904439bde2e26310d0b5719192f",
+  "analysis/phase7-master-scope-revision-v1/risk_register_v1.json": "cfca44dcc1a01a8cd27824c4b390119046e3d66b0110b4cb2208b5ede1fae98d",
+  "analysis/phase7-master-scope-revision-v1/tools/derive_coverage_plan.py": "a70f5737a4fd76b9efcfda692915a51f5b3db78a225f4d53c8aee7c1127dd8c1",
+  "analysis/phase7-master-scope-revision-v1/secret_audit.json": "95f67f0f9e9b3e5ee3181acd4bfb4121450f6c9023a10fbf0068f25ff803a132"
+ }
+}
