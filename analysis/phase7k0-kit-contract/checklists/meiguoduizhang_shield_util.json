@@ -1,0 +1,48 @@
+{
+ "action_call_count": 2,
+ "action_calls": [
+  {
+   "args": [
+    "unit",
+    "0",
+    "flag"
+   ],
+   "keywords": {},
+   "line": 16,
+   "name": "action_env.Action_SetWeaponVisible"
+  },
+  {
+   "args": [
+    "caster",
+    "'atk1'"
+   ],
+   "keywords": {
+    "depth": "atk_index - switch_index"
+   },
+   "line": 28,
+   "name": "action_env.Action_SwitchSpell"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [],
+ "custom_keys": [],
+ "functions": [
+  {
+   "line": 11,
+   "name": "HasShield"
+  },
+  {
+   "line": 15,
+   "name": "SetHasShield"
+  },
+  {
+   "line": 24,
+   "name": "SwitchAtkByIndex"
+  }
+ ],
+ "independent_lexical_count": 2,
+ "source": "gcore/spells/meiguoduizhang_shield_util.py",
+ "source_sha256": "6b3dac23b0da4618bdf897d6e285bd2054f0321dbbf17ec9a008b93657e638ef",
+ "subscriptions": [],
+ "yields": []
+}

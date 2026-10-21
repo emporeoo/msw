@@ -1,0 +1,19 @@
+{
+ "checks": {
+  "attack_animation_events": true,
+  "attack_damage": true,
+  "attack_distance": true,
+  "attack_speed": true,
+  "base_attributes": true,
+  "growth": true,
+  "hero_radius": true,
+  "learn_chain": true
+ },
+ "inputs": {
+  "basic_attack_data.json": "e74d6028a9e803848659d71df83f138683fe019893c5e44a92a80cc92090c303",
+  "economy_data.json": "668f0d445085fdaf00ff47ca0c119da4373c2aeb562f16b2e003703be1d87a80",
+  "hero_combat_data.json": "e777af653d1d870abaa683c14d95ba0c124693d19c0047949f43b3150be38694"
+ },
+ "note": "basic_attack_data.model_radius=2.5 is the old victim fixture radius, not the hero radius; hero_combat_data owns that contract.",
+ "passed": true
+}

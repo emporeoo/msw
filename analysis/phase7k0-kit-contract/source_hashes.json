@@ -1,0 +1,1408 @@
+{
+ "project_dependencies": {
+  "analysis/phase7-master-scope-revision-v1/data/contract_summary.json": "e1f7cfc8b20c2f18ce8c65d061aaa41256223023304f36d4bb1d44b0e7cb1334",
+  "analysis/phase7-master-scope-revision-v1/data/hero_contract_plan.csv": "5a4fd3e93775a988c5ee08174197fc4f4857519145c82dd50d94765342c45b76",
+  "analysis/phase7i1-tower-combat/extract_tower_data.py": "a617ce91116c6287f096f3a09507f55775dd541fe1a795b10069737a2366b1e2",
+  "analysis/phase7k-eq2-master-investigation/data/active_overlay_selection.json": "2885e9c21c515ab701c20390cee8c18de5fc204c7a8ae624ee1a5e545e66eec8",
+  "analysis/phase7k-eq2-master-investigation/data/hero_roster.json": "fe025095fe96b5af8c60743643452307376adc28f63c2f0c74549ea411094991",
+  "analysis/phase7k-eq2-master-investigation/private/virtual_index.json": "43eb2846c92d5f162f37dd27d0ae856cf3bd638f31067c913b78943fee57f876",
+  "analysis/phase7k-eq2-master-investigation/tools/srcview.py": "2aeae8ef43112965a9ee00b7358735f1d42e93c1de3fad791ad538a42e30b936"
+ },
+ "recovered": {
+  "game_data/AIHeroParamProto.py": {
+   "path": "recovered-client/original/py/ed55160b.py",
+   "sha256": "9cba1b6ab19e08f9bbf1bec82edeebb8138608e7b14c1af159a0f262fa668357",
+   "tier": "base"
+  },
+  "game_data/AISplParamProto.py": {
+   "path": "recovered-client/original/py/a6d6ffbc.py",
+   "sha256": "d6edd76afc451f01b15394683c74f78420bf6cc7c55950a5a5c0ef0d816a1860",
+   "tier": "base"
+  },
+  "game_data/AnimSkDataProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/88bd78fe/AnimSkDataProto.py",
+   "sha256": "73f064d1f770b2c17da3359e7668880fc6e6d340458572e37e27db8da8440fc7",
+   "tier": "active-1327"
+  },
+  "game_data/AutoCardBondBuffProto.py": {
+   "path": "recovered-client/original/py/640fb150.py",
+   "sha256": "83e4f037a3b67c70cc1548eb1170576f40cea7e1b325ee7f5a343b1764773a3a",
+   "tier": "base"
+  },
+  "game_data/AutoCardBondSpellProto.py": {
+   "path": "recovered-client/original/py/e1203a9d.py",
+   "sha256": "9da37e0df5c463798981b4ca67547afd4325dbdda4ed3c5625e7a8d038492db1",
+   "tier": "base"
+  },
+  "game_data/AutoCardBuffProto.py": {
+   "path": "recovered-client/original/py/4cec6c08.py",
+   "sha256": "a26152db5b27330694f9b03dd0c6d29436c56668d2f3fa2f2a700e4b1684d3f2",
+   "tier": "base"
+  },
+  "game_data/AutoCardChainBuffProto.py": {
+   "path": "recovered-client/original/py/779a13f5.py",
+   "sha256": "b5d5048276b35a7694fd6bbdc19a087e54958cab316f71b1c82f05d4c7062761",
+   "tier": "base"
+  },
+  "game_data/AutoCardFight2BuffProto.py": {
+   "path": "recovered-client/original/py/087c1282.py",
+   "sha256": "cb803b3063feaf42711c322194ed574c295593ef7835bffeeecabb87e9ad8757",
+   "tier": "base"
+  },
+  "game_data/AutoCardFight2SpellProto.py": {
+   "path": "recovered-client/original/py/a263d5f1.py",
+   "sha256": "5dfb37936a0bc0060a0ea38fa21d04ac274182af952b52359e7b9ede5d478def",
+   "tier": "base"
+  },
+  "game_data/AutoCardFightBuffProto.py": {
+   "path": "recovered-client/original/py/0da6a716.py",
+   "sha256": "efdbf41097e6f0c85aca019d2ad64326d5e1ff1b3634a2eaf9864c9e45cce390",
+   "tier": "base"
+  },
+  "game_data/AutoCardFightSpellProto.py": {
+   "path": "recovered-client/original/py/35d11c1a.py",
+   "sha256": "4c982918134a724cc4fd947bad2eb190e580c391696a3ab745fd97dd10c53775",
+   "tier": "base"
+  },
+  "game_data/AutoCardMapUnitBuffProto.py": {
+   "path": "recovered-client/original/py/850c1714.py",
+   "sha256": "4e893d0e7ed43fe017aa473f8ba8f32425bbb60dce33185d1616c091618cef51",
+   "tier": "base"
+  },
+  "game_data/AutoCardMapUnitSpellProto.py": {
+   "path": "recovered-client/original/py/bd364df1.py",
+   "sha256": "fe7f7848eef33128e444bb665d230ee37d855103b48ec908069ec07856e7b3b2",
+   "tier": "base"
+  },
+  "game_data/AutoCardRogueBuffProto.py": {
+   "path": "recovered-client/original/py/b5315c4b.py",
+   "sha256": "e3041e9949ab716803358c4a27e0563d6772299ac6d62a1c6b678dc60c2d2dc5",
+   "tier": "base"
+  },
+  "game_data/AutoCardRogueSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/baef00f5/AutoCardRogueSpellProto.py",
+   "sha256": "2971a9177943beecd928a35826365ff6b602deee920536db7d7a0645bd149c4a",
+   "tier": "active-1327"
+  },
+  "game_data/HeroBuffProto.py": {
+   "path": "recovered-client/original/py/8b1f8dec.py",
+   "sha256": "d11e11d8bccc72a9d85c1ac3b6e83ad7dd65d1112736cbda4d54c719b6175d99",
+   "tier": "base"
+  },
+  "game_data/HeroSpellProto.py": {
+   "path": "recovered-client/original/py/0efc1434.py",
+   "sha256": "e3ce03edbfbd669a4c2495e41c5c540c22fdbea6b52185c6a4a902ab6e7431d9",
+   "tier": "base"
+  },
+  "game_data/HeroUnitProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/e4d49ebc/HeroUnitProto.py",
+   "sha256": "2dfa06725598539e5772fbda096934cc178cb8df55d507d1bf2931c51cbeb324",
+   "tier": "active-1327"
+  },
+  "game_data/MapUnitBuffProto.py": {
+   "path": "recovered-client/original/py/7f32f5ca.py",
+   "sha256": "f9b375d6f13192ed2ce9081f6a26e2cfa26914ab44d54c928f4d2d40292dbf2e",
+   "tier": "base"
+  },
+  "game_data/MapUnitSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/480f4d08/MapUnitSpellProto.py",
+   "sha256": "edd2d787bd0d1588da4c1979a5a5e917d5e35d84192d7d268c69bb1b32d1090f",
+   "tier": "active-1327"
+  },
+  "game_data/clbBuffProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/c4db7c61/clbBuffProto.py",
+   "sha256": "93e93c2f25d10a1273dd55cc14ddad939e6480ea84f90d54cd76ef4e3c96d6ae",
+   "tier": "active-1327"
+  },
+  "game_data/clbSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/9d188eae/clbSpellProto.py",
+   "sha256": "7324747f66708f274c833501f520496413da5c6e364a58b54433b505ac623212",
+   "tier": "active-1327"
+  },
+  "game_data/csBuffProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/f4968976/csBuffProto.py",
+   "sha256": "c2e744a15767a7664395e01f6c7767c47a726673ca064f2441cfb271f402727c",
+   "tier": "active-1327"
+  },
+  "game_data/csSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/717495e3/csSpellProto.py",
+   "sha256": "9ec9e9a1d23dfec78a46ed7b43f4ee6676217a861beb3b4199f5c0f37f99498b",
+   "tier": "active-1327"
+  },
+  "game_data/cyfBuffProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/f75505a6/cyfBuffProto.py",
+   "sha256": "b2454adf4625dfc2b9097264de8f0c44e4be72e4fb297ae75d2930ffa286334b",
+   "tier": "active-1327"
+  },
+  "game_data/cyfSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/b95a8e84/cyfSpellProto.py",
+   "sha256": "fe75a30855debbf0c11f7dc6fbf78b7def62c0f22cc8df09db9fbe155f828d57",
+   "tier": "active-1327"
+  },
+  "game_data/czzBuffProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/951cf819/czzBuffProto.py",
+   "sha256": "015305378a21acfdcae74973d30144e929c7a9335d2757a4d2cfa97e93f29537",
+   "tier": "active-1327"
+  },
+  "game_data/czzSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/238095dd/czzSpellProto.py",
+   "sha256": "a2aa415c2bf2cd3218688c54dd04b8eb79e6ed115a6dc16c428eb25b9a21212b",
+   "tier": "active-1327"
+  },
+  "game_data/equipBuffProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/8c6fb876/equipBuffProto.py",
+   "sha256": "2d6aa61b262f6208b6ab6ea3af73d78e645b0d6de455c3dd88fb1c43b87e71f7",
+   "tier": "active-1327"
+  },
+  "game_data/equipSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/d1425e92/equipSpellProto.py",
+   "sha256": "4a06b391b6640f458ac218d8b8d79cfa910469fa44faa1e68d1a6fe0941d6cab",
+   "tier": "active-1327"
+  },
+  "game_data/kxrBuffProto.py": {
+   "path": "recovered-client/original/py/b4afcb31.py",
+   "sha256": "af8741ed7989aad8eb91cef5e731b1c1a6d31399cab61ea5913b349757b03600",
+   "tier": "base"
+  },
+  "game_data/kxrSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/bab234db/kxrSpellProto.py",
+   "sha256": "1dd787a2ad5646e82e70ae567eb4f15d7db4b4695ed1bdeb2826bf9a1a492704",
+   "tier": "active-1327"
+  },
+  "game_data/ljjBuffProto.py": {
+   "path": "recovered-client/original/py/056bc947.py",
+   "sha256": "36d5148326d9a2b765ad04fe296103780d54061f904564ec93c9790cbfa28714",
+   "tier": "base"
+  },
+  "game_data/ljjSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/b3546ba2/ljjSpellProto.py",
+   "sha256": "b58b43b2cb90f1bbb6623fa2c83850a5ed96352b5ea5da0088350424c4ef7599",
+   "tier": "active-1327"
+  },
+  "game_data/lsBuffProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/d6b51655/lsBuffProto.py",
+   "sha256": "4a6ac08572bbc22f55ccf7cfc8f613cbefb4b4634b9cb211712dccae7a42e69e",
+   "tier": "active-1327"
+  },
+  "game_data/lsSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/e62f95a7/lsSpellProto.py",
+   "sha256": "e223646acfb3885011cf4505983a7c558a966abaadd470c1619337479a8e9c0f",
+   "tier": "active-1327"
+  },
+  "game_data/lysBuffProto.py": {
+   "path": "recovered-client/original/py/aa6fab9e.py",
+   "sha256": "12a4e108348a9e74b8bbe2dbabeae0104255437a753c2e736693f5aedf5eedb2",
+   "tier": "base"
+  },
+  "game_data/lysSpellProto.py": {
+   "path": "recovered-client/original/py/1f4bbf46.py",
+   "sha256": "27d29d7d41ae64dfc7ce776b516cdeb063b0c400e93ea8cbea6cd3f05d761600",
+   "tier": "base"
+  },
+  "game_data/lytBuffProto.py": {
+   "path": "recovered-client/original/py/7c5c6006.py",
+   "sha256": "d049510509f7910e02fde612d0dbc5d4c5b2075574cfbb1558d1e4bc50c1ec32",
+   "tier": "base"
+  },
+  "game_data/lytSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/3ec18293/lytSpellProto.py",
+   "sha256": "6ce41ad736f06e586a4949c4d60460e829637434bbb73afc64d22e01f79d1976",
+   "tier": "active-1327"
+  },
+  "game_data/lzyBuffProto.py": {
+   "path": "recovered-client/original/py/c9b0884f.py",
+   "sha256": "663fec96827e3520831ecd34754b86da20eebc7438fca2228e17387bb9b8fe48",
+   "tier": "base"
+  },
+  "game_data/lzySpellProto.py": {
+   "path": "recovered-client/original/py/a7832dc4.py",
+   "sha256": "9cf1a2f72e5376e4a10ef5cfcfc53c2a508937823285a162281cc6b17891689c",
+   "tier": "base"
+  },
+  "game_data/mjcBuffProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/6086007c/mjcBuffProto.py",
+   "sha256": "355c41e1e1d679731e98aa354a7eddcf647add1d01b3be02ac1453f2cac1f120",
+   "tier": "active-1327"
+  },
+  "game_data/mjcSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/7a30c6ae/mjcSpellProto.py",
+   "sha256": "6966e79de57f6ebaefd44a805c9fcc738a96052c7f43bf28f734451f42068076",
+   "tier": "active-1327"
+  },
+  "game_data/mjnBuffProto.py": {
+   "path": "recovered-client/original/py/8f9105f0.py",
+   "sha256": "71485fc84266aef394b20699afe5b56a0029082080745fbc5a766daf98ec2fda",
+   "tier": "base"
+  },
+  "game_data/mjnSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/a7f4d109/mjnSpellProto.py",
+   "sha256": "bf42a6bd8b1cfa399263663487b5e62f8c383fe919fe1d851d5e2afd14acca7d",
+   "tier": "active-1327"
+  },
+  "game_data/talentBuffProto.py": {
+   "path": "recovered-client/original/py/a698ea46.py",
+   "sha256": "3f9b56824d9c3655ae67647677d5224f55700e6d1d0fdc8ea89bc9e00e69effc",
+   "tier": "base"
+  },
+  "game_data/talentSpellProto.py": {
+   "path": "recovered-client/original/py/f577edf1.py",
+   "sha256": "01cbe04d2404ae2e99397cf8360ff9192c7836c8ae25983fa71b5ca5cae5ba26",
+   "tier": "base"
+  },
+  "game_data/towerdefendBuffProto.py": {
+   "path": "recovered-client/original/py/8931be8f.py",
+   "sha256": "34367b02dc5a443069f4bafef384d119f85661374bdf85a9d218ccfd7ed27f31",
+   "tier": "base"
+  },
+  "game_data/towerdefendSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/6f336519/towerdefendSpellProto.py",
+   "sha256": "8c6ae05607612781d1839717ddb54dab3e890e3ea4209ac0a80b77f37961b5f1",
+   "tier": "active-1327"
+  },
+  "game_data/wcwBuffProto.py": {
+   "path": "recovered-client/original/py/bb47256c.py",
+   "sha256": "c3a683275df27283454840e4abc125dd11000f48fdea424590b9be21c0a91b99",
+   "tier": "base"
+  },
+  "game_data/wcwSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/9d374384/wcwSpellProto.py",
+   "sha256": "2dc829d11e8f7ffc6f841d23ccc5b421731eaa5ccff2d6c5ff78e6ee1c391788",
+   "tier": "active-1327"
+  },
+  "game_data/wrfBuffProto.py": {
+   "path": "recovered-client/original/py/2a7ee522.py",
+   "sha256": "3e093fafc160873c22a772827353e8576075b301c0e293474e5c2b4878a99726",
+   "tier": "base"
+  },
+  "game_data/wrfSpellProto.py": {
+   "path": "recovered-client/original/py/8a9ff1ae.py",
+   "sha256": "c5876bec0a22401a2067adfea410aabee2d119ff64d4beb6d494d4386177b8ef",
+   "tier": "base"
+  },
+  "game_data/yhyBuffProto.py": {
+   "path": "recovered-client/original/py/acf840bc.py",
+   "sha256": "d0eeceae93b1ba327a37f1a6817b91dc69a1e45f2d5c98beb3cadc3f2c2dbf63",
+   "tier": "base"
+  },
+  "game_data/yhySpellProto.py": {
+   "path": "recovered-client/original/py/f5ef7479.py",
+   "sha256": "185d74ec66c3b3ba4dd0ba1e5534b20b87eda8ec63a6bfb14cd83146463a5123",
+   "tier": "base"
+  },
+  "game_data/yxyBuffProto.py": {
+   "path": "recovered-client/original/py/cd493df7.py",
+   "sha256": "890e7abbfb8e52d904ff0c3ca21a2916a095d879b85e80b175f9120ae9099da6",
+   "tier": "base"
+  },
+  "game_data/yxySpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/afd9d6df/yxySpellProto.py",
+   "sha256": "40822b2d22b42740a4de10eaab6a7fdb7004b47443eb16733a948b2781273992",
+   "tier": "active-1327"
+  },
+  "game_data/zfBuffProto.py": {
+   "path": "recovered-client/original/py/932d7ef4.py",
+   "sha256": "9cabad8cc41db72b75b03a4ff470e0258e1c17642c45403f5a0b84170105cab6",
+   "tier": "base"
+  },
+  "game_data/zfSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/4922d7ad/zfSpellProto.py",
+   "sha256": "18e8a9219da6f3a01d1004ccaec4bbfecf2e7012876f547b9a93694791e9740d",
+   "tier": "active-1327"
+  },
+  "game_data/zhBuffProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/906e76d5/zhBuffProto.py",
+   "sha256": "c02355fc963370bef4390feff5cf3121c73736a889115bb8df805e11fc1922f4",
+   "tier": "active-1327"
+  },
+  "game_data/zhSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/4c43bbd5/zhSpellProto.py",
+   "sha256": "1d320b8cc7dcc949bac82dfc99cc9cb4c48c94377c34937165b7fa15509d2593",
+   "tier": "active-1327"
+  },
+  "game_data/ztkBuffProto.py": {
+   "path": "recovered-client/original/py/b3838b39.py",
+   "sha256": "b9f1498cf461e6fbc283a001aa80d4f34b2698acfdf0c9e21ad11ec4f1991563",
+   "tier": "base"
+  },
+  "game_data/ztkSpellProto.py": {
+   "path": "recovered-client/original/py/1db52b55.py",
+   "sha256": "5831f24c2ab548cd74f2ce2feff130bdc7c783fda4f55f0c89115d2bdfb288e7",
+   "tier": "base"
+  },
+  "game_data/zxhBuffProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/42bdc3f7/zxhBuffProto.py",
+   "sha256": "4a18e6ec3f71bfe4c1b65dbc75ac452542a5762c0b4260e7dbcf8c11bfeb5c59",
+   "tier": "active-1327"
+  },
+  "game_data/zxhSpellProto.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/7c3ac63a/zxhSpellProto.py",
+   "sha256": "25cceb6bb1545c75acbd53e1c182c3b3bedeaf62c6923e59c1011d627a39fe20",
+   "tier": "active-1327"
+  },
+  "game_data/zzBuffProto.py": {
+   "path": "recovered-client/original/py/1bed7bf4.py",
+   "sha256": "26c358a67a8c3729aac51698d036c13b41f2adcda9094ef4d7afe5ba12386eeb",
+   "tier": "base"
+  },
+  "game_data/zzSpellProto.py": {
+   "path": "recovered-client/original/py/d84e9dae.py",
+   "sha256": "8a9c393d306f56a512dd7e5910697056a0e90857749f43a0750ebd905ddbf8a0",
+   "tier": "base"
+  },
+  "gcore/spells/baofengnv_atk.py": {
+   "path": "recovered-client/original/py/8112918e.py",
+   "sha256": "f477225ee8a36d3cbc17494a253aee8647b7d8e9ed4e01af62f3131becb39c41",
+   "tier": "base"
+  },
+  "gcore/spells/baofengnv_passive.py": {
+   "path": "recovered-client/original/py/af5e4889.py",
+   "sha256": "ee9fb76acfd27b587525c373945df8eb056bb2dbf5a432760678a0485ef5ceae",
+   "tier": "base"
+  },
+  "gcore/spells/baofengnv_spl1.py": {
+   "path": "recovered-client/original/py/cc9dc9cc.py",
+   "sha256": "6d88f3ea6fa1b9978aa843efb8196da87f2bd99fb9e973668a4d8b33e4a8471e",
+   "tier": "base"
+  },
+  "gcore/spells/baofengnv_spl2.py": {
+   "path": "recovered-client/original/py/7ef442c7.py",
+   "sha256": "b3cd70a2bc38042ce1628681302fa89deb37c64844450bebe753d417e74e1113",
+   "tier": "base"
+  },
+  "gcore/spells/baofengnv_spl4.py": {
+   "path": "recovered-client/original/py/c20bc1fd.py",
+   "sha256": "e57886d3e8c0c94e76c8bef01e90c88a4dcc2063c838e080760a0122319c2416",
+   "tier": "base"
+  },
+  "gcore/spells/beijixing_atk.py": {
+   "path": "recovered-client/original/py/3ae2f52c.py",
+   "sha256": "623b04dc4c3ad9245537d9408c02955075c1ebf59c62774211b24f9877fd95e6",
+   "tier": "base"
+  },
+  "gcore/spells/beijixing_passive.py": {
+   "path": "recovered-client/original/py/dd0d7400.py",
+   "sha256": "22d60dcba63bcd40f56e8d385d5282f3234f10a0cab3f960dce6df4b53853d8c",
+   "tier": "base"
+  },
+  "gcore/spells/beijixing_spl1.py": {
+   "path": "recovered-client/original/py/b5f57d03.py",
+   "sha256": "ee939497fda6ab0aa4f5ad6cd49cbfeff96ed38f0f76bc91cfe3b667d886c62c",
+   "tier": "base"
+  },
+  "gcore/spells/beijixing_spl2.py": {
+   "path": "recovered-client/original/py/f7197b65.py",
+   "sha256": "34158117272bb2820130b455cbaf0a4d6460605ea31d45d6b5e255a97565eec5",
+   "tier": "base"
+  },
+  "gcore/spells/beijixing_spl3.py": {
+   "path": "recovered-client/original/py/9338913e.py",
+   "sha256": "20998647d073984cee91af033f24abd711c76b8f22a25bac7c12674d9980a850",
+   "tier": "base"
+  },
+  "gcore/spells/beijixing_spl4.py": {
+   "path": "recovered-client/original/py/d280ec4c.py",
+   "sha256": "c2d3accfc69be4029415ab33f48dbd3b3d9cdc02bee60cbf1b3249820dd7337a",
+   "tier": "base"
+  },
+  "gcore/spells/bingren_passive.py": {
+   "path": "recovered-client/original/py/cfb96336.py",
+   "sha256": "95c050815b399e71b72613dcbf49f7d913982979aefa08b661e8e9be2164d6ff",
+   "tier": "base"
+  },
+  "gcore/spells/bingren_spl1.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/612b7bdb/bingren_spl1.py",
+   "sha256": "3cf1f73b365213a561ea66761e500295a7eed4bcb6be052cb96e27b334c8c795",
+   "tier": "active-1327"
+  },
+  "gcore/spells/bingren_spl2.py": {
+   "path": "recovered-client/original/py/c53c4e02.py",
+   "sha256": "cffd3e2157571ea64269ad96dca19dfc704dcd9e7fe535e7275089d75ee172ed",
+   "tier": "base"
+  },
+  "gcore/spells/bingren_spl4.py": {
+   "path": "recovered-client/original/py/9835ee87.py",
+   "sha256": "e8215c1242df62222a551f6cca66cc4104445b3195e6dade51235b64802b9f28",
+   "tier": "base"
+  },
+  "gcore/spells/common_close_atk.py": {
+   "path": "recovered-client/original/py/7640e35a.py",
+   "sha256": "620fde5e8e6404e813fee46492277c1fd1eb90f6ccab1f19ac9df9999460b9ce",
+   "tier": "base"
+  },
+  "gcore/spells/common_close_atk_util.py": {
+   "path": "recovered-client/original/py/c2fad3b0.py",
+   "sha256": "c0764309e1d5e0b2e99642813ff68c25adfa31acf584b4b763a6b89fbdd56ff0",
+   "tier": "base"
+  },
+  "gcore/spells/common_lv_up.py": {
+   "path": "recovered-client/original/py/005aeba5.py",
+   "sha256": "44fa77e4ed0792588c44959bdf1d2e32d09d4c0c9029a02a1a6c60c40a6dde95",
+   "tier": "base"
+  },
+  "gcore/spells/common_ranged_atk.py": {
+   "path": "recovered-client/original/py/d2d196f1.py",
+   "sha256": "c0ef7fca6871b6f1533b26fc9b8c56ea69d88bbd18e82e1f992b77211d72d3d2",
+   "tier": "base"
+  },
+  "gcore/spells/common_town_portal.py": {
+   "path": "recovered-client/original/py/862f3428.py",
+   "sha256": "179480ac20ac74427c81b59c726bc85384f4358b7e83ea6b88c282589b75fb6f",
+   "tier": "base"
+  },
+  "gcore/spells/doupengyubishou_atk.py": {
+   "path": "recovered-client/original/py/335595e7.py",
+   "sha256": "2334fc5021526ecd8b84c2db93a0cab89afc78a5732179056ae58de75cb82c9d",
+   "tier": "base"
+  },
+  "gcore/spells/doupengyubishou_passive.py": {
+   "path": "recovered-client/original/py/f6a6c9ed.py",
+   "sha256": "8bbb15b66a6f10b0754f91a2119770c4adf3b2381e3e332d576479ce5a834700",
+   "tier": "base"
+  },
+  "gcore/spells/doupengyubishou_spl1.py": {
+   "path": "recovered-client/original/py/29e2c6f7.py",
+   "sha256": "5cae0e81d41300ef9f507af4484f527b5dcb437e2ae418e93e3a2cb5b235824c",
+   "tier": "base"
+  },
+  "gcore/spells/doupengyubishou_spl2.py": {
+   "path": "recovered-client/original/py/05fbd530.py",
+   "sha256": "d3abe1fcf43921f68b7e4b2ef710937e9692f7c33e97986985133227f4198a89",
+   "tier": "base"
+  },
+  "gcore/spells/doupengyubishou_spl3.py": {
+   "path": "recovered-client/original/py/e5df2978.py",
+   "sha256": "f3ce10d7603dec9c85df8a91b0d40153c033e180bd6b1cf69624659f7a46d67f",
+   "tier": "base"
+  },
+  "gcore/spells/doupengyubishou_spl4.py": {
+   "path": "recovered-client/original/py/168a142c.py",
+   "sha256": "06c269b399f1c89d5ef3869e3882db45a179f8b78b2f07e1cb6c2133b044b62e",
+   "tier": "base"
+  },
+  "gcore/spells/empty_spell.py": {
+   "path": "recovered-client/original/py/38c59b1d.py",
+   "sha256": "51dccef45e46f2183718d93826a505da6f6cda179d4c79a331776026fc9b8158",
+   "tier": "base"
+  },
+  "gcore/spells/feihongnvwu_passive.py": {
+   "path": "recovered-client/original/py/27440cf6.py",
+   "sha256": "7bbe3aeae917a37ecdab19ed5ac09b957f34a4cae7d1a49493279309c64bfc42",
+   "tier": "base"
+  },
+  "gcore/spells/feihongnvwu_spl1.py": {
+   "path": "recovered-client/original/py/7b43ae00.py",
+   "sha256": "7b06bbc8ec650ff7c09ae9223b27be4f1599cb4e4cdb846234b9da37f4f1d2da",
+   "tier": "base"
+  },
+  "gcore/spells/feihongnvwu_spl2_new.py": {
+   "path": "recovered-client/original/py/c44dc7c1.py",
+   "sha256": "482fd875003375278c5616fb1a8d360e8232fff8f424d64c2c383671d08bdc1d",
+   "tier": "base"
+  },
+  "gcore/spells/feihongnvwu_spl3.py": {
+   "path": "recovered-client/original/py/39b2987c.py",
+   "sha256": "22d03f66a6ca8f196200a9ed25f3e21ae3221bdf5725cfccabcf9f525c99c4dd",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_passive.py": {
+   "path": "dump/script-decoder/p4-folded-constants-v1/original/py/6f0c4854.py",
+   "sha256": "0eef1cdd0b1201d92ee3c2024255b1bb6a633207b5dcf88786568a454b279bd7",
+   "tier": "base-p4"
+  },
+  "gcore/spells/fenghuangnv_quark_1.py": {
+   "path": "recovered-client/original/py/5fc9598c.py",
+   "sha256": "732da3a5f5e9417b2f7d38ff5c7ec27d97228f8d595c4b0aaa94f51ee4cfac28",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_quark_2.py": {
+   "path": "recovered-client/original/py/9ee34083.py",
+   "sha256": "f1f437f324e8a29a5c89b07735814ecaea5b78bfede72da21b5f0bb15861e075",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_quark_3.py": {
+   "path": "recovered-client/original/py/52c3e91a.py",
+   "sha256": "e2d8da6bb2a6ebe9317efed7202d5f2ffca9ef076af1608e067accc7365a6e69",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_quark_build.py": {
+   "path": "recovered-client/original/py/08222c56.py",
+   "sha256": "1b884e720ea539c3a2acbfc96b6ccd2e8119bff2b22901ea12caa00edb450f01",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_spl_111.py": {
+   "path": "recovered-client/original/py/f2d01532.py",
+   "sha256": "550b6302e662b1cb9b781ee3f0e34a7c4b38fd4279f3bd69b82ac5ca24253ed6",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_spl_112.py": {
+   "path": "recovered-client/original/py/6ce37835.py",
+   "sha256": "9adfc852baf2aba867ca204b4dd8bcd784b1d5b4628a4139767e6128490d2e9d",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_spl_113.py": {
+   "path": "recovered-client/original/py/636be0e8.py",
+   "sha256": "f990a09bd7a12c2817f3a0c0dd52adbee26d865e698a057781c0f8f32448b2d3",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_spl_123.py": {
+   "path": "recovered-client/original/py/38ddf2db.py",
+   "sha256": "b8a447592bab84090f727a5e85c2e80062ba9ff0fbfd68177b5c57caae5e9a38",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_spl_221.py": {
+   "path": "recovered-client/original/py/5a276fc8.py",
+   "sha256": "4d0fa349489341347c3c229bb96f0e9b8fc66d347b9b20a884a70fb65be62b04",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_spl_222.py": {
+   "path": "recovered-client/original/py/c87d3778.py",
+   "sha256": "dd5702e46337959fc05bf0d5811d6b8ce6727f17b184bd2872d6ea3e666d887b",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_spl_223.py": {
+   "path": "recovered-client/original/py/3f96a08d.py",
+   "sha256": "e226312aaa3b7ff87014b66b6fb0388f67895a94c51cd53702bce6020cdea59d",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_spl_331.py": {
+   "path": "recovered-client/original/py/d21d4829.py",
+   "sha256": "e97d71532bb96abd7b68b4e80d649a9a3fa5104e4e0b4e278903faf9c18a0f2a",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_spl_332.py": {
+   "path": "recovered-client/original/py/61484e93.py",
+   "sha256": "0e715cd98ece690985c6de6d63230f421c83c999991db936fa7ff1ccce264dc5",
+   "tier": "base"
+  },
+  "gcore/spells/fenghuangnv_spl_333.py": {
+   "path": "recovered-client/original/py/32e94bde.py",
+   "sha256": "09cb23d77c652b520d8d7bdb5af27f5712376850d2539e8e680867c62dba0633",
+   "tier": "base"
+  },
+  "gcore/spells/ganglishi_passive.py": {
+   "path": "recovered-client/original/py/1da4939a.py",
+   "sha256": "920a71962aec61add3b2a524ae3ccaf6125524352cb41da8b1657a022b368d26",
+   "tier": "base"
+  },
+  "gcore/spells/ganglishi_spl1.py": {
+   "path": "recovered-client/original/py/5403e61b.py",
+   "sha256": "9ff69036df42a894990b082856dc7f5204687b8de46302b43e29e049edb3d494",
+   "tier": "base"
+  },
+  "gcore/spells/ganglishi_spl2_1.py": {
+   "path": "recovered-client/original/py/db8b4e9d.py",
+   "sha256": "4b00bbf716ac90f323a52019acdff9383fd2fede1b129a06565207d07fec8561",
+   "tier": "base"
+  },
+  "gcore/spells/ganglishi_spl2_2.py": {
+   "path": "recovered-client/original/py/bc5447d9.py",
+   "sha256": "098583d2cc1167ea466b573b48945c2baa075f174db60c4d647182e11ad82a4b",
+   "tier": "base"
+  },
+  "gcore/spells/ganglishi_spl3.py": {
+   "path": "recovered-client/original/py/d3c71a2f.py",
+   "sha256": "788a5ec758b8f2616cc6ead6b557bb5f195c83f49592fcdca766fb9df7e931c4",
+   "tier": "base"
+  },
+  "gcore/spells/gelute_atk_1.py": {
+   "path": "recovered-client/original/py/b5305cbb.py",
+   "sha256": "59d7a7b2a8c8b55d1897362fa470f96076fdcd15c0ac691d522b288fabc57371",
+   "tier": "base"
+  },
+  "gcore/spells/gelute_passive_new.py": {
+   "path": "recovered-client/original/py/ad728361.py",
+   "sha256": "ada382a5e19beb1a473ab5e743e4bf26f6df4bdedc8ba142abf4a756dd2112d3",
+   "tier": "base"
+  },
+  "gcore/spells/gelute_spl1.py": {
+   "path": "recovered-client/original/py/06b7970c.py",
+   "sha256": "24358142f5f3c81a87c03d5d624668d1becb9a4af8fa246d6a481fc421584d6c",
+   "tier": "base"
+  },
+  "gcore/spells/gelute_spl2_new.py": {
+   "path": "recovered-client/original/py/9dad57cd.py",
+   "sha256": "de3c1d30574486572c2a995d6e1a1dd3a2042084b5b797f1b2cacf8947736bcd",
+   "tier": "base"
+  },
+  "gcore/spells/gelute_spl4_new.py": {
+   "path": "recovered-client/original/py/c800520f.py",
+   "sha256": "46901829ea692e5a2c5d12205fc16eed22bf8acfd8cfbd801be4b61668404b7f",
+   "tier": "base"
+  },
+  "gcore/spells/guizishou_atk_2.py": {
+   "path": "recovered-client/original/py/aca84a9a.py",
+   "sha256": "2fca03a993eb3769e6fe729aedf99e94d756c3b365580720bcec678e8bff126d",
+   "tier": "base"
+  },
+  "gcore/spells/guizishou_new_passive.py": {
+   "path": "recovered-client/original/py/e15f2d55.py",
+   "sha256": "25e36f4a63c63f23e7edf1437db0587eb647a745bcc28941fd423897837e8ad3",
+   "tier": "base"
+  },
+  "gcore/spells/guizishou_new_spl1.py": {
+   "path": "recovered-client/original/py/190b3f30.py",
+   "sha256": "3f95a444c3631ce05f7fd7c9d0e18aebd58409007c9ff9a74c71c8b8d2f25248",
+   "tier": "base"
+  },
+  "gcore/spells/guizishou_new_spl2.py": {
+   "path": "recovered-client/original/py/28b2215d.py",
+   "sha256": "a53f53f61192f57614b22ef832511ea7124197550d5ff799e42a601a527f7833",
+   "tier": "base"
+  },
+  "gcore/spells/guizishou_new_spl3.py": {
+   "path": "recovered-client/original/py/fbc201e4.py",
+   "sha256": "c170335bb0269f835be8725045ac98333adb798c9226d326557976874587a7a7",
+   "tier": "base"
+  },
+  "gcore/spells/haila_atk1.py": {
+   "path": "recovered-client/original/py/c63ad727.py",
+   "sha256": "c7aa30ec338292f9beb09e47afa4f15e8da40a4a14c247ee9eb0c50fa06d6c76",
+   "tier": "base"
+  },
+  "gcore/spells/haila_atk2.py": {
+   "path": "recovered-client/original/py/079c2399.py",
+   "sha256": "bdf20c78773bc345f4d223cba454f38ab20fa13d39233b0b92f86076ad1cf195",
+   "tier": "base"
+  },
+  "gcore/spells/haila_passive.py": {
+   "path": "recovered-client/original/py/f3ec984b.py",
+   "sha256": "cbecdf0165775b3d98eec0f9dfb9b92255cb6fe5f097c0a7c269ee37ae2e7c3d",
+   "tier": "base"
+  },
+  "gcore/spells/haila_spl1.py": {
+   "path": "recovered-client/original/py/2f9562ef.py",
+   "sha256": "0296c470f55738082f0063f063b9a33e2c9c4cf4e4b87cd8b5b841c3a50002b8",
+   "tier": "base"
+  },
+  "gcore/spells/haila_spl2.py": {
+   "path": "recovered-client/original/py/bf0ee560.py",
+   "sha256": "0f2ee653b376b53221e5b8f193f0758bdca21000191cbaa7e8868ca850a00265",
+   "tier": "base"
+  },
+  "gcore/spells/haila_spl3.py": {
+   "path": "recovered-client/original/py/e82e2e28.py",
+   "sha256": "4bf0aba4ad8639b70f97d386363bd34633c207544cbfe10914e7505dc98bb9eb",
+   "tier": "base"
+  },
+  "gcore/spells/haila_spl4.py": {
+   "path": "recovered-client/original/py/f41368f7.py",
+   "sha256": "d4de9612b6dd551dec891bfd9844d10eb4f169e229a7169d81582b7cc6536097",
+   "tier": "base"
+  },
+  "gcore/spells/haila_spl4_1.py": {
+   "path": "recovered-client/original/py/90687635.py",
+   "sha256": "0e0ede0c208491784d9ad3938067a0b9ac8701eaf1fb62892e73f87d10b65f81",
+   "tier": "base"
+  },
+  "gcore/spells/haoke_atk1.py": {
+   "path": "recovered-client/original/py/546601fa.py",
+   "sha256": "cc2efe291c819af9960d097eaf4e9326a1a3f4df401d0954094c1279e2d21505",
+   "tier": "base"
+  },
+  "gcore/spells/haoke_passive.py": {
+   "path": "recovered-client/original/py/dd543949.py",
+   "sha256": "40f1807c54d2647603e67a1f13e8850aed4d7384f5c84920ecb4c5ddaa565131",
+   "tier": "base"
+  },
+  "gcore/spells/haoke_spl1.py": {
+   "path": "recovered-client/original/py/58627e11.py",
+   "sha256": "e3962feab0cd5b43391455971900bb4beee33a0946a46692a653b737952f8365",
+   "tier": "base"
+  },
+  "gcore/spells/haoke_spl1_1.py": {
+   "path": "recovered-client/original/py/7f546a8e.py",
+   "sha256": "9c7e95735de85414fd1b4217c936ee9865a96946619c39290e956aef5abd9555",
+   "tier": "base"
+  },
+  "gcore/spells/haoke_spl2.py": {
+   "path": "recovered-client/original/py/dbdda8dd.py",
+   "sha256": "b1f9e51cea73671b1ff95ba4e3933d60fe0d6ec0f6472654e90cb25f8dfd5be2",
+   "tier": "base"
+  },
+  "gcore/spells/haoke_spl3.py": {
+   "path": "recovered-client/original/py/cecac07b.py",
+   "sha256": "92daf54051d461883ddd74d01522ea44c46e6e48c6bf223d425a025aa665db64",
+   "tier": "base"
+  },
+  "gcore/spells/heibao_atk1.py": {
+   "path": "recovered-client/original/py/acf7cacd.py",
+   "sha256": "8d7067df7b9deacbec5057208348915201fb365bab20467f32bf6d679127014e",
+   "tier": "base"
+  },
+  "gcore/spells/heibao_passive.py": {
+   "path": "recovered-client/original/py/2a21ff97.py",
+   "sha256": "63cb730b378713d07f95082fbd3f32d2f84cdee71dddbdc0415efb83c13029e6",
+   "tier": "base"
+  },
+  "gcore/spells/heibao_spl1.py": {
+   "path": "recovered-client/original/py/8a52bec7.py",
+   "sha256": "4cfab79bd20bd74acf5c77ad41101510dd37473f72a293068fa3057562188786",
+   "tier": "base"
+  },
+  "gcore/spells/heibao_spl2.py": {
+   "path": "recovered-client/original/py/6b919d10.py",
+   "sha256": "4ac4f245eabe756d959486f6a8761161772c351b1f7e0705da1dee7589f99daa",
+   "tier": "base"
+  },
+  "gcore/spells/heibao_spl3.py": {
+   "path": "recovered-client/original/py/838a269b.py",
+   "sha256": "92a08c57829e748712b7158e585983298f2e976e870dccc9e788b4fb35ca92ca",
+   "tier": "base"
+  },
+  "gcore/spells/heibao_spl4.py": {
+   "path": "recovered-client/original/py/deecfcd1.py",
+   "sha256": "425d0bd21bfade3cba0b047fe54a76992240a8683996856aabec62bc2698c971",
+   "tier": "base"
+  },
+  "gcore/spells/heiyaobawang_passive.py": {
+   "path": "recovered-client/original/py/f2f74aa4.py",
+   "sha256": "de23ad11d9fc9e11d4e6cd0df930db0d348050e6708f81941c13c7b926a77be6",
+   "tier": "base"
+  },
+  "gcore/spells/heiyaobawang_spl1.py": {
+   "path": "recovered-client/original/py/5d8dd51b.py",
+   "sha256": "66e801eaefc59830fd8151195685999595a9e752a21ee651b12febc31c170108",
+   "tier": "base"
+  },
+  "gcore/spells/heiyaobawang_spl1_fm.py": {
+   "path": "recovered-client/original/py/abfc83a9.py",
+   "sha256": "980efd1a443c8bb508751903d67b2ea300b1b0234e3c3b7e08aba707fbdf3b0c",
+   "tier": "base"
+  },
+  "gcore/spells/heiyaobawang_spl2.py": {
+   "path": "recovered-client/original/py/c13a7aef.py",
+   "sha256": "23b1d5903ce0dda971857e59457879937274f011df8a645d6a009c2d7f9de6b3",
+   "tier": "base"
+  },
+  "gcore/spells/heiyaobawang_spl3.py": {
+   "path": "recovered-client/original/py/3152b714.py",
+   "sha256": "8f931f7b50637bcbfeff0d772de6087bda5e1effe0b05699d3ea0ba25f4a971d",
+   "tier": "base"
+  },
+  "gcore/spells/heiyaobawang_spl4.py": {
+   "path": "recovered-client/original/py/9fe17b99.py",
+   "sha256": "98e29034c4430afffc489567ac590491ca458754bdc4be4247d04e7b923d39d5",
+   "tier": "base"
+  },
+  "gcore/spells/home_speed_refresh.py": {
+   "path": "recovered-client/original/py/66f23867.py",
+   "sha256": "c028c7497e66d20028f5656bf463fdd581f269b80d250354d1fdf7e6e450d83a",
+   "tier": "base"
+  },
+  "gcore/spells/huanshi_atk.py": {
+   "path": "recovered-client/original/py/cbac58d8.py",
+   "sha256": "573e20e5fd7a4e31213f1804cf23eed230cac6accd693ac9ec1c056377666cb3",
+   "tier": "base"
+  },
+  "gcore/spells/huanshi_passive.py": {
+   "path": "recovered-client/original/py/8caf8be4.py",
+   "sha256": "ac124312eb39a37ef9dfc1e1d0583b97a7364336125db7b1283c817555197786",
+   "tier": "base"
+  },
+  "gcore/spells/huanshi_spl1_new.py": {
+   "path": "recovered-client/original/py/8435e13d.py",
+   "sha256": "0d73dfa50f397a8f18055f80b2c1a635d96a93697e61f3bfdb61e281491ef5e6",
+   "tier": "base"
+  },
+  "gcore/spells/huanshi_spl2.py": {
+   "path": "recovered-client/original/py/8b70564b.py",
+   "sha256": "3fca3c0ec11ac053a60b84c62fab234c1c2bbe35decb8b6a130a9f7bf736fed4",
+   "tier": "base"
+  },
+  "gcore/spells/huanshi_spl4.py": {
+   "path": "recovered-client/original/py/a0a3c24c.py",
+   "sha256": "59f394ecbbcaaff666532292e08805883da6a24f53d2972f734bfad741254196",
+   "tier": "base"
+  },
+  "gcore/spells/huojianhuanxiong_atk.py": {
+   "path": "recovered-client/original/py/28e62a49.py",
+   "sha256": "2a162aabfb2181670938f4f3ae9b2a284a71832de63369582b40623e9fd4df7f",
+   "tier": "base"
+  },
+  "gcore/spells/huojianhuanxiong_atk2.py": {
+   "path": "recovered-client/original/py/b7f942f8.py",
+   "sha256": "927967166e3baabf12d046b0eee77778d9dd9614f8f60b03ea3e4788462907d1",
+   "tier": "base"
+  },
+  "gcore/spells/huojianhuanxiong_passive.py": {
+   "path": "recovered-client/original/py/fb2ff003.py",
+   "sha256": "4182ab6535116b679dcb4e1d58856bcc1af381430654b54cd05a5c5df984b95c",
+   "tier": "base"
+  },
+  "gcore/spells/huojianhuanxiong_spl1.py": {
+   "path": "recovered-client/original/py/36c2568c.py",
+   "sha256": "2e80eebb096d3ed95bb1bb8a9bbbde9c26ead4739ba2d1fb7dd4524824647b2f",
+   "tier": "base"
+  },
+  "gcore/spells/huojianhuanxiong_spl2.py": {
+   "path": "recovered-client/original/py/5a7e62a0.py",
+   "sha256": "ef19d5d771b7989b78beea6d134a5ad87897fbbd9e82f10de4c46c8f6603350d",
+   "tier": "base"
+  },
+  "gcore/spells/huojianhuanxiong_spl3.py": {
+   "path": "recovered-client/original/py/a70c4a02.py",
+   "sha256": "8cf19f7822e7bcd5ad9b0cceb1dfed0ca83133723e557d6b452cb75f92d7f07c",
+   "tier": "base"
+  },
+  "gcore/spells/kuaiyin_atk1.py": {
+   "path": "recovered-client/original/py/940e31a7.py",
+   "sha256": "93934ee532392785a699ddd1450493ea551c0626338ef0c54fe1b095c231052e",
+   "tier": "base"
+  },
+  "gcore/spells/kuaiyin_passive.py": {
+   "path": "recovered-client/original/py/d933adb1.py",
+   "sha256": "45cc3ab1a18fce9a410882959ca1b525097019404dfc1c0f16507ef579e418a9",
+   "tier": "base"
+  },
+  "gcore/spells/kuaiyin_spl1_2.py": {
+   "path": "recovered-client/original/py/e518e6d4.py",
+   "sha256": "f1fdb01c9c54ba6c89741bd0348c57d4c20614624fb47f35acb2c13f04c18799",
+   "tier": "base"
+  },
+  "gcore/spells/kuaiyin_spl2.py": {
+   "path": "recovered-client/original/py/118f5742.py",
+   "sha256": "6bd5e02d7e5da20b2cbcc6c82cacbd08b080975b5c413de057fca469315fba0c",
+   "tier": "base"
+  },
+  "gcore/spells/kuaiyin_spl3.py": {
+   "path": "recovered-client/original/py/dc3fce40.py",
+   "sha256": "2b63a9907c4e06764e3ce51ebad595101ab3ca9671b9b46eaf175ff59e26b2a2",
+   "tier": "base"
+  },
+  "gcore/spells/leishen_passive.py": {
+   "path": "recovered-client/original/py/43c15de1.py",
+   "sha256": "d5ced478f814b264f54e5b0eabb4bba8a610b9bc2e9250f9c249cd326a5b2051",
+   "tier": "base"
+  },
+  "gcore/spells/leishen_spl1.py": {
+   "path": "recovered-client/original/py/f2978b20.py",
+   "sha256": "e422baa860c8c5151247d9074cf5ce468a726a6901ac7511276e90009b5d0a28",
+   "tier": "base"
+  },
+  "gcore/spells/leishen_spl2.py": {
+   "path": "recovered-client/original/py/ee0aaa10.py",
+   "sha256": "74b415b7bbe7a9d12eb83839d3588a6be57eda83383a9d42d750f0ed77a1d296",
+   "tier": "base"
+  },
+  "gcore/spells/leishen_spl4_1.py": {
+   "path": "recovered-client/original/py/138325cb.py",
+   "sha256": "ada550064ad85034583ffa19c5a8b5be7fd94b874b405b2896b89ec6e4794a91",
+   "tier": "base"
+  },
+  "gcore/spells/leishen_spl4_2.py": {
+   "path": "recovered-client/original/py/2f017bfe.py",
+   "sha256": "029a425c0750a82ee3e844d6df30b1865e4a3e92da7789da566935fc9c6b3e9d",
+   "tier": "base"
+  },
+  "gcore/spells/luonan_atk_2.py": {
+   "path": "recovered-client/original/py/895b340b.py",
+   "sha256": "e41b3816b03cf55b4e262a0936aa333215df4d12fcfd7f18c6b7dfead810fc80",
+   "tier": "base"
+  },
+  "gcore/spells/luonan_passive.py": {
+   "path": "recovered-client/original/py/e20e64c5.py",
+   "sha256": "80bca2c457b75aae02adb2fea9cbab6504f37f654604c1a44874392ee583261c",
+   "tier": "base"
+  },
+  "gcore/spells/luonan_spl1.py": {
+   "path": "recovered-client/original/py/28f4f8d1.py",
+   "sha256": "cb6ef454c9fb97b87ea98c11b882612797586684bba80c0dd2e850bc99f6b3c7",
+   "tier": "base"
+  },
+  "gcore/spells/luonan_spl2.py": {
+   "path": "recovered-client/original/py/fbf1f76e.py",
+   "sha256": "6a34d9df37e83769eaf80237608d1e736a41a25bbe44d15a5071e1b049cfb61a",
+   "tier": "base"
+  },
+  "gcore/spells/luonan_spl3.py": {
+   "path": "recovered-client/original/py/cded7f19.py",
+   "sha256": "da730af31bf762ccfbccbc2b44230f8cc7c9c305335046cd1a34030ed7db6548",
+   "tier": "base"
+  },
+  "gcore/spells/mds_passive.py": {
+   "path": "recovered-client/original/py/5e6bdac2.py",
+   "sha256": "9aa13c10a3cdd53d17dda29ba128839ed86b99000b18fc2ca21640f5c5c291a3",
+   "tier": "base"
+  },
+  "gcore/spells/mds_spl1.py": {
+   "path": "recovered-client/original/py/352a6fd9.py",
+   "sha256": "fc3ef311086308e5b3315835ec5c88cf7620be76f131596ab87d762566952b2f",
+   "tier": "base"
+  },
+  "gcore/spells/mds_spl2.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/79f22140/mds_spl2.py",
+   "sha256": "f2fc18fc0a00c9fdbf7bc0d7df9685354581e9d63973e1b05089f5f5d5b2293e",
+   "tier": "active-1327"
+  },
+  "gcore/spells/mds_spl4.py": {
+   "path": "recovered-client/original/py/c91a4e8b.py",
+   "sha256": "a79a64569aac66ac2244edccd2d2ef697072cd00205f2b5e0a4083592cedc5c5",
+   "tier": "base"
+  },
+  "gcore/spells/meiguoduizhang_atk2.py": {
+   "path": "recovered-client/original/py/8e8bb5d8.py",
+   "sha256": "6e685932edebb3d33771e7a8158a2eac4e6bf83325ae214f7cf8007403a98cdd",
+   "tier": "base"
+  },
+  "gcore/spells/meiguoduizhang_passive.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/6702b516/meiguoduizhang_passive.py",
+   "sha256": "2d15eb264a29f18794845c2c4f5535570c20df4d7ac2541a516fa82c5ed6ac3b",
+   "tier": "active-1327"
+  },
+  "gcore/spells/meiguoduizhang_shield_util.py": {
+   "path": "recovered-client/original/py/7c1ee455.py",
+   "sha256": "6b3dac23b0da4618bdf897d6e285bd2054f0321dbbf17ec9a008b93657e638ef",
+   "tier": "base"
+  },
+  "gcore/spells/meiguoduizhang_spl1.py": {
+   "path": "recovered-client/original/py/bd3b1ef4.py",
+   "sha256": "d23caa29c7e8039aabc3a286d9f0db6143596f1a22df51cbe9cbb6d560f07d23",
+   "tier": "base"
+  },
+  "gcore/spells/meiguoduizhang_spl2.py": {
+   "path": "recovered-client/original/py/e3ab06bd.py",
+   "sha256": "2efe74ccb4aea3cfc627e1d78a7b040ad2384cb02c6b7dd1322387cd8f1746c3",
+   "tier": "base"
+  },
+  "gcore/spells/meiguoduizhang_spl3.py": {
+   "path": "recovered-client/original/py/bcde4bc7.py",
+   "sha256": "397001ead66b3448604e080f4a87f715171d5f1919b7e68dda43dbeb328cdb2d",
+   "tier": "base"
+  },
+  "gcore/spells/namo_atk1.py": {
+   "path": "recovered-client/original/py/47bc9e68.py",
+   "sha256": "567a72bb6faf8c10f90c54b623edaf6815b2494dd635003f927509512f83ecfc",
+   "tier": "base"
+  },
+  "gcore/spells/namo_passive.py": {
+   "path": "recovered-client/original/py/83f96dd3.py",
+   "sha256": "f4565f86fe9ecbfa40664da148dd11b89fc7a9fe77b5faaa9bba46a0202b2382",
+   "tier": "base"
+  },
+  "gcore/spells/namo_spl1.py": {
+   "path": "recovered-client/original/py/cd2031fe.py",
+   "sha256": "9cfdb4eca7b34ba9bd20d4e770a830c6058c1aae960474dc37a0de078c5f04de",
+   "tier": "base"
+  },
+  "gcore/spells/namo_spl2.py": {
+   "path": "recovered-client/original/py/0d579b5f.py",
+   "sha256": "3dfe24937a60ece50f8041cf6e77d4a1c2aaa3b59ff6ed091beaedafee39a497",
+   "tier": "base"
+  },
+  "gcore/spells/namo_spl4.py": {
+   "path": "recovered-client/original/py/62f2f847.py",
+   "sha256": "9360a09167faa06a18951b8444f3dfd33263449b2cec7f7d231b2a2f03e6a692",
+   "tier": "base"
+  },
+  "gcore/spells/new_gangtiexia_atk_0.py": {
+   "path": "recovered-client/original/py/6a3ac2d9.py",
+   "sha256": "43c123a78b7135c02e62c4ff155574ad59086bbfb5542defa157163781ea10dd",
+   "tier": "base"
+  },
+  "gcore/spells/new_gangtiexia_passive.py": {
+   "path": "recovered-client/original/py/c885bf3a.py",
+   "sha256": "a3d1e4ce36edd606fd058e448507266ce6b3308b3d8e4dcb8542e184faa6f50c",
+   "tier": "base"
+  },
+  "gcore/spells/new_gangtiexia_spl1.py": {
+   "path": "recovered-client/original/py/5bf434ae.py",
+   "sha256": "cc42d7f34a0b4cbb13755e0c3856cf3ad00c8d363ff8301ad886be608b9608a4",
+   "tier": "base"
+  },
+  "gcore/spells/new_gangtiexia_spl1_1.py": {
+   "path": "recovered-client/original/py/b47b6e03.py",
+   "sha256": "f0fdaabb22097f60c20d57f96ac9ff521b400e4235436dfc6dab90751bd3f808",
+   "tier": "base"
+  },
+  "gcore/spells/new_gangtiexia_spl2.py": {
+   "path": "recovered-client/original/py/c69a6c65.py",
+   "sha256": "a6e96e10f8df76acf1e882c89754fbe5feab89acdf9e627a5ea234fd987ca190",
+   "tier": "base"
+  },
+  "gcore/spells/new_gangtiexia_spl3.py": {
+   "path": "recovered-client/original/py/97f5a5c4.py",
+   "sha256": "02c12af3767138e13bebceb4d48a5638d43cf96c480ea82c26ecc21e4dce960d",
+   "tier": "base"
+  },
+  "gcore/spells/new_gangtiexia_spl3_1.py": {
+   "path": "recovered-client/original/py/89f993d2.py",
+   "sha256": "39074d7a7bb4684c2b49814b32844058a362a6ca8b0212e6c98fad432295bbde",
+   "tier": "base"
+  },
+  "gcore/spells/new_gangtiexia_spl4.py": {
+   "path": "recovered-client/original/py/b9f1f1e4.py",
+   "sha256": "1a6ac13ca697b6faeeab6a111ac11d98ce2a0bd958901929e762337af586685c",
+   "tier": "base"
+  },
+  "gcore/spells/new_gangtiexia_spl4_1.py": {
+   "path": "recovered-client/original/py/eb03bf5b.py",
+   "sha256": "a73c69d300a9ae37ec17c611968ed6fb4b1fdd6121fc9319c7251f285e83a31f",
+   "tier": "base"
+  },
+  "gcore/spells/paihuang_atk.py": {
+   "path": "recovered-client/original/py/dec4b70d.py",
+   "sha256": "d2a590ce578ac4c0d0e77c9dd80218fed3d1ab1dcb41bd9caf0b65f2cc31f955",
+   "tier": "base"
+  },
+  "gcore/spells/paihuang_passive.py": {
+   "path": "recovered-client/original/py/17ea64b5.py",
+   "sha256": "15a1e65e426b8837f34807eb8cec3dae56f38c17ca9d1ab1ae11f353cdd54fa3",
+   "tier": "base"
+  },
+  "gcore/spells/paihuang_spl1.py": {
+   "path": "recovered-client/original/py/d6982787.py",
+   "sha256": "a48baf36f41c4152a4228cea54fbbed1af571700cbf3ae9170004c8618df7daa",
+   "tier": "base"
+  },
+  "gcore/spells/paihuang_spl1_0.py": {
+   "path": "recovered-client/original/py/65c69e6b.py",
+   "sha256": "069dd974f1c2a4978efdfd086d4710604fe10153e7ed502b86c8d9148c8b9566",
+   "tier": "base"
+  },
+  "gcore/spells/paihuang_spl2.py": {
+   "path": "recovered-client/original/py/96b4694c.py",
+   "sha256": "7e525a3907dbb3b873140324fb102677153fb81f644c3237016549f6cfb6039c",
+   "tier": "base"
+  },
+  "gcore/spells/paihuang_spl3.py": {
+   "path": "recovered-client/original/py/7e1f74af.py",
+   "sha256": "9bd10efd975503fc6f808015e8dfd820e1c0dc6b57b1685947ae13790ae0c348",
+   "tier": "base"
+  },
+  "gcore/spells/paihuang_spl4.py": {
+   "path": "recovered-client/original/py/84417870.py",
+   "sha256": "797e140a8aaab07a22040365c8620b25019a9d02f46cab323a76fef2c34c1585",
+   "tier": "base"
+  },
+  "gcore/spells/return_end.py": {
+   "path": "recovered-client/original/py/5035fb7b.py",
+   "sha256": "0ceb00e269f599ba688763904b5ca571e416d101e294d7eb24e672fcf3e039d9",
+   "tier": "base"
+  },
+  "gcore/spells/shamo_passive.py": {
+   "path": "recovered-client/original/py/c6371c96.py",
+   "sha256": "57569e7693fcc9b8af57621ea6094c0c33007e0398acaab2bca5e61c02dc6f6f",
+   "tier": "base"
+  },
+  "gcore/spells/shamo_s_atk.py": {
+   "path": "recovered-client/original/py/3ac87a4e.py",
+   "sha256": "69ab9430959a1ce6141e94390d3310e0686d033386f3fec14082cd4d5aeaf3b0",
+   "tier": "base"
+  },
+  "gcore/spells/shamo_spl1.py": {
+   "path": "recovered-client/original/py/1412aea6.py",
+   "sha256": "5c0ce3c3b431f13a7be81a7151795a4cf39ca10a670c8871990ec8b889744890",
+   "tier": "base"
+  },
+  "gcore/spells/shamo_spl1_2.py": {
+   "path": "recovered-client/original/py/913dff9b.py",
+   "sha256": "8593c12be9c4ce428e808d137bda266b3dd8635e37680480e46c0ce8b526fa1b",
+   "tier": "base"
+  },
+  "gcore/spells/shamo_spl2.py": {
+   "path": "recovered-client/original/py/e4bedc8d.py",
+   "sha256": "a1a5f5746525630fd6660ac9f81bba2215cbe345217cd5bc36308c88ff10eda7",
+   "tier": "base"
+  },
+  "gcore/spells/shamo_spl3.py": {
+   "path": "recovered-client/original/py/510dd883.py",
+   "sha256": "ad963c7b4c00dc8c49d52a9c8ad47af3c74051c47761dd5e6d850020dd3ebc3e",
+   "tier": "base"
+  },
+  "gcore/spells/shamo_spl4.py": {
+   "path": "recovered-client/original/py/beb9cf7d.py",
+   "sha256": "95f5fb86035b68ab7766de4701bb826a8b1039964dc1ebd0df357e001fbb735f",
+   "tier": "base"
+  },
+  "gcore/spells/shitouren_atk2.py": {
+   "path": "recovered-client/original/py/b0f32039.py",
+   "sha256": "26785010c1230a9173ba6ac5e097d87009674ea88b2624c3705e8edada804345",
+   "tier": "base"
+  },
+  "gcore/spells/shitouren_passive.py": {
+   "path": "recovered-client/original/py/c4578c5c.py",
+   "sha256": "d16e88b4d8c4ea3a8ce11a2fa2e704abbf231ec3364d8456c42299ab868ff580",
+   "tier": "base"
+  },
+  "gcore/spells/shitouren_spl1.py": {
+   "path": "recovered-client/original/py/1d1a0df5.py",
+   "sha256": "59d07adb7b989cb49d63195c912c157e1a615d750be6e2d7d419d776838ac44c",
+   "tier": "base"
+  },
+  "gcore/spells/shitouren_spl2.py": {
+   "path": "recovered-client/original/py/3e803a82.py",
+   "sha256": "32ab4479ceb5dd9bcebe7c2e2fbdfd4cc48f90b9e0a1669fe8fcca767826d2fa",
+   "tier": "base"
+  },
+  "gcore/spells/shitouren_spl2_1.py": {
+   "path": "recovered-client/original/py/02f0f236.py",
+   "sha256": "af6084b827d660202c3042f1ada82c466634cef3d944f5bbe5136fe4ad1d5eee",
+   "tier": "base"
+  },
+  "gcore/spells/shitouren_spl3.py": {
+   "path": "recovered-client/original/py/09209eac.py",
+   "sha256": "808f5d2c29f1bb4280d713bd369b0b866d58517503323d8d05bae905ef9f9893",
+   "tier": "base"
+  },
+  "gcore/spells/summoner_shanxian.py": {
+   "path": "recovered-client/original/py/b70ec316.py",
+   "sha256": "1e8bd5a58e03f47449f5ffeb5c33405234d469cbb9245ad59775140978c1c4fa",
+   "tier": "base"
+  },
+  "gcore/spells/summoner_zhiliao.py": {
+   "path": "recovered-client/original/py/9ef03344.py",
+   "sha256": "78139f077bc83d2436146e2d1daec84dd3d08ffd8397e22f948182ba13c8778f",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_atk.py": {
+   "path": "recovered-client/original/py/b2380b01.py",
+   "sha256": "17a31ff19f508f652114e6deab2b2bb1e319897ff6957b19641dc983f389fc7c",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_atk_2.py": {
+   "path": "recovered-client/original/py/208578b2.py",
+   "sha256": "723f5ce06c0f9dc1e696cf0a6c0d7619abcab3a72dc9839e04f2577f3961546d",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_atk_common.py": {
+   "path": "recovered-client/original/py/02c346ea.py",
+   "sha256": "9a58a120a334fe0367f3e0357c0735dc0a4f4b3f7c82fafd8bd6791d69b9d797",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_passive.py": {
+   "path": "recovered-client/original/py/2727a467.py",
+   "sha256": "8b2777faf5762a19f2932d16a44e4f46dbcc91955684b4042c9ac12d155ab906",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_spl1.py": {
+   "path": "recovered-client/original/py/5d486137.py",
+   "sha256": "378f9f62be457ab5dfd8a39c3a646e59e59e776d70e3e00c766a2d44d2e5e677",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_spl1_2.py": {
+   "path": "recovered-client/original/py/19b06059.py",
+   "sha256": "64d0ffbdaa513fc1a2ea2b4f0f05e0407254d16a573e2a39520a636a4199aa01",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_spl2.py": {
+   "path": "recovered-client/original/py/8e57990b.py",
+   "sha256": "788c31bd065093d904f3625e673912b3629a26663c2719a3979e0db57bbba5c8",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_spl2_2.py": {
+   "path": "recovered-client/original/py/b843fb4e.py",
+   "sha256": "f5789c603bdca71a7231ea73831d16c8b8b1f7a59b36a84dba345cce100e0ca8",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_spl2_common.py": {
+   "path": "recovered-client/original/py/aac2843c.py",
+   "sha256": "f8c583bc29f5d6bdbd10f8ac9821533ce8787de9064cc66e76d0f177ef028c7a",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_spl3.py": {
+   "path": "recovered-client/original/py/ca030efe.py",
+   "sha256": "aa92c127fac6d1682b21c019ec49a856183cd94424d94790e01665624a821eca",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_spl3_2.py": {
+   "path": "recovered-client/original/py/f01a5b48.py",
+   "sha256": "1e69a93621d53b2f303b200c7010aebcce7a2de3928ed83b411632fc2fe5d76d",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_spl3_common.py": {
+   "path": "recovered-client/original/py/8640c09b.py",
+   "sha256": "3fd0c68532f900726e34589713f7cef483302ce2e8159907382f497540b84d67",
+   "tier": "base"
+  },
+  "gcore/spells/tianshi_spl4.py": {
+   "path": "recovered-client/original/py/200d1690.py",
+   "sha256": "01f2571c4aedfa3bf6021a0d8b0eb4a4f3387e965642c4becac6172ffc988577",
+   "tier": "base"
+  },
+  "gcore/spells/wangrenheiya_atk.py": {
+   "path": "recovered-client/original/py/0adee8dc.py",
+   "sha256": "6320f2f0a09bd5bc81256bd309b462baea57f887d55da8d6423cab920ec7f2e9",
+   "tier": "base"
+  },
+  "gcore/spells/wangrenheiya_passive.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/ba6bc235/wangrenheiya_passive.py",
+   "sha256": "73a5b34cb06a39555df8aafbeb766bed9499f86c81f2cb0cdb80552f97cfc694",
+   "tier": "active-1327"
+  },
+  "gcore/spells/wangrenheiya_spl1_1.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/2710a433/wangrenheiya_spl1_1.py",
+   "sha256": "1876e796a457718f3a32a553c087e89ca0ef352a040107f961b06ad7c987525d",
+   "tier": "active-1327"
+  },
+  "gcore/spells/wangrenheiya_spl1_2.py": {
+   "path": "recovered-client/original/py/e0c1cdca.py",
+   "sha256": "57d721b665f42cfefa23d7a6c7d91bcc2d9393482eb5af87502acb245feebd2c",
+   "tier": "base"
+  },
+  "gcore/spells/wangrenheiya_spl2.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/84fb309b/wangrenheiya_spl2.py",
+   "sha256": "622400ae3c61b9db7a1dd55195f1f8fc9015734e27bea7da1401e7d2a8424583",
+   "tier": "active-1327"
+  },
+  "gcore/spells/wangrenheiya_spl4.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/248f1f6e/wangrenheiya_spl4.py",
+   "sha256": "996970fcbdd99294e780defa198cfa77391639ced39ac91f9e0367f3d432462f",
+   "tier": "active-1327"
+  },
+  "gcore/spells/wcw_atk.py": {
+   "path": "recovered-client/original/py/9aa16e46.py",
+   "sha256": "045413e8725428ea65429c8c72a808f046731db21678df7c5f861b8a3c76d319",
+   "tier": "base"
+  },
+  "gcore/spells/wcw_passive.py": {
+   "path": "recovered-client/original/py/0138ce95.py",
+   "sha256": "c763b46d5ad99875477b3945297a792fcf9352b9c59de32aacdad607a4e2e8d0",
+   "tier": "base"
+  },
+  "gcore/spells/wcw_spl1.py": {
+   "path": "recovered-client/original/py/f03877b7.py",
+   "sha256": "f559004f1dc71540f28c0dac6d921871db7734833cdcee26012a5cf248c1323d",
+   "tier": "base"
+  },
+  "gcore/spells/wcw_spl2.py": {
+   "path": "recovered-client/original/py/91e50b5f.py",
+   "sha256": "51d90833d0c21cdbb16ba76da5ebfa031bc403a927ece1e811cfe293e2b08f0b",
+   "tier": "base"
+  },
+  "gcore/spells/wcw_spl3_1.py": {
+   "path": "recovered-client/original/py/958b4c19.py",
+   "sha256": "032a75d221767468d610f86a6de5e32bb03b29f51d223f1b7d46c3c1b0011a0a",
+   "tier": "base"
+  },
+  "gcore/spells/wcw_spl3_2.py": {
+   "path": "recovered-client/original/py/cd13648a.py",
+   "sha256": "61d9e9827c7db4a0f708abb1bdc3ea74c196d53f0d22aedca1c8e206749d5e89",
+   "tier": "base"
+  },
+  "gcore/spells/wcw_spl4.py": {
+   "path": "recovered-client/original/py/4b85ce19.py",
+   "sha256": "388cc21fc30139baa8c9ec1971bb2c49c87a889e9c18553d1a4f648ba483a050",
+   "tier": "base"
+  },
+  "gcore/spells/wcw_util.py": {
+   "path": "analysis/phase7k-eq2-master-investigation/private/active-source/6a033401/wcw_util.py",
+   "sha256": "d17376aa79cabcfd5c0ef2f59722d4069c72e94bdd837680212830c304d3ec4c",
+   "tier": "active-1327"
+  },
+  "gcore/spells/xifu_passive.py": {
+   "path": "recovered-client/original/py/5e45dfb1.py",
+   "sha256": "5f66c7c9257198b790346d23d4a71c4b13f54ddfd41148ef6fc6fa306c502f03",
+   "tier": "base"
+  },
+  "gcore/spells/xifu_spl1.py": {
+   "path": "recovered-client/original/py/d86571cc.py",
+   "sha256": "2fdaefba48452c9947b7f2991710c33cbddc33f6da3fadf88d483f34b873ba5d",
+   "tier": "base"
+  },
+  "gcore/spells/xifu_spl2.py": {
+   "path": "recovered-client/original/py/a739b5ff.py",
+   "sha256": "3c53af5cbe3f05bbcbc68fe26656ec187349c4dd006636b5451cf5c9864dd78a",
+   "tier": "base"
+  },
+  "gcore/spells/xifu_spl3.py": {
+   "path": "recovered-client/original/py/296df714.py",
+   "sha256": "6497648fa15bce91cf2333b069d6da53f4e413fe8b1124157e5e5ea3bae29fa1",
+   "tier": "base"
+  },
+  "gcore/spells/xifu_spl4.py": {
+   "path": "recovered-client/original/py/55f4e30a.py",
+   "sha256": "1e836f666d72d4781f1642645a740d058a0a7f364f25455a1d2782f6bb3d8143",
+   "tier": "base"
+  },
+  "gcore/spells/yeshou_passive.py": {
+   "path": "recovered-client/original/py/177157c8.py",
+   "sha256": "e5a31f99b3add3ce005f643036e2fe67786397cfaca864e64a136ccfd5d87b60",
+   "tier": "base"
+  },
+  "gcore/spells/yeshou_spl2.py": {
+   "path": "recovered-client/original/py/fb66f1a8.py",
+   "sha256": "35b27da08d8e280e544807c74c3bd78a904a14fa8543a12ed69c8d9dd4123f34",
+   "tier": "base"
+  },
+  "gcore/spells/yeshou_spl3.py": {
+   "path": "recovered-client/original/py/17b33a10.py",
+   "sha256": "a9303627e728513b573d3d5ed13c58e08a89099a6154ed03b1fed6a225a687a3",
+   "tier": "base"
+  },
+  "gcore/spells/yeshou_spl4.py": {
+   "path": "recovered-client/original/py/1e770ad3.py",
+   "sha256": "188357d9c74698b23d3059e51b2869e15f9b4ee6003b2fbe80950e092289f4dc",
+   "tier": "base"
+  },
+  "gcore/spells/yeshou_spl4_1.py": {
+   "path": "recovered-client/original/py/5d565250.py",
+   "sha256": "30651c8f14f259e89f50590c92bcd0a88f0e4a428b726a352917903f15fd164f",
+   "tier": "base"
+  },
+  "gcore/spells/yingyan_atk.py": {
+   "path": "recovered-client/original/py/fbdeb230.py",
+   "sha256": "a6954c4a9e70c44629d1a1b8c25ca8989017fc62f9e25a5f945701e4e375aa99",
+   "tier": "base"
+  },
+  "gcore/spells/yingyan_passive.py": {
+   "path": "recovered-client/original/py/27c0b68e.py",
+   "sha256": "0ea5fa95066c47378a2812ce56f7d9d954f445499d5161076e9b34997d7a2783",
+   "tier": "base"
+  },
+  "gcore/spells/yingyan_spl1.py": {
+   "path": "recovered-client/original/py/c83a6183.py",
+   "sha256": "f10981c47d060f630f5ebaf0901e6e747b3294b1b50dd873ddc52a3b3532641a",
+   "tier": "base"
+  },
+  "gcore/spells/yingyan_spl1_1.py": {
+   "path": "recovered-client/original/py/a9051bed.py",
+   "sha256": "0e916d0a7d7123077572a77b69b18627deafbce907f193f72eb4b60adbff5df7",
+   "tier": "base"
+  },
+  "gcore/spells/yingyan_spl2.py": {
+   "path": "recovered-client/original/py/0f18834b.py",
+   "sha256": "71acfa1c022ef5d351b0fe5c185b174a25dc9786b0312ffc9cf9d83c6950b66e",
+   "tier": "base"
+  },
+  "gcore/spells/yingyan_spl3.py": {
+   "path": "recovered-client/original/py/69359157.py",
+   "sha256": "1fa394d3c9703aa0d6acb34549141e151b2d85c4bace55e3d0d9058c2baa4962",
+   "tier": "base"
+  },
+  "gcore/spells/zhanzhengjiqi_atk.py": {
+   "path": "recovered-client/original/py/635579f2.py",
+   "sha256": "5c092539693d1e3ffa214be7763800787c729ccc2ae6d84abee052ec4a3db357",
+   "tier": "base"
+  },
+  "gcore/spells/zhanzhengjiqi_passive.py": {
+   "path": "recovered-client/original/py/67e4bfe7.py",
+   "sha256": "30b7e42c8c20c0c38a514eb02e822f02e9a23a7ba1bb40608e40b64d6862d90d",
+   "tier": "base"
+  },
+  "gcore/spells/zhanzhengjiqi_spl1.py": {
+   "path": "recovered-client/original/py/52d2815b.py",
+   "sha256": "7ea5c4fbdf509b37c1e0d0dce8bb971701ba2c38b9779b80626fe889bd8bd760",
+   "tier": "base"
+  },
+  "gcore/spells/zhanzhengjiqi_spl2.py": {
+   "path": "recovered-client/original/py/c4ea609c.py",
+   "sha256": "05f1253148c9090dcc43200aed966ff4abe6fcb321ca2657e0c409b8b549dc78",
+   "tier": "base"
+  },
+  "gcore/spells/zhanzhengjiqi_spl3.py": {
+   "path": "recovered-client/original/py/4f088e8d.py",
+   "sha256": "f402bf8592b8531cb3a5f04fea4db6a84b3e1f8e617e7c64122860f1ad35a9ee",
+   "tier": "base"
+  },
+  "gcore/spells/zhanzhengjiqi_spl4.py": {
+   "path": "recovered-client/original/py/ce3df08d.py",
+   "sha256": "1b8d9f61967f02094f8b59ced6d080030758004ec204d49d7fcae9ccf5be45d3",
+   "tier": "base"
+  },
+  "gcore/spells/zhanzhengjiqi_spl4_2.py": {
+   "path": "recovered-client/original/py/34996187.py",
+   "sha256": "d2e25e7eb93e97ea91260c9892529a0a17b0b6bc45db22016d87ffe19f2185bd",
+   "tier": "base"
+  }
+ }
+}

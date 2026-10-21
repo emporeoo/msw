@@ -1,0 +1,57 @@
+{
+ "action_call_count": 3,
+ "action_calls": [
+  {
+   "args": [
+    "spell",
+    "0",
+    "spell.caster",
+    "spell.caster.position"
+   ],
+   "keywords": {},
+   "line": 19,
+   "name": "action_env.Action_CreateLocSfxBySpell"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "target_pos",
+    "both.consts.ETeleportType.SHANXIAN"
+   ],
+   "keywords": {
+    "spell": "spell"
+   },
+   "line": 24,
+   "name": "action_env.Action_Teleport"
+  },
+  {
+   "args": [
+    "spell",
+    "1",
+    "spell.caster",
+    "spell.caster.position"
+   ],
+   "keywords": {},
+   "line": 25,
+   "name": "action_env.Action_CreateLocSfxBySpell"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [],
+ "custom_keys": [],
+ "functions": [
+  {
+   "line": 8,
+   "name": "SpellAutoSelect"
+  },
+  {
+   "line": 18,
+   "name": "SpellStart"
+  }
+ ],
+ "independent_lexical_count": 3,
+ "source": "gcore/spells/summoner_shanxian.py",
+ "source_sha256": "1e8bd5a58e03f47449f5ffeb5c33405234d469cbb9245ad59775140978c1c4fa",
+ "subscriptions": [],
+ "yields": []
+}

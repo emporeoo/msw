@@ -1,0 +1,6180 @@
+{
+ "filter": "First-argument owner unit for notification channel; exact own eventPublish channel. No event IDs removed.",
+ "geometry_contract_evidence": false,
+ "notification_argument_observations": {
+  "NotifyActiveEmotionData": {
+   "0": [
+    {
+     "type": "str"
+    }
+   ],
+   "1": [
+    {}
+   ],
+   "2": [
+    {}
+   ]
+  },
+  "NotifyAddBossUnbornHead": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "int"
+   ]
+  },
+  "NotifyAddBuff": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "unit-reference"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ],
+   "4": [
+    "int"
+   ],
+   "5": [
+    "int",
+    "float"
+   ],
+   "6": [
+    "int"
+   ],
+   "7": [
+    "int",
+    "NoneType"
+   ],
+   "8": [
+    "bool"
+   ],
+   "9": [
+    "NoneType"
+   ]
+  },
+  "NotifyAddEffectAction": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "str"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ],
+   "4": [
+    "bool"
+   ],
+   "5": [
+    "NoneType"
+   ],
+   "6": [
+    "int"
+   ],
+   "7": [
+    "bool"
+   ]
+  },
+  "NotifyAddImmune": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ]
+  },
+  "NotifyAddUnitDieDissolve": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "float"
+   ]
+  },
+  "NotifyAllUnitSalaryExp": {
+   "0": [
+    [
+     "unit-reference",
+     "unit-reference"
+    ]
+   ],
+   "1": [
+    [
+     "float",
+     "float"
+    ]
+   ],
+   "2": [
+    [
+     "float",
+     "float"
+    ]
+   ]
+  },
+  "NotifyAlwaysShowBloodBar": {
+   "0": [
+    "unit-reference"
+   ]
+  },
+  "NotifyBloodBarAnim": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "bool"
+   ],
+   "2": [
+    "int"
+   ]
+  },
+  "NotifyBuildingStartDelayShow": {
+   "0": [
+    [
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ]
+    ]
+   ]
+  },
+  "NotifyBuildingStopDelayShow": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    [
+     "int"
+    ]
+   ]
+  },
+  "NotifyClientLikeEventData": {
+   "0": [
+    {}
+   ],
+   "1": [
+    "int"
+   ]
+  },
+  "NotifyClientShoppingStatus": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "unit-reference"
+   ],
+   "2": [
+    "bool"
+   ]
+  },
+  "NotifyCombineCreateFxTypeHit": {
+   "0": [
+    [
+     [
+      "int",
+      "int",
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int",
+      "int",
+      "int"
+     ]
+    ],
+    [
+     [
+      "int",
+      "int",
+      "int",
+      "int"
+     ]
+    ],
+    [
+     [
+      "int",
+      "int",
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int",
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int",
+      "int",
+      "int"
+     ]
+    ]
+   ]
+  },
+  "NotifyCombineUnitMod": {
+   "0": [
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ],
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        {
+         "type": "str"
+        }
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ],
+     [
+      "int",
+      [
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ],
+       [
+        "int",
+        "int"
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  "NotifyConfirmSelectHero": {
+   "0": [
+    {
+     "type": "str"
+    }
+   ],
+   "1": [
+    {
+     "hero_info": {
+      "equip_fangans": {
+       "0": {
+        "name": "str",
+        "tips": "str",
+        "value": {
+         "type": "str"
+        }
+       },
+       "1": {
+        "name": "str",
+        "tips": "str",
+        "value": {
+         "type": "str"
+        }
+       },
+       "2": {
+        "name": "str",
+        "tips": "str",
+        "value": {
+         "type": "str"
+        }
+       }
+      },
+      "fail_count": "int",
+      "hard_tips": "bool",
+      "lose_line_dist": {},
+      "proficiency": "int",
+      "proficiency_level": "int",
+      "recent_best_records": [],
+      "select_equip": "int",
+      "select_skin": "int",
+      "select_summoner_spells": [
+       "int",
+       "int"
+      ],
+      "select_talent": {},
+      "select_tianfu": "int",
+      "select_zhanshu": "int",
+      "skins": [],
+      "total_lose_count": "int",
+      "total_win_count": "int",
+      "uid": "int",
+      "use_time": "int",
+      "win_count": "int",
+      "win_line_dist": {},
+      "wugongdao_score": "int"
+     },
+     "select_hero": "int",
+     "select_status": "int"
+    }
+   ]
+  },
+  "NotifyCreateActor": {
+   "0": [
+    "unit-reference"
+   ]
+  },
+  "NotifyCreateFxTypeBindByFxProto": {
+   "0": [
+    {
+     "attach": "str",
+     "id": "int",
+     "sound_event": "str",
+     "sound_state": "int"
+    }
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "unit-reference"
+   ],
+   "3": [
+    "unit-reference"
+   ],
+   "4": [
+    "NoneType"
+   ],
+   "5": [
+    "int"
+   ],
+   "6": [
+    "NoneType"
+   ]
+  },
+  "NotifyCreateFxTypeBindBySpell": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "unit-reference"
+   ],
+   "4": [
+    "unit-reference"
+   ],
+   "5": [
+    "NoneType"
+   ],
+   "6": [
+    "int"
+   ],
+   "7": [
+    "NoneType"
+   ]
+  },
+  "NotifyCreateFxTypeLineByFxProto": {
+   "0": [
+    {
+     "attach": "str",
+     "attach2": "str",
+     "id": "int"
+    }
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "unit-reference"
+   ],
+   "3": [
+    "unit-reference"
+   ],
+   "4": [
+    "unit-reference"
+   ],
+   "5": [
+    "int"
+   ]
+  },
+  "NotifyCreateFxTypeLocByFxProto": {
+   "0": [
+    {
+     "id": "int",
+     "need_rebuild": "bool"
+    },
+    {
+     "id": "int",
+     "scale": "float"
+    }
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "unit-reference"
+   ],
+   "3": [
+    "vector"
+   ],
+   "4": [
+    "vector",
+    "NoneType"
+   ],
+   "5": [
+    "int"
+   ],
+   "6": [
+    "NoneType"
+   ]
+  },
+  "NotifyCreateFxTypeLocBySpell": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "unit-reference"
+   ],
+   "4": [
+    "vector"
+   ],
+   "5": [
+    "NoneType"
+   ],
+   "6": [
+    "int"
+   ],
+   "7": [
+    "NoneType"
+   ],
+   "8": [
+    "bool"
+   ]
+  },
+  "NotifyCreateGrass": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "vector"
+   ],
+   "3": [
+    "str"
+   ],
+   "4": [
+    "int"
+   ]
+  },
+  "NotifyCreateUnit": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "float"
+   ],
+   "10": [
+    "NoneType",
+    "unit-reference"
+   ],
+   "11": [
+    "int"
+   ],
+   "12": [
+    "bool"
+   ],
+   "13": [
+    "int"
+   ],
+   "14": [
+    "bool"
+   ],
+   "2": [
+    "float"
+   ],
+   "3": [
+    "float",
+    "int"
+   ],
+   "4": [
+    [
+     "bool",
+     "bool"
+    ]
+   ],
+   "5": [
+    "bool"
+   ],
+   "6": [
+    [
+     "int",
+     "int"
+    ],
+    []
+   ],
+   "7": [
+    "NoneType"
+   ],
+   "8": [
+    "NoneType"
+   ],
+   "9": [
+    "int"
+   ]
+  },
+  "NotifyDamage": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "unit-reference"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ],
+   "4": [
+    "int"
+   ],
+   "5": [
+    "bool"
+   ],
+   "6": [
+    "bool"
+   ],
+   "7": [
+    "bool"
+   ],
+   "8": [
+    "bool"
+   ]
+  },
+  "NotifyDamageList": {
+   "0": [
+    [
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "bool",
+      "bool",
+      "bool",
+      "bool"
+     ],
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "bool",
+      "bool",
+      "bool",
+      "bool"
+     ]
+    ],
+    [
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "bool",
+      "bool",
+      "bool",
+      "bool"
+     ]
+    ],
+    [
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "bool",
+      "bool",
+      "bool",
+      "bool"
+     ],
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "bool",
+      "bool",
+      "bool",
+      "bool"
+     ],
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "bool",
+      "bool",
+      "bool",
+      "bool"
+     ]
+    ],
+    [
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "bool",
+      "bool",
+      "bool",
+      "bool"
+     ],
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "bool",
+      "bool",
+      "bool",
+      "bool"
+     ],
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "bool",
+      "bool",
+      "bool",
+      "bool"
+     ],
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "bool",
+      "bool",
+      "bool",
+      "bool"
+     ]
+    ]
+   ],
+   "1": [
+    [
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ]
+    ],
+    [
+     [
+      "int",
+      "int"
+     ]
+    ],
+    [
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int"
+     ]
+    ]
+   ]
+  },
+  "NotifyDelBuff": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "unit-reference"
+   ]
+  },
+  "NotifyDelImmune": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ]
+  },
+  "NotifyDelUnit": {
+   "0": [
+    "unit-reference"
+   ]
+  },
+  "NotifyDestroyFxByGuid": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "bool"
+   ]
+  },
+  "NotifyGameOver": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "NoneType"
+   ],
+   "2": [
+    "NoneType"
+   ],
+   "3": [
+    [
+     "int"
+    ]
+   ],
+   "4": [
+    {
+     "banned_heros": [],
+     "combat_cancel_data": {},
+     "faction_amend_score": [],
+     "faction_match_score": [],
+     "faction_mvp": [
+      "str",
+      "str"
+     ],
+     "faction_players": [
+      [
+       "str"
+      ]
+     ],
+     "faction_rank_score": [],
+     "faction_score": [
+      "int",
+      "int"
+     ],
+     "faction_total_info": {
+      "hero_unit_id": {
+       "1": [
+        "int"
+       ],
+       "2": [
+        "int"
+       ]
+      },
+      "total_d": [
+       "int",
+       "int"
+      ],
+      "total_db": [
+       "int",
+       "int"
+      ],
+      "total_gold": [
+       "int",
+       "int"
+      ],
+      "total_k": [
+       "int",
+       "int"
+      ],
+      "total_mbd": [
+       "int",
+       "int"
+      ],
+      "total_md": [
+       "int",
+       "int"
+      ],
+      "total_mhc": [
+       "int",
+       "int"
+      ],
+      "total_mhct": [
+       "int",
+       "int"
+      ],
+      "total_mhd": [
+       "int",
+       "int"
+      ],
+      "total_res": [
+       "int",
+       "int"
+      ],
+      "total_tch": [
+       "int",
+       "int"
+      ],
+      "total_td": [
+       "int",
+       "int"
+      ],
+      "total_thct": [
+       "int",
+       "int"
+      ],
+      "total_thd": [
+       "int",
+       "int"
+      ]
+     },
+     "failed_faction": [
+      "int"
+     ],
+     "game_over_time": "int",
+     "game_start_time": "int",
+     "game_time": "int",
+     "group_info": {},
+     "hero_data": {
+      "4d53574c4f47494e30303031": {
+       "a": "int",
+       "abc": {},
+       "abuse": "int",
+       "activity": {},
+       "antigravity": "int",
+       "assist_unit_count": {},
+       "best_records": [],
+       "buff": {},
+       "can_chengrang_event_count": "int",
+       "can_like_event_count": "int",
+       "can_like_event_count_dict": {},
+       "chengrang_event_count": "int",
+       "ck": {},
+       "club_guid": "str",
+       "combat_phrase_stats": {},
+       "credit": "int",
+       "ct": "int",
+       "ctk": {},
+       "ctp": "float",
+       "cureeqp": "int",
+       "curse_destroy": "bool",
+       "curse_equip": "NoneType",
+       "d": "int",
+       "db": "int",
+       "dbp": "float",
+       "dbpm": "int",
+       "death_sec": "int",
+       "dpm": "int",
+       "equipments": [
+        "NoneType",
+        "NoneType",
+        "NoneType",
+        "NoneType",
+        "NoneType",
+        "NoneType"
+       ],
+       "faction": "int",
+       "flee": "bool",
+       "g": "int",
+       "gender": "int",
+       "gj": "int",
+       "gp": "float",
+       "gpm": "int",
+       "group_count": "int",
+       "group_guid": "str",
+       "guaji_detail": {
+        "guaji": {
+         "type": "str"
+        },
+        "loading": {
+         "type": "str"
+        },
+        "lost": {
+         "type": "str"
+        }
+       },
+       "guaji_info": {
+        "forbidden_time": "NoneType",
+        "guaji": "bool",
+        "guaji_detail": {
+         "type": "str"
+        },
+        "rentou": "bool",
+        "taidu": "bool"
+       },
+       "hero_achievement": {},
+       "hero_guid": "int",
+       "hero_id": "int",
+       "holyshit": "bool",
+       "hs": "int",
+       "icon": "int",
+       "if_pre_select": "bool",
+       "if_pre_select_time": "bool",
+       "is_flee": "bool",
+       "is_guaji": "bool",
+       "is_hs": "bool",
+       "is_kick_by_aas": "bool",
+       "is_lmvp": "bool",
+       "is_max_a": "bool",
+       "is_max_ct": "bool",
+       "is_max_db": "bool",
+       "is_max_g": "bool",
+       "is_max_k": "bool",
+       "is_max_last": "bool",
+       "is_max_mbd": "bool",
+       "is_max_mhd": "bool",
+       "is_max_tch": "bool",
+       "is_mvp": "bool",
+       "is_win": "bool",
+       "k": "int",
+       "kbc": {},
+       "kda": "float",
+       "kill_unit_count": {},
+       "ksc": "int",
+       "lang": "str",
+       "le": "int",
+       "legion_guid": "str",
+       "like_event_count": "int",
+       "lmvp": "bool",
+       "location_num": "int",
+       "lock_hero_sort": "int",
+       "lt": "str",
+       "lv": "int",
+       "make_neuts_damage": "int",
+       "make_neuts_damage_pct": "int",
+       "max_ck": "int",
+       "max_ctk": "int",
+       "max_gj_once": "int",
+       "mbd": "int",
+       "mbdp": "float",
+       "md": "int",
+       "mdp": "float",
+       "mhc": "int",
+       "mhcp": "float",
+       "mhct": "int",
+       "mhctp": "float",
+       "mhd": "int",
+       "mhdp": "float",
+       "monster_specail": {},
+       "ms": "int",
+       "mvp": "bool",
+       "name": "str",
+       "name_color": "int",
+       "order": "int",
+       "oversea": "NoneType",
+       "pdb": "int",
+       "pdbp": "float",
+       "player_guid": "str",
+       "pre_select": [],
+       "privacy": "int",
+       "prtc": "int",
+       "prtcp": "float",
+       "region": "int",
+       "rl": "int",
+       "role_guid": "int",
+       "role_level": "int",
+       "rs": "int",
+       "score": "float",
+       "sensitive_word_count": "int",
+       "server": "NoneType",
+       "skin": "int",
+       "skin_switched": "int",
+       "slot": "int",
+       "summoner_icon": "int",
+       "summoner_spells": [
+        "int",
+        "int"
+       ],
+       "sys_select": [],
+       "talent": {
+        "name": "str",
+        "spells": {
+         "type": "str"
+        },
+        "talents": {
+         "type": "str"
+        }
+       },
+       "tch": "int",
+       "tchp": "float",
+       "tchpm": "int",
+       "td": "int",
+       "tdp": "float",
+       "tdpm": "int",
+       "thct": "int",
+       "thctp": "float",
+       "thd": "int",
+       "thdp": "float",
+       "tianmu_launched": "int",
+       "vip_level": "int",
+       "win": "bool",
+       "zhanshu": "int"
+      },
+      "ai_fill_6ad898c7421aa9ad4a55cc62": {
+       "a": "int",
+       "abc": {},
+       "abuse": "int",
+       "activity": {},
+       "antigravity": "int",
+       "assist_unit_count": {},
+       "best_records": [],
+       "buff": {},
+       "can_chengrang_event_count": "int",
+       "can_like_event_count": "int",
+       "can_like_event_count_dict": {},
+       "chengrang_event_count": "int",
+       "ck": {},
+       "club_guid": "str",
+       "combat_phrase_stats": {},
+       "credit": "int",
+       "ct": "int",
+       "ctk": {},
+       "ctp": "float",
+       "cureeqp": "int",
+       "curse_destroy": "bool",
+       "curse_equip": "NoneType",
+       "d": "int",
+       "db": "int",
+       "dbp": "float",
+       "dbpm": "int",
+       "death_sec": "int",
+       "dpm": "int",
+       "equipments": [
+        "int",
+        "int",
+        "NoneType",
+        "NoneType",
+        "NoneType",
+        "NoneType"
+       ],
+       "faction": "int",
+       "flee": "bool",
+       "g": "int",
+       "gender": "int",
+       "gj": "int",
+       "gp": "float",
+       "gpm": "int",
+       "group_count": "int",
+       "group_guid": "str",
+       "guaji_detail": {
+        "guaji": {
+         "type": "str"
+        },
+        "loading": {
+         "type": "str"
+        },
+        "lost": {
+         "type": "str"
+        }
+       },
+       "guaji_info": {
+        "forbidden_time": "int",
+        "guaji": "bool",
+        "guaji_detail": {
+         "type": "str"
+        },
+        "rentou": "bool",
+        "taidu": "bool"
+       },
+       "hero_achievement": {
+        "last_count_1001": "int"
+       },
+       "hero_guid": "int",
+       "hero_id": "int",
+       "holyshit": "bool",
+       "hs": "int",
+       "icon": "int",
+       "if_pre_select": "bool",
+       "if_pre_select_time": "bool",
+       "is_flee": "bool",
+       "is_guaji": "bool",
+       "is_hs": "bool",
+       "is_kick_by_aas": "bool",
+       "is_lmvp": "bool",
+       "is_max_a": "bool",
+       "is_max_ct": "bool",
+       "is_max_db": "bool",
+       "is_max_g": "bool",
+       "is_max_k": "bool",
+       "is_max_last": "bool",
+       "is_max_mbd": "bool",
+       "is_max_mhd": "bool",
+       "is_max_tch": "bool",
+       "is_mvp": "bool",
+       "is_win": "bool",
+       "k": "int",
+       "kbc": {},
+       "kda": "float",
+       "kill_unit_count": {
+        "4041": "int",
+        "4042": "int"
+       },
+       "ksc": "int",
+       "lang": "str",
+       "le": "int",
+       "legion_guid": "str",
+       "like_event_count": "int",
+       "lmvp": "bool",
+       "location_num": "int",
+       "lock_hero_sort": "int",
+       "lt": "str",
+       "lv": "int",
+       "make_neuts_damage": "int",
+       "make_neuts_damage_pct": "int",
+       "max_ck": "int",
+       "max_ctk": "int",
+       "max_gj_once": "int",
+       "mbd": "int",
+       "mbdp": "float",
+       "md": "int",
+       "mdp": "float",
+       "mhc": "int",
+       "mhcp": "float",
+       "mhct": "int",
+       "mhctp": "float",
+       "mhd": "int",
+       "mhdp": "float",
+       "monster_specail": {},
+       "ms": "int",
+       "mvp": "bool",
+       "name": "str",
+       "name_color": "int",
+       "order": "int",
+       "oversea": "NoneType",
+       "pdb": "int",
+       "pdbp": "float",
+       "player_guid": "str",
+       "pre_select": [],
+       "privacy": "int",
+       "prtc": "int",
+       "prtcp": "float",
+       "region": "int",
+       "rl": "int",
+       "role_guid": "int",
+       "role_level": "int",
+       "rs": "int",
+       "score": "float",
+       "sensitive_word_count": "int",
+       "server": "NoneType",
+       "skin": "int",
+       "skin_switched": "int",
+       "slot": "int",
+       "summoner_icon": "int",
+       "summoner_spells": [
+        "int",
+        "int"
+       ],
+       "sys_select": [],
+       "talent": {
+        "name": "str",
+        "spells": {
+         "type": "str"
+        },
+        "talents": {
+         "type": "str"
+        }
+       },
+       "tch": "int",
+       "tchp": "float",
+       "tchpm": "int",
+       "td": "int",
+       "tdp": "float",
+       "tdpm": "int",
+       "thct": "int",
+       "thctp": "float",
+       "thd": "int",
+       "thdp": "float",
+       "tianmu_launched": "int",
+       "vip_level": "int",
+       "win": "bool",
+       "zhanshu": "int"
+      }
+     },
+     "is_local_game": "bool",
+     "is_room": "bool",
+     "kill_boss_detail": [],
+     "legion_info_dict": {},
+     "lmvp": "str",
+     "map_guid": "str",
+     "map_name": "str",
+     "match_id": "int",
+     "match_name": "str",
+     "max_a": "int",
+     "max_ct": "int",
+     "max_db": "int",
+     "max_g": "int",
+     "max_k": "int",
+     "max_last": "int",
+     "max_mbd": "int",
+     "max_mhd": "int",
+     "max_tch": "int",
+     "max_thd": "int",
+     "mvp": "str",
+     "player_infos": {},
+     "race_data": {},
+     "reason": "int",
+     "season": "int",
+     "server_season": "int",
+     "server_version": "int",
+     "short_msg_stat": "str",
+     "td_gameover_info": {},
+     "total_time_sec": "int"
+    }
+   ]
+  },
+  "NotifyLearnBuffSpell": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ]
+  },
+  "NotifyLoadingPercent": {
+   "0": [
+    "str"
+   ],
+   "1": [
+    "int"
+   ]
+  },
+  "NotifyMinimapMonsterCountdown": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ],
+   "4": [
+    "int"
+   ]
+  },
+  "NotifyModifyEquipment": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    [],
+    [
+     "int",
+     "int"
+    ],
+    [
+     "int"
+    ]
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ],
+   "4": [
+    "int"
+   ],
+   "5": [
+    []
+   ]
+  },
+  "NotifyMonsterLevelUp": {
+   "0": [
+    "int"
+   ]
+  },
+  "NotifyMonsterMinimapSight": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    [
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     }
+    ],
+    [
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     },
+     {
+      "event_id": "int",
+      "mark_type": "int",
+      "pos": [
+       "int",
+       "int"
+      ],
+      "unit_guid": "int",
+      "unit_id": "int",
+      "unit_sub_type": "int",
+      "unit_type": "int"
+     }
+    ]
+   ]
+  },
+  "NotifyPlaySpellImpl": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ],
+   "4": [
+    {
+     "4": "int"
+    },
+    {
+     "1": "str",
+     "4": "int"
+    },
+    {
+     "1": "str"
+    }
+   ]
+  },
+  "NotifyPong": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "int"
+   ]
+  },
+  "NotifyRebuildSystem": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    [
+     "bool",
+     {}
+    ]
+   ]
+  },
+  "NotifySelectHero": {
+   "0": [
+    {
+     "type": "str"
+    }
+   ],
+   "1": [
+    {
+     "hero_info": {
+      "equip_fangans": {},
+      "fail_count": "int",
+      "hard_tips": "bool",
+      "lose_line_dist": {},
+      "proficiency": "int",
+      "proficiency_level": "int",
+      "recent_best_records": [],
+      "select_equip": "int",
+      "select_skin": "int",
+      "select_summoner_spells": [
+       "int",
+       "int"
+      ],
+      "select_talent": {},
+      "select_tianfu": "int",
+      "select_zhanshu": "int",
+      "skins": [],
+      "total_lose_count": "int",
+      "total_win_count": "int",
+      "uid": "int",
+      "use_time": "int",
+      "win_count": "int",
+      "win_line_dist": {},
+      "wugongdao_score": "int"
+     },
+     "select_hero": "int",
+     "select_status": "int"
+    },
+    {
+     "hero_info": {
+      "skins": []
+     },
+     "select_hero": "int",
+     "select_status": "int"
+    }
+   ]
+  },
+  "NotifySelectHeroInfo": {
+   "0": [
+    {
+     "type": "str"
+    }
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int",
+    {
+     "1": "int",
+     "2": "int",
+     "3": "int"
+    },
+    {
+     "vip_level": "int"
+    }
+   ],
+   "4": [
+    "bool"
+   ]
+  },
+  "NotifySetBloodBarDisplay": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "bool"
+   ]
+  },
+  "NotifySetMainUnit": {
+   "0": [
+    "unit-reference"
+   ]
+  },
+  "NotifySetSoldierHateTarget": {
+   "0": [
+    [
+     "int",
+     "int"
+    ],
+    [
+     "int"
+    ]
+   ]
+  },
+  "NotifySoldierCastSpell": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "unit-reference"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ],
+   "4": [
+    "int"
+   ]
+  },
+  "NotifySoldierEvent": {
+   "0": [
+    "unit-reference"
+   ]
+  },
+  "NotifySoldierStopCastSpell": {
+   "0": [
+    "int"
+   ]
+  },
+  "NotifySpecialMonsterTag": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ]
+  },
+  "NotifySpellEnd": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ],
+   "4": [
+    "float"
+   ],
+   "5": [
+    "int"
+   ]
+  },
+  "NotifySpellLvState": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    {
+     "spl1": "int",
+     "spl2": "int",
+     "spl4": "int"
+    }
+   ],
+   "2": [
+    [],
+    [
+     "str"
+    ],
+    [
+     "str",
+     "str"
+    ],
+    [
+     "str",
+     "str",
+     "str"
+    ]
+   ],
+   "3": [
+    [
+     [
+      "str",
+      "int",
+      "float"
+     ]
+    ]
+   ]
+  },
+  "NotifySpellStart": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ],
+   "4": [
+    "int"
+   ],
+   "5": [
+    "int"
+   ],
+   "6": [
+    "int"
+   ],
+   "7": [
+    {
+     "1": "bool",
+     "5": "int"
+    },
+    {
+     "1": "bool",
+     "3": "str"
+    }
+   ],
+   "8": [
+    "float"
+   ]
+  },
+  "NotifyStartCombatVX": {
+   "0": [
+    [
+     "int",
+     "int"
+    ]
+   ]
+  },
+  "NotifyStartForceMove": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "float"
+   ],
+   "10": [
+    "int"
+   ],
+   "11": [
+    "str"
+   ],
+   "12": [
+    "int"
+   ],
+   "13": [
+    "int"
+   ],
+   "14": [
+    "int"
+   ],
+   "15": [
+    "NoneType"
+   ],
+   "2": [
+    "float"
+   ],
+   "3": [
+    "int"
+   ],
+   "4": [
+    "int"
+   ],
+   "5": [
+    "vector"
+   ],
+   "6": [
+    "float"
+   ],
+   "7": [
+    "str"
+   ],
+   "8": [
+    "NoneType"
+   ],
+   "9": [
+    "NoneType"
+   ]
+  },
+  "NotifyStartHeroSelect": {
+   "0": [
+    {
+     "ban_hero_pool": [],
+     "best_player_info": {
+      "max_lvl_ach_data": {},
+      "player_guid": "str"
+     },
+     "can_cancel_confirm": "bool",
+     "can_exchange_hero": "bool",
+     "can_hero_repeat_in_faction": "bool",
+     "can_hero_repeat_in_game": "bool",
+     "own_hero_dict": {
+      "1001": "int",
+      "1002": "int",
+      "1003": "int",
+      "1004": "int",
+      "1005": "int",
+      "1006": "int",
+      "1007": "int",
+      "1008": "int",
+      "1009": "int",
+      "1010": "int",
+      "1011": "int",
+      "1012": "int",
+      "1013": "int",
+      "1014": "int",
+      "1015": "int",
+      "1016": "int",
+      "1017": "int",
+      "1018": "int",
+      "1019": "int",
+      "1020": "int",
+      "1021": "int",
+      "1022": "int",
+      "1023": "int",
+      "1024": "int",
+      "1025": "int",
+      "1026": "int",
+      "1027": "int",
+      "1028": "int",
+      "1029": "int",
+      "1030": "int",
+      "1031": "int",
+      "1032": "int",
+      "1033": "int",
+      "1034": "int",
+      "1035": "int",
+      "1036": "int",
+      "1037": "int",
+      "1038": "int",
+      "1039": "int",
+      "1040": "int",
+      "1041": "int",
+      "1042": "int",
+      "1043": "int",
+      "1044": "int",
+      "1045": "int",
+      "1046": "int",
+      "1047": "int",
+      "1048": "int",
+      "1049": "int",
+      "1051": "int",
+      "1052": "int",
+      "1053": "int",
+      "1055": "int",
+      "1056": "int",
+      "1058": "int",
+      "1059": "int",
+      "1060": "int",
+      "1061": "int",
+      "1062": "int",
+      "1063": "int",
+      "1064": "int",
+      "1065": "int",
+      "1066": "int",
+      "1067": "int",
+      "1069": "int",
+      "1070": "int",
+      "1071": "int",
+      "1072": "int",
+      "1073": "int",
+      "1074": "int",
+      "1075": "int",
+      "1077": "int",
+      "1082": "int",
+      "1084": "int",
+      "1086": "int",
+      "1087": "int",
+      "1089": "int",
+      "1090": "int",
+      "1092": "int",
+      "1093": "int",
+      "1094": "int",
+      "1097": "int",
+      "1098": "int",
+      "1100": "int",
+      "1106": "int",
+      "1114": "int",
+      "1118": "int"
+     },
+     "player_history_lines": {
+      "4d53574c4f47494e30303031": {}
+     },
+     "select_hero_pool": [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int",
+      "int"
+     ],
+     "select_id": "str",
+     "select_period": "int",
+     "select_type": "int"
+    }
+   ]
+  },
+  "NotifyStartLoading": {
+   "0": [
+    "str"
+   ],
+   "1": [
+    "bool"
+   ],
+   "2": [
+    "int"
+   ]
+  },
+  "NotifyStopForceMove": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "str"
+   ],
+   "2": [
+    "float"
+   ],
+   "3": [
+    "str"
+   ],
+   "4": [
+    "bool"
+   ],
+   "5": [
+    "vector"
+   ],
+   "6": [
+    "float"
+   ],
+   "7": [
+    "NoneType"
+   ],
+   "8": [
+    "int"
+   ]
+  },
+  "NotifyTickTimeSync": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    [],
+    [
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int"
+     ],
+     [
+      "int",
+      "int",
+      "int",
+      "int",
+      "int"
+     ]
+    ]
+   ],
+   "2": [
+    "bool"
+   ],
+   "3": [
+    "int"
+   ]
+  },
+  "NotifyUISpellCooldown": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "str"
+   ],
+   "3": [
+    "int"
+   ]
+  },
+  "NotifyUltraSpellAdd": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "str"
+   ]
+  },
+  "NotifyUnitAnimRate": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "float"
+   ],
+   "2": [
+    "str"
+   ]
+  },
+  "NotifyUnitDie": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "unit-reference"
+   ],
+   "2": [
+    "bool"
+   ],
+   "3": [
+    {
+     "230": [
+      [
+       "float",
+       "float"
+      ],
+      "int"
+     ]
+    },
+    {},
+    {
+     "200": [
+      [
+       "float",
+       "float"
+      ],
+      "int"
+     ]
+    },
+    {
+     "246": [
+      [
+       "float",
+       "float"
+      ],
+      "int"
+     ]
+    }
+   ],
+   "4": [
+    {
+     "230": "float"
+    },
+    {},
+    {
+     "200": "float"
+    },
+    {
+     "246": "float"
+    }
+   ],
+   "5": [
+    "bool"
+   ],
+   "6": [
+    "bool"
+   ],
+   "7": [
+    "bool"
+   ],
+   "8": [
+    "bool"
+   ]
+  },
+  "NotifyUnitExp": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "float"
+   ],
+   "2": [
+    "float"
+   ]
+  },
+  "NotifyUnitGold": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "float"
+   ]
+  },
+  "NotifyUnitHealth": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "float",
+    "int"
+   ],
+   "2": [
+    "bool"
+   ]
+  },
+  "NotifyUnitLevel": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "float"
+   ],
+   "2": [
+    "float"
+   ],
+   "3": [
+    "float"
+   ]
+  },
+  "NotifyUnitMana": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "float"
+   ]
+  },
+  "NotifyUnitMod": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    {
+     "30": [
+      "int",
+      "int"
+     ]
+    },
+    {
+     "30": "int"
+    }
+   ]
+  },
+  "NotifyUpdateCombatMemberProperty": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "str"
+   ],
+   "2": [
+    {
+     "cc_listen_mode": "int",
+     "cc_speak_mode": "int"
+    }
+   ]
+  },
+  "NotifyUpdatePeriod": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    {
+     "left_duration": "int"
+    },
+    {
+     "active_player_list": [
+      "str",
+      "str"
+     ],
+     "left_duration": "int"
+    },
+    {
+     "exchange_hero_list": [],
+     "left_duration": "int",
+     "vote_left_duration": "int"
+    }
+   ]
+  },
+  "NotifyUpdateSpawnEventStatus": {
+   "0": [
+    "int"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ]
+  },
+  "NotifyVisionBlown": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "int"
+   ]
+  },
+  "NotifyVisualSpellCode": {
+   "0": [
+    "unit-reference"
+   ],
+   "1": [
+    "int"
+   ],
+   "2": [
+    "int"
+   ],
+   "3": [
+    "str"
+   ],
+   "4": [
+    "bool"
+   ],
+   "5": [
+    []
+   ]
+  }
+ },
+ "pilots": [
+  {
+   "casts": [
+    {
+     "buffs": [],
+     "cooldown": 6000,
+     "cooldowns": {
+      "100121": 71377
+     },
+     "encoded_health": 214000,
+     "encoded_mana": 33000,
+     "event_sequence": [
+      30,
+      135,
+      97,
+      35,
+      35,
+      15,
+      16
+     ],
+     "hp": 2140.0,
+     "level": 1,
+     "notifications": [
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "bool",
+         "3": "str"
+        },
+        "float"
+       ],
+       "name": "NotifySpellStart",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "str"
+        }
+       ],
+       "name": "NotifyPlaySpellImpl",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "float",
+        "float",
+        "int",
+        "int",
+        "vector",
+        "float",
+        "str",
+        "NoneType",
+        "NoneType",
+        "int",
+        "str",
+        "int",
+        "int",
+        "int",
+        "NoneType"
+       ],
+       "name": "NotifyStartForceMove",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "str",
+        "float",
+        "str",
+        "bool",
+        "vector",
+        "float",
+        "NoneType",
+        "int"
+       ],
+       "name": "NotifyStopForceMove",
+       "offset_ms": 401
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int"
+       ],
+       "name": "NotifyDelImmune",
+       "offset_ms": 536
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "float",
+        "int"
+       ],
+       "name": "NotifySpellEnd",
+       "offset_ms": 1615
+      }
+     ],
+     "notify_sequence": [
+      "NotifySpellStart",
+      "NotifyPlaySpellImpl",
+      "NotifyStartForceMove",
+      "NotifyStopForceMove",
+      "NotifyDelImmune",
+      "NotifySpellEnd"
+     ],
+     "param": {
+      "1": true,
+      "3": "spl2"
+     },
+     "resource": 0,
+     "shield": {},
+     "spell_id": 100121,
+     "tick": 65410
+    },
+    {
+     "buffs": [
+      100130
+     ],
+     "cooldown": 6000,
+     "cooldowns": {
+      "100121": 89078
+     },
+     "encoded_health": 232288,
+     "encoded_mana": 36240,
+     "event_sequence": [
+      30,
+      135,
+      97,
+      35,
+      92,
+      35,
+      15,
+      16
+     ],
+     "hp": 2322.88,
+     "level": 2,
+     "notifications": [
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "bool",
+         "3": "str"
+        },
+        "float"
+       ],
+       "name": "NotifySpellStart",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "str"
+        }
+       ],
+       "name": "NotifyPlaySpellImpl",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "float",
+        "float",
+        "int",
+        "int",
+        "vector",
+        "float",
+        "str",
+        "NoneType",
+        "NoneType",
+        "int",
+        "str",
+        "int",
+        "int",
+        "int",
+        "NoneType"
+       ],
+       "name": "NotifyStartForceMove",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "str",
+        "float",
+        "str",
+        "bool",
+        "vector",
+        "float",
+        "NoneType",
+        "int"
+       ],
+       "name": "NotifyStopForceMove",
+       "offset_ms": 404
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int"
+       ],
+       "name": "NotifyDelImmune",
+       "offset_ms": 505
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "float",
+        "int"
+       ],
+       "name": "NotifySpellEnd",
+       "offset_ms": 1632
+      }
+     ],
+     "notify_sequence": [
+      "NotifySpellStart",
+      "NotifyPlaySpellImpl",
+      "NotifyStartForceMove",
+      "NotifyStopForceMove",
+      "NotifyDelImmune",
+      "NotifySpellEnd"
+     ],
+     "param": {
+      "1": true,
+      "3": "spl2"
+     },
+     "resource": 0,
+     "shield": {},
+     "spell_id": 100121,
+     "tick": 83111
+    },
+    {
+     "buffs": [],
+     "cooldown": 6000,
+     "cooldowns": {
+      "100121": 106510
+     },
+     "encoded_health": 232288,
+     "encoded_mana": 36200,
+     "event_sequence": [
+      30,
+      135,
+      97,
+      35,
+      35,
+      15,
+      16
+     ],
+     "hp": 2322.88,
+     "level": 2,
+     "notifications": [
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "bool",
+         "3": "str"
+        },
+        "float"
+       ],
+       "name": "NotifySpellStart",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "str"
+        }
+       ],
+       "name": "NotifyPlaySpellImpl",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "float",
+        "float",
+        "int",
+        "int",
+        "vector",
+        "float",
+        "str",
+        "NoneType",
+        "NoneType",
+        "int",
+        "str",
+        "int",
+        "int",
+        "int",
+        "NoneType"
+       ],
+       "name": "NotifyStartForceMove",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "str",
+        "float",
+        "str",
+        "bool",
+        "vector",
+        "float",
+        "NoneType",
+        "int"
+       ],
+       "name": "NotifyStopForceMove",
+       "offset_ms": 403
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int"
+       ],
+       "name": "NotifyDelImmune",
+       "offset_ms": 534
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "float",
+        "int"
+       ],
+       "name": "NotifySpellEnd",
+       "offset_ms": 1618
+      }
+     ],
+     "notify_sequence": [
+      "NotifySpellStart",
+      "NotifyPlaySpellImpl",
+      "NotifyStartForceMove",
+      "NotifyStopForceMove",
+      "NotifyDelImmune",
+      "NotifySpellEnd"
+     ],
+     "param": {
+      "1": true,
+      "3": "spl2"
+     },
+     "resource": 0,
+     "shield": {},
+     "spell_id": 100121,
+     "tick": 100543
+    },
+    {
+     "buffs": [],
+     "cooldown": 6000,
+     "cooldowns": {
+      "100121": 179702
+     },
+     "encoded_health": 271531,
+     "encoded_mana": 43152,
+     "event_sequence": [
+      30,
+      135,
+      97,
+      35,
+      35,
+      15,
+      16
+     ],
+     "hp": 2715.31,
+     "level": 4,
+     "notifications": [
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "bool",
+         "3": "str"
+        },
+        "float"
+       ],
+       "name": "NotifySpellStart",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "str"
+        }
+       ],
+       "name": "NotifyPlaySpellImpl",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "float",
+        "float",
+        "int",
+        "int",
+        "vector",
+        "float",
+        "str",
+        "NoneType",
+        "NoneType",
+        "int",
+        "str",
+        "int",
+        "int",
+        "int",
+        "NoneType"
+       ],
+       "name": "NotifyStartForceMove",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "str",
+        "float",
+        "str",
+        "bool",
+        "vector",
+        "float",
+        "NoneType",
+        "int"
+       ],
+       "name": "NotifyStopForceMove",
+       "offset_ms": 372
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int"
+       ],
+       "name": "NotifyDelImmune",
+       "offset_ms": 539
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "float",
+        "int"
+       ],
+       "name": "NotifySpellEnd",
+       "offset_ms": 1651
+      }
+     ],
+     "notify_sequence": [
+      "NotifySpellStart",
+      "NotifyPlaySpellImpl",
+      "NotifyStartForceMove",
+      "NotifyStopForceMove",
+      "NotifyDelImmune",
+      "NotifySpellEnd"
+     ],
+     "param": {
+      "1": true,
+      "3": "spl2"
+     },
+     "resource": 0,
+     "shield": {},
+     "spell_id": 100121,
+     "tick": 173740
+    }
+   ],
+   "encoded_non_geometry_state_stable": false,
+   "event_names_stable": false,
+   "hero": 1001,
+   "notification_names_stable": true,
+   "raw_path": "private/session3/training-final.jsonl",
+   "raw_sha256": "2251337025102f73c3796e6b335b150317f16dd96b3143eaed87c52caf0dc289",
+   "record_kinds": {
+    "event": 15449,
+    "installed": 1,
+    "notify": 4731,
+    "unit_event_observer_installed": 1
+   },
+   "records": 20182,
+   "spell": 100121
+  },
+  {
+   "casts": [
+    {
+     "buffs": [],
+     "cooldown": 5000,
+     "cooldowns": {
+      "101411": 41370
+     },
+     "encoded_health": 199400,
+     "encoded_mana": 32000,
+     "event_sequence": [
+      30,
+      35,
+      15,
+      16
+     ],
+     "hp": 1994.0,
+     "level": 1,
+     "notifications": [
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "bool",
+         "3": "str"
+        },
+        "float"
+       ],
+       "name": "NotifySpellStart",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "str"
+        }
+       ],
+       "name": "NotifyPlaySpellImpl",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int"
+       ],
+       "name": "NotifyDelImmune",
+       "offset_ms": 267
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "float",
+        "int"
+       ],
+       "name": "NotifySpellEnd",
+       "offset_ms": 1050
+      }
+     ],
+     "notify_sequence": [
+      "NotifySpellStart",
+      "NotifyPlaySpellImpl",
+      "NotifyDelImmune",
+      "NotifySpellEnd"
+     ],
+     "param": {
+      "1": true,
+      "3": "spl1"
+     },
+     "resource": 0,
+     "shield": {},
+     "spell_id": 101411,
+     "tick": 36403
+    },
+    {
+     "buffs": [],
+     "cooldown": 5000,
+     "cooldowns": {
+      "101411": 62084
+     },
+     "encoded_health": 199400,
+     "encoded_mana": 32000,
+     "event_sequence": [
+      30,
+      35,
+      15,
+      16
+     ],
+     "hp": 1994.0,
+     "level": 1,
+     "notifications": [
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "bool",
+         "3": "str"
+        },
+        "float"
+       ],
+       "name": "NotifySpellStart",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "str"
+        }
+       ],
+       "name": "NotifyPlaySpellImpl",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int"
+       ],
+       "name": "NotifyDelImmune",
+       "offset_ms": 266
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "float",
+        "int"
+       ],
+       "name": "NotifySpellEnd",
+       "offset_ms": 1045
+      }
+     ],
+     "notify_sequence": [
+      "NotifySpellStart",
+      "NotifyPlaySpellImpl",
+      "NotifyDelImmune",
+      "NotifySpellEnd"
+     ],
+     "param": {
+      "1": true,
+      "3": "spl1"
+     },
+     "resource": 0,
+     "shield": {},
+     "spell_id": 101411,
+     "tick": 57117
+    },
+    {
+     "buffs": [],
+     "cooldown": 5000,
+     "cooldowns": {
+      "101411": 89386
+     },
+     "encoded_health": 214232,
+     "encoded_mana": 35600,
+     "event_sequence": [
+      30,
+      35,
+      15,
+      16
+     ],
+     "hp": 2142.32,
+     "level": 2,
+     "notifications": [
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "bool",
+         "3": "str"
+        },
+        "float"
+       ],
+       "name": "NotifySpellStart",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "str"
+        }
+       ],
+       "name": "NotifyPlaySpellImpl",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int"
+       ],
+       "name": "NotifyDelImmune",
+       "offset_ms": 268
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "float",
+        "int"
+       ],
+       "name": "NotifySpellEnd",
+       "offset_ms": 1039
+      }
+     ],
+     "notify_sequence": [
+      "NotifySpellStart",
+      "NotifyPlaySpellImpl",
+      "NotifyDelImmune",
+      "NotifySpellEnd"
+     ],
+     "param": {
+      "1": true,
+      "3": "spl1"
+     },
+     "resource": 0,
+     "shield": {},
+     "spell_id": 101411,
+     "tick": 84419
+    },
+    {
+     "buffs": [],
+     "cooldown": 5000,
+     "cooldowns": {
+      "101411": 137104
+     },
+     "encoded_health": 214232,
+     "encoded_mana": 35600,
+     "event_sequence": [
+      30,
+      35,
+      15,
+      16
+     ],
+     "hp": 2142.32,
+     "level": 2,
+     "notifications": [
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "bool",
+         "3": "str"
+        },
+        "float"
+       ],
+       "name": "NotifySpellStart",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        {
+         "1": "str"
+        }
+       ],
+       "name": "NotifyPlaySpellImpl",
+       "offset_ms": 0
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int"
+       ],
+       "name": "NotifyDelImmune",
+       "offset_ms": 268
+      },
+      {
+       "argument_types": [
+        "unit-reference",
+        "int",
+        "int",
+        "int",
+        "float",
+        "int"
+       ],
+       "name": "NotifySpellEnd",
+       "offset_ms": 1052
+      }
+     ],
+     "notify_sequence": [
+      "NotifySpellStart",
+      "NotifyPlaySpellImpl",
+      "NotifyDelImmune",
+      "NotifySpellEnd"
+     ],
+     "param": {
+      "1": true,
+      "3": "spl1"
+     },
+     "resource": 0,
+     "shield": {},
+     "spell_id": 101411,
+     "tick": 132136
+    }
+   ],
+   "encoded_non_geometry_state_stable": false,
+   "event_names_stable": true,
+   "hero": 1014,
+   "notification_names_stable": true,
+   "raw_path": "private/session4/ranged-final.jsonl",
+   "raw_sha256": "5199f586a32b878ddfb620d89472ddfd8df6345f0faff7bc9a11f6f8329baafb",
+   "record_kinds": {
+    "event": 12855,
+    "installed": 1,
+    "notify": 4079,
+    "packer_probe": 1,
+    "unit_event_observer_installed": 1
+   },
+   "records": 16937,
+   "spell": 101411
+  }
+ ],
+ "reasons": [
+  "Captain event sequence differs even at the same natural hero level.",
+  "HP/mana and level change naturally; exact non-geometric arguments are not stable.",
+  "Four low-interaction casts per hero do not establish hit, kill, all-slot or full-kit sequence coverage."
+ ],
+ "rng_seeded": false,
+ "staged": false,
+ "verdict": "NO-GO as an unconditional full non-geometric sequence oracle. GO for diagnostic notification order and schema samples only.",
+ "window_ms": 2000
+}

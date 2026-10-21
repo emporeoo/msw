@@ -1,0 +1,86 @@
+{
+  "status": "Unapproved GM candidates, never native-parity claims",
+  "primitives": [
+    {
+      "contract": "C-SHAPE",
+      "primitive": "Exact-distance tie order, rotated fan/rectangle, IS_SIGHT-filtered and off-grid selection",
+      "reason": "Review-narrowed. Within the collision grid, an arithmetic candidate that adds hostile static buildings reproduces membership and ascending centre-distance order in 33/33 measured queries. Still open: exact-distance tie order (heap; duplicate tower registrations tie systematically), every non-zero orientation (fan pos_o and rectangle -u_dir.y sign convention), server-only AGGREGATE_IS_SIGHT combined with invisibility/fog, and entities registered beyond the collision grid.",
+      "source_files": [
+        "gcore/action/select_action.py",
+        "gcore/systems/select_system.py"
+      ],
+      "native_model_file": "reference_models.py",
+      "requires_owner_approval": true,
+      "proposed_fallback": "Source-guided hand port of action/control/callback ordering, using independent math/grid model only where implemented; do not substitute recorded trajectories."
+    },
+    {
+      "contract": "C-BULLET",
+      "primitive": "Native TRACK 13, source/native binding and non-axis headings",
+      "reason": "Track-resource sampling has no host reference reader; native type 13 was measured but not reproduced. Numeric missile data type does not select a native type by itself. Review: every measured registration heads +x or -x at speed 100 (guided-moving excepted); rotated headings, other speeds and oriented collision footprints are unmeasured for all native types.",
+      "source_files": [
+        "gcore/action/bullet_action.py",
+        "gcore/system_components/bullet_common_comp.py",
+        "gcore/system_components/bullet_mapper_comp.py"
+      ],
+      "native_model_file": "reference_models.py",
+      "requires_owner_approval": true,
+      "proposed_fallback": "Source-guided hand port of action/control/callback ordering, using independent math/grid model only where implemented; do not substitute recorded trajectories."
+    },
+    {
+      "contract": "C-CRASH",
+      "primitive": "Terrain callbacks, Bezier building tangency and oriented collision footprint",
+      "reason": "Native obstacle callback stream lacks a general reference model. Types 4/9 building tangency differs by one frame at the fixed fixture. Review: grazing and unit/building hits were measured on axis-aligned flight only, so the collision footprint (axis box versus oriented box or capsule) is not determined.",
+      "source_files": [
+        "gcore/system_components/bullet_mapper_comp.py"
+      ],
+      "native_model_file": "reference_models.py",
+      "requires_owner_approval": true,
+      "proposed_fallback": "Source-guided hand port of action/control/callback ordering, using independent math/grid model only where implemented; do not substitute recorded trajectories."
+    },
+    {
+      "contract": "C-FORCEMOVE",
+      "primitive": "Full source force-move expressions and non-penetrate landing",
+      "reason": "Landing and authored expression are measured for the penetrate branches only; the complete speed-rate, height, animation, interruption and mode branches are not certified by those measurements. Review: 150 of 966 force rows (17 heroes, pool 1001/1007/1022/1058) take the non-penetrate _CalcNoPenetrateFMPos path, including 1001 spl2 (target_pos_offset 150) required by 7K-1A self LEAP; that path is unmeasured.",
+      "source_files": [
+        "gcore/action/move_action.py"
+      ],
+      "native_model_file": "reference_models.py",
+      "requires_owner_approval": true,
+      "proposed_fallback": "Source-guided hand port of action/control/callback ordering, using independent math/grid model only where implemented; do not substitute recorded trajectories."
+    },
+    {
+      "contract": "C-KNOCK",
+      "primitive": "Full knock expression and controls",
+      "reason": "Authored parabola is measured. Source piecewise floating/apex/reset-height/control-reduction and callback branches remain source-derived. Review: 18 knock rows (heroes 1003, 1006, 1086) use TranslateByTrack and depend on the open track-resource reader.",
+      "source_files": [
+        "gcore/action/move_action.py"
+      ],
+      "native_model_file": "reference_models.py",
+      "requires_owner_approval": true,
+      "proposed_fallback": "Source-guided hand port of action/control/callback ordering, using independent math/grid model only where implemented; do not substitute recorded trajectories."
+    },
+    {
+      "contract": "C-PATH",
+      "primitive": "General hero path routing and AOI",
+      "reason": "Straight SetNoObstacle position/unit own WALK/STOP reproduce. Review: the crowding fixture registered crowd units with SetNoObstacle and is byte-identical to path-position, so crowding is unmeasured. Ordinary A* differs from native hierarchy/tie routes by up to 5.749787 coordinate units in these terrain fixtures.",
+      "source_files": [
+        "gcore/systems/mapper_system.py"
+      ],
+      "native_model_file": "reference_models.py",
+      "requires_owner_approval": true,
+      "proposed_fallback": "Source-guided hand port of action/control/callback ordering, using independent math/grid model only where implemented; do not substitute recorded trajectories."
+    },
+    {
+      "contract": "C-FLY",
+      "primitive": "Flying layer general routes",
+      "reason": "Layer 2 and straight passability measured; complete per-layer route/AOI reproduction is absent. Ground A* residual reaches 6.654480; this is not an approved GB bound.",
+      "source_files": [
+        "gcore/action/unit_action.py",
+        "gcore/systems/mapper_system.py"
+      ],
+      "native_model_file": "reference_models.py",
+      "requires_owner_approval": true,
+      "proposed_fallback": "Source-guided hand port of action/control/callback ordering, using independent math/grid model only where implemented; do not substitute recorded trajectories."
+    }
+  ]
+}

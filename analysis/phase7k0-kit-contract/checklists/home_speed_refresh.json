@@ -1,0 +1,124 @@
+{
+ "action_call_count": 4,
+ "action_calls": [
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "0"
+   ],
+   "keywords": {},
+   "line": 16,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "spell.caster.guid",
+    "int(radius)",
+    "callback"
+   ],
+   "keywords": {},
+   "line": 20,
+   "name": "action_env.Action_AddTriggerUnit"
+  },
+  {
+   "args": [
+    "caster",
+    "None",
+    "both.consts.EFixedBuffId.QUANSHUI_SPEED_BUFF"
+   ],
+   "keywords": {},
+   "line": 53,
+   "name": "action_env.Action_AddBuff"
+  },
+  {
+   "args": [
+    "target",
+    "both.consts.EFixedBuffId.QUANSHUI_SPEED_BUFF"
+   ],
+   "keywords": {},
+   "line": 64,
+   "name": "action_env.Action_DelBuff"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [
+  {
+   "line": 21,
+   "object": "spell"
+  },
+  {
+   "line": 22,
+   "object": "spell"
+  },
+  {
+   "line": 44,
+   "object": "spell"
+  }
+ ],
+ "custom_keys": [
+  {
+   "key": "'buff_guid'",
+   "line": 21
+  },
+  {
+   "key": "'refreshed_building_set'",
+   "line": 22
+  }
+ ],
+ "functions": [
+  {
+   "line": 10,
+   "name": "SpellStart"
+  },
+  {
+   "line": 26,
+   "name": "SpellEnd"
+  },
+  {
+   "line": 31,
+   "name": "_OnIntOutCb"
+  },
+  {
+   "line": 57,
+   "name": "_SwitchCombatStatus"
+  }
+ ],
+ "independent_lexical_count": 4,
+ "source": "gcore/spells/home_speed_refresh.py",
+ "source_sha256": "c028c7497e66d20028f5656bf463fdd581f269b80d250354d1fdf7e6e450d83a",
+ "subscriptions": [
+  {
+   "args": [
+    "spell.guid",
+    "both.consts.ECbEvent.ON_SWITCH_COMBAT_STATUS",
+    "0",
+    "_SwitchCombatStatus"
+   ],
+   "line": 17,
+   "name": "spell.caster.eventSubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_SWITCH_COMBAT_STATUS",
+    "spell.guid"
+   ],
+   "line": 27,
+   "name": "spell.caster.eventUnsubscribe"
+  }
+ ],
+ "yields": [
+  {
+   "line": 13,
+   "value": "1"
+  },
+  {
+   "line": 18,
+   "value": "delay_time"
+  },
+  {
+   "line": 15,
+   "value": "core_env.combat_vx_time"
+  }
+ ]
+}

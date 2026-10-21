@@ -1,0 +1,4396 @@
+{
+ "ai_hero": {},
+ "ai_spells": {
+  "1026_spl1": {
+   "id": "1026_spl1"
+  },
+  "1026_spl2": {
+   "id": "1026_spl2"
+  },
+  "1026_spl3": {
+   "id": "1026_spl3"
+  },
+  "1026_spl4": {
+   "id": "1026_spl4"
+  }
+ },
+ "animation": {
+  "1102601": {
+   "anims": [
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       4,
+       "hit",
+       300,
+       ""
+      ],
+      [
+       5,
+       "turn",
+       433,
+       ""
+      ],
+      [
+       6,
+       "pturn",
+       366,
+       ""
+      ],
+      [
+       7,
+       "break",
+       466,
+       ""
+      ],
+      [
+       8,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "attack1"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "hit",
+       301,
+       ""
+      ],
+      [
+       4,
+       "turn",
+       434,
+       ""
+      ],
+      [
+       5,
+       "pturn",
+       366,
+       ""
+      ],
+      [
+       6,
+       "break",
+       466,
+       ""
+      ],
+      [
+       7,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "attack2"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       4,
+       "hit",
+       300,
+       ""
+      ],
+      [
+       5,
+       "turn",
+       432,
+       ""
+      ],
+      [
+       6,
+       "pturn",
+       365,
+       ""
+      ],
+      [
+       7,
+       "break",
+       465,
+       ""
+      ],
+      [
+       8,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "attack3"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "hit",
+       298,
+       ""
+      ],
+      [
+       4,
+       "pturn",
+       365,
+       ""
+      ],
+      [
+       5,
+       "break",
+       465,
+       ""
+      ],
+      [
+       6,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "attack4"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "end",
+       2933,
+       ""
+      ]
+     ],
+     "len": 2933,
+     "name": "die"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "dizzy"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "flyhit"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "run_end",
+       259,
+       ""
+      ],
+      [
+       2,
+       "end",
+       500,
+       ""
+      ]
+     ],
+     "len": 500,
+     "name": "hit"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       2000,
+       ""
+      ]
+     ],
+     "len": 2000,
+     "name": "idle"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       4,
+       "hit",
+       685,
+       ""
+      ],
+      [
+       5,
+       "break",
+       782,
+       ""
+      ],
+      [
+       6,
+       "end",
+       1700,
+       ""
+      ]
+     ],
+     "len": 1700,
+     "name": "magic1"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       2,
+       "hit",
+       200,
+       ""
+      ],
+      [
+       3,
+       "break",
+       297,
+       ""
+      ],
+      [
+       4,
+       "run_end",
+       685,
+       ""
+      ],
+      [
+       5,
+       "end",
+       1066,
+       ""
+      ]
+     ],
+     "len": 1066,
+     "name": "magic2_1"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       2,
+       "hit",
+       150,
+       ""
+      ],
+      [
+       3,
+       "break",
+       227,
+       ""
+      ],
+      [
+       4,
+       "run_end",
+       661,
+       ""
+      ],
+      [
+       5,
+       "end",
+       1066,
+       ""
+      ]
+     ],
+     "len": 1066,
+     "name": "magic2_2"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "hit",
+       702,
+       ""
+      ],
+      [
+       4,
+       "break",
+       899,
+       ""
+      ],
+      [
+       5,
+       "end",
+       2166,
+       ""
+      ]
+     ],
+     "len": 2166,
+     "name": "magic4"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "run"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       1866,
+       ""
+      ]
+     ],
+     "len": 1866,
+     "name": "hithulk"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       600,
+       ""
+      ]
+     ],
+     "len": 600,
+     "name": "flyhitdown"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       400,
+       ""
+      ]
+     ],
+     "len": 400,
+     "name": "flyhitup"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       2,
+       "end",
+       6000,
+       ""
+      ]
+     ],
+     "len": 6000,
+     "name": "taunt1"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "end",
+       6000,
+       ""
+      ]
+     ],
+     "len": 6000,
+     "name": "return"
+    }
+   ],
+   "id": 1102601,
+   "sockets": [
+    [
+     "chest",
+     1.22,
+     0.09,
+     0.08
+    ],
+    [
+     "missile",
+     0.0,
+     12.86,
+     -0.61
+    ],
+    [
+     "unit_info",
+     0.0,
+     45.0,
+     0.0
+    ],
+    [
+     "base",
+     0.0,
+     0.5,
+     0.0
+    ],
+    [
+     "chest_001",
+     0.27,
+     12.08,
+     0.8
+    ],
+    [
+     "fx_skill1",
+     0.0,
+     11.91,
+     0.0
+    ],
+    [
+     "left_hand",
+     -0.15,
+     0.27,
+     0.63
+    ],
+    [
+     "missile",
+     0.0,
+     12.86,
+     -0.61
+    ],
+    [
+     "right_hand",
+     0.27,
+     -0.13,
+     0.08
+    ]
+   ],
+   "transits": {
+    "attack1": {
+     "attack2": [
+      3,
+      30.0
+     ],
+     "attack4": [
+      3,
+      60.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      200.0
+     ]
+    },
+    "attack2": {
+     "attack3": [
+      3,
+      30.0
+     ],
+     "attack4": [
+      3,
+      60.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      200.0
+     ]
+    },
+    "attack3": {
+     "attack1": [
+      3,
+      60.0
+     ],
+     "attack4": [
+      3,
+      60.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      200.0
+     ]
+    },
+    "attack4": {
+     "attack1": [
+      3,
+      60.0
+     ],
+     "attack2": [
+      3,
+      60.0
+     ],
+     "attack3": [
+      3,
+      60.0
+     ],
+     "attack4": [
+      3,
+      60.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      150.0
+     ]
+    },
+    "dizzy": {
+     "idle": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      150.0
+     ]
+    },
+    "flyhitup": {
+     "idle": [
+      3,
+      120.0
+     ],
+     "run": [
+      3,
+      120.0
+     ]
+    },
+    "hit": {
+     "run": [
+      3,
+      150.0
+     ]
+    },
+    "idle": {
+     "dizzy": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      150.0
+     ]
+    },
+    "magic1": {
+     "run": [
+      3,
+      150.0
+     ]
+    },
+    "magic2_1": {
+     "run": [
+      3,
+      150.0
+     ]
+    },
+    "magic2_2": {
+     "run": [
+      3,
+      150.0
+     ]
+    },
+    "magic4": {
+     "run": [
+      3,
+      150.0
+     ]
+    },
+    "run": {
+     "idle": [
+      3,
+      150.0
+     ]
+    },
+    "taunt1": {
+     "run": [
+      3,
+      150.0
+     ]
+    }
+   }
+  }
+ },
+ "buffs": {
+  "100055": {
+   "_base_id": 100054,
+   "_id": 100055,
+   "attr": [
+    {
+     "id": 1074,
+     "value": 0.7
+    },
+    {
+     "id": 1024,
+     "value": 0.7
+    },
+    {
+     "id": 1062,
+     "value": 0.5
+    },
+    {
+     "id": 1030,
+     "value": 0.3
+    },
+    {
+     "id": 1008,
+     "value": 30.0
+    },
+    {
+     "id": 1098,
+     "value": 0.7
+    }
+   ],
+   "buff_code_name_list": [
+    "attr"
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 100055,
+   "icon": [
+    60928
+   ],
+   "notify_client": true,
+   "permission": true
+  },
+  "1026021": {
+   "_base_id": 1026283,
+   "_id": 1026021,
+   "attr": [
+    {
+     "id": 1012,
+     "value": -0.5
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "can_clear": true,
+   "is_debuff": true,
+   "max_amount": 1,
+   "max_duration": 1500,
+   "notify_client": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    90064
+   ],
+   "sfx_scale": [
+    1.0
+   ]
+  },
+  "1026111": {
+   "_base_id": 1033111,
+   "_id": 1026111,
+   "attr": [
+    {
+     "id": 1013,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.02"
+       },
+       "source": 110
+      }
+     ],
+     "value": 0.4
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "icon": [
+    60487
+   ],
+   "max_duration": 4000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102602
+   ]
+  },
+  "1026112": {
+   "_base_id": 1026111,
+   "_id": 1026112,
+   "attr": [
+    {
+     "id": 1013,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.02"
+       },
+       "source": 110
+      }
+     ],
+     "value": 0.4
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "icon": [
+    60487
+   ],
+   "max_duration": 4000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102602
+   ]
+  },
+  "1026113": {
+   "_base_id": 1026111,
+   "_id": 1026113,
+   "attr": [
+    {
+     "id": 1013,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.02"
+       },
+       "source": 110
+      }
+     ],
+     "value": 0.4
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "icon": [
+    60487
+   ],
+   "max_duration": 4000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102602
+   ]
+  },
+  "1026114": {
+   "_base_id": 1026111,
+   "_id": 1026114,
+   "attr": [
+    {
+     "id": 1013,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.02"
+       },
+       "source": 110
+      }
+     ],
+     "value": 0.4
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "icon": [
+    60487
+   ],
+   "max_duration": 4000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102602
+   ]
+  },
+  "1026115": {
+   "_base_id": 1026111,
+   "_id": 1026115,
+   "attr": [
+    {
+     "id": 1013,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.02"
+       },
+       "source": 110
+      }
+     ],
+     "value": 0.4
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "icon": [
+    60487
+   ],
+   "max_duration": 4000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102602
+   ]
+  },
+  "1026116": {
+   "_base_id": 1026111,
+   "_id": 1026116,
+   "attr": [
+    {
+     "id": 1013,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.02"
+       },
+       "source": 110
+      }
+     ],
+     "value": 0.4
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "icon": [
+    60487
+   ],
+   "max_duration": 4000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102602
+   ]
+  },
+  "1026117": {
+   "_base_id": 1026111,
+   "_id": 1026117,
+   "attr": [
+    {
+     "id": 1013,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.02"
+       },
+       "source": 110
+      }
+     ],
+     "value": 0.4
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "icon": [
+    60487
+   ],
+   "max_duration": 4000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102602
+   ]
+  },
+  "1026118": {
+   "_id": 1026118,
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "shield",
+    "sfx"
+   ],
+   "max_amount": 5,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102621
+   ],
+   "shield": {
+    "base": {
+     "lambda": "lambda level: 130"
+    },
+    "self_bonus": [
+     {
+      "power": {
+       "lambda": "lambda level: 0.07"
+      },
+      "source": 50
+     }
+    ],
+    "type": 1
+   }
+  },
+  "1026119": {
+   "_base_id": 1026118,
+   "_id": 1026119,
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "shield",
+    "sfx"
+   ],
+   "max_amount": 5,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102621
+   ],
+   "shield": {
+    "base": {
+     "lambda": "lambda level: 210"
+    },
+    "self_bonus": [
+     {
+      "power": {
+       "lambda": "lambda level: 0.07"
+      },
+      "source": 50
+     }
+    ],
+    "type": 1
+   }
+  },
+  "1026120": {
+   "_base_id": 1026118,
+   "_id": 1026120,
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "shield",
+    "sfx"
+   ],
+   "max_amount": 5,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102621
+   ],
+   "shield": {
+    "base": {
+     "lambda": "lambda level: 290"
+    },
+    "self_bonus": [
+     {
+      "power": {
+       "lambda": "lambda level: 0.07"
+      },
+      "source": 50
+     }
+    ],
+    "type": 1
+   }
+  },
+  "1026121": {
+   "_base_id": 1026118,
+   "_id": 1026121,
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "shield",
+    "sfx"
+   ],
+   "max_amount": 5,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102621
+   ],
+   "shield": {
+    "base": {
+     "lambda": "lambda level: 370"
+    },
+    "self_bonus": [
+     {
+      "power": {
+       "lambda": "lambda level: 0.07"
+      },
+      "source": 50
+     }
+    ],
+    "type": 1
+   }
+  },
+  "1026122": {
+   "_base_id": 1026118,
+   "_id": 1026122,
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "shield",
+    "sfx"
+   ],
+   "max_amount": 5,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102621
+   ],
+   "shield": {
+    "base": {
+     "lambda": "lambda level: 450"
+    },
+    "self_bonus": [
+     {
+      "power": {
+       "lambda": "lambda level: 0.07"
+      },
+      "source": 50
+     }
+    ],
+    "type": 1
+   }
+  },
+  "1026123": {
+   "_base_id": 1026118,
+   "_id": 1026123,
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "shield",
+    "sfx"
+   ],
+   "max_amount": 5,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102621
+   ],
+   "shield": {
+    "base": {
+     "lambda": "lambda level: 530"
+    },
+    "self_bonus": [
+     {
+      "power": {
+       "lambda": "lambda level: 0.07"
+      },
+      "source": 50
+     }
+    ],
+    "type": 1
+   }
+  },
+  "1026124": {
+   "_base_id": 1026118,
+   "_id": 1026124,
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "shield",
+    "sfx"
+   ],
+   "max_amount": 5,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102621
+   ],
+   "shield": {
+    "base": {
+     "lambda": "lambda level: 610"
+    },
+    "self_bonus": [
+     {
+      "power": {
+       "lambda": "lambda level: 0.07"
+      },
+      "source": 50
+     }
+    ],
+    "type": 1
+   }
+  },
+  "1026282": {
+   "_base_id": 1053504,
+   "_id": 1026282,
+   "buff_code_name_list": [
+    "effect"
+   ],
+   "effect": [
+    {
+     "name": "stun"
+    }
+   ],
+   "is_debuff": true,
+   "max_duration": 800,
+   "notify_client": true
+  },
+  "1026283": {
+   "_base_id": 1053502,
+   "_id": 1026283,
+   "attr": [
+    {
+     "id": 1012,
+     "value": -0.5
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "can_clear": true,
+   "is_debuff": true,
+   "max_amount": 1,
+   "max_duration": 2000,
+   "notify_client": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    90064
+   ],
+   "sfx_scale": [
+    1.0
+   ]
+  },
+  "1026284": {
+   "_base_id": 1026282,
+   "_id": 1026284,
+   "buff_code_name_list": [
+    "effect"
+   ],
+   "effect": [
+    {
+     "name": "stun"
+    }
+   ],
+   "is_debuff": true,
+   "max_duration": 850,
+   "notify_client": true
+  },
+  "1026285": {
+   "_base_id": 1026282,
+   "_id": 1026285,
+   "buff_code_name_list": [
+    "effect"
+   ],
+   "effect": [
+    {
+     "name": "stun"
+    }
+   ],
+   "is_debuff": true,
+   "max_duration": 900,
+   "notify_client": true
+  },
+  "1026286": {
+   "_base_id": 1026282,
+   "_id": 1026286,
+   "buff_code_name_list": [
+    "effect"
+   ],
+   "effect": [
+    {
+     "name": "stun"
+    }
+   ],
+   "is_debuff": true,
+   "max_duration": 950,
+   "notify_client": true
+  },
+  "1026287": {
+   "_base_id": 1026282,
+   "_id": 1026287,
+   "buff_code_name_list": [
+    "effect"
+   ],
+   "effect": [
+    {
+     "name": "stun"
+    }
+   ],
+   "is_debuff": true,
+   "max_duration": 1000,
+   "notify_client": true
+  },
+  "1026288": {
+   "_base_id": 1026282,
+   "_id": 1026288,
+   "buff_code_name_list": [
+    "effect"
+   ],
+   "effect": [
+    {
+     "name": "stun"
+    }
+   ],
+   "is_debuff": true,
+   "max_duration": 1050,
+   "notify_client": true
+  },
+  "1026289": {
+   "_base_id": 1026282,
+   "_id": 1026289,
+   "buff_code_name_list": [
+    "effect"
+   ],
+   "effect": [
+    {
+     "name": "stun"
+    }
+   ],
+   "is_debuff": true,
+   "max_duration": 1100,
+   "notify_client": true
+  },
+  "1026501": {
+   "_id": 1026501,
+   "amount_sfx": [
+    {
+     "amount": 1,
+     "attach": "chest",
+     "bind_type": 1,
+     "id": 3102650
+    },
+    {
+     "amount": 2,
+     "attach": "chest",
+     "id": 3102650
+    },
+    {
+     "amount": 3,
+     "attach": "chest",
+     "id": 3102650
+    }
+   ],
+   "amount_sfx_type": 3,
+   "amount_timer_type": 1,
+   "attr": [
+    {
+     "id": 1052,
+     "value": 0.1
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "group_id": 1026501,
+   "is_debuff": true,
+   "max_amount": 4,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "unit_info"
+   ],
+   "sfx_id": [
+    80087
+   ]
+  },
+  "1026502": {
+   "_base_id": 1026913,
+   "_id": 1026502,
+   "attr": [
+    {
+     "id": 1052,
+     "value": 0.4
+    }
+   ],
+   "buff_code_name_list": [
+    "callback",
+    "attr",
+    "sfx",
+    "damage"
+   ],
+   "callback": {
+    "cd": 500,
+    "code": "cb_buff_tick"
+   },
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 30"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.5"
+       },
+       "source": 22
+      }
+     ],
+     "type": 3
+    }
+   ],
+   "group_id": 1026502,
+   "icon": [
+    60486
+   ],
+   "is_debuff": true,
+   "max_amount": 1,
+   "max_duration": 4000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "unit_info",
+    "chest"
+   ],
+   "sfx_id": [
+    3102651,
+    3102653
+   ]
+  },
+  "1026913": {
+   "_id": 1026913,
+   "attr": [
+    {
+     "id": 1012,
+     "value": 0.25
+    },
+    {
+     "id": 1013,
+     "value": 0.15
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "group_id": 1026913,
+   "icon": [
+    60486
+   ],
+   "max_amount": 1,
+   "max_duration": 3000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    3102652
+   ]
+  }
+ },
+ "derived": {
+  "charge": {},
+  "damage": {
+   "102601": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "102602": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "1026111": [
+    {
+     "base": {
+      "lambda": "lambda level: 150"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "1026112": [
+    {
+     "base": {
+      "lambda": "lambda level: 220"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "1026113": [
+    {
+     "base": {
+      "lambda": "lambda level: 290"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "1026114": [
+    {
+     "base": {
+      "lambda": "lambda level: 360"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "1026115": [
+    {
+     "base": {
+      "lambda": "lambda level: 430"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "1026116": [
+    {
+     "base": {
+      "lambda": "lambda level: 500"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "1026117": [
+    {
+     "base": {
+      "lambda": "lambda level: 570"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "102661": [
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102662": [
+    {
+     "base": {
+      "lambda": "lambda level: 280"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102663": [
+    {
+     "base": {
+      "lambda": "lambda level: 360"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102664": [
+    {
+     "base": {
+      "lambda": "lambda level: 440"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102665": [
+    {
+     "base": {
+      "lambda": "lambda level: 520"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102666": [
+    {
+     "base": {
+      "lambda": "lambda level: 600"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102667": [
+    {
+     "base": {
+      "lambda": "lambda level: 680"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102681": [
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 300"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.2"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.075"
+       },
+       "source": -70
+      }
+     ],
+     "type": 3
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.2"
+       },
+       "source": -70
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102682": [
+    {
+     "base": {
+      "lambda": "lambda level: 300"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 360"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.2"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.1"
+       },
+       "source": -70
+      }
+     ],
+     "type": 3
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.2"
+       },
+       "source": -70
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102683": [
+    {
+     "base": {
+      "lambda": "lambda level: 400"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 420"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.2"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.125"
+       },
+       "source": -70
+      }
+     ],
+     "type": 3
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.2"
+       },
+       "source": -70
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102684": [
+    {
+     "base": {
+      "lambda": "lambda level: 500"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 480"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.2"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.15"
+       },
+       "source": -70
+      }
+     ],
+     "type": 3
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.2"
+       },
+       "source": -70
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "102691": [
+    {
+     "base": {
+      "lambda": "lambda level: 60"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.75"
+       },
+       "source": 20
+      },
+      {
+       "power": {
+        "lambda": "lambda level: 15"
+       },
+       "source": 110
+      }
+     ],
+     "type": 5
+    }
+   ]
+  },
+  "force_move": {},
+  "knockup": {},
+  "missile": {
+   "102601": [
+    {
+     "speed": 150.0,
+     "type": 3
+    }
+   ]
+  },
+  "shape": {
+   "1026111": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "1026112": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "1026113": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "1026114": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "1026115": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "1026116": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "1026117": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "102661": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "102662": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "102663": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "102664": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "102665": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "102666": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "102667": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "102681": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "102682": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "102683": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "102684": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ]
+  },
+  "share_cd": {},
+  "switch_id": {
+   "102601": 102602,
+   "102602": 102601
+  }
+ },
+ "hero": {
+  "atk1": 102601,
+  "atk_type": 0,
+  "attr": {
+   "atk_after": 21.0,
+   "atk_damage": 100.0,
+   "atk_speed": 0.65,
+   "atk_speed_pct": 0.54,
+   "health_regen": 27.0,
+   "mana_regen": 18.0,
+   "max_health": 2200.0,
+   "max_mana": 330.0,
+   "mgc_resist": 81.0,
+   "phy_armor": 80.0,
+   "scale": 1.0,
+   "speed": 36.5,
+   "turn_speed": 21.0
+  },
+  "id": 1026,
+  "infinite_buffs": [
+   100055
+  ],
+  "lv": {
+   "atk_damage": {
+    "lambda": "lambda level: 9.5 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "atk_speed_pct": {
+    "lambda": "lambda level: 0.01 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "health_regen": {
+    "lambda": "lambda level: 2.6 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "mana_regen": {
+    "lambda": "lambda level: 0.6 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "max_health": {
+    "lambda": "lambda level: 275 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "max_mana": {
+    "lambda": "lambda level: 45 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "mgc_resist": {
+    "lambda": "lambda level: 6 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "phy_armor": {
+    "lambda": "lambda level: 13 * (0.7025 + 0.0175 * (2 * level - 3))"
+   }
+  },
+  "model_id": 1102601,
+  "model_radius": 5.5,
+  "radius": 2.0,
+  "res_type": 1,
+  "sight": 135.0,
+  "spl1": 102661,
+  "spl2": 1026111,
+  "spl4": 102681,
+  "splp": 102691
+ },
+ "scripts": [
+  "common_close_atk",
+  "common_close_atk_util",
+  "guizishou_atk_2",
+  "guizishou_new_passive",
+  "guizishou_new_spl1",
+  "guizishou_new_spl2",
+  "guizishou_new_spl3"
+ ],
+ "spells": {
+  "102601": {
+   "_base_id": 1026101,
+   "_id": 102601,
+   "ai_distance": {
+    "lambda": "lambda distance: 77.5"
+   },
+   "anim_name": "attack1",
+   "cast_priority": 0,
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102601
+    }
+   ],
+   "is_need_cast_ring": true,
+   "missile": [
+    {
+     "speed": 150.0,
+     "type": 3
+    }
+   ],
+   "random_anim": [
+    "attack2",
+    "attack3"
+   ],
+   "select": {
+    "faction": 1
+   },
+   "spell_type": 1,
+   "switch_gcd": 0,
+   "switch_id": 102602,
+   "target_type": 2
+  },
+  "102602": {
+   "_id": 102602,
+   "ai_distance": {
+    "lambda": "lambda distance: 77.5"
+   },
+   "anim_name": "attack4",
+   "buff_id": [
+    1026021
+   ],
+   "cast_priority": 1,
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "code": "guizishou_atk_2",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 37.5,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102623
+    }
+   ],
+   "is_need_cast_ring": true,
+   "select": {
+    "faction": 1
+   },
+   "spell_type": 1,
+   "switch_gcd": 0,
+   "switch_id": 102601,
+   "target_type": 2
+  },
+  "1026111": {
+   "_base_id": 1026117,
+   "_id": 1026111,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "attack4",
+   "buff_id": [
+    1026282,
+    1026283
+   ],
+   "cast_ring": [
+    {
+     "res1": 40258,
+     "res2": 40259,
+     "type": 3
+    }
+   ],
+   "code": "guizishou_new_spl2",
+   "cooldown": 9000,
+   "cost_type": 1,
+   "cost_value": 60.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 150"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 70.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102623
+    }
+   ],
+   "icon": 60457,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "id": 3102654,
+     "scale": 0.6
+    }
+   ],
+   "need_lv": 1,
+   "next_learn_spell": 1026112,
+   "permission": true,
+   "select": {
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "spell_category": [
+    3
+   ],
+   "spell_type": 2,
+   "target_type": 3
+  },
+  "1026112": {
+   "_base_id": 1026117,
+   "_id": 1026112,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "attack4",
+   "buff_id": [
+    1026284,
+    1026283
+   ],
+   "cast_ring": [
+    {
+     "res1": 40258,
+     "res2": 40259,
+     "type": 3
+    }
+   ],
+   "code": "guizishou_new_spl2",
+   "cooldown": 9000,
+   "cost_type": 1,
+   "cost_value": 60.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 220"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 70.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102623
+    }
+   ],
+   "icon": 60457,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "id": 3102654,
+     "scale": 0.6
+    }
+   ],
+   "need_lv": 3,
+   "next_learn_spell": 1026113,
+   "permission": true,
+   "select": {
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "spell_category": [
+    3
+   ],
+   "spell_type": 2,
+   "target_type": 3
+  },
+  "1026113": {
+   "_base_id": 1026117,
+   "_id": 1026113,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "attack4",
+   "buff_id": [
+    1026285,
+    1026283
+   ],
+   "cast_ring": [
+    {
+     "res1": 40258,
+     "res2": 40259,
+     "type": 3
+    }
+   ],
+   "code": "guizishou_new_spl2",
+   "cooldown": 9000,
+   "cost_type": 1,
+   "cost_value": 60.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 290"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 70.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102623
+    }
+   ],
+   "icon": 60457,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "id": 3102654,
+     "scale": 0.6
+    }
+   ],
+   "need_lv": 5,
+   "next_learn_spell": 1026114,
+   "permission": true,
+   "select": {
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "spell_category": [
+    3
+   ],
+   "spell_type": 2,
+   "target_type": 3
+  },
+  "1026114": {
+   "_base_id": 1026117,
+   "_id": 1026114,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "attack4",
+   "buff_id": [
+    1026286,
+    1026283
+   ],
+   "cast_ring": [
+    {
+     "res1": 40258,
+     "res2": 40259,
+     "type": 3
+    }
+   ],
+   "code": "guizishou_new_spl2",
+   "cooldown": 9000,
+   "cost_type": 1,
+   "cost_value": 60.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 360"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 70.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102623
+    }
+   ],
+   "icon": 60457,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "id": 3102654,
+     "scale": 0.6
+    }
+   ],
+   "need_lv": 7,
+   "next_learn_spell": 1026115,
+   "permission": true,
+   "select": {
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "spell_category": [
+    3
+   ],
+   "spell_type": 2,
+   "target_type": 3
+  },
+  "1026115": {
+   "_base_id": 1026117,
+   "_id": 1026115,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "attack4",
+   "buff_id": [
+    1026287,
+    1026283
+   ],
+   "cast_ring": [
+    {
+     "res1": 40258,
+     "res2": 40259,
+     "type": 3
+    }
+   ],
+   "code": "guizishou_new_spl2",
+   "cooldown": 9000,
+   "cost_type": 1,
+   "cost_value": 60.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 430"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 70.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102623
+    }
+   ],
+   "icon": 60457,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "id": 3102654,
+     "scale": 0.6
+    }
+   ],
+   "need_lv": 9,
+   "next_learn_spell": 1026116,
+   "permission": true,
+   "select": {
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "spell_category": [
+    3
+   ],
+   "spell_type": 2,
+   "target_type": 3
+  },
+  "1026116": {
+   "_base_id": 1026117,
+   "_id": 1026116,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "attack4",
+   "buff_id": [
+    1026288,
+    1026283
+   ],
+   "cast_ring": [
+    {
+     "res1": 40258,
+     "res2": 40259,
+     "type": 3
+    }
+   ],
+   "code": "guizishou_new_spl2",
+   "cooldown": 9000,
+   "cost_type": 1,
+   "cost_value": 60.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 500"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 70.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102623
+    }
+   ],
+   "icon": 60457,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "id": 3102654,
+     "scale": 0.6
+    }
+   ],
+   "need_lv": 11,
+   "next_learn_spell": 1026117,
+   "permission": true,
+   "select": {
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "spell_category": [
+    3
+   ],
+   "spell_type": 2,
+   "target_type": 3
+  },
+  "1026117": {
+   "_id": 1026117,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "attack4",
+   "buff_id": [
+    1026289,
+    1026283
+   ],
+   "cast_ring": [
+    {
+     "res1": 40258,
+     "res2": 40259,
+     "type": 3
+    }
+   ],
+   "code": "guizishou_new_spl2",
+   "cooldown": 9000,
+   "cost_type": 1,
+   "cost_value": 60.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 570"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 70.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102623
+    }
+   ],
+   "icon": 60457,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "id": 3102654,
+     "scale": 0.6
+    }
+   ],
+   "need_lv": 13,
+   "permission": true,
+   "select": {
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 20.0"
+     },
+     "type": 3
+    }
+   ],
+   "spell_category": [
+    3
+   ],
+   "spell_type": 2,
+   "target_type": 3
+  },
+  "102661": {
+   "_base_id": 102667,
+   "_id": 102661,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic1",
+   "buff_id": [
+    1026111,
+    1026118
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": 180.0,
+     "type": 2
+    }
+   ],
+   "casting_can_move": 2,
+   "code": "guizishou_new_spl1",
+   "cooldown": 5000,
+   "cost_type": 1,
+   "cost_value": 35.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 50.0,
+   "forbid_icon": [
+    1,
+    2,
+    4
+   ],
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102611
+    },
+    {
+     "attach": "chest_001",
+     "id": 90071
+    }
+   ],
+   "icon": 60264,
+   "is_need_cast_ring": true,
+   "need_lv": 1,
+   "next_learn_spell": 102662,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "spell_category": [
+    1
+   ],
+   "spell_type": 2,
+   "target_type": 3,
+   "user_defined": [
+    0.5
+   ]
+  },
+  "102662": {
+   "_base_id": 102661,
+   "_id": 102662,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic1",
+   "buff_id": [
+    1026112,
+    1026119
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": 180.0,
+     "type": 2
+    }
+   ],
+   "casting_can_move": 2,
+   "code": "guizishou_new_spl1",
+   "cooldown": 5000,
+   "cost_type": 1,
+   "cost_value": 40.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 280"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 50.0,
+   "forbid_icon": [
+    1,
+    2,
+    4
+   ],
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102611
+    },
+    {
+     "attach": "chest_001",
+     "id": 90071
+    }
+   ],
+   "icon": 60264,
+   "is_need_cast_ring": true,
+   "need_lv": 3,
+   "next_learn_spell": 102663,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "spell_category": [
+    1
+   ],
+   "spell_type": 2,
+   "target_type": 3,
+   "user_defined": [
+    0.5
+   ]
+  },
+  "102663": {
+   "_base_id": 102661,
+   "_id": 102663,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic1",
+   "buff_id": [
+    1026113,
+    1026120
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": 180.0,
+     "type": 2
+    }
+   ],
+   "casting_can_move": 2,
+   "code": "guizishou_new_spl1",
+   "cooldown": 5000,
+   "cost_type": 1,
+   "cost_value": 45.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 360"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 50.0,
+   "forbid_icon": [
+    1,
+    2,
+    4
+   ],
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102611
+    },
+    {
+     "attach": "chest_001",
+     "id": 90071
+    }
+   ],
+   "icon": 60264,
+   "is_need_cast_ring": true,
+   "need_lv": 5,
+   "next_learn_spell": 102664,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "spell_category": [
+    1
+   ],
+   "spell_type": 2,
+   "target_type": 3,
+   "user_defined": [
+    0.5
+   ]
+  },
+  "102664": {
+   "_base_id": 102667,
+   "_id": 102664,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic1",
+   "buff_id": [
+    1026114,
+    1026121
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": 180.0,
+     "type": 2
+    }
+   ],
+   "casting_can_move": 2,
+   "code": "guizishou_new_spl1",
+   "cooldown": 4500,
+   "cost_type": 1,
+   "cost_value": 50.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 440"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 50.0,
+   "forbid_icon": [
+    1,
+    2,
+    4
+   ],
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102611
+    },
+    {
+     "attach": "chest_001",
+     "id": 90071
+    }
+   ],
+   "icon": 60264,
+   "is_need_cast_ring": true,
+   "need_lv": 7,
+   "next_learn_spell": 102665,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "spell_category": [
+    1
+   ],
+   "spell_type": 2,
+   "target_type": 3,
+   "user_defined": [
+    0.5
+   ]
+  },
+  "102665": {
+   "_base_id": 102664,
+   "_id": 102665,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic1",
+   "buff_id": [
+    1026115,
+    1026122
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": 180.0,
+     "type": 2
+    }
+   ],
+   "casting_can_move": 2,
+   "code": "guizishou_new_spl1",
+   "cooldown": 4500,
+   "cost_type": 1,
+   "cost_value": 55.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 520"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 50.0,
+   "forbid_icon": [
+    1,
+    2,
+    4
+   ],
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102611
+    },
+    {
+     "attach": "chest_001",
+     "id": 90071
+    }
+   ],
+   "icon": 60264,
+   "is_need_cast_ring": true,
+   "need_lv": 9,
+   "next_learn_spell": 102666,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "spell_category": [
+    1
+   ],
+   "spell_type": 2,
+   "target_type": 3,
+   "user_defined": [
+    0.5
+   ]
+  },
+  "102666": {
+   "_base_id": 102664,
+   "_id": 102666,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic1",
+   "buff_id": [
+    1026116,
+    1026123
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": 180.0,
+     "type": 2
+    }
+   ],
+   "casting_can_move": 2,
+   "code": "guizishou_new_spl1",
+   "cooldown": 4500,
+   "cost_type": 1,
+   "cost_value": 60.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 600"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 50.0,
+   "forbid_icon": [
+    1,
+    2,
+    4
+   ],
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102611
+    },
+    {
+     "attach": "chest_001",
+     "id": 90071
+    }
+   ],
+   "icon": 60264,
+   "is_need_cast_ring": true,
+   "need_lv": 11,
+   "next_learn_spell": 102667,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "spell_category": [
+    1
+   ],
+   "spell_type": 2,
+   "target_type": 3,
+   "user_defined": [
+    0.5
+   ]
+  },
+  "102667": {
+   "_id": 102667,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic1",
+   "buff_id": [
+    1026117,
+    1026124
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": 180.0,
+     "type": 2
+    }
+   ],
+   "casting_can_move": 2,
+   "code": "guizishou_new_spl1",
+   "cooldown": 4000,
+   "cost_type": 1,
+   "cost_value": 65.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 680"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 50.0,
+   "forbid_icon": [
+    1,
+    2,
+    4
+   ],
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102611
+    },
+    {
+     "attach": "chest_001",
+     "id": 90071
+    }
+   ],
+   "icon": 60264,
+   "is_need_cast_ring": true,
+   "need_lv": 13,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": {
+      "lambda": "lambda distance: 180"
+     },
+     "type": 2
+    }
+   ],
+   "spell_category": [
+    1
+   ],
+   "spell_type": 2,
+   "target_type": 3,
+   "user_defined": [
+    0.5
+   ]
+  },
+  "102681": {
+   "_base_id": 102684,
+   "_id": 102681,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic4",
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "casting_can_move": 2,
+   "casting_can_turn": true,
+   "code": "guizishou_new_spl3",
+   "cooldown": 40000,
+   "cost_type": 1,
+   "cost_value": 100.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 300"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.2"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.075"
+       },
+       "source": -70
+      }
+     ],
+     "type": 3
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.2"
+       },
+       "source": -70
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 55.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102642
+    }
+   ],
+   "icon": 60266,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "bind_type": 1,
+     "id": 3102641
+    }
+   ],
+   "need_lv": 4,
+   "next_learn_spell": 102682,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "spell_category": [
+    4
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "102682": {
+   "_base_id": 102684,
+   "_id": 102682,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic4",
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "casting_can_move": 2,
+   "casting_can_turn": true,
+   "code": "guizishou_new_spl3",
+   "cooldown": 40000,
+   "cost_type": 1,
+   "cost_value": 100.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 300"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 360"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.2"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.1"
+       },
+       "source": -70
+      }
+     ],
+     "type": 3
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.2"
+       },
+       "source": -70
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 55.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102642
+    }
+   ],
+   "icon": 60266,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "bind_type": 1,
+     "id": 3102641
+    }
+   ],
+   "need_lv": 8,
+   "next_learn_spell": 102683,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "spell_category": [
+    4
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "102683": {
+   "_base_id": 102684,
+   "_id": 102683,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic4",
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "casting_can_move": 2,
+   "casting_can_turn": true,
+   "code": "guizishou_new_spl3",
+   "cooldown": 40000,
+   "cost_type": 1,
+   "cost_value": 100.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 400"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 420"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.2"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.125"
+       },
+       "source": -70
+      }
+     ],
+     "type": 3
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.2"
+       },
+       "source": -70
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 55.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102642
+    }
+   ],
+   "icon": 60266,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "bind_type": 1,
+     "id": 3102641
+    }
+   ],
+   "need_lv": 12,
+   "next_learn_spell": 102684,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "spell_category": [
+    4
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "102684": {
+   "_id": 102684,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic4",
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "casting_can_move": 2,
+   "casting_can_turn": true,
+   "code": "guizishou_new_spl3",
+   "cooldown": 40000,
+   "cost_type": 1,
+   "cost_value": 100.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 500"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 480"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.2"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.15"
+       },
+       "source": -70
+      }
+     ],
+     "type": 3
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "max_monster": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 20
+      }
+     ],
+     "target_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.2"
+       },
+       "source": -70
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 55.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 3102642
+    }
+   ],
+   "icon": 60266,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach": "base",
+     "bind_type": 1,
+     "id": 3102641
+    }
+   ],
+   "need_lv": 16,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "spell_category": [
+    4
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "102691": {
+   "_id": 102691,
+   "active": false,
+   "buff_id": [
+    1026501,
+    1026502,
+    1026913
+   ],
+   "code": "guizishou_new_passive",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 60"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.75"
+       },
+       "source": 20
+      },
+      {
+       "power": {
+        "lambda": "lambda level: 15"
+       },
+       "source": 110
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "distance": 90.0,
+   "hit_sfx": [
+    {
+     "attach": "base",
+     "id": 90071
+    }
+   ],
+   "icon": 60267,
+   "permission": true,
+   "spell_category": [
+    5
+   ],
+   "spell_type": 2,
+   "user_defined": [
+    0.3,
+    0.2,
+    0.4
+   ]
+  }
+ }
+}

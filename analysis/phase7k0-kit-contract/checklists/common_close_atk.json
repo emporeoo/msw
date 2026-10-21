@@ -1,0 +1,70 @@
+{
+ "action_call_count": 4,
+ "action_calls": [
+  {
+   "args": [
+    "spell"
+   ],
+   "keywords": {},
+   "line": 8,
+   "name": "action_env.Action_PlayMainAnimation"
+  },
+  {
+   "args": [
+    "spell.proto['damage'][0]",
+    "hit_sfx_index",
+    "caster",
+    "spell",
+    "(target,)"
+   ],
+   "keywords": {},
+   "line": 24,
+   "name": "action_env.Action_DealDamage"
+  },
+  {
+   "args": [
+    "spell",
+    "shape_proto",
+    "spell.caster",
+    "select_proto"
+   ],
+   "keywords": {
+    "ignore_list": "(target,)"
+   },
+   "line": 29,
+   "name": "action_env.Action_SelectTarget"
+  },
+  {
+   "args": [
+    "spell.proto['damage'][0]",
+    "hit_sfx_index",
+    "caster",
+    "spell",
+    "target_list"
+   ],
+   "keywords": {
+    "sub_type": "both.consts.EDamageSubType.NORMAL_RANGE"
+   },
+   "line": 31,
+   "name": "action_env.Action_DealDamage"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [],
+ "custom_keys": [],
+ "functions": [
+  {
+   "line": 7,
+   "name": "SpellStart"
+  },
+  {
+   "line": 12,
+   "name": "SpellHit"
+  }
+ ],
+ "independent_lexical_count": 4,
+ "source": "gcore/spells/common_close_atk.py",
+ "source_sha256": "620fde5e8e6404e813fee46492277c1fd1eb90f6ccab1f19ac9df9999460b9ce",
+ "subscriptions": [],
+ "yields": []
+}

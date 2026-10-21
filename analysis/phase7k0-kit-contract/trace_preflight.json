@@ -1,0 +1,47 @@
+{
+  "pilots": [
+    1001,
+    1014
+  ],
+  "ranged_candidates": [
+    {
+      "hero": 1014,
+      "name": "Scarlet Witch",
+      "residual": 1,
+      "atk_type": 1
+    },
+    {
+      "hero": 1060,
+      "name": "Polaris",
+      "residual": 1,
+      "atk_type": 1
+    },
+    {
+      "hero": 1031,
+      "name": "Storm",
+      "residual": 2,
+      "atk_type": 1
+    },
+    {
+      "hero": 1030,
+      "name": "Angel",
+      "residual": 3,
+      "atk_type": 1
+    },
+    {
+      "hero": 1061,
+      "name": "Gambit",
+      "residual": 4,
+      "atk_type": 1
+    },
+    {
+      "hero": 1062,
+      "name": "War Machine",
+      "residual": 5,
+      "atk_type": 1
+    }
+  ],
+  "selection": "lowest residual, then numeric hero id, among ranged AI-ungated-1 heroes",
+  "staging": false,
+  "rng_seeding": false
+}

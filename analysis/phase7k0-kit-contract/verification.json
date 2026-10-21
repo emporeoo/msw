@@ -1,0 +1,44 @@
+{
+  "timestamp_utc": "2026-10-21T14:00:45.159726+00:00",
+  "passed": true,
+  "reproduction": [
+    {
+      "command": ".venv\\Scripts\\python.exe -X utf8 analysis/phase7k0-kit-contract/extract.py --check",
+      "returncode": 0,
+      "stdout": "PASS reproduction: 48 outputs"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -X utf8 analysis/phase7k0-kit-contract/compare_accepted.py --check",
+      "returncode": 0,
+      "stdout": "8 accepted 1001 comparisons passed"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -X utf8 analysis/phase7k0-kit-contract/analyze_inputs.py --check",
+      "returncode": 0,
+      "stdout": "6 authentic bounded input receipts decoded"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -X utf8 analysis/phase7k0-kit-contract/analyze_traces.py --check",
+      "returncode": 0,
+      "stdout": "Trace pilot: [(1001, 4), (1014, 4)] NO-GO as an unconditional full non-geometric sequence oracle. GO for diagnostic notification order and schema samples only."
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -X utf8 analysis/phase7k0-kit-contract/notify_schema.py --check",
+      "returncode": 0,
+      "stdout": "Typed inventory: 629 classes; 107 reachable names; 0 parse gaps"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -X utf8 analysis/phase7k0-kit-contract/evaluate_contracts.py --check",
+      "returncode": 0,
+      "stdout": "149 unique native cases, two exact repetitions; {'GX': 39, 'GB': 50, 'GM': 60}"
+    }
+  ],
+  "full_suite": "tests-final-windows.json",
+  "full_suite_passed": true,
+  "full_tests": 997,
+  "successful": 996,
+  "sole_expected_failure": "N1",
+  "historical_probes_not_rerun": true,
+  "older_live_goldens_not_rerun": true,
+  "new_native_and_training_evidence_are_separate_tiers": true
+}

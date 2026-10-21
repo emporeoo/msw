@@ -1,0 +1,1538 @@
+{
+ "approval": "None. Every finding is a review proposal for owner decision.",
+ "buildings_sha256": "e8fe5859089baa854692a67dba47150f1462b4ec55744d8f9bd4b49ecaf0a696",
+ "bullet_headings": {
+  "(-100.0, 0.0)": 11,
+  "(100.0, 0.0)": 46,
+  "moving target, +x then +z": 1,
+  "unit target +x": 4
+ },
+ "captures": {
+  "private/session0/native-4.json": "7df446ec35105da9e7cff7ca44d6f4dc10ebc02233ce7523cc57d0af0c1cd470",
+  "private/session5/geometry-1.json": "628e2e72f306a7a041032e3f34a0412d92cefefd8197daf21d712347d4ca537d",
+  "private/session7/extremes-1.json": "ca04a8ea74ce6cc854466f6bdb13b01dd5cbc5f0cacaaf14a8b74f560a6f626e",
+  "private/session8/grazing-1.json": "da41c6b1c81129648885accc7538c702daa03010e342809daee14dea31c3af13"
+ },
+ "comparison_sha256": "93060f7dc9d404ea5d4128504ff08ff545d415063807fd57a787ae0d4bc41713",
+ "crowding": {
+  "crowd_registration": "add(...) default hero=True calls SetNoObstacle(guid, True)",
+  "own_records_equal_path_position": true,
+  "positions_equal_path_position": true,
+  "verdict": "Not crowding evidence. C-PATH crowding is unmeasured."
+ },
+ "evidence_tier": "ARM64 client RUN_ENV_SERVER stand-in; source text",
+ "force_and_knock": {
+  "hero_1001_non_penetrate_spells": [
+   100121,
+   100122,
+   100123,
+   100124,
+   100125,
+   100126,
+   100127,
+   100161,
+   100162,
+   100163,
+   100164,
+   100165,
+   100166,
+   100167
+  ],
+  "measured_branch": "Probe applied the penetrate _CalcForceMoveDest branches only (LEAP RayCastInverse, LEAP1 GetNearestPoint2(50) fallback, TELR GetTeleportPosition(0.7)). Native supplied the ray/nearest primitives; branch selection is source tier.",
+  "rows": {
+   "force_move-LEAP": {
+    "non_penetrate_heroes": [
+     1001,
+     1022,
+     1023,
+     1024,
+     1053,
+     1058,
+     1070,
+     1073,
+     1086
+    ],
+    "non_penetrate_rows": 84,
+    "rows": 170,
+    "target_pos_offset_heroes": [
+     1001
+    ],
+    "target_pos_offset_rows": 14,
+    "track_heroes": [],
+    "track_rows": 0
+   },
+   "force_move-LEAP1": {
+    "non_penetrate_heroes": [
+     1007,
+     1009,
+     1039,
+     1046,
+     1052,
+     1063,
+     1082
+    ],
+    "non_penetrate_rows": 58,
+    "rows": 764,
+    "target_pos_offset_heroes": [],
+    "target_pos_offset_rows": 0,
+    "track_heroes": [],
+    "track_rows": 0
+   },
+   "force_move-TELR": {
+    "non_penetrate_heroes": [
+     1118
+    ],
+    "non_penetrate_rows": 3,
+    "rows": 23,
+    "target_pos_offset_heroes": [],
+    "target_pos_offset_rows": 0,
+    "track_heroes": [],
+    "track_rows": 0
+   },
+   "force_move-default": {
+    "non_penetrate_heroes": [
+     1022
+    ],
+    "non_penetrate_rows": 5,
+    "rows": 9,
+    "target_pos_offset_heroes": [],
+    "target_pos_offset_rows": 0,
+    "track_heroes": [],
+    "track_rows": 0
+   },
+   "knockup-knockback": {
+    "non_penetrate_heroes": "n/a (knock uses RayCastByPos)",
+    "non_penetrate_rows": 113,
+    "rows": 113,
+    "target_pos_offset_heroes": [],
+    "target_pos_offset_rows": 0,
+    "track_heroes": [
+     1086
+    ],
+    "track_rows": 7
+   },
+   "knockup-knockup": {
+    "non_penetrate_heroes": "n/a (knock uses RayCastByPos)",
+    "non_penetrate_rows": 350,
+    "rows": 350,
+    "target_pos_offset_heroes": [],
+    "target_pos_offset_rows": 0,
+    "track_heroes": [
+     1003,
+     1006
+    ],
+    "track_rows": 11
+   }
+  },
+  "unmeasured": "_CalcNoPenetrateFMPos: mapper_system.RayCast wrapper at arbitrary heading, target_pos_offset side step with GetHitObstacle; source-built expressions; TranslateByTrack knock."
+ },
+ "model_sha256": "27b36ede90f8deabfc684535b7ab236d523e638d70be89940fbb0d81381316f5",
+ "residual_scaling": {
+  "cases": [
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-6-clear",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 0.0,
+    "residual_over_ulp": 0.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-6-unit",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 0.0,
+    "residual_over_ulp": 0.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-6-building",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 0.0,
+    "residual_over_ulp": 0.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-5-clear",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 0.0,
+    "residual_over_ulp": 0.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-5-unit",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 0.0,
+    "residual_over_ulp": 0.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-5-building",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 0.0,
+    "residual_over_ulp": 0.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-4-clear",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-4-unit",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-9-clear",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-9-unit",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-15-clear",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-15-unit",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "bullet-15-building",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "guided-moving",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 0.0,
+    "residual_over_ulp": 0.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "LEAP-clear",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "LEAP-wall",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "LEAP1-clear",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "LEAP1-wall",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "TELR-clear",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "TELR-wall",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "knockup-clear",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 5.841255187988281e-06,
+    "residual_over_ulp": 0.19140625
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "knockup-wall",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 5.841255187988281e-06,
+    "residual_over_ulp": 0.19140625
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "knockback-clear",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "knockback-wall",
+    "max_abs_coordinate": 350.0,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 1.52587890625e-05,
+    "id": "terrain-A-LEAP-60",
+    "max_abs_coordinate": 146.0,
+    "max_position_residual": 3.814697265625e-06,
+    "residual_over_ulp": 0.25
+   },
+   {
+    "float32_ulp_at_max": 1.52587890625e-05,
+    "id": "terrain-A-LEAP-100",
+    "max_abs_coordinate": 146.0,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 0.5
+   },
+   {
+    "float32_ulp_at_max": 1.52587890625e-05,
+    "id": "terrain-A-LEAP1-60",
+    "max_abs_coordinate": 150.0,
+    "max_position_residual": 3.814697265625e-06,
+    "residual_over_ulp": 0.25
+   },
+   {
+    "float32_ulp_at_max": 1.52587890625e-05,
+    "id": "terrain-A-LEAP1-100",
+    "max_abs_coordinate": 146.0,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 0.5
+   },
+   {
+    "float32_ulp_at_max": 1.52587890625e-05,
+    "id": "terrain-A-TELR-60",
+    "max_abs_coordinate": 146.0,
+    "max_position_residual": 3.814697265625e-06,
+    "residual_over_ulp": 0.25
+   },
+   {
+    "float32_ulp_at_max": 1.52587890625e-05,
+    "id": "terrain-A-TELR-100",
+    "max_abs_coordinate": 146.0,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 0.5
+   },
+   {
+    "float32_ulp_at_max": 1.52587890625e-05,
+    "id": "terrain-A-knockback-60",
+    "max_abs_coordinate": 146.0,
+    "max_position_residual": 3.814697265625e-06,
+    "residual_over_ulp": 0.25
+   },
+   {
+    "float32_ulp_at_max": 1.52587890625e-05,
+    "id": "terrain-A-knockback-100",
+    "max_abs_coordinate": 146.0,
+    "max_position_residual": 3.814697265625e-06,
+    "residual_over_ulp": 0.25
+   },
+   {
+    "float32_ulp_at_max": 1.52587890625e-05,
+    "id": "terrain-A-knockup-60",
+    "max_abs_coordinate": 146.0,
+    "max_position_residual": 5.841255187988281e-06,
+    "residual_over_ulp": 0.3828125
+   },
+   {
+    "float32_ulp_at_max": 1.52587890625e-05,
+    "id": "terrain-A-knockup-100",
+    "max_abs_coordinate": 146.0,
+    "max_position_residual": 5.841255187988281e-06,
+    "residual_over_ulp": 0.3828125
+   },
+   {
+    "float32_ulp_at_max": 7.62939453125e-06,
+    "id": "terrain-B-LEAP-60",
+    "max_abs_coordinate": 126.0,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 7.62939453125e-06,
+    "id": "terrain-B-LEAP-100",
+    "max_abs_coordinate": 126.0,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 7.62939453125e-06,
+    "id": "terrain-B-LEAP1-60",
+    "max_abs_coordinate": 125.73600006103516,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 7.62939453125e-06,
+    "id": "terrain-B-LEAP1-100",
+    "max_abs_coordinate": 126.0,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 7.62939453125e-06,
+    "id": "terrain-B-TELR-60",
+    "max_abs_coordinate": 126.0,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 7.62939453125e-06,
+    "id": "terrain-B-TELR-100",
+    "max_abs_coordinate": 126.0,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 7.62939453125e-06,
+    "id": "terrain-B-knockback-60",
+    "max_abs_coordinate": 126.0,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 7.62939453125e-06,
+    "id": "terrain-B-knockback-100",
+    "max_abs_coordinate": 126.0,
+    "max_position_residual": 7.62939453125e-06,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 7.62939453125e-06,
+    "id": "terrain-B-knockup-60",
+    "max_abs_coordinate": 126.0,
+    "max_position_residual": 5.841255187988281e-06,
+    "residual_over_ulp": 0.765625
+   },
+   {
+    "float32_ulp_at_max": 7.62939453125e-06,
+    "id": "terrain-B-knockup-100",
+    "max_abs_coordinate": 126.0,
+    "max_position_residual": 5.841255187988281e-06,
+    "residual_over_ulp": 0.765625
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "grazing-4--9p501",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "grazing-4--9p5",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "grazing-4--9p499",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "grazing-4-9p499",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "grazing-4-9p5",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   },
+   {
+    "float32_ulp_at_max": 3.0517578125e-05,
+    "id": "grazing-4-9p501",
+    "max_abs_coordinate": 350.0000305175781,
+    "max_position_residual": 3.0517578125e-05,
+    "residual_over_ulp": 1.0
+   }
+  ],
+  "magnitudes_tested": [
+   125.73600006103516,
+   350.0000305175781
+  ],
+  "map_extent_from_collision_grid": {
+   "x": [
+    -560,
+    564
+   ],
+   "z": [
+    -560,
+    564
+   ]
+  },
+  "max_ratio": 1.0,
+  "ulp_at_map_extent": 6.103515625e-05
+ },
+ "reviewer": "Opus independent review of 7K-0",
+ "select_source": {
+  "dist_sort_always_set": true,
+  "fan_half_angle_matches_probe": true,
+  "fan_orientation_live": true,
+  "model_radius_flag_used_by_source": false,
+  "rect_length_guard_matches_probe": true,
+  "rect_orientation_live": true,
+  "server_only_is_sight_flag": true
+ },
+ "shape": {
+  "candidate": "Centre distance <= r + model_radius (5.5 units; static building model_radius), fan = radial test then centre-angle test, rectangle = per-axis half extent + radius; hostile faction-2 static buildings included; order key = centre distance (source point for circle/fan/ring, rectangle centre for rectangles).",
+  "cases": [
+   {
+    "exact_distance_tie_groups": [
+     [
+      901006,
+      901005,
+      901002,
+      901000,
+      901004
+     ],
+     [
+      901003,
+      901001
+     ]
+    ],
+    "id": "shape-1-data1-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901004,
+      901002
+     ]
+    ],
+    "id": "shape-1-data1-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901002,
+      901004
+     ]
+    ],
+    "id": "shape-1-data2-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901004,
+      901002
+     ]
+    ],
+    "id": "shape-1-data2-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [],
+    "id": "shape-2-data1-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [],
+    "id": "shape-2-data1-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [],
+    "id": "shape-2-data2-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901004,
+      901002
+     ]
+    ],
+    "id": "shape-2-data2-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901006,
+      901005,
+      901002,
+      901000,
+      901004
+     ],
+     [
+      901003,
+      901001
+     ]
+    ],
+    "id": "shape-3-data1-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901002,
+      901000
+     ]
+    ],
+    "id": "shape-3-data1-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901002,
+      901000
+     ]
+    ],
+    "id": "shape-3-data2-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901000,
+      901005,
+      901002
+     ]
+    ],
+    "id": "shape-3-data2-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901004,
+      901002
+     ]
+    ],
+    "id": "shape-4-data1-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [],
+    "id": "shape-4-data1-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [
+     901001,
+     901002,
+     901003,
+     901004
+    ],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901002,
+      901004
+     ]
+    ],
+    "id": "shape-default-data1-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901016,
+      901010
+     ],
+     [
+      901011,
+      901017
+     ],
+     [
+      901012,
+      901018
+     ],
+     [
+      901002,
+      901004
+     ],
+     [
+      901007,
+      901013
+     ],
+     [
+      901014,
+      901008
+     ]
+    ],
+    "id": "boundary-shape-1",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [],
+    "id": "boundary-shape-2",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901019,
+      901018
+     ],
+     [
+      901017,
+      901020
+     ],
+     [
+      901002,
+      901000
+     ]
+    ],
+    "id": "boundary-shape-3",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901017,
+      901011
+     ],
+     [
+      901018,
+      901012
+     ],
+     [
+      901002,
+      901004
+     ],
+     [
+      901013,
+      901007
+     ],
+     [
+      901014,
+      901008
+     ]
+    ],
+    "id": "boundary-shape-4",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901006,
+      901005,
+      901002,
+      901000,
+      901004
+     ],
+     [
+      901003,
+      901001
+     ]
+    ],
+    "id": "domain-shape-1-data1-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      38,
+      60
+     ],
+     [
+      39,
+      61
+     ],
+     [
+      54,
+      31
+     ],
+     [
+      48,
+      24
+     ],
+     [
+      55,
+      32
+     ],
+     [
+      40,
+      62
+     ],
+     [
+      49,
+      25
+     ],
+     [
+      33,
+      56
+     ],
+     [
+      50,
+      26
+     ]
+    ],
+    "id": "domain-shape-1-data1-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [
+     901001,
+     901002,
+     901003,
+     901004,
+     901006
+    ],
+    "off_grid_returned_by_native": [
+     901001,
+     901002,
+     901003,
+     901004,
+     901006
+    ],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": [
+     24,
+     25,
+     26,
+     31,
+     32,
+     33,
+     34,
+     38,
+     39,
+     40,
+     48,
+     49,
+     50,
+     54,
+     55,
+     56,
+     60,
+     61,
+     62
+    ]
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901002,
+      901004
+     ]
+    ],
+    "id": "domain-shape-1-data2-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      38,
+      60
+     ],
+     [
+      39,
+      61
+     ],
+     [
+      54,
+      31
+     ],
+     [
+      48,
+      24
+     ],
+     [
+      55,
+      32
+     ],
+     [
+      40,
+      62
+     ],
+     [
+      49,
+      25
+     ],
+     [
+      33,
+      56
+     ],
+     [
+      50,
+      26
+     ]
+    ],
+    "id": "domain-shape-1-data2-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [
+     901001,
+     901002,
+     901003,
+     901004,
+     901006
+    ],
+    "off_grid_returned_by_native": [
+     901001,
+     901002,
+     901003,
+     901004,
+     901006
+    ],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": [
+     24,
+     25,
+     26,
+     31,
+     32,
+     33,
+     34,
+     38,
+     39,
+     40,
+     48,
+     49,
+     50,
+     54,
+     55,
+     56,
+     60,
+     61,
+     62
+    ]
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901006,
+      901005,
+      901002,
+      901000,
+      901004
+     ]
+    ],
+    "id": "domain-shape-2-data1-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      31,
+      54
+     ]
+    ],
+    "id": "domain-shape-2-data1-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [
+     901001,
+     901002,
+     901003
+    ],
+    "off_grid_returned_by_native": [
+     901001,
+     901002,
+     901003
+    ],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": [
+     31,
+     54
+    ]
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901006,
+      901005,
+      901002,
+      901000,
+      901004
+     ]
+    ],
+    "id": "domain-shape-2-data2-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      38,
+      60
+     ],
+     [
+      39,
+      61
+     ],
+     [
+      54,
+      31
+     ],
+     [
+      48,
+      24
+     ],
+     [
+      55,
+      32
+     ],
+     [
+      40,
+      62
+     ],
+     [
+      49,
+      25
+     ],
+     [
+      33,
+      56
+     ],
+     [
+      50,
+      26
+     ]
+    ],
+    "id": "domain-shape-2-data2-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [
+     901001,
+     901002,
+     901003,
+     901004,
+     901006
+    ],
+    "off_grid_returned_by_native": [
+     901001,
+     901002,
+     901003,
+     901004,
+     901006
+    ],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": [
+     24,
+     25,
+     26,
+     31,
+     32,
+     33,
+     34,
+     38,
+     39,
+     40,
+     48,
+     49,
+     50,
+     54,
+     55,
+     56,
+     60,
+     61,
+     62
+    ]
+   },
+   {
+    "id": "domain-shape-3-data1-min",
+    "model_radius_flag_changed_members": false,
+    "source_guard_skipped": true
+   },
+   {
+    "exact_distance_tie_groups": [],
+    "id": "domain-shape-3-data1-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [
+     901001,
+     901002,
+     901003
+    ],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901002,
+      901000
+     ]
+    ],
+    "id": "domain-shape-3-data2-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901000,
+      901005,
+      901002
+     ]
+    ],
+    "id": "domain-shape-3-data2-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901006,
+      901005,
+      901002,
+      901000,
+      901004
+     ],
+     [
+      901003,
+      901001
+     ]
+    ],
+    "id": "domain-shape-4-data1-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [],
+    "id": "domain-shape-4-data1-max",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [
+     901001,
+     901002,
+     901003,
+     901004
+    ],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   },
+   {
+    "exact_distance_tie_groups": [
+     [
+      901002,
+      901004
+     ]
+    ],
+    "id": "domain-shape-default-data1-min",
+    "model_radius_flag_changed_members": false,
+    "native_members_unexplained": [],
+    "off_grid_candidates": [],
+    "off_grid_returned_by_native": [],
+    "on_grid_distance_order_monotone": true,
+    "on_grid_membership_exact": true,
+    "orientation": 0.0,
+    "static_buildings_in_native": []
+   }
+  ],
+  "duplicate_static_tie_order": [
+   {
+    "count": 3,
+    "lower_id_first": false,
+    "pair": [
+     24,
+     48
+    ]
+   },
+   {
+    "count": 3,
+    "lower_id_first": false,
+    "pair": [
+     25,
+     49
+    ]
+   },
+   {
+    "count": 3,
+    "lower_id_first": false,
+    "pair": [
+     26,
+     50
+    ]
+   },
+   {
+    "count": 3,
+    "lower_id_first": false,
+    "pair": [
+     31,
+     54
+    ]
+   },
+   {
+    "count": 1,
+    "lower_id_first": true,
+    "pair": [
+     31,
+     54
+    ]
+   },
+   {
+    "count": 3,
+    "lower_id_first": false,
+    "pair": [
+     32,
+     55
+    ]
+   },
+   {
+    "count": 3,
+    "lower_id_first": true,
+    "pair": [
+     33,
+     56
+    ]
+   },
+   {
+    "count": 3,
+    "lower_id_first": true,
+    "pair": [
+     38,
+     60
+    ]
+   },
+   {
+    "count": 3,
+    "lower_id_first": true,
+    "pair": [
+     39,
+     61
+    ]
+   },
+   {
+    "count": 3,
+    "lower_id_first": true,
+    "pair": [
+     40,
+     62
+    ]
+   }
+  ],
+  "measured_queries": 33,
+  "model_radius_flag_effect_cases": 0,
+  "off_grid_inconsistency": [
+   "shape-4-data1-max",
+   "domain-shape-3-data1-max",
+   "domain-shape-4-data1-max"
+  ],
+  "on_grid_membership_exact": 33,
+  "on_grid_order_monotone": 33,
+  "orientations_tested": [
+   0.0
+  ],
+  "original_model_mismatches": "none within the collision-grid domain",
+  "queries_with_exact_ties": 26
+ },
+ "trace": {
+  "enum_mapping": "INFERRED: eventPublish IDs read against ECbEvent; every observed ID names a spell/force-move/buff callback consistent with the cast.",
+  "pilots": [
+   {
+    "event_names": {
+     "15": "ON_SPELL_BREAK",
+     "16": "ON_SPELL_END",
+     "30": "ON_PLAY_SPELL_ANIM",
+     "35": "ON_SPELL_HIT",
+     "92": "ON_DELETED_BUFF",
+     "97": "ON_BEFORE_FORCE_MOVE",
+     "135": "ON_BEFORE_THE_FORCE_MOVE"
+    },
+    "hero": 1001,
+    "offset_ms_range": {
+     "NotifyDelImmune": [
+      505,
+      539
+     ],
+     "NotifyPlaySpellImpl": [
+      0,
+      0
+     ],
+     "NotifySpellEnd": [
+      1615,
+      1651
+     ],
+     "NotifySpellStart": [
+      0,
+      0
+     ],
+     "NotifyStartForceMove": [
+      0,
+      0
+     ],
+     "NotifyStopForceMove": [
+      372,
+      404
+     ]
+    },
+    "same_level_groups": {
+     "2": {
+      "casts": 2,
+      "encoded_hp_mana_equal": false,
+      "events_equal": false,
+      "notify_equal": true
+     }
+    }
+   },
+   {
+    "event_names": {
+     "15": "ON_SPELL_BREAK",
+     "16": "ON_SPELL_END",
+     "30": "ON_PLAY_SPELL_ANIM",
+     "35": "ON_SPELL_HIT"
+    },
+    "hero": 1014,
+    "offset_ms_range": {
+     "NotifyDelImmune": [
+      266,
+      268
+     ],
+     "NotifyPlaySpellImpl": [
+      0,
+      0
+     ],
+     "NotifySpellEnd": [
+      1039,
+      1052
+     ],
+     "NotifySpellStart": [
+      0,
+      0
+     ]
+    },
+    "same_level_groups": {
+     "1": {
+      "casts": 2,
+      "encoded_hp_mana_equal": true,
+      "events_equal": true,
+      "notify_equal": true
+     },
+     "2": {
+      "casts": 2,
+      "encoded_hp_mana_equal": true,
+      "events_equal": true,
+      "notify_equal": true
+     }
+    }
+   }
+  ]
+ },
+ "type7": {
+  "first_frame_extra_x": 0.333343505859375,
+  "registered_speeds": [
+   100.0
+  ],
+  "verdict": "Single-speed fit. v/10, speed/300 and a constant 1/3 are indistinguishable; no cited ARM64 export derives it. GX limited to speed 100."
+ }
+}

@@ -1,0 +1,5341 @@
+{
+ "ai_hero": {},
+ "ai_spells": {
+  "1057_spl1": {
+   "id": "1057_spl1"
+  },
+  "1057_spl2": {
+   "id": "1057_spl2"
+  },
+  "1057_spl3": {
+   "id": "1057_spl3"
+  },
+  "1057_spl4": {
+   "id": "1057_spl4"
+  }
+ },
+ "animation": {
+  "1105701": {
+   "anims": [
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       2000,
+       ""
+      ]
+     ],
+     "len": 2000,
+     "name": "idle"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "missile",
+       200,
+       ""
+      ],
+      [
+       5,
+       "pturn",
+       249,
+       ""
+      ],
+      [
+       6,
+       "break",
+       298,
+       ""
+      ],
+      [
+       7,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "attack1"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "missile",
+       200,
+       ""
+      ],
+      [
+       5,
+       "pturn",
+       249,
+       ""
+      ],
+      [
+       6,
+       "break",
+       298,
+       ""
+      ],
+      [
+       7,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "attack2"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "end",
+       1533,
+       ""
+      ]
+     ],
+     "len": 1533,
+     "name": "die"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "dizzy"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "flyhit"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       500,
+       ""
+      ]
+     ],
+     "len": 500,
+     "name": "hit"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       2,
+       "fhn_skill111_start",
+       35,
+       ""
+      ],
+      [
+       3,
+       "hit",
+       200,
+       ""
+      ],
+      [
+       4,
+       "break",
+       298,
+       ""
+      ],
+      [
+       6,
+       "end",
+       1066,
+       ""
+      ]
+     ],
+     "len": 1066,
+     "name": "magic1_1"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       4,
+       "hit",
+       200,
+       ""
+      ],
+      [
+       5,
+       "break",
+       299,
+       ""
+      ],
+      [
+       6,
+       "end",
+       1066,
+       ""
+      ]
+     ],
+     "len": 1066,
+     "name": "magic1_2"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       4,
+       "missile",
+       201,
+       ""
+      ],
+      [
+       5,
+       "break",
+       303,
+       ""
+      ],
+      [
+       6,
+       "end",
+       1000,
+       ""
+      ]
+     ],
+     "len": 1000,
+     "name": "magic2_1"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       5,
+       "missile",
+       300,
+       ""
+      ],
+      [
+       6,
+       "break",
+       399,
+       ""
+      ],
+      [
+       7,
+       "end",
+       1200,
+       ""
+      ]
+     ],
+     "len": 1200,
+     "name": "magic1_3"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       4,
+       "missile",
+       150,
+       ""
+      ],
+      [
+       7,
+       "break",
+       300,
+       ""
+      ],
+      [
+       8,
+       "end",
+       1200,
+       ""
+      ]
+     ],
+     "len": 1200,
+     "name": "magic2_3"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "missile",
+       200,
+       ""
+      ],
+      [
+       4,
+       "break",
+       300,
+       ""
+      ],
+      [
+       6,
+       "end",
+       1333,
+       ""
+      ]
+     ],
+     "len": 1333,
+     "name": "magic3_1"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       2,
+       "fhn_skill3_02_01",
+       115,
+       ""
+      ],
+      [
+       3,
+       "hit",
+       600,
+       ""
+      ],
+      [
+       4,
+       "break",
+       700,
+       ""
+      ],
+      [
+       6,
+       "end",
+       1500,
+       ""
+      ]
+     ],
+     "len": 1500,
+     "name": "magic3_2"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       2,
+       "missle",
+       150,
+       ""
+      ],
+      [
+       4,
+       "break",
+       300,
+       ""
+      ],
+      [
+       6,
+       "end",
+       1633,
+       ""
+      ]
+     ],
+     "len": 1633,
+     "name": "magic3_3"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       2,
+       "hit",
+       1,
+       ""
+      ],
+      [
+       6,
+       "break",
+       299,
+       ""
+      ],
+      [
+       7,
+       "end",
+       1166,
+       ""
+      ]
+     ],
+     "len": 1166,
+     "name": "magic2_2"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       2,
+       "fhn_skill4_start_01",
+       1,
+       ""
+      ],
+      [
+       3,
+       "missile",
+       197,
+       ""
+      ],
+      [
+       4,
+       "break",
+       297,
+       ""
+      ],
+      [
+       5,
+       "end",
+       1066,
+       ""
+      ]
+     ],
+     "len": 1066,
+     "name": "magic4"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       1200,
+       ""
+      ]
+     ],
+     "len": 1200,
+     "name": "run"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       6,
+       "end",
+       6000,
+       ""
+      ]
+     ],
+     "len": 6000,
+     "name": "taunt1"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       1866,
+       ""
+      ]
+     ],
+     "len": 1866,
+     "name": "hithulk"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       2,
+       "hit",
+       3145,
+       ""
+      ],
+      [
+       3,
+       "break",
+       3500,
+       ""
+      ],
+      [
+       4,
+       "end",
+       4000,
+       ""
+      ]
+     ],
+     "len": 4000,
+     "name": "magic5"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       600,
+       ""
+      ]
+     ],
+     "len": 600,
+     "name": "flyhitdown"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       400,
+       ""
+      ]
+     ],
+     "len": 400,
+     "name": "flyhitup"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       3,
+       "end",
+       6000,
+       ""
+      ]
+     ],
+     "len": 6000,
+     "name": "return"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       4,
+       "pve_pause",
+       352,
+       ""
+      ],
+      [
+       5,
+       "end",
+       2000,
+       ""
+      ]
+     ],
+     "len": 2000,
+     "name": "magic4_1"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "pve_pause",
+       88,
+       ""
+      ],
+      [
+       3,
+       "hit",
+       200,
+       ""
+      ],
+      [
+       4,
+       "break",
+       299,
+       ""
+      ],
+      [
+       5,
+       "end",
+       1266,
+       ""
+      ]
+     ],
+     "len": 1266,
+     "name": "magic4_2"
+    },
+    {
+     "events": [
+      [
+       0,
+       "start",
+       0,
+       ""
+      ],
+      [
+       1,
+       "end",
+       8100,
+       ""
+      ]
+     ],
+     "len": 8100,
+     "name": "run_sprint"
+    }
+   ],
+   "id": 1105701,
+   "sockets": [
+    [
+     "chest",
+     1.08,
+     -0.0,
+     -0.16
+    ],
+    [
+     "missile",
+     -0.0,
+     17.72,
+     12.92
+    ],
+    [
+     "unit_info",
+     0.0,
+     45.0,
+     0.0
+    ],
+    [
+     "missile_equip",
+     -7.64,
+     20.39,
+     -2.0
+    ],
+    [
+     "base",
+     0.0,
+     0.5,
+     0.0
+    ],
+    [
+     "chest_001",
+     -0.01,
+     16.72,
+     -0.22
+    ],
+    [
+     "left_hand",
+     0.7,
+     0.2,
+     -0.17
+    ],
+    [
+     "missile",
+     -0.0,
+     17.72,
+     12.92
+    ],
+    [
+     "right_hand",
+     0.64,
+     -0.2,
+     0.14
+    ]
+   ],
+   "transits": {
+    "attack1": {
+     "attack2": [
+      3,
+      90.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      60.0
+     ],
+     "magic5": [
+      3,
+      120.0
+     ],
+     "run": [
+      3,
+      200.0
+     ]
+    },
+    "attack2": {
+     "attack1": [
+      3,
+      90.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      60.0
+     ],
+     "magic5": [
+      3,
+      120.0
+     ],
+     "run": [
+      3,
+      200.0
+     ]
+    },
+    "flyhitdown": {
+     "idle": [
+      3,
+      120.0
+     ]
+    },
+    "flyhitup": {
+     "idle": [
+      3,
+      120.0
+     ]
+    },
+    "hit": {
+     "run": [
+      3,
+      150.0
+     ]
+    },
+    "idle": {
+     "magic1_1": [
+      3,
+      60.0
+     ],
+     "magic1_2": [
+      3,
+      60.0
+     ],
+     "magic1_3": [
+      3,
+      60.0
+     ],
+     "magic2_1": [
+      3,
+      60.0
+     ],
+     "magic2_2": [
+      3,
+      60.0
+     ],
+     "magic2_3": [
+      3,
+      60.0
+     ],
+     "magic3_1": [
+      3,
+      60.0
+     ],
+     "magic3_2": [
+      3,
+      60.0
+     ],
+     "magic3_3": [
+      3,
+      60.0
+     ],
+     "magic4": [
+      3,
+      60.0
+     ],
+     "magic4_1": [
+      3,
+      60.0
+     ],
+     "magic4_2": [
+      3,
+      60.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      200.0
+     ]
+    },
+    "magic1_1": {
+     "attack1": [
+      3,
+      120.0
+     ],
+     "attack2": [
+      3,
+      120.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      500.0
+     ]
+    },
+    "magic1_2": {
+     "attack1": [
+      3,
+      120.0
+     ],
+     "attack2": [
+      3,
+      120.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      500.0
+     ]
+    },
+    "magic1_3": {
+     "attack1": [
+      3,
+      90.0
+     ],
+     "attack2": [
+      3,
+      90.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      200.0
+     ]
+    },
+    "magic2_1": {
+     "attack1": [
+      3,
+      90.0
+     ],
+     "attack2": [
+      3,
+      90.0
+     ],
+     "idle": [
+      3,
+      60.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      180.0
+     ]
+    },
+    "magic2_2": {
+     "attack1": [
+      3,
+      120.0
+     ],
+     "attack2": [
+      3,
+      120.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      500.0
+     ]
+    },
+    "magic2_3": {
+     "attack1": [
+      3,
+      90.0
+     ],
+     "attack2": [
+      3,
+      90.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      300.0
+     ]
+    },
+    "magic3_1": {
+     "attack1": [
+      3,
+      120.0
+     ],
+     "attack2": [
+      3,
+      120.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      500.0
+     ]
+    },
+    "magic3_2": {
+     "attack1": [
+      3,
+      120.0
+     ],
+     "attack2": [
+      3,
+      120.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      400.0
+     ]
+    },
+    "magic3_3": {
+     "attack1": [
+      3,
+      90.0
+     ],
+     "attack2": [
+      3,
+      90.0
+     ],
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      300.0
+     ]
+    },
+    "magic4": {
+     "idle": [
+      3,
+      150.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4_1": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      500.0
+     ]
+    },
+    "magic4_1": {
+     "attack1": [
+      3,
+      90.0
+     ],
+     "attack2": [
+      3,
+      90.0
+     ],
+     "magic1_1": [
+      3,
+      90.0
+     ],
+     "magic1_2": [
+      3,
+      90.0
+     ],
+     "magic1_3": [
+      3,
+      90.0
+     ],
+     "magic2_1": [
+      3,
+      90.0
+     ],
+     "magic2_2": [
+      3,
+      90.0
+     ],
+     "magic2_3": [
+      3,
+      90.0
+     ],
+     "magic3_1": [
+      3,
+      90.0
+     ],
+     "magic3_2": [
+      3,
+      90.0
+     ],
+     "magic3_3": [
+      3,
+      90.0
+     ],
+     "magic4": [
+      3,
+      90.0
+     ],
+     "magic4_2": [
+      3,
+      90.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ]
+    },
+    "magic4_2": {
+     "attack1": [
+      3,
+      90.0
+     ],
+     "attack2": [
+      3,
+      90.0
+     ],
+     "idle": [
+      3,
+      500.0
+     ],
+     "magic1_1": [
+      3,
+      120.0
+     ],
+     "magic1_2": [
+      3,
+      120.0
+     ],
+     "magic1_3": [
+      3,
+      120.0
+     ],
+     "magic2_1": [
+      3,
+      120.0
+     ],
+     "magic2_2": [
+      3,
+      120.0
+     ],
+     "magic2_3": [
+      3,
+      120.0
+     ],
+     "magic3_1": [
+      3,
+      120.0
+     ],
+     "magic3_2": [
+      3,
+      120.0
+     ],
+     "magic3_3": [
+      3,
+      120.0
+     ],
+     "magic4": [
+      3,
+      120.0
+     ],
+     "magic4_1": [
+      3,
+      120.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      400.0
+     ]
+    },
+    "magic5": {
+     "attack1": [
+      3,
+      120.0
+     ],
+     "attack2": [
+      3,
+      120.0
+     ],
+     "idle": [
+      3,
+      500.0
+     ],
+     "magic1_1": [
+      3,
+      120.0
+     ],
+     "magic1_2": [
+      3,
+      120.0
+     ],
+     "magic1_3": [
+      3,
+      120.0
+     ],
+     "magic2_1": [
+      3,
+      120.0
+     ],
+     "magic2_2": [
+      3,
+      120.0
+     ],
+     "magic2_3": [
+      3,
+      120.0
+     ],
+     "magic3_1": [
+      3,
+      120.0
+     ],
+     "magic3_2": [
+      3,
+      120.0
+     ],
+     "magic3_3": [
+      3,
+      120.0
+     ],
+     "magic4": [
+      3,
+      120.0
+     ],
+     "magic4_1": [
+      3,
+      120.0
+     ],
+     "magic4_2": [
+      3,
+      120.0
+     ],
+     "run": [
+      3,
+      120.0
+     ]
+    },
+    "return": {
+     "attack1": [
+      3,
+      150.0
+     ],
+     "attack2": [
+      3,
+      150.0
+     ]
+    },
+    "run": {
+     "attack1": [
+      3,
+      90.0
+     ],
+     "attack2": [
+      3,
+      90.0
+     ],
+     "idle": [
+      3,
+      200.0
+     ],
+     "magic1_1": [
+      3,
+      60.0
+     ],
+     "magic1_2": [
+      3,
+      60.0
+     ],
+     "magic1_3": [
+      3,
+      60.0
+     ],
+     "magic2_1": [
+      3,
+      60.0
+     ],
+     "magic2_2": [
+      3,
+      60.0
+     ],
+     "magic2_3": [
+      3,
+      60.0
+     ],
+     "magic3_1": [
+      3,
+      60.0
+     ],
+     "magic3_2": [
+      3,
+      60.0
+     ],
+     "magic3_3": [
+      3,
+      60.0
+     ],
+     "magic4": [
+      3,
+      60.0
+     ],
+     "magic5": [
+      3,
+      150.0
+     ],
+     "run_sprint": [
+      3,
+      150.0
+     ]
+    },
+    "run_sprint": {
+     "attack1": [
+      3,
+      150.0
+     ],
+     "attack2": [
+      3,
+      150.0
+     ],
+     "run": [
+      3,
+      150.0
+     ]
+    }
+   }
+  }
+ },
+ "buffs": {
+  "100": {
+   "_base_id": 104,
+   "_id": 100,
+   "buff_code_name_list": [
+    "effect",
+    "sfx"
+   ],
+   "can_clear": true,
+   "effect": [
+    {
+     "name": "knockup"
+    }
+   ],
+   "is_debuff": true,
+   "max_duration": 1000,
+   "notify_client": true,
+   "sfx_enable_type": [
+    0
+   ]
+  },
+  "100058": {
+   "_base_id": 100054,
+   "_id": 100058,
+   "attr": [
+    {
+     "id": 1074,
+     "value": 0.65
+    },
+    {
+     "id": 1024,
+     "value": 0.65
+    },
+    {
+     "id": 1062,
+     "value": 0.5
+    },
+    {
+     "id": 1030,
+     "value": 0.3
+    },
+    {
+     "id": 1008,
+     "value": 30.0
+    },
+    {
+     "id": 1098,
+     "value": 0.65
+    },
+    {
+     "id": 1060,
+     "value": -0.12
+    }
+   ],
+   "buff_code_name_list": [
+    "attr"
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 100058,
+   "icon": [
+    60928
+   ],
+   "notify_client": true,
+   "permission": true
+  },
+  "10579101": {
+   "_base_id": 109213,
+   "_id": 10579101,
+   "attr": [
+    {
+     "id": 1023,
+     "value": 0.05
+    }
+   ],
+   "buff_code_name_list": [
+    "attr"
+   ],
+   "can_clear": false,
+   "force_reserve_on_died": true,
+   "group_id": 10571101,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579102": {
+   "_base_id": 109213,
+   "_id": 10579102,
+   "attr": [
+    {
+     "id": 1023,
+     "value": 0.07
+    }
+   ],
+   "buff_code_name_list": [
+    "attr"
+   ],
+   "can_clear": false,
+   "force_reserve_on_died": true,
+   "group_id": 10571101,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579103": {
+   "_base_id": 109213,
+   "_id": 10579103,
+   "attr": [
+    {
+     "id": 1023,
+     "value": 0.09
+    }
+   ],
+   "buff_code_name_list": [
+    "attr"
+   ],
+   "can_clear": false,
+   "force_reserve_on_died": true,
+   "group_id": 10571101,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579104": {
+   "_base_id": 109213,
+   "_id": 10579104,
+   "attr": [
+    {
+     "id": 1023,
+     "value": 0.11
+    }
+   ],
+   "buff_code_name_list": [
+    "attr"
+   ],
+   "can_clear": false,
+   "force_reserve_on_died": true,
+   "group_id": 10571101,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579105": {
+   "_base_id": 109213,
+   "_id": 10579105,
+   "attr": [
+    {
+     "id": 1023,
+     "value": 0.13
+    }
+   ],
+   "buff_code_name_list": [
+    "attr"
+   ],
+   "can_clear": false,
+   "force_reserve_on_died": true,
+   "group_id": 10571101,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579106": {
+   "_base_id": 109213,
+   "_id": 10579106,
+   "attr": [
+    {
+     "id": 1023,
+     "value": 0.15
+    }
+   ],
+   "buff_code_name_list": [
+    "attr"
+   ],
+   "can_clear": false,
+   "force_reserve_on_died": true,
+   "group_id": 10571101,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "105791121": {
+   "_base_id": 1082201,
+   "_id": 105791121,
+   "attr": [
+    {
+     "id": 1012,
+     "value": -0.3
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "can_clear": true,
+   "group_id": 105711121,
+   "is_debuff": true,
+   "max_duration": 1000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    90064
+   ],
+   "sfx_scale": [
+    1.0
+   ]
+  },
+  "105791131": {
+   "_base_id": 1082201,
+   "_id": 105791131,
+   "attr": [
+    {
+     "id": 1012,
+     "value": -0.7
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "can_clear": true,
+   "group_id": 105711131,
+   "is_debuff": true,
+   "max_duration": 1500,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    90064
+   ],
+   "sfx_scale": [
+    1.0
+   ]
+  },
+  "105791231": {
+   "_base_id": 1097402,
+   "_id": 105791231,
+   "can_clear": false,
+   "group_id": 105791231,
+   "is_debuff": false,
+   "max_duration": 2000,
+   "notify_client": true,
+   "permission": true,
+   "status_show": true
+  },
+  "10579201": {
+   "_id": 10579201,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_show_text": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.005"
+       },
+       "source": 50
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10571201,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579202": {
+   "_base_id": 10579201,
+   "_id": 10579202,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_show_text": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.007"
+       },
+       "source": 50
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10571201,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579203": {
+   "_base_id": 10579201,
+   "_id": 10579203,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_show_text": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.009"
+       },
+       "source": 50
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10571201,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579204": {
+   "_base_id": 10579201,
+   "_id": 10579204,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_show_text": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.011"
+       },
+       "source": 50
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10571201,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579205": {
+   "_base_id": 10579201,
+   "_id": 10579205,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_show_text": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.013"
+       },
+       "source": 50
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10571201,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579206": {
+   "_base_id": 10579201,
+   "_id": 10579206,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_show_text": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.015"
+       },
+       "source": 50
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10571201,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "105792212": {
+   "_base_id": 1046211,
+   "_id": 105792212,
+   "amount_sfx": [
+    {
+     "amount": 1,
+     "attach": "unit_info",
+     "bind_type": 1,
+     "id": 31057125,
+     "scale": 1.0
+    },
+    {
+     "amount": 2,
+     "attach": "unit_info",
+     "bind_type": 1,
+     "id": 31057126,
+     "scale": 1.0
+    },
+    {
+     "amount": 3,
+     "attach": "unit_info",
+     "bind_type": 1,
+     "id": 31057127,
+     "scale": 1.0
+    },
+    {
+     "amount": 4,
+     "attach": "unit_info",
+     "bind_type": 1,
+     "id": 31057128,
+     "scale": 1.0
+    },
+    {
+     "amount": 5,
+     "attach": "unit_info",
+     "bind_type": 1,
+     "id": 31057129,
+     "scale": 1.0
+    }
+   ],
+   "amount_sfx_type": 1,
+   "amount_timer_type": 1,
+   "buff_code_name_list": [
+    "sfx"
+   ],
+   "can_clear": true,
+   "group_id": 105792212,
+   "is_debuff": true,
+   "max_amount": 5,
+   "max_duration": 2000,
+   "notify_client": true,
+   "permission": true
+  },
+  "105792213": {
+   "_base_id": 1082201,
+   "_id": 105792213,
+   "attr": [
+    {
+     "id": 1012,
+     "value": -0.3
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "can_clear": true,
+   "group_id": 105792213,
+   "is_debuff": true,
+   "max_duration": 3000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    90064
+   ],
+   "sfx_scale": [
+    1.0
+   ]
+  },
+  "105792233": {
+   "_base_id": 1039402,
+   "_id": 105792233,
+   "attr": [
+    {
+     "id": 1012,
+     "value": 0.35
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "can_clear": false,
+   "group_id": 105792233,
+   "icon": [
+    60710
+   ],
+   "is_debuff": false,
+   "max_duration": 3000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    31057133
+   ],
+   "sfx_scale": [
+    1.0
+   ]
+  },
+  "105792234": {
+   "_base_id": 10601513,
+   "_id": 105792234,
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "shield",
+    "sfx"
+   ],
+   "can_clear": false,
+   "group_id": 105792234,
+   "is_debuff": false,
+   "max_duration": 3000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    31057124
+   ],
+   "sfx_scale": [
+    1.0
+   ],
+   "shield": {
+    "base": {
+     "lambda": "lambda level: 200"
+    },
+    "self_bonus": [
+     {
+      "power": {
+       "lambda": "lambda level: 0.5"
+      },
+      "source": 10
+     },
+     {
+      "power": {
+       "lambda": "lambda level: 20"
+      },
+      "source": 110
+     },
+     {
+      "power": {
+       "lambda": "lambda level: 0.1"
+      },
+      "source": 52
+     }
+    ],
+    "type": 1
+   }
+  },
+  "10579301": {
+   "_base_id": 10579201,
+   "_id": 10579301,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 2"
+     },
+     "is_show_text": false,
+     "type": 6
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10579301,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579302": {
+   "_base_id": 10579301,
+   "_id": 10579302,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 4"
+     },
+     "is_show_text": false,
+     "type": 6
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10579301,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579303": {
+   "_base_id": 10579301,
+   "_id": 10579303,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 6"
+     },
+     "is_show_text": false,
+     "type": 6
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10579301,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579304": {
+   "_base_id": 10579301,
+   "_id": 10579304,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 8"
+     },
+     "is_show_text": false,
+     "type": 6
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10579301,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579305": {
+   "_base_id": 10579301,
+   "_id": 10579305,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 10"
+     },
+     "is_show_text": false,
+     "type": 6
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10579301,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "10579306": {
+   "_base_id": 10579301,
+   "_id": 10579306,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 12"
+     },
+     "is_show_text": false,
+     "type": 6
+    }
+   ],
+   "force_reserve_on_died": true,
+   "group_id": 10579301,
+   "is_debuff": false,
+   "notify_client": true,
+   "permission": true
+  },
+  "105793321": {
+   "_base_id": 1069502,
+   "_id": 105793321,
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "sfx"
+   ],
+   "can_clear": false,
+   "group_id": 105713321,
+   "icon": [
+    60713
+   ],
+   "is_debuff": false,
+   "max_duration": 3000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    31057135
+   ],
+   "sfx_scale": [
+    1.0
+   ],
+   "shader_id": 31057132,
+   "status_show": true
+  },
+  "105793331": {
+   "_base_id": 105792234,
+   "_id": 105793331,
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "shield",
+    "sfx"
+   ],
+   "can_clear": false,
+   "group_id": 105713331,
+   "icon": [
+    60711
+   ],
+   "immune_effect": 21,
+   "is_debuff": false,
+   "max_duration": 3000,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    31057130
+   ],
+   "sfx_scale": [
+    1.0
+   ],
+   "shield": {
+    "base": {
+     "lambda": "lambda level: 230"
+    },
+    "self_bonus": [
+     {
+      "power": {
+       "lambda": "lambda level: 0.7"
+      },
+      "source": 10
+     },
+     {
+      "power": {
+       "lambda": "lambda level: 25"
+      },
+      "source": 110
+     },
+     {
+      "power": {
+       "lambda": "lambda level: 0.12"
+      },
+      "source": 52
+     }
+    ],
+    "type": 2
+   }
+  },
+  "10579501": {
+   "_base_id": 1002904,
+   "_id": 10579501,
+   "anim": [
+    {
+     "name": "magic5",
+     "status": "idle"
+    }
+   ],
+   "buff_code_name_list": [
+    "anim",
+    "sfx"
+   ],
+   "can_clear": false,
+   "forbid_icon": [
+    0,
+    5,
+    6
+   ],
+   "group_id": 10571501,
+   "immune_effect": 100,
+   "is_debuff": false,
+   "max_duration": 3500,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    31057131
+   ],
+   "sfx_scale": [
+    1.0
+   ]
+  },
+  "10579502": {
+   "_id": 10579502,
+   "force_reserve_on_died": true,
+   "group_id": 10571502,
+   "icon": [
+    60714
+   ],
+   "notify_client": true,
+   "permission": true
+  },
+  "10579503": {
+   "_base_id": 10579502,
+   "_id": 10579503,
+   "force_reserve_on_died": true,
+   "group_id": 10571503,
+   "icon": [
+    60714
+   ],
+   "max_duration": 240000,
+   "notify_client": true,
+   "permission": true
+  }
+ },
+ "derived": {
+  "charge": {},
+  "damage": {
+   "1057901": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "1057911": [
+    {
+     "base": {
+      "lambda": "lambda level: 90"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 40"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 80"
+     },
+     "type": 2
+    }
+   ],
+   "10579111": [
+    {
+     "base": {
+      "lambda": "lambda level: 210"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.9"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "10579112": [
+    {
+     "base": {
+      "lambda": "lambda level: 90"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.4"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "10579113": [
+    {
+     "base": {
+      "lambda": "lambda level: 150"
+     },
+     "can_crit": false,
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.7"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "1057912": [
+    {
+     "base": {
+      "lambda": "lambda level: 180"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 80"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "type": 2
+    }
+   ],
+   "10579123": [
+    {
+     "base": {
+      "lambda": "lambda level: 400"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 10
+      },
+      {
+       "power": {
+        "lambda": "lambda level: 70"
+       },
+       "source": 110
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "1057913": [
+    {
+     "base": {
+      "lambda": "lambda level: 270"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 120"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 240"
+     },
+     "type": 2
+    }
+   ],
+   "1057914": [
+    {
+     "base": {
+      "lambda": "lambda level: 360"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 320"
+     },
+     "type": 2
+    }
+   ],
+   "1057915": [
+    {
+     "base": {
+      "lambda": "lambda level: 450"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 400"
+     },
+     "type": 2
+    }
+   ],
+   "1057916": [
+    {
+     "base": {
+      "lambda": "lambda level: 540"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 240"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 480"
+     },
+     "type": 2
+    }
+   ],
+   "1057921": [
+    {
+     "base": {
+      "lambda": "lambda level: 10"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 40"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 45"
+     },
+     "type": 2
+    }
+   ],
+   "1057922": [
+    {
+     "base": {
+      "lambda": "lambda level: 40"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 80"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 90"
+     },
+     "type": 2
+    }
+   ],
+   "10579221": [
+    {
+     "base": {
+      "lambda": "lambda level: 170"
+     },
+     "can_crit": false,
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.65"
+       },
+       "source": 10
+      },
+      {
+       "power": {
+        "lambda": "lambda level: 0.05"
+       },
+       "source": 52
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "10579222": [
+    {
+     "base": {
+      "lambda": "lambda level: 60"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.45"
+       },
+       "source": 10
+      },
+      {
+       "power": {
+        "lambda": "lambda level: 0.03"
+       },
+       "source": 52
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "1057923": [
+    {
+     "base": {
+      "lambda": "lambda level: 70"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 120"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 135"
+     },
+     "type": 2
+    }
+   ],
+   "1057924": [
+    {
+     "base": {
+      "lambda": "lambda level: 100"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 180"
+     },
+     "type": 2
+    }
+   ],
+   "1057925": [
+    {
+     "base": {
+      "lambda": "lambda level: 130"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 225"
+     },
+     "type": 2
+    }
+   ],
+   "1057926": [
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 240"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 270"
+     },
+     "type": 2
+    }
+   ],
+   "1057931": [
+    {
+     "base": {
+      "lambda": "lambda level: 50"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 45"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 50"
+     },
+     "type": 2
+    }
+   ],
+   "1057932": [
+    {
+     "base": {
+      "lambda": "lambda level: 100"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 90"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 100"
+     },
+     "type": 2
+    }
+   ],
+   "1057933": [
+    {
+     "base": {
+      "lambda": "lambda level: 150"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 135"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 150"
+     },
+     "type": 2
+    }
+   ],
+   "10579331": [
+    {
+     "base": {
+      "lambda": "lambda level: 190"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.7"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "10579332": [
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.5"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "1057934": [
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 180"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "type": 2
+    }
+   ],
+   "1057935": [
+    {
+     "base": {
+      "lambda": "lambda level: 250"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 225"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 250"
+     },
+     "type": 2
+    }
+   ],
+   "1057936": [
+    {
+     "base": {
+      "lambda": "lambda level: 300"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 270"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 300"
+     },
+     "type": 2
+    }
+   ]
+  },
+  "force_move": {},
+  "knockup": {
+   "10579331": [
+    {
+     "can_cross_wall": false,
+     "direction": 4,
+     "distance": 0.0,
+     "height": 20.0,
+     "height_floating_rate": 0.8,
+     "height_time_rate": 1.0,
+     "is_play_anim": true,
+     "speed_rate": 1.0,
+     "target_face": 0,
+     "time": 700,
+     "time_stand": 100
+    }
+   ],
+   "10579332": [
+    {
+     "can_cross_wall": false,
+     "direction": 4,
+     "distance": 0.0,
+     "height": 20.0,
+     "height_floating_rate": 0.8,
+     "height_time_rate": 1.0,
+     "is_play_anim": true,
+     "speed_rate": 1.0,
+     "target_face": 0,
+     "time": 900,
+     "time_stand": 100
+    }
+   ]
+  },
+  "missile": {
+   "1057901": [
+    {
+     "distance": {
+      "lambda": "lambda distance: distance + 5.0"
+     },
+     "speed": 150.0,
+     "type": 3
+    }
+   ],
+   "10579111": [
+    {
+     "distance": {
+      "lambda": "lambda distance: 70.0"
+     },
+     "length": 17.5,
+     "speed": 80.0,
+     "type": 2,
+     "width": 35.0
+    }
+   ],
+   "10579113": [
+    {
+     "distance": {
+      "lambda": "lambda distance: distance"
+     },
+     "length": 5.0,
+     "speed": 300.0,
+     "speed_rate": 1.5,
+     "type": 6,
+     "width": 20.0
+    }
+   ],
+   "10579221": [
+    {
+     "distance": {
+      "lambda": "lambda distance: distance"
+     },
+     "speed": 150.0,
+     "speed_rate": 1.0,
+     "type": 5
+    }
+   ]
+  },
+  "shape": {
+   "10579111": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 70.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "type": 3
+    }
+   ],
+   "10579112": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 27.5"
+     },
+     "type": 1
+    }
+   ],
+   "10579123": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 15.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 5.0"
+     },
+     "type": 4
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 10000.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 9990.0"
+     },
+     "type": 4
+    }
+   ],
+   "10579222": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "10579331": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 25.0"
+     },
+     "type": 1
+    }
+   ],
+   "10579332": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 40.0"
+     },
+     "type": 1
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 40.0"
+     },
+     "type": 1
+    }
+   ]
+  },
+  "share_cd": {},
+  "switch_id": {}
+ },
+ "hero": {
+  "atk1": 1057901,
+  "atk_type": 1,
+  "attr": {
+   "atk_after": 21.0,
+   "atk_damage": 96.0,
+   "atk_speed": 0.625,
+   "atk_speed_pct": 0.6,
+   "health_regen": 21.0,
+   "mana_regen": 15.0,
+   "max_health": 2060.0,
+   "max_mana": 360.0,
+   "mgc_resist": 50.0,
+   "phy_armor": 73.0,
+   "scale": 1.0,
+   "speed": 35.0,
+   "turn_speed": 21.0
+  },
+  "id": 1057,
+  "infinite_buffs": [
+   100058
+  ],
+  "lv": {
+   "atk_damage": {
+    "lambda": "lambda level: 6 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "atk_speed_pct": {
+    "lambda": "lambda level: 0.003 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "health_regen": {
+    "lambda": "lambda level: 2.2 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "mana_regen": {
+    "lambda": "lambda level: 0.4 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "max_health": {
+    "lambda": "lambda level: 238 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "max_mana": {
+    "lambda": "lambda level: 40 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "mgc_resist": {
+    "lambda": "lambda level: 6 * (0.7025 + 0.0175 * (2 * level - 3))"
+   },
+   "phy_armor": {
+    "lambda": "lambda level: 13 * (0.7025 + 0.0175 * (2 * level - 3))"
+   }
+  },
+  "model_id": 1105701,
+  "model_radius": 5.5,
+  "radius": 2.0,
+  "res_type": 1,
+  "sight": 135.0,
+  "spl1": 1057911,
+  "spl2": 1057921,
+  "spl3": 1057931,
+  "splp": 1057951
+ },
+ "scripts": [
+  "common_ranged_atk",
+  "fenghuangnv_passive",
+  "fenghuangnv_quark_1",
+  "fenghuangnv_quark_2",
+  "fenghuangnv_quark_3",
+  "fenghuangnv_quark_build",
+  "fenghuangnv_spl_111",
+  "fenghuangnv_spl_112",
+  "fenghuangnv_spl_113",
+  "fenghuangnv_spl_123",
+  "fenghuangnv_spl_221",
+  "fenghuangnv_spl_222",
+  "fenghuangnv_spl_223",
+  "fenghuangnv_spl_331",
+  "fenghuangnv_spl_332",
+  "fenghuangnv_spl_333"
+ ],
+ "spells": {
+  "1057900": {
+   "_id": 1057900,
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_build",
+   "cooldown": 5000,
+   "icon": 61003,
+   "is_show_ui_rocker": false,
+   "parallel": true,
+   "permission": true,
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    1.0,
+    5.0,
+    13.0,
+    5.0,
+    3.0,
+    0.0
+   ]
+  },
+  "1057901": {
+   "_base_id": 104601,
+   "_id": 1057901,
+   "ai_distance": {
+    "lambda": "lambda distance: distance + 17.5"
+   },
+   "anim_name": "attack1",
+   "cast_priority": 0,
+   "cast_ring": [
+    {
+     "type": 1
+    }
+   ],
+   "code": "common_ranged_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 60.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 31057101
+    }
+   ],
+   "is_need_cast_ring": true,
+   "min_distance": 600.0,
+   "missile": [
+    {
+     "distance": {
+      "lambda": "lambda distance: distance + 5.0"
+     },
+     "speed": 150.0,
+     "type": 3
+    }
+   ],
+   "missile_sfx": [
+    {
+     "attach": "missile",
+     "id": 31057120
+    }
+   ],
+   "permission": true,
+   "random_anim": [
+    "attack2"
+   ],
+   "select": {
+    "faction": 1
+   },
+   "spell_type": 1,
+   "target_type": 2
+  },
+  "1057911": {
+   "_base_id": 1057916,
+   "_id": 1057911,
+   "buff_id": [
+    10579101
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_1",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 90"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 40"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 80"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60294,
+   "is_show_ui_rocker": false,
+   "need_lv": 1,
+   "next_learn_spell": 1057912,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "10579111": {
+   "_id": 10579111,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic1_1",
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 17.5"
+     },
+     "type": 1
+    }
+   ],
+   "code": "fenghuangnv_spl_111",
+   "cooldown": 6000,
+   "cost_type": 1,
+   "cost_value": 70.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 210"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.9"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "distance": 55.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 31057102,
+     "scale": 1.0
+    }
+   ],
+   "icon": 60298,
+   "is_need_cast_ring": true,
+   "is_special_choose": true,
+   "loc_sfx": [
+    {
+     "attach2": "base",
+     "id": 31057110,
+     "scale": 1.0
+    },
+    {
+     "attach2": "base",
+     "id": 31057111,
+     "scale": 1.0
+    }
+   ],
+   "missile": [
+    {
+     "distance": {
+      "lambda": "lambda distance: 70.0"
+     },
+     "length": 17.5,
+     "speed": 80.0,
+     "type": 2,
+     "width": 35.0
+    }
+   ],
+   "missile_sfx": [
+    {
+     "attach": "missile",
+     "id": 31057121,
+     "scale": 1.1
+    }
+   ],
+   "name": "111",
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 70.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 35.0"
+     },
+     "type": 3
+    }
+   ],
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 4,
+   "user_defined": [
+    1.0,
+    0.3,
+    500.0
+   ]
+  },
+  "10579112": {
+   "_id": 10579112,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic1_2",
+   "buff_id": [
+    105791121
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 27.5"
+     },
+     "type": 1
+    }
+   ],
+   "code": "fenghuangnv_spl_112",
+   "cooldown": 12000,
+   "cost_type": 1,
+   "cost_value": 80.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 90"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.4"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "distance": 80.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 31057103,
+     "scale": 1.0
+    }
+   ],
+   "icon": 60299,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach2": "base",
+     "id": 31057112,
+     "scale": 0.7857
+    }
+   ],
+   "name": "112",
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 27.5"
+     },
+     "type": 1
+    }
+   ],
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 4,
+   "user_defined": [
+    1.0,
+    3.0
+   ]
+  },
+  "10579113": {
+   "_id": 10579113,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic1_3",
+   "buff_id": [
+    105791131
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "data2": 200.0,
+     "type": 3
+    }
+   ],
+   "code": "fenghuangnv_spl_113",
+   "cooldown": 10000,
+   "cost_type": 1,
+   "cost_value": 55.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 150"
+     },
+     "can_crit": false,
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.7"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "distance": 120.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 31057104,
+     "scale": 1.0
+    }
+   ],
+   "icon": 60300,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach2": "base",
+     "id": 31057113,
+     "scale": 1.0
+    }
+   ],
+   "missile": [
+    {
+     "distance": {
+      "lambda": "lambda distance: distance"
+     },
+     "length": 5.0,
+     "speed": 300.0,
+     "speed_rate": 1.5,
+     "type": 6,
+     "width": 20.0
+    }
+   ],
+   "missile_sfx": [
+    {
+     "attach": "missile",
+     "id": 31057122,
+     "scale": 1.0
+    }
+   ],
+   "name": "113",
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 3,
+   "user_defined": [
+    0.45
+   ]
+  },
+  "1057912": {
+   "_base_id": 1057916,
+   "_id": 1057912,
+   "buff_id": [
+    10579102
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_1",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 180"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 80"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60294,
+   "is_show_ui_rocker": false,
+   "need_lv": 3,
+   "next_learn_spell": 1057913,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "10579123": {
+   "_id": 10579123,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic4_2",
+   "buff_id": [
+    105791231
+   ],
+   "code": "fenghuangnv_spl_123",
+   "cooldown": 100000,
+   "cost_type": 1,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 400"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1.4"
+       },
+       "source": 10
+      },
+      {
+       "power": {
+        "lambda": "lambda level: 70"
+       },
+       "source": 110
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "distance": 10000.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 31057109,
+     "scale": 1.0
+    }
+   ],
+   "icon": 60297,
+   "is_need_cast_ring": false,
+   "loc_sfx": [
+    {
+     "attach2": "base",
+     "id": 31057119,
+     "scale": 1.0,
+     "visible_in_fow": true
+    },
+    {
+     "attach2": "base",
+     "id": 31057136,
+     "scale": 1.0,
+     "visible_in_fow": true
+    }
+   ],
+   "name": "123",
+   "permission": true,
+   "random_anim": [
+    "magic4_1"
+   ],
+   "select": {
+    "enable_type": [
+     1
+    ],
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 15.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 5.0"
+     },
+     "type": 4
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 10000.0"
+     },
+     "data2": {
+      "lambda": "lambda distance: 9990.0"
+     },
+     "type": 4
+    }
+   ],
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    2000.0,
+    0.2,
+    600.0,
+    0.5,
+    1.0,
+    0.2
+   ]
+  },
+  "1057913": {
+   "_base_id": 1057916,
+   "_id": 1057913,
+   "buff_id": [
+    10579103
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_1",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 270"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 120"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 240"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60294,
+   "is_show_ui_rocker": false,
+   "need_lv": 5,
+   "next_learn_spell": 1057914,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "1057914": {
+   "_base_id": 1057916,
+   "_id": 1057914,
+   "buff_id": [
+    10579104
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_1",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 360"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 320"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60294,
+   "is_show_ui_rocker": false,
+   "need_lv": 7,
+   "next_learn_spell": 1057915,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "1057915": {
+   "_base_id": 1057916,
+   "_id": 1057915,
+   "buff_id": [
+    10579105
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_1",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 450"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 400"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60294,
+   "is_show_ui_rocker": false,
+   "need_lv": 9,
+   "next_learn_spell": 1057916,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "1057916": {
+   "_id": 1057916,
+   "buff_id": [
+    10579106
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_1",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 540"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 240"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 480"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60294,
+   "is_show_ui_rocker": false,
+   "need_lv": 11,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "1057921": {
+   "_base_id": 1057926,
+   "_id": 1057921,
+   "buff_id": [
+    10579201
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_2",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 10"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 40"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 45"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60295,
+   "is_show_ui_rocker": false,
+   "need_lv": 1,
+   "next_learn_spell": 1057922,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "1057922": {
+   "_base_id": 1057926,
+   "_id": 1057922,
+   "buff_id": [
+    10579202
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_2",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 40"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 80"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 90"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60295,
+   "is_show_ui_rocker": false,
+   "need_lv": 3,
+   "next_learn_spell": 1057923,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "10579221": {
+   "_id": 10579221,
+   "ai_distance": {
+    "lambda": "lambda distance: 77.5"
+   },
+   "anim_name": "magic2_1",
+   "buff_id": [
+    105792212,
+    105792213
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "code": "fenghuangnv_spl_221",
+   "cooldown": 3000,
+   "cost_type": 1,
+   "cost_value": 35.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 170"
+     },
+     "can_crit": false,
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.65"
+       },
+       "source": 10
+      },
+      {
+       "power": {
+        "lambda": "lambda level: 0.05"
+       },
+       "source": 52
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "distance": 60.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 31057106,
+     "scale": 1.0
+    }
+   ],
+   "icon": 60302,
+   "is_need_cast_ring": true,
+   "missile": [
+    {
+     "distance": {
+      "lambda": "lambda distance: distance"
+     },
+     "speed": 150.0,
+     "speed_rate": 1.0,
+     "type": 5
+    }
+   ],
+   "missile_sfx": [
+    {
+     "attach": "missile",
+     "id": 31057123,
+     "scale": 1.0
+    }
+   ],
+   "name": "221",
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 2,
+   "user_defined": [
+    0.06
+   ]
+  },
+  "10579222": {
+   "_id": 10579222,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic2_2",
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "casting_can_move": 2,
+   "casting_can_turn": true,
+   "code": "fenghuangnv_spl_222",
+   "cooldown": 8000,
+   "cost_type": 1,
+   "cost_value": 50.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 60"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.45"
+       },
+       "source": 10
+      },
+      {
+       "power": {
+        "lambda": "lambda level: 0.03"
+       },
+       "source": 52
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "distance": 40.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 31057105,
+     "scale": 1.0
+    }
+   ],
+   "icon": 60301,
+   "is_need_cast_ring": true,
+   "loc_sfx": [
+    {
+     "attach2": "chest",
+     "bind_type": 1,
+     "id": 31057114,
+     "scale": 1.0
+    }
+   ],
+   "name": "222",
+   "parallel": true,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    4.0,
+    0.5
+   ]
+  },
+  "10579223": {
+   "_id": 10579223,
+   "anim_name": "magic2_3",
+   "buff_id": [
+    105792233,
+    105792234
+   ],
+   "casting_can_move": 2,
+   "casting_can_turn": true,
+   "code": "fenghuangnv_spl_223",
+   "cooldown": 9000,
+   "cost_type": 1,
+   "cost_value": 45.0,
+   "icon": 60303,
+   "is_need_cast_ring": false,
+   "name": "223",
+   "parallel": true,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "spell_category": [
+    8
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    30.0
+   ]
+  },
+  "1057923": {
+   "_base_id": 1057926,
+   "_id": 1057923,
+   "buff_id": [
+    10579203
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_2",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 70"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 120"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 135"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60295,
+   "is_show_ui_rocker": false,
+   "need_lv": 5,
+   "next_learn_spell": 1057924,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "1057924": {
+   "_base_id": 1057926,
+   "_id": 1057924,
+   "buff_id": [
+    10579204
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_2",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 100"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 180"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60295,
+   "is_show_ui_rocker": false,
+   "need_lv": 7,
+   "next_learn_spell": 1057925,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "1057925": {
+   "_base_id": 1057926,
+   "_id": 1057925,
+   "buff_id": [
+    10579205
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_2",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 130"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 225"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60295,
+   "is_show_ui_rocker": false,
+   "need_lv": 9,
+   "next_learn_spell": 1057926,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "1057926": {
+   "_base_id": 1057916,
+   "_id": 1057926,
+   "buff_id": [
+    10579206
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_2",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 240"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 270"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60295,
+   "is_show_ui_rocker": false,
+   "need_lv": 11,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1
+  },
+  "1057931": {
+   "_base_id": 1057936,
+   "_id": 1057931,
+   "buff_id": [
+    10579301
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_3",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 50"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 45"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 50"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60296,
+   "is_show_ui_rocker": false,
+   "need_lv": 1,
+   "next_learn_spell": 1057932,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "1057932": {
+   "_base_id": 1057936,
+   "_id": 1057932,
+   "buff_id": [
+    10579302
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_3",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 100"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 90"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 100"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60296,
+   "is_show_ui_rocker": false,
+   "need_lv": 3,
+   "next_learn_spell": 1057933,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "1057933": {
+   "_base_id": 1057936,
+   "_id": 1057933,
+   "buff_id": [
+    10579303
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_3",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 150"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 135"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 150"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60296,
+   "is_show_ui_rocker": false,
+   "need_lv": 5,
+   "next_learn_spell": 1057934,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "10579331": {
+   "_id": 10579331,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic3_1",
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 25.0"
+     },
+     "type": 1
+    }
+   ],
+   "code": "fenghuangnv_spl_331",
+   "cooldown": 9000,
+   "cost_type": 1,
+   "cost_value": 65.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 190"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.7"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "distance": 80.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 31057107,
+     "scale": 1.0
+    }
+   ],
+   "icon": 60305,
+   "is_need_cast_ring": true,
+   "knockup": [
+    {
+     "can_cross_wall": false,
+     "direction": 4,
+     "distance": 0.0,
+     "height": 20.0,
+     "height_floating_rate": 0.8,
+     "height_time_rate": 1.0,
+     "is_play_anim": true,
+     "speed_rate": 1.0,
+     "target_face": 0,
+     "time": 700,
+     "time_stand": 100
+    }
+   ],
+   "loc_sfx": [
+    {
+     "attach2": "base",
+     "id": 31057115,
+     "scale": 0.5
+    },
+    {
+     "attach2": "base",
+     "id": 31057116,
+     "scale": 0.5
+    }
+   ],
+   "name": "331",
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 25.0"
+     },
+     "type": 1
+    }
+   ],
+   "spell_category": [
+    3
+   ],
+   "spell_type": 2,
+   "target_type": 4,
+   "user_defined": [
+    0.8,
+    0.8
+   ]
+  },
+  "10579332": {
+   "_id": 10579332,
+   "ai_distance": {
+    "lambda": "lambda distance: distance"
+   },
+   "anim_name": "magic3_2",
+   "buff_id": [
+    105793321
+   ],
+   "cast_ring": [
+    {
+     "data1": {
+      "lambda": "lambda distance: distance"
+     },
+     "type": 1
+    }
+   ],
+   "code": "fenghuangnv_spl_332",
+   "cooldown": 25000,
+   "cost_type": 1,
+   "cost_value": 65.0,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "can_crit": false,
+     "is_aoe": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.5"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "distance": 40.0,
+   "hit_sfx": [
+    {
+     "attach": "chest",
+     "id": 31057108,
+     "scale": 1.0
+    }
+   ],
+   "icon": 60306,
+   "is_need_cast_ring": true,
+   "knockup": [
+    {
+     "can_cross_wall": false,
+     "direction": 4,
+     "distance": 0.0,
+     "height": 20.0,
+     "height_floating_rate": 0.8,
+     "height_time_rate": 1.0,
+     "is_play_anim": true,
+     "speed_rate": 1.0,
+     "target_face": 0,
+     "time": 900,
+     "time_stand": 100
+    }
+   ],
+   "loc_sfx": [
+    {
+     "attach2": "chest",
+     "bind_type": 1,
+     "id": 31057117,
+     "scale": 1.0
+    },
+    {
+     "attach2": "base",
+     "bind_type": 1,
+     "id": 31057118,
+     "scale": 1.0
+    },
+    {
+     "attach2": "base",
+     "bind_type": 1,
+     "id": 31057134,
+     "scale": 1.0
+    },
+    {
+     "attach2": "base",
+     "bind_type": 1,
+     "id": 31057137,
+     "scale": 1.0
+    }
+   ],
+   "name": "332",
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "shape": [
+    {
+     "data1": {
+      "lambda": "lambda distance: 40.0"
+     },
+     "type": 1
+    },
+    {
+     "data1": {
+      "lambda": "lambda distance: 40.0"
+     },
+     "type": 1
+    }
+   ],
+   "spell_category": [
+    3
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    3.0
+   ]
+  },
+  "10579333": {
+   "_base_id": 10579223,
+   "_id": 10579333,
+   "anim_name": "magic3_3",
+   "buff_id": [
+    105793331
+   ],
+   "casting_can_move": 2,
+   "casting_can_turn": true,
+   "code": "fenghuangnv_spl_333",
+   "cooldown": 10000,
+   "cost_type": 1,
+   "cost_value": 60.0,
+   "icon": 60304,
+   "is_need_cast_ring": false,
+   "name": "333",
+   "parallel": true,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "spell_category": [
+    8
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    35.0
+   ]
+  },
+  "1057934": {
+   "_base_id": 1057936,
+   "_id": 1057934,
+   "buff_id": [
+    10579304
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_3",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 180"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 200"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60296,
+   "is_show_ui_rocker": false,
+   "need_lv": 7,
+   "next_learn_spell": 1057935,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "1057935": {
+   "_base_id": 1057936,
+   "_id": 1057935,
+   "buff_id": [
+    10579305
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_3",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 250"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 225"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 250"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60296,
+   "is_show_ui_rocker": false,
+   "need_lv": 9,
+   "next_learn_spell": 1057936,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "1057936": {
+   "_base_id": 1057916,
+   "_id": 1057936,
+   "buff_id": [
+    10579306
+   ],
+   "cannot_forbid": true,
+   "casting_can_move": 1,
+   "code": "fenghuangnv_quark_3",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 300"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 270"
+     },
+     "type": 2
+    },
+    {
+     "base": {
+      "lambda": "lambda level: 300"
+     },
+     "type": 2
+    }
+   ],
+   "icon": 60296,
+   "is_show_ui_rocker": false,
+   "need_lv": 11,
+   "parallel": true,
+   "permission": true,
+   "spell_category": [
+    2
+   ],
+   "spell_type": 2,
+   "target_type": 1,
+   "user_defined": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "1057951": {
+   "_id": 1057951,
+   "active": false,
+   "anim_name": "magic5",
+   "buff_id": [
+    10579501,
+    10579502,
+    10579503
+   ],
+   "code": "fenghuangnv_passive",
+   "cooldown": 240000,
+   "icon": 61002,
+   "permission": true,
+   "select": {
+    "faction": 1,
+    "unable_type": [
+     6
+    ]
+   },
+   "spell_category": [
+    9
+   ],
+   "spell_type": 2,
+   "user_defined": [
+    0.7,
+    0.0,
+    1.0
+   ]
+  }
+ }
+}

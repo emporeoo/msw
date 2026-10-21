@@ -1,0 +1,547 @@
+{
+  "rows": [
+    {
+      "matrix_id": "force_move-LEAP",
+      "oracle_cases": [
+        "LEAP-clear",
+        "LEAP-wall",
+        "terrain-A-LEAP-60",
+        "terrain-A-LEAP-100",
+        "terrain-B-LEAP-60",
+        "terrain-B-LEAP-100"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Penetrate branch only. 84/170 rows are non-penetrate (_CalcNoPenetrateFMPos), including 1001 spl2 with target_pos_offset 150; unmeasured."
+    },
+    {
+      "matrix_id": "force_move-LEAP1",
+      "oracle_cases": [
+        "LEAP1-clear",
+        "LEAP1-wall",
+        "terrain-A-LEAP1-60",
+        "terrain-A-LEAP1-100",
+        "terrain-B-LEAP1-60",
+        "terrain-B-LEAP1-100"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Penetrate branch only. 58/764 rows are non-penetrate; unmeasured."
+    },
+    {
+      "matrix_id": "force_move-TELR",
+      "oracle_cases": [
+        "TELR-clear",
+        "TELR-wall",
+        "terrain-A-TELR-60",
+        "terrain-A-TELR-100",
+        "terrain-B-TELR-60",
+        "terrain-B-TELR-100"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Penetrate branch only. 3/23 rows are non-penetrate; unmeasured."
+    },
+    {
+      "matrix_id": "force_move-default",
+      "oracle_cases": [],
+      "status": "SOURCE BINDING OPEN",
+      "caveat": null
+    },
+    {
+      "matrix_id": "knockup-knockback",
+      "oracle_cases": [
+        "knockback-clear",
+        "knockback-wall"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Authored expression and RayCastByPos landing only. 7 rows (hero 1086) use TranslateByTrack; unmeasured."
+    },
+    {
+      "matrix_id": "knockup-knockup",
+      "oracle_cases": [
+        "knockup-clear",
+        "knockup-wall"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Authored parabola only. 11 rows (heroes 1003, 1006) use TranslateByTrack; unmeasured."
+    },
+    {
+      "matrix_id": "missile-1",
+      "oracle_cases": [
+        "bullet-1-clear",
+        "bullet-1-unit",
+        "bullet-1-building",
+        "bullet-1-terrain"
+      ],
+      "status": "NATIVE NUMERIC VARIANT MEASURED; SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "missile-15",
+      "oracle_cases": [
+        "bullet-15-clear",
+        "bullet-15-unit",
+        "bullet-15-building",
+        "bullet-15-terrain"
+      ],
+      "status": "NATIVE NUMERIC VARIANT MEASURED; SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "missile-2",
+      "oracle_cases": [
+        "bullet-2-clear",
+        "bullet-2-unit",
+        "bullet-2-building",
+        "bullet-2-terrain"
+      ],
+      "status": "NATIVE NUMERIC VARIANT MEASURED; SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "missile-3",
+      "oracle_cases": [
+        "bullet-3-clear",
+        "bullet-3-unit",
+        "bullet-3-building",
+        "bullet-3-terrain"
+      ],
+      "status": "NATIVE NUMERIC VARIANT MEASURED; SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "missile-4",
+      "oracle_cases": [
+        "bullet-4-clear",
+        "bullet-4-unit",
+        "bullet-4-building",
+        "bullet-4-terrain"
+      ],
+      "status": "NATIVE NUMERIC VARIANT MEASURED; SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "missile-5",
+      "oracle_cases": [
+        "bullet-5-clear",
+        "bullet-5-unit",
+        "bullet-5-building",
+        "bullet-5-terrain"
+      ],
+      "status": "NATIVE NUMERIC VARIANT MEASURED; SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "missile-6",
+      "oracle_cases": [
+        "bullet-6-clear",
+        "bullet-6-unit",
+        "bullet-6-building",
+        "bullet-6-terrain"
+      ],
+      "status": "NATIVE NUMERIC VARIANT MEASURED; SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "missile-7",
+      "oracle_cases": [
+        "bullet-7-clear",
+        "bullet-7-unit",
+        "bullet-7-building",
+        "bullet-7-terrain"
+      ],
+      "status": "NATIVE NUMERIC VARIANT MEASURED; SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "missile-8",
+      "oracle_cases": [
+        "bullet-8-clear",
+        "bullet-8-unit",
+        "bullet-8-building",
+        "bullet-8-terrain"
+      ],
+      "status": "NATIVE NUMERIC VARIANT MEASURED; SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "missile-9",
+      "oracle_cases": [
+        "bullet-9-clear",
+        "bullet-9-unit",
+        "bullet-9-building",
+        "bullet-9-terrain"
+      ],
+      "status": "NATIVE NUMERIC VARIANT MEASURED; SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "missile-default",
+      "oracle_cases": [],
+      "status": "SOURCE BINDING OPEN",
+      "caveat": "Missile data type grouped for inventory only; native AddBullet type comes from Action_* and its overrides. Equal enum integers do not establish a binding."
+    },
+    {
+      "matrix_id": "shape-1",
+      "oracle_cases": [
+        "shape-1-data1-min",
+        "shape-1-data1-max",
+        "shape-1-data2-min",
+        "shape-1-data2-max"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Orientation-invariant. Review candidate with static buildings reproduces on-grid membership and distance order; tie order open."
+    },
+    {
+      "matrix_id": "shape-2",
+      "oracle_cases": [
+        "shape-2-data1-min",
+        "shape-2-data1-max",
+        "shape-2-data2-min",
+        "shape-2-data2-max"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Orientation 0 only; arbitrary pos_o unmeasured. Tie order open."
+    },
+    {
+      "matrix_id": "shape-3",
+      "oracle_cases": [
+        "shape-3-data1-min",
+        "shape-3-data1-max",
+        "shape-3-data2-min",
+        "shape-3-data2-max"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Orientation 0 only; arbitrary -u_dir.y rotation and its sign convention unmeasured. Tie order open."
+    },
+    {
+      "matrix_id": "shape-4",
+      "oracle_cases": [
+        "shape-4-data1-min",
+        "shape-4-data1-max"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Orientation-invariant. Tie order open."
+    },
+    {
+      "matrix_id": "shape-default",
+      "oracle_cases": [
+        "shape-default-data1-min"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Orientation-invariant. Tie order open."
+    },
+    {
+      "matrix_id": "C-GUIDED-target-static",
+      "oracle_cases": [
+        "bullet-1-clear",
+        "bullet-1-unit",
+        "bullet-1-building",
+        "bullet-1-terrain"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-GUIDED-target-moving",
+      "oracle_cases": [
+        "guided-moving",
+        "guided-removed"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-GUIDED-target-removed",
+      "oracle_cases": [
+        "guided-moving",
+        "guided-removed"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-CRASH-unit",
+      "oracle_cases": [
+        "bullet-2-clear",
+        "bullet-2-unit",
+        "bullet-2-building",
+        "bullet-2-terrain",
+        "bullet-8-clear",
+        "bullet-8-unit",
+        "bullet-8-building",
+        "bullet-8-terrain",
+        "bullet-3-clear",
+        "bullet-3-unit",
+        "bullet-3-building",
+        "bullet-3-terrain",
+        "bullet-6-clear",
+        "bullet-6-unit",
+        "bullet-6-building",
+        "bullet-6-terrain",
+        "bullet-5-clear",
+        "bullet-5-unit",
+        "bullet-5-building",
+        "bullet-5-terrain",
+        "bullet-4-clear",
+        "bullet-4-unit",
+        "bullet-4-building",
+        "bullet-4-terrain",
+        "bullet-9-clear",
+        "bullet-9-unit",
+        "bullet-9-building",
+        "bullet-9-terrain",
+        "bullet-1-clear",
+        "bullet-1-unit",
+        "bullet-1-building",
+        "bullet-1-terrain",
+        "bullet-15-clear",
+        "bullet-15-unit",
+        "bullet-15-building",
+        "bullet-15-terrain",
+        "bullet-7-clear",
+        "bullet-7-unit",
+        "bullet-7-building",
+        "bullet-7-terrain",
+        "bullet-13-clear",
+        "bullet-13-unit",
+        "bullet-13-building",
+        "bullet-13-terrain",
+        "bullet-14-clear",
+        "bullet-14-unit",
+        "bullet-14-building",
+        "bullet-14-terrain"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Axis-aligned flight only; collision footprint orientation undetermined."
+    },
+    {
+      "matrix_id": "C-CRASH-wall",
+      "oracle_cases": [
+        "bullet-2-clear",
+        "bullet-2-unit",
+        "bullet-2-building",
+        "bullet-2-terrain",
+        "bullet-8-clear",
+        "bullet-8-unit",
+        "bullet-8-building",
+        "bullet-8-terrain",
+        "bullet-3-clear",
+        "bullet-3-unit",
+        "bullet-3-building",
+        "bullet-3-terrain",
+        "bullet-6-clear",
+        "bullet-6-unit",
+        "bullet-6-building",
+        "bullet-6-terrain",
+        "bullet-5-clear",
+        "bullet-5-unit",
+        "bullet-5-building",
+        "bullet-5-terrain",
+        "bullet-4-clear",
+        "bullet-4-unit",
+        "bullet-4-building",
+        "bullet-4-terrain",
+        "bullet-9-clear",
+        "bullet-9-unit",
+        "bullet-9-building",
+        "bullet-9-terrain",
+        "bullet-1-clear",
+        "bullet-1-unit",
+        "bullet-1-building",
+        "bullet-1-terrain",
+        "bullet-15-clear",
+        "bullet-15-unit",
+        "bullet-15-building",
+        "bullet-15-terrain",
+        "bullet-7-clear",
+        "bullet-7-unit",
+        "bullet-7-building",
+        "bullet-7-terrain",
+        "bullet-13-clear",
+        "bullet-13-unit",
+        "bullet-13-building",
+        "bullet-13-terrain",
+        "bullet-14-clear",
+        "bullet-14-unit",
+        "bullet-14-building",
+        "bullet-14-terrain"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Primary-fixture wall is a passable class-12 building (diagnostic). Terrain bullet cases have no reference model (GM candidate)."
+    },
+    {
+      "matrix_id": "C-CRASH-grazing",
+      "oracle_cases": [
+        "grazing-2--9p501",
+        "grazing-2--9p5",
+        "grazing-2--9p499",
+        "grazing-2-9p499",
+        "grazing-2-9p5",
+        "grazing-2-9p501",
+        "grazing-4--9p501",
+        "grazing-4--9p5",
+        "grazing-4--9p499",
+        "grazing-4-9p499",
+        "grazing-4-9p5",
+        "grazing-4-9p501"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Axis-aligned flight, check_width 4 plus radius 5.5 only."
+    },
+    {
+      "matrix_id": "C-TELEPORT-clear",
+      "oracle_cases": [
+        "teleport-clear",
+        "teleport-wall"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-TELEPORT-blocked",
+      "oracle_cases": [
+        "teleport-clear",
+        "teleport-wall"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-TELEPORT-nearest2",
+      "oracle_cases": [
+        "teleport-clear",
+        "teleport-wall"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-TRIGGER-enter",
+      "oracle_cases": [
+        "trigger-circle",
+        "trigger-polygon",
+        "trigger-unit"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Unit-trigger effective radius 10+5.5: owner and entering unit both have model radius 5.5, so which radius applies is undetermined."
+    },
+    {
+      "matrix_id": "C-TRIGGER-leave",
+      "oracle_cases": [
+        "trigger-circle",
+        "trigger-polygon",
+        "trigger-unit"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-SIGHT-invisible",
+      "oracle_cases": [
+        "sight-invisible",
+        "sight-true",
+        "sight-share",
+        "sight-spot"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-SIGHT-true-sight",
+      "oracle_cases": [
+        "sight-invisible",
+        "sight-true",
+        "sight-share",
+        "sight-spot"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-SIGHT-share",
+      "oracle_cases": [
+        "sight-invisible",
+        "sight-true",
+        "sight-share",
+        "sight-spot"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-SIGHT-spot",
+      "oracle_cases": [
+        "sight-invisible",
+        "sight-true",
+        "sight-share",
+        "sight-spot"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-PATH-position",
+      "oracle_cases": [
+        "path-position",
+        "path-unit",
+        "path-wall",
+        "path-crowding"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-PATH-unit",
+      "oracle_cases": [
+        "path-position",
+        "path-unit",
+        "path-wall",
+        "path-crowding"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-PATH-wall",
+      "oracle_cases": [
+        "path-position",
+        "path-unit",
+        "path-wall",
+        "path-crowding"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": "Primary-fixture wall is passable class-12; terrain routes are GM candidates (A* residual up to 5.75)."
+    },
+    {
+      "matrix_id": "C-PATH-crowding",
+      "oracle_cases": [
+        "path-position",
+        "path-unit",
+        "path-wall",
+        "path-crowding"
+      ],
+      "status": "NOT MEASURED (fixture defect)",
+      "caveat": "FIXTURE DEFECT: crowd units have SetNoObstacle(True); identical to C-PATH-position. Crowding unmeasured."
+    },
+    {
+      "matrix_id": "C-FLY-ground-wall",
+      "oracle_cases": [
+        "fly-ground",
+        "fly-flying"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    },
+    {
+      "matrix_id": "C-FLY-flying-wall",
+      "oracle_cases": [
+        "fly-ground",
+        "fly-flying"
+      ],
+      "status": "MEASURED WITH STATED LIMITS",
+      "caveat": null
+    }
+  ],
+  "matrix_rows": 43,
+  "oracle_cases": 149,
+  "full_roster_acceptance": false
+}

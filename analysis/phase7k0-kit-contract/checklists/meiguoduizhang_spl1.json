@@ -1,0 +1,378 @@
+{
+ "action_call_count": 18,
+ "action_calls": [
+  {
+   "args": [
+    "spell"
+   ],
+   "keywords": {},
+   "line": 20,
+   "name": "action_env.Action_PlayMainAnimation"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "0",
+    "0",
+    "True"
+   ],
+   "keywords": {
+    "extra_user_data": "extra_user_data"
+   },
+   "line": 29,
+   "name": "action_env.Action_CreateCrashUnitBullet"
+  },
+  {
+   "args": [
+    "spell.proto['damage'][spell.custom.damage_index]",
+    "0",
+    "caster",
+    "spell",
+    "(hit_target,)"
+   ],
+   "keywords": {},
+   "line": 48,
+   "name": "action_env.Action_DealDamage"
+  },
+  {
+   "args": [
+    "hit_target",
+    "spell",
+    "spell.custom.buff_index"
+   ],
+   "keywords": {},
+   "line": 49,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "bullet.guid"
+   ],
+   "keywords": {},
+   "line": 52,
+   "name": "action_env.Action_DestroyBullet"
+  },
+  {
+   "args": [
+    "spell",
+    "spell.proto['shape'][shape_index]",
+    "caster",
+    "select_proto",
+    "spell.spell_type",
+    "position"
+   ],
+   "keywords": {
+    "ignore_list": "ignore_list"
+   },
+   "line": 77,
+   "name": "action_env.Action_SelectTarget"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "0",
+    "spell.custom.sfx_index",
+    "target"
+   ],
+   "keywords": {
+    "extra_user_data": "extra_user_data",
+    "source_pos": "position"
+   },
+   "line": 92,
+   "name": "action_env.Action_CreateSmartGuidedBullet"
+  },
+  {
+   "args": [
+    "bullet.guid"
+   ],
+   "keywords": {},
+   "line": 126,
+   "name": "action_env.Action_DestroyBullet"
+  },
+  {
+   "args": [
+    "spell",
+    "1",
+    "caster",
+    "bullet.GetBulletPos()"
+   ],
+   "keywords": {},
+   "line": 146,
+   "name": "action_env.Action_CreateHitSfxBySpell"
+  },
+  {
+   "args": [
+    "bullet.guid"
+   ],
+   "keywords": {},
+   "line": 149,
+   "name": "action_env.Action_DestroyBullet"
+  },
+  {
+   "args": [
+    "bullet.guid"
+   ],
+   "keywords": {},
+   "line": 160,
+   "name": "action_env.Action_DestroyBullet"
+  },
+  {
+   "args": [
+    "bullet.guid"
+   ],
+   "keywords": {},
+   "line": 166,
+   "name": "action_env.Action_DestroyBullet"
+  },
+  {
+   "args": [
+    "spell.proto['damage'][spell.custom.damage_index]",
+    "0",
+    "caster",
+    "spell",
+    "(target,)"
+   ],
+   "keywords": {},
+   "line": 172,
+   "name": "action_env.Action_DealDamage"
+  },
+  {
+   "args": [
+    "target",
+    "spell",
+    "spell.custom.buff_index"
+   ],
+   "keywords": {},
+   "line": 173,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "0",
+    "INDEX_EXTRA_BULLET_SFX",
+    "False"
+   ],
+   "keywords": {
+    "source_pos": "position",
+    "target_pos": "target_pos"
+   },
+   "line": 194,
+   "name": "action_env.Action_CreateCrashUnitBullet"
+  },
+  {
+   "args": [
+    "spell",
+    "1",
+    "position",
+    "caster",
+    "direction",
+    "spell.proto['user_defined'][INDEX_BULLET_ACC]",
+    "spell.proto['missile'][0]['speed']",
+    "0",
+    "INDEX_BACK_BULLET_SFX"
+   ],
+   "keywords": {},
+   "line": 215,
+   "name": "action_env.Action_CreatePhyAccBulletBySourcePos"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "1",
+    "INDEX_BACK_BULLET_SFX",
+    "caster"
+   ],
+   "keywords": {
+    "source_pos": "position"
+   },
+   "line": 217,
+   "name": "action_env.Action_CreateSmartGuidedBullet"
+  },
+  {
+   "args": [
+    "bullet.guid"
+   ],
+   "keywords": {},
+   "line": 229,
+   "name": "action_env.Action_DestroyBullet"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [
+  {
+   "line": 18,
+   "object": "spell"
+  },
+  {
+   "line": 19,
+   "object": "spell"
+  },
+  {
+   "line": 133,
+   "object": "spell"
+  },
+  {
+   "line": 134,
+   "object": "spell"
+  },
+  {
+   "line": 49,
+   "object": "spell"
+  },
+  {
+   "line": 59,
+   "object": "spell"
+  },
+  {
+   "line": 60,
+   "object": "spell"
+  },
+  {
+   "line": 61,
+   "object": "spell"
+  },
+  {
+   "line": 63,
+   "object": "spell"
+  },
+  {
+   "line": 64,
+   "object": "spell"
+  },
+  {
+   "line": 65,
+   "object": "spell"
+  },
+  {
+   "line": 92,
+   "object": "spell"
+  },
+  {
+   "line": 108,
+   "object": "spell"
+  },
+  {
+   "line": 113,
+   "object": "spell"
+  },
+  {
+   "line": 173,
+   "object": "spell"
+  },
+  {
+   "line": 48,
+   "object": "spell"
+  },
+  {
+   "line": 172,
+   "object": "spell"
+  }
+ ],
+ "custom_keys": [
+  {
+   "key": "bullet.guid",
+   "line": 108
+  },
+  {
+   "key": "bullet.guid",
+   "line": 113
+  }
+ ],
+ "functions": [
+  {
+   "line": 17,
+   "name": "SpellStart"
+  },
+  {
+   "line": 24,
+   "name": "SpellLaunchMissile"
+  },
+  {
+   "line": 44,
+   "name": "_OnGoBulletCrashCb"
+  },
+  {
+   "line": 56,
+   "name": "_InitArgsByBulletDistance"
+  },
+  {
+   "line": 69,
+   "name": "_TryCreateNextGoBullet"
+  },
+  {
+   "line": 107,
+   "name": "_CheckTargetDistanceAndBack"
+  },
+  {
+   "line": 112,
+   "name": "_CheckCasterDistanceAndBack"
+  },
+  {
+   "line": 118,
+   "name": "DistanceCheckAndBack"
+  },
+  {
+   "line": 132,
+   "name": "ClearDistanceCheck"
+  },
+  {
+   "line": 144,
+   "name": "_OnGoBulletObsCrashCb"
+  },
+  {
+   "line": 153,
+   "name": "_OnGoBulletDestroyCb"
+  },
+  {
+   "line": 158,
+   "name": "_OnGoBulletBlockCb"
+  },
+  {
+   "line": 164,
+   "name": "_OnGoBulletArriveCb"
+  },
+  {
+   "line": 170,
+   "name": "_OnGoBulletArriveCb2"
+  },
+  {
+   "line": 178,
+   "name": "CreateExtraBullet"
+  },
+  {
+   "line": 202,
+   "name": "_OnExtraBulletArriveCb"
+  },
+  {
+   "line": 207,
+   "name": "_OnExtraBulletBlockCb"
+  },
+  {
+   "line": 212,
+   "name": "CreateBackBullet"
+  },
+  {
+   "line": 228,
+   "name": "_OnBackBulletArrive"
+  },
+  {
+   "line": 233,
+   "name": "_OnBackBulletDestroy"
+  }
+ ],
+ "independent_lexical_count": 18,
+ "source": "gcore/spells/meiguoduizhang_spl1.py",
+ "source_sha256": "d23caa29c7e8039aabc3a286d9f0db6143596f1a22df51cbe9cbb6d560f07d23",
+ "subscriptions": [],
+ "yields": [
+  {
+   "line": 120,
+   "value": "100"
+  }
+ ]
+}

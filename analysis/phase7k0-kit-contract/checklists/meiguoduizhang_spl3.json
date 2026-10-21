@@ -1,0 +1,720 @@
+{
+ "action_call_count": 37,
+ "action_calls": [
+  {
+   "args": [
+    "spell"
+   ],
+   "keywords": {},
+   "line": 19,
+   "name": "action_env.Action_PlayMainAnimation"
+  },
+  {
+   "args": [
+    "spell",
+    "anim_name",
+    "'fm_go'",
+    "'fm_end'",
+    "1000"
+   ],
+   "keywords": {},
+   "line": 24,
+   "name": "action_env.Action_AnimPartLoop"
+  },
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'fm_go'",
+    "_ForceMoveGo",
+    "(spell,)"
+   ],
+   "keywords": {},
+   "line": 25,
+   "name": "action_env.Action_RegisterAnimEvent"
+  },
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'speed'",
+    "_OnSpellSpeedUp",
+    "(spell,)"
+   ],
+   "keywords": {},
+   "line": 26,
+   "name": "action_env.Action_RegisterAnimEvent"
+  },
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'play_sfx'",
+    "_OnSpellPlaySfx",
+    "(spell,)"
+   ],
+   "keywords": {},
+   "line": 27,
+   "name": "action_env.Action_RegisterAnimEvent"
+  },
+  {
+   "args": [
+    "spell",
+    "1",
+    "caster",
+    "caster",
+    "target"
+   ],
+   "keywords": {},
+   "line": 30,
+   "name": "action_env.Action_CreateLineSfxBySpell"
+  },
+  {
+   "args": [
+    "spell",
+    "2",
+    "caster",
+    "target"
+   ],
+   "keywords": {},
+   "line": 31,
+   "name": "action_env.Action_CreateBindSfxBySpell"
+  },
+  {
+   "args": [
+    "spell",
+    "3",
+    "caster",
+    "caster"
+   ],
+   "keywords": {},
+   "line": 32,
+   "name": "action_env.Action_CreateBindSfxBySpell"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "2"
+   ],
+   "keywords": {},
+   "line": 33,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "caster.guid",
+    "user_defined[INDEX_MAX_PURSUE_DIS] * both.consts2.YARD_TO_METER",
+    "trigger_callback"
+   ],
+   "keywords": {},
+   "line": 37,
+   "name": "action_env.Action_AddTriggerUnit"
+  },
+  {
+   "args": [],
+   "keywords": {},
+   "line": 38,
+   "name": "action_env.Action_UpdateTriggerImmediately"
+  },
+  {
+   "args": [
+    "spell.proto['force_move'][0]",
+    "caster",
+    "spell"
+   ],
+   "keywords": {
+    "arrive_callback": "_ForceMoveArrive",
+    "arrive_callback_args": "(spell,)",
+    "break_callback": "_ForceMoveBreak",
+    "break_callback_args": "(spell,)",
+    "target": "target"
+   },
+   "line": 52,
+   "name": "action_env.Action_ForceMove"
+  },
+  {
+   "args": [
+    "caster"
+   ],
+   "keywords": {},
+   "line": 78,
+   "name": "action_env.Action_StopAnimPartLoop"
+  },
+  {
+   "args": [
+    "sfx_guid"
+   ],
+   "keywords": {},
+   "line": 80,
+   "name": "action_env.Action_DestroyFxByGuid"
+  },
+  {
+   "args": [
+    "spell",
+    "{'follow_unit_y': True}"
+   ],
+   "keywords": {},
+   "line": 83,
+   "name": "action_env.Action_NotifyCameraPara"
+  },
+  {
+   "args": [
+    "spell.caster"
+   ],
+   "keywords": {},
+   "line": 96,
+   "name": "action_env.Action_ForceBreakSpell"
+  },
+  {
+   "args": [
+    "caster",
+    "spell.spell_id",
+    "cool_down"
+   ],
+   "keywords": {},
+   "line": 105,
+   "name": "action_env.Action_ResetSpellCooldown"
+  },
+  {
+   "args": [
+    "spell.custom.trigger_id"
+   ],
+   "keywords": {},
+   "line": 113,
+   "name": "action_env.Action_DelTrigger"
+  },
+  {
+   "args": [
+    "sfx_guid"
+   ],
+   "keywords": {},
+   "line": 115,
+   "name": "action_env.Action_DestroyFxByGuid"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "2"
+   ],
+   "keywords": {},
+   "line": 117,
+   "name": "action_env.Action_DelBuffByIndex"
+  },
+  {
+   "args": [
+    "spell",
+    "{'follow_unit_y': False}"
+   ],
+   "keywords": {},
+   "line": 120,
+   "name": "action_env.Action_NotifyCameraPara"
+  },
+  {
+   "args": [
+    "spell.custom.trigger_id"
+   ],
+   "keywords": {},
+   "line": 138,
+   "name": "action_env.Action_DelTrigger"
+  },
+  {
+   "args": [
+    "spell.proto['damage'][0]",
+    "0",
+    "caster",
+    "spell",
+    "(target,)"
+   ],
+   "keywords": {},
+   "line": 141,
+   "name": "action_env.Action_DealDamage"
+  },
+  {
+   "args": [
+    "spell",
+    "0",
+    "caster",
+    "(target,)"
+   ],
+   "keywords": {},
+   "line": 142,
+   "name": "action_env.Action_KnockMove"
+  },
+  {
+   "args": [
+    "spell.proto['damage'][1]",
+    "0",
+    "caster",
+    "spell",
+    "(victim,)"
+   ],
+   "keywords": {},
+   "line": 149,
+   "name": "action_env.Action_DealDamage"
+  },
+  {
+   "args": [
+    "spell",
+    "spell.proto['shape'][0]",
+    "caster",
+    "spell.proto['select']",
+    "spell.spell_type",
+    "victim.position"
+   ],
+   "keywords": {
+    "ignore_list": "(victim,)"
+   },
+   "line": 150,
+   "name": "action_env.Action_SelectTarget"
+  },
+  {
+   "args": [
+    "spell.proto['damage'][2]",
+    "0",
+    "caster",
+    "spell",
+    "target_list"
+   ],
+   "keywords": {},
+   "line": 153,
+   "name": "action_env.Action_DealDamage"
+  },
+  {
+   "args": [
+    "spell",
+    "1",
+    "caster",
+    "target_list",
+    "caster.position"
+   ],
+   "keywords": {},
+   "line": 154,
+   "name": "action_env.Action_KnockMove"
+  },
+  {
+   "args": [
+    "spell",
+    "0",
+    "caster",
+    "start_position",
+    "direction"
+   ],
+   "keywords": {},
+   "line": 165,
+   "name": "action_env.Action_CreateLocSfxBySpell"
+  },
+  {
+   "args": [
+    "spell",
+    "shape_proto",
+    "caster",
+    "select_proto",
+    "spell.spell_type",
+    "start_position",
+    "direction"
+   ],
+   "keywords": {},
+   "line": 178,
+   "name": "action_env.Action_SelectTarget"
+  },
+  {
+   "args": [
+    "unit",
+    "buff_id"
+   ],
+   "keywords": {},
+   "line": 194,
+   "name": "action_env.Action_DelBuff"
+  },
+  {
+   "args": [
+    "unit",
+    "spell",
+    "buff_id"
+   ],
+   "keywords": {},
+   "line": 199,
+   "name": "action_env.Action_AddBuff"
+  },
+  {
+   "args": [
+    "unit",
+    "buff_id"
+   ],
+   "keywords": {},
+   "line": 202,
+   "name": "action_env.Action_DelBuff"
+  },
+  {
+   "args": [
+    "sfx_guid"
+   ],
+   "keywords": {},
+   "line": 204,
+   "name": "action_env.Action_DestroyFxByGuid"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "1"
+   ],
+   "keywords": {},
+   "line": 226,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "spell",
+    "4",
+    "caster",
+    "caster.position"
+   ],
+   "keywords": {},
+   "line": 234,
+   "name": "action_env.Action_CreateLocSfxBySpell"
+  },
+  {
+   "args": [
+    "spell",
+    "{'follow_unit_y': False}"
+   ],
+   "keywords": {},
+   "line": 241,
+   "name": "action_env.Action_NotifyCameraPara"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [
+  {
+   "line": 18,
+   "object": "spell"
+  },
+  {
+   "line": 20,
+   "object": "spell"
+  },
+  {
+   "line": 23,
+   "object": "spell"
+  },
+  {
+   "line": 29,
+   "object": "spell"
+  },
+  {
+   "line": 37,
+   "object": "spell"
+  },
+  {
+   "line": 53,
+   "object": "spell"
+  },
+  {
+   "line": 67,
+   "object": "spell"
+  },
+  {
+   "line": 79,
+   "object": "spell"
+  },
+  {
+   "line": 82,
+   "object": "spell"
+  },
+  {
+   "line": 84,
+   "object": "spell"
+  },
+  {
+   "line": 95,
+   "object": "spell"
+  },
+  {
+   "line": 114,
+   "object": "spell"
+  },
+  {
+   "line": 118,
+   "object": "spell"
+  },
+  {
+   "line": 119,
+   "object": "spell"
+  },
+  {
+   "line": 126,
+   "object": "spell"
+  },
+  {
+   "line": 127,
+   "object": "spell"
+  },
+  {
+   "line": 205,
+   "object": "spell"
+  },
+  {
+   "line": 240,
+   "object": "spell"
+  },
+  {
+   "line": 60,
+   "object": "spell"
+  },
+  {
+   "line": 101,
+   "object": "spell"
+  },
+  {
+   "line": 113,
+   "object": "spell"
+  },
+  {
+   "line": 121,
+   "object": "spell"
+  },
+  {
+   "line": 138,
+   "object": "spell"
+  },
+  {
+   "line": 242,
+   "object": "spell"
+  },
+  {
+   "line": 31,
+   "object": "spell"
+  },
+  {
+   "line": 32,
+   "object": "spell"
+  }
+ ],
+ "custom_keys": [
+  {
+   "key": "both.consts.EMonsterBoomState.FORBID_JUMP",
+   "line": 18
+  },
+  {
+   "key": "action_env.Action_CreateBindSfxBySpell(spell, 2, caster, target)",
+   "line": 31
+  },
+  {
+   "key": "action_env.Action_CreateBindSfxBySpell(spell, 3, caster, caster)",
+   "line": 32
+  },
+  {
+   "key": "both.consts.EMonsterBoomState.FORBID_JUMP",
+   "line": 118
+  }
+ ],
+ "functions": [
+  {
+   "line": 13,
+   "name": "SpellCheck"
+  },
+  {
+   "line": 17,
+   "name": "SpellStart"
+  },
+  {
+   "line": 42,
+   "name": "_OnTrigger"
+  },
+  {
+   "line": 49,
+   "name": "_ForceMoveGo"
+  },
+  {
+   "line": 57,
+   "name": "_OnSpellSpeedUp"
+  },
+  {
+   "line": 71,
+   "name": "_ForceMoveBreak"
+  },
+  {
+   "line": 76,
+   "name": "_ForceMoveArrive"
+  },
+  {
+   "line": 88,
+   "name": "_OnTargetDie"
+  },
+  {
+   "line": 94,
+   "name": "BreakSpell"
+  },
+  {
+   "line": 100,
+   "name": "SpellBreak"
+  },
+  {
+   "line": 109,
+   "name": "SpellEnd"
+  },
+  {
+   "line": 125,
+   "name": "SpellHit"
+  },
+  {
+   "line": 135,
+   "name": "SpellHit1"
+  },
+  {
+   "line": 146,
+   "name": "SpellHit2"
+  },
+  {
+   "line": 159,
+   "name": "_SpellSpeedUp"
+  },
+  {
+   "line": 209,
+   "name": "_CheckTargetDieForWhile"
+  },
+  {
+   "line": 218,
+   "name": "_YieldToEndCheck"
+  },
+  {
+   "line": 224,
+   "name": "_OnTargetDie_AddBuff"
+  },
+  {
+   "line": 232,
+   "name": "_OnSpellPlaySfx"
+  },
+  {
+   "line": 238,
+   "name": "OnSpellBreak"
+  }
+ ],
+ "independent_lexical_count": 37,
+ "source": "gcore/spells/meiguoduizhang_spl3.py",
+ "source_sha256": "397001ead66b3448604e080f4a87f715171d5f1919b7e68dda43dbeb328cdb2d",
+ "subscriptions": [
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'fm_go'",
+    "_ForceMoveGo",
+    "(spell,)"
+   ],
+   "line": 25,
+   "name": "action_env.Action_RegisterAnimEvent"
+  },
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'speed'",
+    "_OnSpellSpeedUp",
+    "(spell,)"
+   ],
+   "line": 26,
+   "name": "action_env.Action_RegisterAnimEvent"
+  },
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'play_sfx'",
+    "_OnSpellPlaySfx",
+    "(spell,)"
+   ],
+   "line": 27,
+   "name": "action_env.Action_RegisterAnimEvent"
+  },
+  {
+   "args": [
+    "spell.guid",
+    "both.consts.ECbEvent.ON_UNIT_DIE",
+    "0",
+    "_OnTargetDie"
+   ],
+   "line": 28,
+   "name": "target.eventSubscribe"
+  },
+  {
+   "args": [
+    "spell.guid",
+    "both.consts.ECbEvent.ON_SPELL_BREAK",
+    "0",
+    "OnSpellBreak"
+   ],
+   "line": 34,
+   "name": "caster.eventSubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_UNIT_DIE",
+    "spell.guid"
+   ],
+   "line": 111,
+   "name": "target.eventUnsubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_SPELL_BREAK",
+    "spell.guid"
+   ],
+   "line": 112,
+   "name": "target.eventUnsubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_UNIT_DIE",
+    "spell.guid"
+   ],
+   "line": 139,
+   "name": "target.eventUnsubscribe"
+  },
+  {
+   "args": [
+    "event_guid",
+    "both.consts.ECbEvent.ON_UNIT_DIE",
+    "0",
+    "_OnTargetDie_AddBuff"
+   ],
+   "line": 212,
+   "name": "target.eventSubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_UNIT_DIE",
+    "event_guid"
+   ],
+   "line": 220,
+   "name": "target.eventUnsubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_UNIT_DIE",
+    "event_guid"
+   ],
+   "line": 227,
+   "name": "target.eventUnsubscribe"
+  }
+ ],
+ "yields": [
+  {
+   "line": 219,
+   "value": "duration"
+  },
+  {
+   "line": 175,
+   "value": "100"
+  }
+ ]
+}

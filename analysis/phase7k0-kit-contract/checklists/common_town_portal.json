@@ -1,0 +1,424 @@
+{
+ "action_call_count": 24,
+ "action_calls": [
+  {
+   "args": [
+    "spell"
+   ],
+   "keywords": {
+    "end_with_anim": "False"
+   },
+   "line": 21,
+   "name": "action_env.Action_PlayMainAnimation"
+  },
+  {
+   "args": [
+    "spell",
+    "0",
+    "spell.caster",
+    "spell.caster"
+   ],
+   "keywords": {
+    "duration": "10000",
+    "dynamic_data_dict": "dynamic_data_dict"
+   },
+   "line": 30,
+   "name": "action_env.Action_CreateBindSfxBySpell"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "'InReturn'",
+    "True"
+   ],
+   "keywords": {
+    "is_return": "True"
+   },
+   "line": 42,
+   "name": "action_env.Action_RunSpellCode"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "both.consts.EFixedBuffId.GOHOME"
+   ],
+   "keywords": {
+    "duration": "channel_time"
+   },
+   "line": 44,
+   "name": "action_env.Action_AddBuff"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "both.consts.EFixedSpellId.BACK_HOME_SPELL2_ID"
+   ],
+   "keywords": {},
+   "line": 52,
+   "name": "action_env.Action_HasLearnSpell"
+  },
+  {
+   "args": [
+    "spell.caster"
+   ],
+   "keywords": {
+    "spell_id": "both.consts.EFixedSpellId.BACK_HOME_SPELL2_ID"
+   },
+   "line": 54,
+   "name": "action_env.Action_CastSpell"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "'InReturn'",
+    "True"
+   ],
+   "keywords": {
+    "is_return": "False"
+   },
+   "line": 59,
+   "name": "action_env.Action_RunSpellCode"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "'StopAnim'",
+    "True"
+   ],
+   "keywords": {
+    "summon_guid": "summon.guid"
+   },
+   "line": 62,
+   "name": "action_env.Action_RunSpellCode"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "'StopAnim'",
+    "True"
+   ],
+   "keywords": {
+    "summon_guid": "summon.guid"
+   },
+   "line": 65,
+   "name": "action_env.Action_RunSpellCode"
+  },
+  {
+   "args": [
+    "summon",
+    "summon",
+    "True"
+   ],
+   "keywords": {},
+   "line": 66,
+   "name": "action_env.Action_KillSummon"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "both.consts.EFixedBuffId.GOHOME"
+   ],
+   "keywords": {},
+   "line": 71,
+   "name": "action_env.Action_DelBuff"
+  },
+  {
+   "args": [
+    "summon",
+    "True",
+    "caster.position.x",
+    "caster.position.z"
+   ],
+   "keywords": {},
+   "line": 100,
+   "name": "action_env.Action_SetUnitVisible"
+  },
+  {
+   "args": [
+    "summon",
+    "caster.orientation"
+   ],
+   "keywords": {},
+   "line": 101,
+   "name": "action_env.Action_SetUnitOrientation"
+  },
+  {
+   "args": [
+    "summon",
+    "spell.guid",
+    "anim_name"
+   ],
+   "keywords": {},
+   "line": 102,
+   "name": "action_env.Action_ForcePlayAnim"
+  },
+  {
+   "args": [
+    "item",
+    "caster.position",
+    "caster.faction",
+    "caster.orientation",
+    "caster"
+   ],
+   "keywords": {},
+   "line": 108,
+   "name": "action_env.Action_CreateSummon"
+  },
+  {
+   "args": [
+    "summon",
+    "spell.guid",
+    "anim_name"
+   ],
+   "keywords": {},
+   "line": 110,
+   "name": "action_env.Action_ForcePlayAnim"
+  },
+  {
+   "args": [
+    "sfx_guid",
+    "False"
+   ],
+   "keywords": {},
+   "line": 119,
+   "name": "action_env.Action_DestroyFxByGuid"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "0",
+    "spell.caster.position.x",
+    "spell.caster.position.z"
+   ],
+   "keywords": {},
+   "line": 140,
+   "name": "action_env.Action_SetParentTile"
+  },
+  {
+   "args": [
+    "caster",
+    "pos",
+    "both.consts.ETeleportType.HUICHENG",
+    "caster.orientation"
+   ],
+   "keywords": {
+    "check_obstacle": "False",
+    "spell": "spell"
+   },
+   "line": 141,
+   "name": "action_env.Action_Teleport"
+  },
+  {
+   "args": [
+    "spell",
+    "1",
+    "spell.caster",
+    "spell.caster"
+   ],
+   "keywords": {},
+   "line": 143,
+   "name": "action_env.Action_CreateBindSfxBySpell"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "'StopAnim'",
+    "True"
+   ],
+   "keywords": {
+    "summon_guid": "summon.guid"
+   },
+   "line": 160,
+   "name": "action_env.Action_RunSpellCode"
+  },
+  {
+   "args": [
+    "summon",
+    "summon",
+    "True"
+   ],
+   "keywords": {},
+   "line": 161,
+   "name": "action_env.Action_KillSummon"
+  },
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "'StopAnim'",
+    "True"
+   ],
+   "keywords": {
+    "summon_guid": "summon.guid"
+   },
+   "line": 164,
+   "name": "action_env.Action_RunSpellCode"
+  },
+  {
+   "args": [
+    "summon",
+    "summon",
+    "True"
+   ],
+   "keywords": {},
+   "line": 165,
+   "name": "action_env.Action_KillSummon"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [
+  {
+   "line": 35,
+   "object": "spell"
+  },
+  {
+   "line": 40,
+   "object": "spell"
+  },
+  {
+   "line": 63,
+   "object": "spell"
+  },
+  {
+   "line": 68,
+   "object": "spell"
+  },
+  {
+   "line": 162,
+   "object": "spell"
+  },
+  {
+   "line": 167,
+   "object": "spell"
+  },
+  {
+   "line": 64,
+   "object": "spell"
+  },
+  {
+   "line": 149,
+   "object": "spell"
+  },
+  {
+   "line": 152,
+   "object": "spell"
+  },
+  {
+   "line": 163,
+   "object": "spell"
+  },
+  {
+   "line": 109,
+   "object": "spell"
+  }
+ ],
+ "custom_keys": [
+  {
+   "key": "KEY_STATUS",
+   "line": 40
+  },
+  {
+   "key": "KEY_STATUS",
+   "line": 149
+  },
+  {
+   "key": "KEY_STATUS",
+   "line": 152
+  },
+  {
+   "key": "summon",
+   "line": 109
+  }
+ ],
+ "functions": [
+  {
+   "line": 10,
+   "name": "SpellCheck"
+  },
+  {
+   "line": 18,
+   "name": "SpellStart"
+  },
+  {
+   "line": 58,
+   "name": "SpellEnd"
+  },
+  {
+   "line": 76,
+   "name": "OnTakeDamage"
+  },
+  {
+   "line": 84,
+   "name": "_PlaySummonAnim"
+  },
+  {
+   "line": 117,
+   "name": "SpellChannelBreak"
+  },
+  {
+   "line": 128,
+   "name": "SpellChannelEnd"
+  },
+  {
+   "line": 148,
+   "name": "_SendMsg"
+  },
+  {
+   "line": 157,
+   "name": "SpellBreak"
+  }
+ ],
+ "independent_lexical_count": 24,
+ "source": "gcore/spells/common_town_portal.py",
+ "source_sha256": "179480ac20ac74427c81b59c726bc85384f4358b7e83ea6b88c282589b75fb6f",
+ "subscriptions": [
+  {
+   "args": [
+    "spell.guid",
+    "both.consts.ECbEvent.ON_TAKE_DAMAGE",
+    "0",
+    "OnTakeDamage"
+   ],
+   "line": 32,
+   "name": "spell.caster.eventSubscribe"
+  },
+  {
+   "args": [
+    "spell.guid",
+    "both.consts.ECbEvent.ON_TAKE_ADDITION_DAMAGE",
+    "0",
+    "OnTakeDamage"
+   ],
+   "line": 33,
+   "name": "spell.caster.eventSubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_TAKE_DAMAGE",
+    "spell.guid"
+   ],
+   "line": 69,
+   "name": "spell.caster.eventUnsubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_TAKE_ADDITION_DAMAGE",
+    "spell.guid"
+   ],
+   "line": 70,
+   "name": "spell.caster.eventUnsubscribe"
+  }
+ ],
+ "yields": [
+  {
+   "line": 46,
+   "value": "channel_time"
+  }
+ ]
+}

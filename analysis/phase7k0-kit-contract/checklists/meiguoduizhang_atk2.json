@@ -1,0 +1,128 @@
+{
+ "action_call_count": 6,
+ "action_calls": [
+  {
+   "args": [
+    "spell"
+   ],
+   "keywords": {},
+   "line": 18,
+   "name": "action_env.Action_PlayMainAnimation"
+  },
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'fm_go'",
+    "_SpellForceMove",
+    "(spell,)"
+   ],
+   "keywords": {},
+   "line": 20,
+   "name": "action_env.Action_RegisterAnimEvent"
+  },
+  {
+   "args": [
+    "spell.proto['force_move'][0]",
+    "caster",
+    "spell"
+   ],
+   "keywords": {
+    "target_loc": "spell.custom.position"
+   },
+   "line": 26,
+   "name": "action_env.Action_ForceMove"
+  },
+  {
+   "args": [
+    "spell.proto['damage'][0]",
+    "0",
+    "caster",
+    "spell",
+    "(target,)"
+   ],
+   "keywords": {},
+   "line": 35,
+   "name": "action_env.Action_DealDamage"
+  },
+  {
+   "args": [
+    "target",
+    "spell",
+    "0"
+   ],
+   "keywords": {},
+   "line": 37,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "spell",
+    "0",
+    "caster",
+    "target",
+    "caster.position"
+   ],
+   "keywords": {},
+   "line": 38,
+   "name": "action_env.Action_KnockMove_One"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [
+  {
+   "line": 19,
+   "object": "spell"
+  },
+  {
+   "line": 26,
+   "object": "spell"
+  }
+ ],
+ "custom_keys": [],
+ "functions": [
+  {
+   "line": 7,
+   "name": "SpellCheck"
+  },
+  {
+   "line": 16,
+   "name": "SpellStart"
+  },
+  {
+   "line": 24,
+   "name": "_SpellForceMove"
+  },
+  {
+   "line": 30,
+   "name": "SpellHit"
+  },
+  {
+   "line": 43,
+   "name": "SwitchToNormalAtk"
+  },
+  {
+   "line": 55,
+   "name": "SpellEnd"
+  }
+ ],
+ "independent_lexical_count": 6,
+ "source": "gcore/spells/meiguoduizhang_atk2.py",
+ "source_sha256": "6e685932edebb3d33771e7a8158a2eac4e6bf83325ae214f7cf8007403a98cdd",
+ "subscriptions": [
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'fm_go'",
+    "_SpellForceMove",
+    "(spell,)"
+   ],
+   "line": 20,
+   "name": "action_env.Action_RegisterAnimEvent"
+  }
+ ],
+ "yields": []
+}

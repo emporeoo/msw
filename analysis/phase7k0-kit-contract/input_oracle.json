@@ -1,0 +1,263 @@
+{
+ "identity_policy": "Retained player reference redacted; unit 11 is a synthetic match unit, not a device/account identifier.",
+ "not_emitted": {
+  "actions": [
+   4,
+   5,
+   7,
+   8
+  ],
+  "reason": "Original online skill buttons remain locked after ignored opcode 124. Seven EQ-1 items have no active spell. These gestures emitted no 489 of the requested form.",
+  "skill_slots": [
+   "spl1",
+   "spl2",
+   "spl4"
+  ]
+ },
+ "not_emitted_ui_sha256": {
+  "directional-slot1": "63d733da73a219c688a8f97270f6223ea1dcc64798e3c1dd0b651777f78855d0",
+  "directional-slot2": "ec64aa667647fe9e28a84af5353d6f5552ff89436bd7b050ee0d011e7256e8b4",
+  "inputs-after": "be8dee4e0481876909fd701a4787e171207c540b30288651961f8663574d93db",
+  "learn-slot1": "c405149e1e31181b273be3142c8f9c00f8b37b17d9f1d3b808d71325eec6f6f4",
+  "learn-slot2": "3b3172e17c11007098d5b1d3b7d83eeaa8dc2afd78e300d8a48ac6a94ba1f7bf",
+  "targeted-slot4": "9efc5efa4e2d209b59fa6a389c0bf7c93195c6f65ce5702b9fa02d24087b8428"
+ },
+ "packer_probe": {
+  "observation": {
+   "core_tick": null,
+   "input": [
+    7,
+    null
+   ],
+   "kind": "packer_probe",
+   "output": [
+    7,
+    null
+   ],
+   "sequence": 1,
+   "spec_callable": false,
+   "spec_type": "ArgSpec"
+  },
+  "raw_sha256": "5199f586a32b878ddfb620d89472ddfd8df6345f0faff7bc9a11f6f8329baafb"
+ },
+ "receipts": [
+  {
+   "elapsed_ms": 350240.7964,
+   "frame_sha256": "19f0c9bb02acf9c28e9268a57abd91142d3148931a76ddeaa71df5bab106f82a",
+   "opcode": 124,
+   "session": "live4",
+   "values": [
+    {
+     "extension": 43,
+     "value": "11"
+    },
+    "spl1",
+    124
+   ]
+  },
+  {
+   "elapsed_ms": 353135.6555,
+   "frame_sha256": "91e136a9346eb32cf7bb7268087799853520fc5fda34b221b8367e880830ef7a",
+   "opcode": 124,
+   "session": "live4",
+   "values": [
+    {
+     "extension": 43,
+     "value": "11"
+    },
+    "spl2",
+    124
+   ]
+  },
+  {
+   "elapsed_ms": 365889.4744,
+   "frame_sha256": "abad90ecdf1b49a21f6b1b0eb20bf7a6c98a7ff7799099b1b972f8c55f382ca2",
+   "opcode": 489,
+   "session": "live4",
+   "values": [
+    {
+     "extension": 43,
+     "value": "11"
+    },
+    3,
+    [
+     10000,
+     "common10000",
+     -49500,
+     -51900
+    ],
+    true,
+    {
+     "btn_info": {
+      "down_time": 0,
+      "move_length": 0,
+      "spell_dir_idx": -1
+     }
+    },
+    true,
+    null,
+    489
+   ]
+  },
+  {
+   "elapsed_ms": 368786.1449,
+   "frame_sha256": "bc295c1b2e67ec6d9afeea7ff0affbb9c9d7bde2e0cc32e088d6bba5c8c1c6d2",
+   "opcode": 489,
+   "session": "live4",
+   "values": [
+    {
+     "extension": 43,
+     "value": "11"
+    },
+    3,
+    [
+     10009,
+     "summoner10009",
+     -51973,
+     -45351
+    ],
+    true,
+    {
+     "btn_info": {
+      "down_time": 0,
+      "move_length": 48,
+      "spell_dir_idx": -1
+     }
+    },
+    true,
+    null,
+    489
+   ]
+  },
+  {
+   "elapsed_ms": 372165.2057,
+   "frame_sha256": "c1ce7a287811196f0e409cbffbe38df8e7327171b98d6a06a3a742789c0ffa12",
+   "opcode": 489,
+   "session": "live4",
+   "values": [
+    {
+     "extension": 43,
+     "value": "11"
+    },
+    3,
+    [
+     10005,
+     "summoner10005",
+     -45727,
+     -49942
+    ],
+    false,
+    {
+     "btn_info": {
+      "down_time": 475,
+      "move_length": 32,
+      "spell_dir_idx": -1
+     }
+    },
+    true,
+    null,
+    489
+   ]
+  },
+  {
+   "elapsed_ms": 147884.0236,
+   "frame_sha256": "0aac45c1ca33a5879a358966f5380279d7fb852b43351276ba3180d4e7052139",
+   "opcode": 1455,
+   "session": "input-final",
+   "values": [
+    "<retained-player>",
+    1001,
+    1,
+    [
+     10005,
+     10009
+    ],
+    1455
+   ]
+  }
+ ],
+ "server_results": [
+  {
+   "request": {
+    "action": 3,
+    "actor_guid": 1,
+    "applied": false,
+    "ignored_reason": "unsupported_attack_form",
+    "method": "NotifySetInputAction",
+    "opcode": 489,
+    "persisted": false,
+    "queued": false,
+    "unit_guid": 11
+   },
+   "session": "live4"
+  },
+  {
+   "request": {
+    "action": 3,
+    "actor_guid": 1,
+    "applied": false,
+    "ignored_reason": "unsupported_attack_form",
+    "method": "NotifySetInputAction",
+    "opcode": 489,
+    "persisted": false,
+    "queued": false,
+    "unit_guid": 11
+   },
+   "session": "live4"
+  },
+  {
+   "request": {
+    "action": 3,
+    "actor_guid": 1,
+    "applied": false,
+    "ignored_reason": "unsupported_attack_form",
+    "method": "NotifySetInputAction",
+    "opcode": 489,
+    "persisted": false,
+    "queued": false,
+    "unit_guid": 11
+   },
+   "session": "live4"
+  }
+ ],
+ "sessions": [
+  {
+   "name": "live4",
+   "opcode_counts": {
+    "124": 2,
+    "486": 12,
+    "487": 1,
+    "489": 3,
+    "515": 4,
+    "546": 1,
+    "574": 3,
+    "801": 1456,
+    "804": 80,
+    "1452": 1,
+    "1453": 1,
+    "1455": 3,
+    "1800": 1
+   },
+   "path": "private/live/live4/events.jsonl",
+   "sha256": "43a22d9b5a4bb1a9853aef53274ec5b44cbd9db81b40d82c46fa82c0816a11c5"
+  },
+  {
+   "name": "input-final",
+   "opcode_counts": {
+    "486": 13,
+    "487": 1,
+    "515": 4,
+    "546": 1,
+    "574": 3,
+    "801": 437,
+    "804": 20,
+    "1452": 1,
+    "1453": 1,
+    "1455": 3,
+    "1800": 1
+   },
+   "path": "private/live/input-final/events.jsonl",
+   "sha256": "ba296ee024cb8974959c19d8166aefab370d93310833939012c03306f577eaa5"
+  }
+ ]
+}

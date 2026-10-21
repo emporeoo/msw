@@ -1,0 +1,90 @@
+{
+ "action_call_count": 2,
+ "action_calls": [
+  {
+   "args": [
+    "spell.caster",
+    "spell",
+    "0"
+   ],
+   "keywords": {},
+   "line": 24,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "target",
+    "spell",
+    "0"
+   ],
+   "keywords": {},
+   "line": 44,
+   "name": "action_env.Action_DelBuffByIndex"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [
+  {
+   "line": 30,
+   "object": "spell"
+  }
+ ],
+ "custom_keys": [
+  {
+   "key": "LEVEL_UP_SPELL",
+   "line": 30
+  }
+ ],
+ "functions": [
+  {
+   "line": 9,
+   "name": "SpellStart"
+  },
+  {
+   "line": 17,
+   "name": "OnLevelUp"
+  },
+  {
+   "line": 34,
+   "name": "OnDelCallback"
+  },
+  {
+   "line": 39,
+   "name": "OnTakeDamage"
+  }
+ ],
+ "independent_lexical_count": 2,
+ "source": "gcore/spells/common_lv_up.py",
+ "source_sha256": "44fa77e4ed0792588c44959bdf1d2e32d09d4c0c9029a02a1a6c60c40a6dde95",
+ "subscriptions": [
+  {
+   "args": [
+    "spell.guid",
+    "both.consts.ECbEvent.ON_UNIT_LV_UP",
+    "0",
+    "OnLevelUp"
+   ],
+   "line": 13,
+   "name": "spell.caster.eventSubscribe"
+  },
+  {
+   "args": [
+    "buff.guid",
+    "both.consts.ECbEvent.ON_TAKE_DAMAGE",
+    "0",
+    "OnTakeDamage"
+   ],
+   "line": 29,
+   "name": "spell.caster.eventSubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_TAKE_DAMAGE",
+    "buff.guid"
+   ],
+   "line": 35,
+   "name": "buff.caster.eventUnsubscribe"
+  }
+ ],
+ "yields": []
+}

@@ -1,0 +1,29 @@
+{
+  "phase": "7K-0",
+  "label": "final",
+  "timestamp_utc": "2026-10-21T12:36:49.543737+00:00",
+  "tests_run": 997,
+  "successful_tests": 991,
+  "inherited_tests": 983,
+  "tool_tests": 14,
+  "passed": false,
+  "failures": [
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_current_test_tampering_is_rejected",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_extra_declared_target_is_rejected_even_with_a_plausible_hash",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_original_test_tampering_is_rejected"
+  ],
+  "errors": [
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_exact_approved_pair_is_accepted",
+    "server.combat_gateway.tests.test_phase7g2b_tooling.SupersessionGuardTests.test_missing_decision_record_fails_closed"
+  ],
+  "skipped": [],
+  "expected_failures": [
+    "server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit"
+  ],
+  "unexpected_successes": [],
+  "inherited_record": "analysis/phase7j2-continuous-waves/tests-k0-final.json",
+  "inherited_sha256": "e37c4b10fbe754d18077cd2bb62b42e65b3b7967fac86fdfb1a1a546170c366a",
+  "tooling_pins_sha256": "16cbabe2533c5bc55f0e96d1fdd7e903288026d703b52767a3b500b53dcf137d",
+  "historical_test_sources": 126,
+  "new_supersessions": 0
+}

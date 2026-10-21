@@ -1,0 +1,98 @@
+{
+ "action_call_count": 7,
+ "action_calls": [
+  {
+   "args": [
+    "caster",
+    "spell",
+    "buff_id"
+   ],
+   "keywords": {},
+   "line": 14,
+   "name": "action_env.Action_AddBuff"
+  },
+  {
+   "args": [
+    "spell_proto['damage'][0]",
+    "0",
+    "caster",
+    "spell",
+    "(caster,)"
+   ],
+   "keywords": {
+    "pct": "ratio"
+   },
+   "line": 15,
+   "name": "action_env.Action_DealCure"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "1"
+   ],
+   "keywords": {},
+   "line": 16,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "caster",
+    "radius"
+   ],
+   "keywords": {
+    "include_self": "False"
+   },
+   "line": 18,
+   "name": "action_env.Action_SelectMinHealthFriendHero"
+  },
+  {
+   "args": [
+    "target",
+    "spell",
+    "buff_id"
+   ],
+   "keywords": {},
+   "line": 24,
+   "name": "action_env.Action_AddBuff"
+  },
+  {
+   "args": [
+    "spell_proto['damage'][0]",
+    "0",
+    "caster",
+    "spell",
+    "(target,)"
+   ],
+   "keywords": {
+    "pct": "ratio"
+   },
+   "line": 25,
+   "name": "action_env.Action_DealCure"
+  },
+  {
+   "args": [
+    "target",
+    "spell",
+    "1"
+   ],
+   "keywords": {},
+   "line": 26,
+   "name": "action_env.Action_AddBuffByIndex"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [],
+ "custom_keys": [],
+ "functions": [
+  {
+   "line": 7,
+   "name": "SpellStart"
+  }
+ ],
+ "independent_lexical_count": 7,
+ "source": "gcore/spells/summoner_zhiliao.py",
+ "source_sha256": "78139f077bc83d2436146e2d1daec84dd3d08ffd8397e22f948182ba13c8778f",
+ "subscriptions": [],
+ "yields": []
+}

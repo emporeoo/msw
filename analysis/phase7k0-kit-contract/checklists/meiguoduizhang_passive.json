@@ -1,0 +1,216 @@
+{
+ "action_call_count": 10,
+ "action_calls": [
+  {
+   "args": [
+    "caster",
+    "spell",
+    "INDEX_SPEED_BUFF"
+   ],
+   "keywords": {},
+   "line": 35,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "INDEX_EFFECT_BUFF"
+   ],
+   "keywords": {},
+   "line": 36,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "INDEX_SHIELD_GO_BUFF"
+   ],
+   "keywords": {},
+   "line": 37,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "INDEX_SPEED_BUFF"
+   ],
+   "keywords": {},
+   "line": 53,
+   "name": "action_env.Action_DelBuffByIndex"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "INDEX_EFFECT_BUFF"
+   ],
+   "keywords": {},
+   "line": 54,
+   "name": "action_env.Action_DelBuffByIndex"
+  },
+  {
+   "args": [
+    "caster",
+    "spell",
+    "INDEX_SHIELD_BUFF_DICT[caster.lv]"
+   ],
+   "keywords": {},
+   "line": 62,
+   "name": "action_env.Action_AddBuffByIndex"
+  },
+  {
+   "args": [
+    "caster",
+    "'spl2'"
+   ],
+   "keywords": {},
+   "line": 72,
+   "name": "action_env.Action_SwitchSpell"
+  },
+  {
+   "args": [
+    "caster",
+    "'spl2'"
+   ],
+   "keywords": {},
+   "line": 76,
+   "name": "action_env.Action_SwitchSpell"
+  },
+  {
+   "args": [
+    "caster",
+    "'spl2'",
+    "True",
+    "UI_SFX_INDEX"
+   ],
+   "keywords": {},
+   "line": 79,
+   "name": "action_env.Action_SetUISpellPowered"
+  },
+  {
+   "args": [
+    "caster",
+    "'spl2'",
+    "False",
+    "UI_SFX_INDEX"
+   ],
+   "keywords": {},
+   "line": 89,
+   "name": "action_env.Action_SetUISpellPowered"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [],
+ "custom_keys": [],
+ "functions": [
+  {
+   "line": 18,
+   "name": "SpellStart"
+  },
+  {
+   "line": 25,
+   "name": "SpellClear"
+  },
+  {
+   "line": 32,
+   "name": "_OnSheildGo"
+  },
+  {
+   "line": 44,
+   "name": "_OnSwitchSpell"
+  },
+  {
+   "line": 59,
+   "name": "_OnShieldBack"
+  },
+  {
+   "line": 67,
+   "name": "_SwitchSpel2"
+  },
+  {
+   "line": 84,
+   "name": "_OnSwitchSpl2Back"
+  }
+ ],
+ "independent_lexical_count": 10,
+ "source": "gcore/spells/meiguoduizhang_passive.py",
+ "source_sha256": "2d15eb264a29f18794845c2c4f5535570c20df4d7ac2541a516fa82c5ed6ac3b",
+ "subscriptions": [
+  {
+   "args": [
+    "spell.guid",
+    "meiguoduizhang_shield_util.EVENT_ON_SHIELD_GO",
+    "0",
+    "_OnSheildGo"
+   ],
+   "line": 20,
+   "name": "caster.eventSubscribe"
+  },
+  {
+   "args": [
+    "spell.guid",
+    "meiguoduizhang_shield_util.EVENT_ON_SHIELD_BACK",
+    "0",
+    "_OnShieldBack"
+   ],
+   "line": 21,
+   "name": "caster.eventSubscribe"
+  },
+  {
+   "args": [
+    "meiguoduizhang_shield_util.EVENT_ON_SHIELD_GO",
+    "spell.guid"
+   ],
+   "line": 27,
+   "name": "caster.eventUnsubscribe"
+  },
+  {
+   "args": [
+    "meiguoduizhang_shield_util.EVENT_ON_SHIELD_BACK",
+    "spell.guid"
+   ],
+   "line": 28,
+   "name": "caster.eventUnsubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_SWITCH_SPELL",
+    "spell.guid"
+   ],
+   "line": 52,
+   "name": "caster.eventUnsubscribe"
+  },
+  {
+   "args": [
+    "EVENT_ID_SPL2",
+    "both.consts.ECbEvent.ON_SWITCH_SPELL",
+    "0",
+    "_OnSwitchSpl2Back"
+   ],
+   "line": 80,
+   "name": "caster.eventSubscribe"
+  },
+  {
+   "args": [
+    "both.consts.ECbEvent.ON_SWITCH_SPELL",
+    "EVENT_ID_SPL2"
+   ],
+   "line": 90,
+   "name": "caster.eventUnsubscribe"
+  },
+  {
+   "args": [
+    "spell.guid",
+    "both.consts.ECbEvent.ON_SWITCH_SPELL",
+    "0",
+    "_OnSwitchSpell"
+   ],
+   "line": 40,
+   "name": "caster.eventSubscribe"
+  }
+ ],
+ "yields": []
+}

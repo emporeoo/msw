@@ -1,0 +1,38 @@
+{
+  "no_accepted_contract_changed": true,
+  "no_owner_approved_bounds": true,
+  "corrections": [
+    {
+      "subject": "native 8 direction",
+      "initial_direction_residual": 1.0,
+      "final_direction_residual": 0.0,
+      "action": "Model fixed to getter semantics; no 1.0 tolerance proposed."
+    },
+    {
+      "subject": "native 9 collision-check direction",
+      "initial_direction_residual": 1.0,
+      "final_direction_residual": 0.0,
+      "action": "Model retains zero until stop, per measured getter and ARM64 update path."
+    },
+    {
+      "subject": "Bezier building tangent",
+      "model_frame": 6,
+      "native_frame": 7,
+      "proposed_frame_bound": null,
+      "action": "Retained mismatch; GM candidate rather than widen event tolerance."
+    },
+    {
+      "subject": "native 4/9 direction in clear mode",
+      "measured_direction_residual": 1.8310658560949378e-05,
+      "proposed_direction_bound": 1.9e-05,
+      "action": "First supported bound after independently modeling geometric direction."
+    },
+    {
+      "subject": "full-suite encoding",
+      "failed_record": "tests-final.json",
+      "cause": "-X utf8 cannot decode inherited CP1252 approval bytes",
+      "passing_record": "tests-final-windows.json",
+      "action": "Restore inherited environment, preserve every accepted byte and assertion."
+    }
+  ]
+}

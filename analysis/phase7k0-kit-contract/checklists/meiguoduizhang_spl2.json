@@ -1,0 +1,276 @@
+{
+ "action_call_count": 13,
+ "action_calls": [
+  {
+   "args": [
+    "spell"
+   ],
+   "keywords": {},
+   "line": 10,
+   "name": "action_env.Action_PlayMainAnimation"
+  },
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'fm_go'",
+    "_SpellForceMove",
+    "(spell, target_pos)"
+   ],
+   "keywords": {},
+   "line": 19,
+   "name": "action_env.Action_RegisterAnimEvent"
+  },
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'fm_end'",
+    "_SpellForceMoveEnd",
+    "(spell,)"
+   ],
+   "keywords": {},
+   "line": 20,
+   "name": "action_env.Action_RegisterAnimEvent"
+  },
+  {
+   "args": [
+    "caster",
+    "'spl2'"
+   ],
+   "keywords": {},
+   "line": 22,
+   "name": "action_env.Action_SwitchSpell"
+  },
+  {
+   "args": [
+    "spell.proto['force_move'][0]",
+    "caster",
+    "spell"
+   ],
+   "keywords": {
+    "crash_callback": "_OnForceMoveCrashCb",
+    "crash_callback_args": "(spell,)",
+    "target_loc": "target_pos"
+   },
+   "line": 28,
+   "name": "action_env.Action_ForceMove"
+  },
+  {
+   "args": [
+    "caster",
+    "spell.custom.origin_anim_rate",
+    "spell.custom.anim_name"
+   ],
+   "keywords": {},
+   "line": 36,
+   "name": "action_env.Action_SetAnimRate"
+  },
+  {
+   "args": [
+    "caster",
+    "True",
+    "True"
+   ],
+   "keywords": {},
+   "line": 43,
+   "name": "action_env.Action_StopForceMove"
+  },
+  {
+   "args": [
+    "caster",
+    "spell.custom.fm_anim_rate",
+    "spell.custom.anim_name"
+   ],
+   "keywords": {},
+   "line": 44,
+   "name": "action_env.Action_SetAnimRate"
+  },
+  {
+   "args": [
+    "caster",
+    "target_pos",
+    "both.consts.ETeleportType.JINENGJIN"
+   ],
+   "keywords": {},
+   "line": 51,
+   "name": "action_env.Action_Teleport"
+  },
+  {
+   "args": [
+    "spell",
+    "spell.proto['shape'][0]",
+    "caster",
+    "spell.proto['select']",
+    "spell.spell_type"
+   ],
+   "keywords": {},
+   "line": 59,
+   "name": "action_env.Action_SelectTarget"
+  },
+  {
+   "args": [
+    "spell.proto['damage'][hit_index]",
+    "hit_sfx_idx",
+    "caster",
+    "spell",
+    "target_list"
+   ],
+   "keywords": {},
+   "line": 67,
+   "name": "action_env.Action_DealDamage"
+  },
+  {
+   "args": [
+    "spell.proto['damage'][hit_index + 2]",
+    "None",
+    "caster",
+    "spell",
+    "(caster,)"
+   ],
+   "keywords": {},
+   "line": 68,
+   "name": "action_env.Action_DealCure"
+  },
+  {
+   "args": [
+    "caster",
+    "spell.custom.origin_anim_rate",
+    "spell.custom.anim_name"
+   ],
+   "keywords": {},
+   "line": 75,
+   "name": "action_env.Action_SetAnimRate"
+  }
+ ],
+ "coverage": 1.0,
+ "custom_accesses": [
+  {
+   "line": 9,
+   "object": "spell"
+  },
+  {
+   "line": 11,
+   "object": "spell"
+  },
+  {
+   "line": 12,
+   "object": "spell"
+  },
+  {
+   "line": 29,
+   "object": "spell"
+  },
+  {
+   "line": 35,
+   "object": "spell"
+  },
+  {
+   "line": 45,
+   "object": "spell"
+  },
+  {
+   "line": 57,
+   "object": "spell"
+  },
+  {
+   "line": 58,
+   "object": "spell"
+  },
+  {
+   "line": 74,
+   "object": "spell"
+  },
+  {
+   "line": 37,
+   "object": "spell"
+  },
+  {
+   "line": 44,
+   "object": "spell"
+  },
+  {
+   "line": 44,
+   "object": "spell"
+  },
+  {
+   "line": 76,
+   "object": "spell"
+  },
+  {
+   "line": 36,
+   "object": "spell"
+  },
+  {
+   "line": 36,
+   "object": "spell"
+  },
+  {
+   "line": 75,
+   "object": "spell"
+  },
+  {
+   "line": 75,
+   "object": "spell"
+  }
+ ],
+ "custom_keys": [],
+ "functions": [
+  {
+   "line": 7,
+   "name": "SpellStart"
+  },
+  {
+   "line": 26,
+   "name": "_SpellForceMove"
+  },
+  {
+   "line": 33,
+   "name": "_SpellForceMoveEnd"
+  },
+  {
+   "line": 41,
+   "name": "_OnForceMoveCrashCb"
+  },
+  {
+   "line": 55,
+   "name": "SpellHit"
+  },
+  {
+   "line": 72,
+   "name": "SpellEnd"
+  }
+ ],
+ "independent_lexical_count": 13,
+ "source": "gcore/spells/meiguoduizhang_spl2.py",
+ "source_sha256": "2efe74ccb4aea3cfc627e1d78a7b040ad2384cb02c6b7dd1322387cd8f1746c3",
+ "subscriptions": [
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'fm_go'",
+    "_SpellForceMove",
+    "(spell, target_pos)"
+   ],
+   "line": 19,
+   "name": "action_env.Action_RegisterAnimEvent"
+  },
+  {
+   "args": [
+    "spell",
+    "caster",
+    "anim_name",
+    "'fm_end'",
+    "_SpellForceMoveEnd",
+    "(spell,)"
+   ],
+   "line": 20,
+   "name": "action_env.Action_RegisterAnimEvent"
+  }
+ ],
+ "yields": []
+}
