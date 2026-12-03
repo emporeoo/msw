@@ -1,0 +1,41 @@
+{
+  "phase": "Assignment 1",
+  "label": "guard-review-fixes",
+  "timestamp_utc": "2026-10-22T03:39:48.288378+00:00",
+  "baseline_head": "4109ce4871a79ea416a215f3eb068b509876b126",
+  "runner_sha256": "4d4709ecb86f69a8aa627693a9ec88f6227a21eb57f7afd36e8103eaf5d4e00d",
+  "tests_run": 1019,
+  "successful_tests": 1018,
+  "inherited_tests": 983,
+  "k0_tool_tests": 14,
+  "native_tool_tests": 9,
+  "tie_provenance_tests": 3,
+  "capture_integrity_tests": 3,
+  "force_forecast_tests": 3,
+  "successor_guard_tests": 4,
+  "behavioral_runner_sha256": "63fff697aeb48c66eeda8b7a6d283cc2fbd9012e1192072c24ad02814933fac1",
+  "successor_guard_sha256": "adf2b1bcd2e212f056f3cbed8dc0ee15045fbf6495eb989d77b63409a5c72181",
+  "force_test_sha256": "10d1a028f1a4408da5c8792d122a2139ec94a4e364ebdeb8abfce5f4c368cfca",
+  "force_verifier_sha256": "21074c9b980243e9cf4d41b0fd848cd35256e3254268cc9c3d983d3fbf6d64c7",
+  "baseline_byte_guard": {
+    "original_source": "50f940557b88d6986292bf44f55cc85b58459c1ba5b5c02945a9004219577b99",
+    "original_entry_sha256": "ac09a98a8201f6a08a40d673298a6a1ca98c06d4800d132247fbf749752d0fdb",
+    "context": "Original K0 pure-byte test body in isolated verified snapshot; all behavioral tests current tree.",
+    "snapshot_guard_sha256": "c8a72a3a906e2baa757c26d84954ff34a1e5ca4607c18b4d9604392d0d058c31"
+  },
+  "scoped_production_successors": {},
+  "capture_test_sha256": "0e4925f04230be89d5c13a981e2a946e74bbb30e7bc4bbad6f98b5a978aa7b1c",
+  "capture_verifier_sha256": "6e320ae83f7b205c7cb790615ad3af9e5ece4e900780bdc90867e056b8df6ba5",
+  "passed": true,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit"
+  ],
+  "unexpected_successes": [],
+  "inherited_record": "analysis/phase7-autonomous-foundations/behavioral-guard-review-fixes.json",
+  "inherited_sha256": "f91c94319dc10431dadc983519c181582453d146a938e7a889ed818f2bf3f63e",
+  "head_adapter": "Committed descendant HEAD only; original successor baseline and all byte guards preserved.",
+  "new_supersessions": 0
+}

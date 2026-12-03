@@ -1,0 +1,9 @@
+{
+  "classification": "CONFIRMED missing source CheckCanAddBuff branch",
+  "tests_run": 5,
+  "precorrection_failures": 2,
+  "postcorrection_successful": 5,
+  "log": "private/dead-buff-precorrection-sol1.txt",
+  "correction": "Reject dead-hero timed nonreserved proto buffs before effects/timers/refresh; preserve reserved and zero-proto-duration branches",
+  "review": "PENDING independent review of Sol1 correction"
+}

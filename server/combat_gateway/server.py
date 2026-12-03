@@ -25,6 +25,8 @@ def main():
     cli.add_argument('--observation', type=float, default=900)
     cli.add_argument('--mapper-assets', type=Path)
     cli.add_argument('--waves', action='store_true', help='enable the source first wave (24 soldiers, one pass)')
+    cli.add_argument('--tower-levels', action='store_true', help='enable source map-unit tower level scaling')
+    cli.add_argument('--kits', action='store_true', help='enable the 7K-1A shared spell core (learning, recall)')
     cli.add_argument('--wave-schedule', choices=('first', 'continuous'), default='first',
                      help='continuous requires --waves; first preserves the accepted one-pass schedule')
     args = cli.parse_args()
@@ -45,6 +47,10 @@ def main():
         cli.error('--stage move requires verified --mapper-assets')
     if args.waves and args.stage != 'move':
         cli.error('--waves requires --stage move')
+    if args.tower_levels and args.stage != 'move':
+        cli.error('--tower-levels requires --stage move')
+    if args.kits and args.stage != 'move':
+        cli.error('--kits requires --stage move')
     assets = MapperAssets(args.mapper_assets) if args.mapper_assets is not None else None
     dsn = database_url()
     migrate(dsn)
@@ -52,6 +58,8 @@ def main():
     def factory(hall, emit, save):
         hall.waves_enabled = args.waves
         hall.wave_schedule = args.wave_schedule
+        hall.tower_levels_enabled = args.tower_levels
+        hall.kits_enabled = args.kits
         return CombatGateway(str(address), args.combat_port, hall, emit, save, args.stage, assets)
     return hall_server.run(str(address), args.port, out, args.duration, args.observation, 'live-client',
         account_avatar=True, become_player=True, hall_bootstrap=True,

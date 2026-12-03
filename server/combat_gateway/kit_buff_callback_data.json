@@ -1,0 +1,46 @@
+{
+ "buffs": {
+  "100130": {
+   "_id": 100130,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 5000,
+    "code": "cb_buff_tick_no_first"
+   },
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0"
+       },
+       "source": 110
+      }
+     ],
+     "type": 5
+    }
+   ],
+   "max_duration": 1000,
+   "permission": true
+  }
+ },
+ "callbacks": {
+  "cb_buff_tick_no_first": {
+   "damage_proto_idx": [
+    0
+   ],
+   "damage_target_type": 2,
+   "damage_use_amount": true,
+   "damage_use_buff_proto": true,
+   "effect": "damage",
+   "event": "tick",
+   "tick_first_frame": false
+  }
+ }
+}

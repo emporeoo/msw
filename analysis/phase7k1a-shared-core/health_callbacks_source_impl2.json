@@ -1,0 +1,22 @@
+{
+  "classification": "CONFIRMED source health callback ordering; no native/live approval",
+  "source": {
+    "path": "recovered-client/original/py/977033b8.py",
+    "tier": "base",
+    "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a"
+  },
+  "function_sha256": "726895da8b311ead76c69d57c704798da0075bbef6f1b3034092bd8a5d50c00f",
+  "order": [
+    "if victim.immune_health_pct",
+    "ECbEvent.ON_BEFORE_CAL_HEALTH",
+    "if not make_death",
+    "ECbEvent.ON_BEFORE_TAKE_FATAL_DAMAGE",
+    "core_env.mod_system.ModifyUnitHealth",
+    "self._OnDamage"
+  ],
+  "rules": [
+    "Any nonpositive ratio vetoes even if their product is positive",
+    "Any nonempty fatal proxy list vetoes, including a False item",
+    "Veto returns before post-damage observers, timestamps, statistics, vision and death queue"
+  ]
+}

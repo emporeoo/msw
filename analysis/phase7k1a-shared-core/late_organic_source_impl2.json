@@ -1,0 +1,29 @@
+{
+  "classification": "CONFIRMED source producer call structure; accepted geometry unchanged",
+  "sources": {
+    "gcore/spells/common_close_atk.py": {
+      "source": {
+        "path": "recovered-client/original/py/7640e35a.py",
+        "tier": "base",
+        "sha256": "620fde5e8e6404e813fee46492277c1fd1eb90f6ccab1f19ac9df9999460b9ce"
+      },
+      "function": "SpellHit",
+      "function_sha256": "9c8df78da64af412976e57f0ae7ae3beed1efecf41c2e82976ef638ad731a0f4"
+    },
+    "gcore/action/damage_action.py": {
+      "source": {
+        "path": "recovered-client/original/py/0e910edd.py",
+        "tier": "base",
+        "sha256": "f1ac1fddfff92a87ff62f5af28f7c914ea53b16a1315c97635ae920c730a989c"
+      },
+      "function": "Action_DealDamage",
+      "function_sha256": "77c34c2f916f7bdc69d5b6ba33503f3936909a2fccecd612401c6b8d7d615037"
+    }
+  },
+  "rules": [
+    "Primary call starts first=True",
+    "Secondary call separately starts first=True",
+    "Later calculated secondary targets use first=False",
+    "Skip dead/invincible/immune before calculation and recheck after callbacks"
+  ]
+}

@@ -31,6 +31,7 @@ Bullet flight is reconstructed from the source ``missile`` speed along the strai
 at fire time; native flight timing stays UNKNOWN.
 """
 from dataclasses import dataclass, field
+from collections import deque
 import json
 import math
 from pathlib import Path
@@ -241,6 +242,10 @@ class TowerTarget:
         self.armor = towers.row(guid).phy_armor
         self.exclusive_owner = self.last_damage_spell = self.immediate_source = None
         self.be_attacked = {}
+        self.take_total_damage = self.take_hero_total_damage = 0
+        self.last_take_damage_tick = 0
+        self.take_damage_recent = deque()
+        self.take_damage_detail = {}
 
     @property
     def is_dead(self):
@@ -264,6 +269,7 @@ class TowerCombat:
         self.combat = combat
         self.buildings = buildings
         self.lock = combat.lock
+        self.levels = None
         self.spells = {}
         self.bullets = []
         self.results = []
@@ -289,8 +295,11 @@ class TowerCombat:
         pinned = self.pinned(tower_guid)
         if pinned is None:
             raise UnsupportedTower('no pinned tower row for unit %s' % record['unit_id'])
-        return TowerRow(pinned['unit_id'], record['faction'], pinned['base_level'],
-                        pinned['attr'], pinned['attr_lambda'], pinned['bd_damage_reduce'])
+        level = self.levels.levels[tower_guid] if self.levels is not None else pinned['base_level']
+        values = ({key: mod.result for key, mod in self.levels.mods[tower_guid].items()}
+                  if self.levels is not None else pinned['attr_lambda'])
+        return TowerRow(pinned['unit_id'], record['faction'], level,
+                        pinned['attr'], values, pinned['bd_damage_reduce'])
 
     def spell_row(self, tower_guid):
         key = str(self.pinned(tower_guid)['atk1'])
@@ -309,6 +318,9 @@ class TowerCombat:
                 if self.sub_type(guid) in (61, 64):
                     self._start_tower(guid, record, self.combat.tick)
             self.structures = StructureCombat(self)
+            if self.combat.tower_levels_enabled:
+                from .tower_levels import TowerLevels
+                self.levels = TowerLevels(self)
 
     def sub_type(self, tower_guid):
         return self.buildings.catalog[tower_guid]['sub_type']
@@ -390,6 +402,8 @@ class TowerCombat:
                 return []
             self._advance_bullets(now)                 # ``UpdateFrame_Bullet``
             self._run_timers(now)                      # ``UpdateFrame_TimerMgr``
+            if self.levels is not None:
+                self.levels.resume(now)
             if self.structures is not None:
                 self.structures.update(now)
             self._refresh_enemy_sets(heroes)           # ``UpdateFrame_Trigger``
@@ -405,6 +419,8 @@ class TowerCombat:
         with self.lock:
             if not self.closed and not self.combat.game_over:
                 self._run_timers(now)
+                if self.levels is not None:
+                    self.levels.resume(now)
                 if self.structures is not None:
                     self.structures.update(now)
 
@@ -670,7 +686,7 @@ class TowerCombat:
         spell.hits += 1
         spell.last_damage = entry
         if not self.combat.game_over:
-            entry['result'] = self.combat.apply_tower_damage(spell, hero, amount)
+            entry['result'] = self.combat.apply_tower_damage(spell, hero, amount, shield_addition=addition)
         # ``Action_AddBuffByIndex(spell.caster, spell, 0)``: one more stack after the hit.
         spell.stack.add(now)
         self.results.append(entry)
@@ -754,6 +770,11 @@ class TowerCombat:
         damage = max(damage * ratio, 1)
         resist_reduce = calc_victim_resist(hero.armor, row.pene_phy_percent)
         main = max(int(damage * (1 - resist_reduce)), 1)
+        if self.combat.kits is not None:
+            from .kit_damage import KitDamage
+            main = KitDamage(self.combat.kits).physical_attack(
+                self.combat._tower_caster(spell.tower_guid), hero, damage,
+                building=True, pene_percent=row.pene_phy_percent)
         if addition_proto.get('type') != DAMAGE_REAL:
             raise UnsupportedTower('unsupported tower addition proto')
         addition = 0.0
@@ -824,7 +845,8 @@ class TowerCombat:
             raise UnsupportedCombat('protected tower (7I-2 protection chain)')
         if (engine.game_over or engine.is_no_die or hero.layer or hero.in_different_space):
             raise UnsupportedCombat('unsupported attack space or game state')
-        if hero.modifiers != defaults or hero.active_combat_effects:
+        if (hero.modifiers != defaults or hero.active_combat_effects and
+                (engine.kits is None or not engine.kits.effects.damage_supported(hero))):
             raise UnsupportedCombat('unsupported attack modifier or immunity')
         if any(type(v) not in (int, float) or not math.isfinite(v) for v in (
                 hero.x, hero.z, target.x, target.z, target.health, hero.health, hero.mana,
@@ -864,6 +886,10 @@ class TowerCombat:
         damage = max(damage, 1)
         resist_reduce = calc_victim_resist(target.armor, 1.0)
         real = int(max(int(damage * (1 - resist_reduce)), 1))
+        if self.combat.kits is not None:
+            from .kit_damage import KitDamage
+            real = KitDamage(self.combat.kits).physical_attack(
+                hero, target, hero.attack_damage * power, defense=self.damage_reduce(target.guid, now))
         share = self.guard_town_reduction(target.guid, hero)
         if share:
             real = max(real - real * share, 0)
@@ -1008,6 +1034,9 @@ class TowerCombat:
     def close(self):
         with self.lock:
             self.closed = True
+            if self.levels is not None:
+                self.levels.close()
+                self.levels = None
             self.spells.clear()
             self.bullets.clear()
             self.results.clear()

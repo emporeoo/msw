@@ -1,0 +1,312 @@
+{
+  "boundary": "Neutral registered kit heroes; human lane speed uses the separately reviewed consumer; no hero module, AI mover, native domain expansion or original-client proof",
+  "buffs": {
+    "1010041101": {
+      "_base_id": 101007412,
+      "_id": 1010041101,
+      "attr": [
+        {
+          "id": 1012,
+          "value": -0.35
+        }
+      ],
+      "bind_type": [
+        1,
+        0
+      ],
+      "buff_code_name_list": [
+        "callback",
+        "attr",
+        "sfx",
+        "damage"
+      ],
+      "callback": {
+        "cd": 300,
+        "code": "cb_buff_tick"
+      },
+      "damage": [
+        {
+          "base": {
+            "lambda": "lambda level: 0"
+          },
+          "is_dot": true,
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.2"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        }
+      ],
+      "group_id": 10041101,
+      "is_debuff": true,
+      "max_duration": 1500,
+      "notify_client": true,
+      "sfx_attach": [
+        "base",
+        "chest"
+      ],
+      "sfx_id": [
+        3100403,
+        3100414
+      ],
+      "sfx_scale": [
+        1.0,
+        1.0
+      ]
+    },
+    "1010041201": {
+      "_base_id": 1010041101,
+      "_id": 1010041201,
+      "attr": [
+        {
+          "id": 1012,
+          "value": -0.35
+        }
+      ],
+      "bind_type": [
+        1,
+        0
+      ],
+      "buff_code_name_list": [
+        "callback",
+        "attr",
+        "sfx",
+        "damage"
+      ],
+      "callback": {
+        "cd": 300,
+        "code": "cb_buff_tick"
+      },
+      "damage": [
+        {
+          "base": {
+            "lambda": "lambda level: 0"
+          },
+          "is_dot": true,
+          "self_bonus": [
+            {
+              "power": {
+                "lambda": "lambda level: 0.3"
+              },
+              "source": 20
+            }
+          ],
+          "type": 1
+        }
+      ],
+      "group_id": 10041101,
+      "is_debuff": true,
+      "max_duration": 1500,
+      "notify_client": true,
+      "sfx_attach": [
+        "base",
+        "chest"
+      ],
+      "sfx_id": [
+        3100403,
+        3100414
+      ],
+      "sfx_scale": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "classification": "CONFIRMED source two periodic speed DOT rows and slow-count bookkeeping",
+  "counter_source": {
+    "functions": {
+      "__init_component__": "b64b9f70afcca5e6bc6a02983867bc877a9389ac2f5998271528a94235df65f1",
+      "buffUpdateReduceSpeedCount": "49b8f6ba2c1724129bc6618ebf48cb73434145c53f8f64feba8a09487a20cfb4"
+    },
+    "sha256": "db1364c7701730f41488dbca679d8ddbc400a28a56a4bed50dbde4a32eac0650",
+    "tier": "base",
+    "virtual": "gcore/components/buff_comp.py"
+  },
+  "modifier_source": "781e85c3f083a718acdb87001c773b7a4593303e131dee108ddff2de57914c91",
+  "native_binding": {
+    "capture_sha256": "d64be417019f74c0a6cfa13a11b3284078e1bae4098b6921b4f9d95db53403a8",
+    "comparison_sha256": "2cb5aa7d062aa4f8161a01799ef4c7776c3898309fa9615b5ab8fef7b0b7cc5f",
+    "frozen_sha256": "54e7de7d3e296ba3b3d30ee54647f13ce964f2e655e07066c7e6855fd555d9ef"
+  },
+  "source_pins": {
+    "game_data/AutoCardBondBuffProto.py": {
+      "path": "recovered-client/original/py/640fb150.py",
+      "sha256": "83e4f037a3b67c70cc1548eb1170576f40cea7e1b325ee7f5a343b1764773a3a",
+      "tier": "base"
+    },
+    "game_data/AutoCardBuffProto.py": {
+      "path": "recovered-client/original/py/4cec6c08.py",
+      "sha256": "a26152db5b27330694f9b03dd0c6d29436c56668d2f3fa2f2a700e4b1684d3f2",
+      "tier": "base"
+    },
+    "game_data/AutoCardChainBuffProto.py": {
+      "path": "recovered-client/original/py/779a13f5.py",
+      "sha256": "b5d5048276b35a7694fd6bbdc19a087e54958cab316f71b1c82f05d4c7062761",
+      "tier": "base"
+    },
+    "game_data/AutoCardFight2BuffProto.py": {
+      "path": "recovered-client/original/py/087c1282.py",
+      "sha256": "cb803b3063feaf42711c322194ed574c295593ef7835bffeeecabb87e9ad8757",
+      "tier": "base"
+    },
+    "game_data/AutoCardFightBuffProto.py": {
+      "path": "recovered-client/original/py/0da6a716.py",
+      "sha256": "efdbf41097e6f0c85aca019d2ad64326d5e1ff1b3634a2eaf9864c9e45cce390",
+      "tier": "base"
+    },
+    "game_data/AutoCardMapUnitBuffProto.py": {
+      "path": "recovered-client/original/py/850c1714.py",
+      "sha256": "4e893d0e7ed43fe017aa473f8ba8f32425bbb60dce33185d1616c091618cef51",
+      "tier": "base"
+    },
+    "game_data/AutoCardRogueBuffProto.py": {
+      "path": "recovered-client/original/py/b5315c4b.py",
+      "sha256": "e3041e9949ab716803358c4a27e0563d6772299ac6d62a1c6b678dc60c2d2dc5",
+      "tier": "base"
+    },
+    "game_data/HeroBuffProto.py": {
+      "path": "recovered-client/original/py/8b1f8dec.py",
+      "sha256": "d11e11d8bccc72a9d85c1ac3b6e83ad7dd65d1112736cbda4d54c719b6175d99",
+      "tier": "base"
+    },
+    "game_data/MapUnitBuffProto.py": {
+      "path": "recovered-client/original/py/7f32f5ca.py",
+      "sha256": "f9b375d6f13192ed2ce9081f6a26e2cfa26914ab44d54c928f4d2d40292dbf2e",
+      "tier": "base"
+    },
+    "game_data/clbBuffProto.py": {
+      "path": "analysis/phase7k-eq2-master-investigation/private/active-source/c4db7c61/clbBuffProto.py",
+      "sha256": "93e93c2f25d10a1273dd55cc14ddad939e6480ea84f90d54cd76ef4e3c96d6ae",
+      "tier": "active-1327"
+    },
+    "game_data/csBuffProto.py": {
+      "path": "analysis/phase7k-eq2-master-investigation/private/active-source/f4968976/csBuffProto.py",
+      "sha256": "c2e744a15767a7664395e01f6c7767c47a726673ca064f2441cfb271f402727c",
+      "tier": "active-1327"
+    },
+    "game_data/cyfBuffProto.py": {
+      "path": "analysis/phase7k-eq2-master-investigation/private/active-source/f75505a6/cyfBuffProto.py",
+      "sha256": "b2454adf4625dfc2b9097264de8f0c44e4be72e4fb297ae75d2930ffa286334b",
+      "tier": "active-1327"
+    },
+    "game_data/czzBuffProto.py": {
+      "path": "analysis/phase7k-eq2-master-investigation/private/active-source/951cf819/czzBuffProto.py",
+      "sha256": "015305378a21acfdcae74973d30144e929c7a9335d2757a4d2cfa97e93f29537",
+      "tier": "active-1327"
+    },
+    "game_data/equipBuffProto.py": {
+      "path": "analysis/phase7k-eq2-master-investigation/private/active-source/8c6fb876/equipBuffProto.py",
+      "sha256": "2d6aa61b262f6208b6ab6ea3af73d78e645b0d6de455c3dd88fb1c43b87e71f7",
+      "tier": "active-1327"
+    },
+    "game_data/kxrBuffProto.py": {
+      "path": "recovered-client/original/py/b4afcb31.py",
+      "sha256": "af8741ed7989aad8eb91cef5e731b1c1a6d31399cab61ea5913b349757b03600",
+      "tier": "base"
+    },
+    "game_data/ljjBuffProto.py": {
+      "path": "recovered-client/original/py/056bc947.py",
+      "sha256": "36d5148326d9a2b765ad04fe296103780d54061f904564ec93c9790cbfa28714",
+      "tier": "base"
+    },
+    "game_data/lsBuffProto.py": {
+      "path": "analysis/phase7k-eq2-master-investigation/private/active-source/d6b51655/lsBuffProto.py",
+      "sha256": "4a6ac08572bbc22f55ccf7cfc8f613cbefb4b4634b9cb211712dccae7a42e69e",
+      "tier": "active-1327"
+    },
+    "game_data/lysBuffProto.py": {
+      "path": "recovered-client/original/py/aa6fab9e.py",
+      "sha256": "12a4e108348a9e74b8bbe2dbabeae0104255437a753c2e736693f5aedf5eedb2",
+      "tier": "base"
+    },
+    "game_data/lytBuffProto.py": {
+      "path": "recovered-client/original/py/7c5c6006.py",
+      "sha256": "d049510509f7910e02fde612d0dbc5d4c5b2075574cfbb1558d1e4bc50c1ec32",
+      "tier": "base"
+    },
+    "game_data/lzyBuffProto.py": {
+      "path": "recovered-client/original/py/c9b0884f.py",
+      "sha256": "663fec96827e3520831ecd34754b86da20eebc7438fca2228e17387bb9b8fe48",
+      "tier": "base"
+    },
+    "game_data/mjcBuffProto.py": {
+      "path": "analysis/phase7k-eq2-master-investigation/private/active-source/6086007c/mjcBuffProto.py",
+      "sha256": "355c41e1e1d679731e98aa354a7eddcf647add1d01b3be02ac1453f2cac1f120",
+      "tier": "active-1327"
+    },
+    "game_data/mjnBuffProto.py": {
+      "path": "recovered-client/original/py/8f9105f0.py",
+      "sha256": "71485fc84266aef394b20699afe5b56a0029082080745fbc5a766daf98ec2fda",
+      "tier": "base"
+    },
+    "game_data/talentBuffProto.py": {
+      "path": "recovered-client/original/py/a698ea46.py",
+      "sha256": "3f9b56824d9c3655ae67647677d5224f55700e6d1d0fdc8ea89bc9e00e69effc",
+      "tier": "base"
+    },
+    "game_data/towerdefendBuffProto.py": {
+      "path": "recovered-client/original/py/8931be8f.py",
+      "sha256": "34367b02dc5a443069f4bafef384d119f85661374bdf85a9d218ccfd7ed27f31",
+      "tier": "base"
+    },
+    "game_data/wcwBuffProto.py": {
+      "path": "recovered-client/original/py/bb47256c.py",
+      "sha256": "c3a683275df27283454840e4abc125dd11000f48fdea424590b9be21c0a91b99",
+      "tier": "base"
+    },
+    "game_data/wrfBuffProto.py": {
+      "path": "recovered-client/original/py/2a7ee522.py",
+      "sha256": "3e093fafc160873c22a772827353e8576075b301c0e293474e5c2b4878a99726",
+      "tier": "base"
+    },
+    "game_data/yhyBuffProto.py": {
+      "path": "recovered-client/original/py/acf840bc.py",
+      "sha256": "d0eeceae93b1ba327a37f1a6817b91dc69a1e45f2d5c98beb3cadc3f2c2dbf63",
+      "tier": "base"
+    },
+    "game_data/yxyBuffProto.py": {
+      "path": "recovered-client/original/py/cd493df7.py",
+      "sha256": "890e7abbfb8e52d904ff0c3ca21a2916a095d879b85e80b175f9120ae9099da6",
+      "tier": "base"
+    },
+    "game_data/zfBuffProto.py": {
+      "path": "recovered-client/original/py/932d7ef4.py",
+      "sha256": "9cabad8cc41db72b75b03a4ff470e0258e1c17642c45403f5a0b84170105cab6",
+      "tier": "base"
+    },
+    "game_data/zhBuffProto.py": {
+      "path": "analysis/phase7k-eq2-master-investigation/private/active-source/906e76d5/zhBuffProto.py",
+      "sha256": "c02355fc963370bef4390feff5cf3121c73736a889115bb8df805e11fc1922f4",
+      "tier": "active-1327"
+    },
+    "game_data/ztkBuffProto.py": {
+      "path": "recovered-client/original/py/b3838b39.py",
+      "sha256": "b9f1498cf461e6fbc283a001aa80d4f34b2698acfdf0c9e21ad11ec4f1991563",
+      "tier": "base"
+    },
+    "game_data/zxhBuffProto.py": {
+      "path": "analysis/phase7k-eq2-master-investigation/private/active-source/42bdc3f7/zxhBuffProto.py",
+      "sha256": "4a18e6ec3f71bfe4c1b65dbc75ac452542a5762c0b4260e7dbcf8c11bfeb5c59",
+      "tier": "active-1327"
+    },
+    "game_data/zzBuffProto.py": {
+      "path": "recovered-client/original/py/1bed7bf4.py",
+      "sha256": "26c358a67a8c3729aac51698d036c13b41f2adcda9094ef4d7afe5ba12386eeb",
+      "tier": "base"
+    },
+    "gcore/systems/buff_cb_system.py": {
+      "path": "recovered-client/original/py/b20a7b09.py",
+      "sha256": "92da67f262f4a12c3b1df2693486e72ffdbfbcc093c45ab8cdb4af58a515a2de",
+      "tier": "base"
+    },
+    "gcore/systems/buff_system.py": {
+      "path": "recovered-client/original/py/3bf1b4b8.py",
+      "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f",
+      "tier": "base"
+    }
+  }
+}

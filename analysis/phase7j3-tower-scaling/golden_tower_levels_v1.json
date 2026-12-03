@@ -1,0 +1,6964 @@
+{
+  "original_golden_tool_sha256": "acdeee11f4f231cc0b084837c5978511922c199e2ec11d39bb65db3c6d8736ac",
+  "phase": "7J-3",
+  "result": {
+    "checkpoints": {
+      "120000": {
+        "counters": {
+          "create": 96,
+          "due": 96
+        },
+        "deaths": {
+          "soldier": 56
+        },
+        "journal_records": 2456,
+        "journal_sha256": "e8bb6863fdcaf040c77631e3b32ce48fcf07fb56baf4dd05a03e70ac354c71b7",
+        "peak_alive_so_far": 56,
+        "positions_sha256": "6f962df7b4ffed78ef0d0cac1c8d2b6d3707fe4aec222aeec5f04cedf08c3ac6",
+        "retained_soldiers": 40,
+        "state_sha256": "888182c17d8ef9b15f6a3c7c34508e78db0b54be0f8444a91145e28a57260f41"
+      },
+      "300000": {
+        "counters": {
+          "create": 240,
+          "due": 240
+        },
+        "deaths": {
+          "soldier": 183,
+          "tower": 21
+        },
+        "journal_records": 7827,
+        "journal_sha256": "326c732146302003f6c6a1b23ed2d1f3340d86671df4b241fbc06ce26f8d2c78",
+        "peak_alive_so_far": 57,
+        "positions_sha256": "5f57b1dcb32faa7e790320a552659f27901c9dc135e6d89335cdefec1a0ea956",
+        "retained_soldiers": 36,
+        "state_sha256": "ccb5579b51194f5fbdb6a5400e233b8b88eb92c9c272397bf37429ca7824a526"
+      },
+      "340000": {
+        "counters": {
+          "create": 270,
+          "due": 276
+        },
+        "deaths": {
+          "soldier": 208,
+          "tower": 27
+        },
+        "journal_records": 9061,
+        "journal_sha256": "ae1103aa040241e97f348a7ff4de98ce811713f64096eaf7bcf85891aba9f4b8",
+        "peak_alive_so_far": 57,
+        "positions_sha256": "4e2e1e23afcc0e9789d9bc9e3aa6b33161ac7eef30b912441ad82bbe37b69c44",
+        "retained_soldiers": 35,
+        "state_sha256": "017ea589615f5f198ea3733d416b8569b740d3b52ba8c33151abe16fa63d1c42"
+      },
+      "37933": {
+        "counters": {
+          "create": 24,
+          "due": 24
+        },
+        "deaths": {},
+        "journal_records": 348,
+        "journal_sha256": "53fa06ba38f6ace99b93e3f4c886add1275aeda1444e227f94c79a0ae35ce45b",
+        "peak_alive_so_far": 24,
+        "positions_sha256": "ddf45b5a291212cd719fb36ed89d3c91c95d8e816f9d80200b787d9d4c9855b8",
+        "retained_soldiers": 24,
+        "state_sha256": "afcd449bd20cde9f38c0e6fd8b01c525d1a12e7d0362b42afec010692afb921c"
+      },
+      "60000": {
+        "counters": {
+          "create": 48,
+          "due": 48
+        },
+        "deaths": {
+          "soldier": 12
+        },
+        "journal_records": 840,
+        "journal_sha256": "2ea9c2900eee787ee903aedb4a530e41cf18a96030e34e2dee8cea35845e0114",
+        "peak_alive_so_far": 48,
+        "positions_sha256": "ec855fce55a3e72d4a28283eb6cbf3264d2ce710f0cf857ffcb417a9ee3818e2",
+        "retained_soldiers": 38,
+        "state_sha256": "497ecd71858c8aab7932c45402fdc33c59f01bb0f9bfd67e0eab8684589b0be7"
+      }
+    },
+    "counters": {
+      "create": 270,
+      "due": 276
+    },
+    "created_unit_ids": {
+      "4037": 2,
+      "4038": 2,
+      "4039": 22,
+      "4040": 21,
+      "4041": 22,
+      "4042": 21,
+      "4120": 4,
+      "4121": 4,
+      "4122": 44,
+      "4123": 42,
+      "4124": 44,
+      "4125": 42
+    },
+    "creations": [
+      {
+        "due_ms": 8000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 92,
+        "level": 0,
+        "tick": 8066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 8000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 94,
+        "level": 0,
+        "tick": 8066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 8000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 96,
+        "level": 0,
+        "tick": 8133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 8000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 98,
+        "level": 0,
+        "tick": 8133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 9000,
+        "event": "create",
+        "event_id": 2024,
+        "faction": 2,
+        "guid": 100,
+        "level": 0,
+        "tick": 9066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 9000,
+        "event": "create",
+        "event_id": 2002,
+        "faction": 1,
+        "guid": 102,
+        "level": 0,
+        "tick": 9066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 9000,
+        "event": "create",
+        "event_id": 2040,
+        "faction": 2,
+        "guid": 104,
+        "level": 0,
+        "tick": 9133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 9000,
+        "event": "create",
+        "event_id": 2018,
+        "faction": 1,
+        "guid": 106,
+        "level": 0,
+        "tick": 9133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 10000,
+        "event": "create",
+        "event_id": 2025,
+        "faction": 2,
+        "guid": 110,
+        "level": 0,
+        "tick": 10066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 10000,
+        "event": "create",
+        "event_id": 2003,
+        "faction": 1,
+        "guid": 112,
+        "level": 0,
+        "tick": 10066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 10000,
+        "event": "create",
+        "event_id": 2041,
+        "faction": 2,
+        "guid": 114,
+        "level": 0,
+        "tick": 10133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 10000,
+        "event": "create",
+        "event_id": 2019,
+        "faction": 1,
+        "guid": 116,
+        "level": 0,
+        "tick": 10133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 11000,
+        "event": "create",
+        "event_id": 2026,
+        "faction": 2,
+        "guid": 118,
+        "level": 0,
+        "tick": 11066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 11000,
+        "event": "create",
+        "event_id": 2004,
+        "faction": 1,
+        "guid": 120,
+        "level": 0,
+        "tick": 11066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 11000,
+        "event": "create",
+        "event_id": 2042,
+        "faction": 2,
+        "guid": 122,
+        "level": 0,
+        "tick": 11133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 11000,
+        "event": "create",
+        "event_id": 2020,
+        "faction": 1,
+        "guid": 124,
+        "level": 0,
+        "tick": 11133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 13000,
+        "event": "create",
+        "event_id": 2029,
+        "faction": 2,
+        "guid": 130,
+        "level": 0,
+        "tick": 13066,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 13000,
+        "event": "create",
+        "event_id": 2007,
+        "faction": 1,
+        "guid": 132,
+        "level": 0,
+        "tick": 13066,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 14000,
+        "event": "create",
+        "event_id": 2030,
+        "faction": 2,
+        "guid": 134,
+        "level": 0,
+        "tick": 14066,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 14000,
+        "event": "create",
+        "event_id": 2008,
+        "faction": 1,
+        "guid": 136,
+        "level": 0,
+        "tick": 14066,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 15000,
+        "event": "create",
+        "event_id": 2031,
+        "faction": 2,
+        "guid": 138,
+        "level": 0,
+        "tick": 15066,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 15000,
+        "event": "create",
+        "event_id": 2009,
+        "faction": 1,
+        "guid": 140,
+        "level": 0,
+        "tick": 15066,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 16000,
+        "event": "create",
+        "event_id": 2032,
+        "faction": 2,
+        "guid": 142,
+        "level": 0,
+        "tick": 16066,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 16000,
+        "event": "create",
+        "event_id": 2010,
+        "faction": 1,
+        "guid": 144,
+        "level": 0,
+        "tick": 16066,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 38000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 146,
+        "level": 1,
+        "tick": 38066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 38000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 148,
+        "level": 1,
+        "tick": 38066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 38000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 150,
+        "level": 1,
+        "tick": 38133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 38000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 152,
+        "level": 1,
+        "tick": 38133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 38000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 154,
+        "level": 1,
+        "tick": 38200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 38000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 156,
+        "level": 1,
+        "tick": 38200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 39000,
+        "event": "create",
+        "event_id": 2040,
+        "faction": 2,
+        "guid": 158,
+        "level": 1,
+        "tick": 39066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 39000,
+        "event": "create",
+        "event_id": 2018,
+        "faction": 1,
+        "guid": 160,
+        "level": 1,
+        "tick": 39066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 39000,
+        "event": "create",
+        "event_id": 2024,
+        "faction": 2,
+        "guid": 162,
+        "level": 1,
+        "tick": 39133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 39000,
+        "event": "create",
+        "event_id": 2002,
+        "faction": 1,
+        "guid": 164,
+        "level": 1,
+        "tick": 39133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 39000,
+        "event": "create",
+        "event_id": 2034,
+        "faction": 2,
+        "guid": 166,
+        "level": 1,
+        "tick": 39200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 39000,
+        "event": "create",
+        "event_id": 2012,
+        "faction": 1,
+        "guid": 168,
+        "level": 1,
+        "tick": 39200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 40000,
+        "event": "create",
+        "event_id": 2041,
+        "faction": 2,
+        "guid": 170,
+        "level": 1,
+        "tick": 40066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 40000,
+        "event": "create",
+        "event_id": 2019,
+        "faction": 1,
+        "guid": 172,
+        "level": 1,
+        "tick": 40066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 40000,
+        "event": "create",
+        "event_id": 2025,
+        "faction": 2,
+        "guid": 174,
+        "level": 1,
+        "tick": 40133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 40000,
+        "event": "create",
+        "event_id": 2003,
+        "faction": 1,
+        "guid": 176,
+        "level": 1,
+        "tick": 40133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 40000,
+        "event": "create",
+        "event_id": 2035,
+        "faction": 2,
+        "guid": 178,
+        "level": 1,
+        "tick": 40200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 40000,
+        "event": "create",
+        "event_id": 2013,
+        "faction": 1,
+        "guid": 180,
+        "level": 1,
+        "tick": 40200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 41000,
+        "event": "create",
+        "event_id": 2042,
+        "faction": 2,
+        "guid": 182,
+        "level": 1,
+        "tick": 41066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 41000,
+        "event": "create",
+        "event_id": 2020,
+        "faction": 1,
+        "guid": 184,
+        "level": 1,
+        "tick": 41066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 41000,
+        "event": "create",
+        "event_id": 2026,
+        "faction": 2,
+        "guid": 186,
+        "level": 1,
+        "tick": 41133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 41000,
+        "event": "create",
+        "event_id": 2004,
+        "faction": 1,
+        "guid": 188,
+        "level": 1,
+        "tick": 41133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 41000,
+        "event": "create",
+        "event_id": 2036,
+        "faction": 2,
+        "guid": 190,
+        "level": 1,
+        "tick": 41200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 41000,
+        "event": "create",
+        "event_id": 2014,
+        "faction": 1,
+        "guid": 192,
+        "level": 1,
+        "tick": 41200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 68000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 194,
+        "level": 2,
+        "tick": 68066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 68000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 196,
+        "level": 2,
+        "tick": 68066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 68000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 198,
+        "level": 2,
+        "tick": 68133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 68000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 200,
+        "level": 2,
+        "tick": 68133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 68000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 202,
+        "level": 2,
+        "tick": 68200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 68000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 204,
+        "level": 2,
+        "tick": 68200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 69000,
+        "event": "create",
+        "event_id": 2040,
+        "faction": 2,
+        "guid": 206,
+        "level": 2,
+        "tick": 69066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 69000,
+        "event": "create",
+        "event_id": 2018,
+        "faction": 1,
+        "guid": 208,
+        "level": 2,
+        "tick": 69066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 69000,
+        "event": "create",
+        "event_id": 2024,
+        "faction": 2,
+        "guid": 210,
+        "level": 2,
+        "tick": 69133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 69000,
+        "event": "create",
+        "event_id": 2002,
+        "faction": 1,
+        "guid": 212,
+        "level": 2,
+        "tick": 69133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 69000,
+        "event": "create",
+        "event_id": 2034,
+        "faction": 2,
+        "guid": 214,
+        "level": 2,
+        "tick": 69200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 69000,
+        "event": "create",
+        "event_id": 2012,
+        "faction": 1,
+        "guid": 216,
+        "level": 2,
+        "tick": 69200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 70000,
+        "event": "create",
+        "event_id": 2041,
+        "faction": 2,
+        "guid": 218,
+        "level": 2,
+        "tick": 70066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 70000,
+        "event": "create",
+        "event_id": 2019,
+        "faction": 1,
+        "guid": 220,
+        "level": 2,
+        "tick": 70066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 70000,
+        "event": "create",
+        "event_id": 2025,
+        "faction": 2,
+        "guid": 222,
+        "level": 2,
+        "tick": 70133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 70000,
+        "event": "create",
+        "event_id": 2003,
+        "faction": 1,
+        "guid": 224,
+        "level": 2,
+        "tick": 70133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 70000,
+        "event": "create",
+        "event_id": 2035,
+        "faction": 2,
+        "guid": 226,
+        "level": 2,
+        "tick": 70200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 70000,
+        "event": "create",
+        "event_id": 2013,
+        "faction": 1,
+        "guid": 228,
+        "level": 2,
+        "tick": 70200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 71000,
+        "event": "create",
+        "event_id": 2042,
+        "faction": 2,
+        "guid": 230,
+        "level": 2,
+        "tick": 71066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 71000,
+        "event": "create",
+        "event_id": 2020,
+        "faction": 1,
+        "guid": 232,
+        "level": 2,
+        "tick": 71066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 71000,
+        "event": "create",
+        "event_id": 2026,
+        "faction": 2,
+        "guid": 234,
+        "level": 2,
+        "tick": 71133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 71000,
+        "event": "create",
+        "event_id": 2004,
+        "faction": 1,
+        "guid": 236,
+        "level": 2,
+        "tick": 71133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 71000,
+        "event": "create",
+        "event_id": 2036,
+        "faction": 2,
+        "guid": 238,
+        "level": 2,
+        "tick": 71200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 71000,
+        "event": "create",
+        "event_id": 2014,
+        "faction": 1,
+        "guid": 240,
+        "level": 2,
+        "tick": 71200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 98000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 242,
+        "level": 3,
+        "tick": 98066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 98000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 244,
+        "level": 3,
+        "tick": 98066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 98000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 246,
+        "level": 3,
+        "tick": 98133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 98000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 248,
+        "level": 3,
+        "tick": 98133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 98000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 250,
+        "level": 3,
+        "tick": 98200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 98000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 252,
+        "level": 3,
+        "tick": 98200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 99000,
+        "event": "create",
+        "event_id": 2040,
+        "faction": 2,
+        "guid": 254,
+        "level": 3,
+        "tick": 99066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 99000,
+        "event": "create",
+        "event_id": 2018,
+        "faction": 1,
+        "guid": 256,
+        "level": 3,
+        "tick": 99066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 99000,
+        "event": "create",
+        "event_id": 2024,
+        "faction": 2,
+        "guid": 258,
+        "level": 3,
+        "tick": 99133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 99000,
+        "event": "create",
+        "event_id": 2002,
+        "faction": 1,
+        "guid": 260,
+        "level": 3,
+        "tick": 99133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 99000,
+        "event": "create",
+        "event_id": 2034,
+        "faction": 2,
+        "guid": 262,
+        "level": 3,
+        "tick": 99200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 99000,
+        "event": "create",
+        "event_id": 2012,
+        "faction": 1,
+        "guid": 264,
+        "level": 3,
+        "tick": 99200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 100000,
+        "event": "create",
+        "event_id": 2041,
+        "faction": 2,
+        "guid": 266,
+        "level": 3,
+        "tick": 100066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 100000,
+        "event": "create",
+        "event_id": 2019,
+        "faction": 1,
+        "guid": 268,
+        "level": 3,
+        "tick": 100066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 100000,
+        "event": "create",
+        "event_id": 2025,
+        "faction": 2,
+        "guid": 270,
+        "level": 3,
+        "tick": 100133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 100000,
+        "event": "create",
+        "event_id": 2003,
+        "faction": 1,
+        "guid": 272,
+        "level": 3,
+        "tick": 100133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 100000,
+        "event": "create",
+        "event_id": 2035,
+        "faction": 2,
+        "guid": 274,
+        "level": 3,
+        "tick": 100200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 100000,
+        "event": "create",
+        "event_id": 2013,
+        "faction": 1,
+        "guid": 276,
+        "level": 3,
+        "tick": 100200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 101000,
+        "event": "create",
+        "event_id": 2042,
+        "faction": 2,
+        "guid": 278,
+        "level": 3,
+        "tick": 101066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 101000,
+        "event": "create",
+        "event_id": 2020,
+        "faction": 1,
+        "guid": 280,
+        "level": 3,
+        "tick": 101066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 101000,
+        "event": "create",
+        "event_id": 2026,
+        "faction": 2,
+        "guid": 282,
+        "level": 3,
+        "tick": 101133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 101000,
+        "event": "create",
+        "event_id": 2004,
+        "faction": 1,
+        "guid": 284,
+        "level": 3,
+        "tick": 101133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 101000,
+        "event": "create",
+        "event_id": 2036,
+        "faction": 2,
+        "guid": 286,
+        "level": 3,
+        "tick": 101200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 101000,
+        "event": "create",
+        "event_id": 2014,
+        "faction": 1,
+        "guid": 288,
+        "level": 3,
+        "tick": 101200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 128000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 290,
+        "level": 4,
+        "tick": 128066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 128000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 292,
+        "level": 4,
+        "tick": 128066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 128000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 294,
+        "level": 4,
+        "tick": 128133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 128000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 296,
+        "level": 4,
+        "tick": 128133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 128000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 298,
+        "level": 4,
+        "tick": 128200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 128000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 300,
+        "level": 4,
+        "tick": 128200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 129000,
+        "event": "create",
+        "event_id": 2040,
+        "faction": 2,
+        "guid": 302,
+        "level": 4,
+        "tick": 129066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 129000,
+        "event": "create",
+        "event_id": 2018,
+        "faction": 1,
+        "guid": 304,
+        "level": 4,
+        "tick": 129066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 129000,
+        "event": "create",
+        "event_id": 2024,
+        "faction": 2,
+        "guid": 306,
+        "level": 4,
+        "tick": 129133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 129000,
+        "event": "create",
+        "event_id": 2002,
+        "faction": 1,
+        "guid": 308,
+        "level": 4,
+        "tick": 129133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 129000,
+        "event": "create",
+        "event_id": 2034,
+        "faction": 2,
+        "guid": 310,
+        "level": 4,
+        "tick": 129200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 129000,
+        "event": "create",
+        "event_id": 2012,
+        "faction": 1,
+        "guid": 312,
+        "level": 4,
+        "tick": 129200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 130000,
+        "event": "create",
+        "event_id": 2041,
+        "faction": 2,
+        "guid": 314,
+        "level": 4,
+        "tick": 130066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 130000,
+        "event": "create",
+        "event_id": 2019,
+        "faction": 1,
+        "guid": 316,
+        "level": 4,
+        "tick": 130066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 130000,
+        "event": "create",
+        "event_id": 2025,
+        "faction": 2,
+        "guid": 318,
+        "level": 4,
+        "tick": 130133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 130000,
+        "event": "create",
+        "event_id": 2003,
+        "faction": 1,
+        "guid": 320,
+        "level": 4,
+        "tick": 130133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 130000,
+        "event": "create",
+        "event_id": 2035,
+        "faction": 2,
+        "guid": 322,
+        "level": 4,
+        "tick": 130200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 130000,
+        "event": "create",
+        "event_id": 2013,
+        "faction": 1,
+        "guid": 324,
+        "level": 4,
+        "tick": 130200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 131000,
+        "event": "create",
+        "event_id": 2042,
+        "faction": 2,
+        "guid": 326,
+        "level": 4,
+        "tick": 131066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 131000,
+        "event": "create",
+        "event_id": 2020,
+        "faction": 1,
+        "guid": 328,
+        "level": 4,
+        "tick": 131066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 131000,
+        "event": "create",
+        "event_id": 2026,
+        "faction": 2,
+        "guid": 330,
+        "level": 4,
+        "tick": 131133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 131000,
+        "event": "create",
+        "event_id": 2004,
+        "faction": 1,
+        "guid": 332,
+        "level": 4,
+        "tick": 131133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 131000,
+        "event": "create",
+        "event_id": 2036,
+        "faction": 2,
+        "guid": 334,
+        "level": 4,
+        "tick": 131200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 131000,
+        "event": "create",
+        "event_id": 2014,
+        "faction": 1,
+        "guid": 336,
+        "level": 4,
+        "tick": 131200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 158000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 338,
+        "level": 5,
+        "tick": 158066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 158000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 340,
+        "level": 5,
+        "tick": 158066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 158000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 342,
+        "level": 5,
+        "tick": 158133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 158000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 344,
+        "level": 5,
+        "tick": 158133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 158000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 346,
+        "level": 5,
+        "tick": 158200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 158000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 348,
+        "level": 5,
+        "tick": 158200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 159000,
+        "event": "create",
+        "event_id": 2040,
+        "faction": 2,
+        "guid": 350,
+        "level": 5,
+        "tick": 159066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 159000,
+        "event": "create",
+        "event_id": 2018,
+        "faction": 1,
+        "guid": 352,
+        "level": 5,
+        "tick": 159066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 159000,
+        "event": "create",
+        "event_id": 2024,
+        "faction": 2,
+        "guid": 354,
+        "level": 5,
+        "tick": 159133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 159000,
+        "event": "create",
+        "event_id": 2002,
+        "faction": 1,
+        "guid": 356,
+        "level": 5,
+        "tick": 159133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 159000,
+        "event": "create",
+        "event_id": 2034,
+        "faction": 2,
+        "guid": 358,
+        "level": 5,
+        "tick": 159200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 159000,
+        "event": "create",
+        "event_id": 2012,
+        "faction": 1,
+        "guid": 360,
+        "level": 5,
+        "tick": 159200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 160000,
+        "event": "create",
+        "event_id": 2041,
+        "faction": 2,
+        "guid": 362,
+        "level": 5,
+        "tick": 160066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 160000,
+        "event": "create",
+        "event_id": 2019,
+        "faction": 1,
+        "guid": 364,
+        "level": 5,
+        "tick": 160066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 160000,
+        "event": "create",
+        "event_id": 2025,
+        "faction": 2,
+        "guid": 366,
+        "level": 5,
+        "tick": 160133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 160000,
+        "event": "create",
+        "event_id": 2003,
+        "faction": 1,
+        "guid": 368,
+        "level": 5,
+        "tick": 160133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 160000,
+        "event": "create",
+        "event_id": 2035,
+        "faction": 2,
+        "guid": 370,
+        "level": 5,
+        "tick": 160200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 160000,
+        "event": "create",
+        "event_id": 2013,
+        "faction": 1,
+        "guid": 372,
+        "level": 5,
+        "tick": 160200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 161000,
+        "event": "create",
+        "event_id": 2042,
+        "faction": 2,
+        "guid": 374,
+        "level": 5,
+        "tick": 161066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 161000,
+        "event": "create",
+        "event_id": 2020,
+        "faction": 1,
+        "guid": 376,
+        "level": 5,
+        "tick": 161066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 161000,
+        "event": "create",
+        "event_id": 2026,
+        "faction": 2,
+        "guid": 378,
+        "level": 5,
+        "tick": 161133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 161000,
+        "event": "create",
+        "event_id": 2004,
+        "faction": 1,
+        "guid": 380,
+        "level": 5,
+        "tick": 161133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 161000,
+        "event": "create",
+        "event_id": 2036,
+        "faction": 2,
+        "guid": 382,
+        "level": 5,
+        "tick": 161200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 161000,
+        "event": "create",
+        "event_id": 2014,
+        "faction": 1,
+        "guid": 384,
+        "level": 5,
+        "tick": 161200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 188000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 386,
+        "level": 6,
+        "tick": 188066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 188000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 388,
+        "level": 6,
+        "tick": 188066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 188000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 390,
+        "level": 6,
+        "tick": 188133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 188000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 392,
+        "level": 6,
+        "tick": 188133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 188000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 394,
+        "level": 6,
+        "tick": 188200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 188000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 396,
+        "level": 6,
+        "tick": 188200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 189000,
+        "event": "create",
+        "event_id": 2040,
+        "faction": 2,
+        "guid": 398,
+        "level": 6,
+        "tick": 189066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 189000,
+        "event": "create",
+        "event_id": 2018,
+        "faction": 1,
+        "guid": 400,
+        "level": 6,
+        "tick": 189066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 189000,
+        "event": "create",
+        "event_id": 2024,
+        "faction": 2,
+        "guid": 402,
+        "level": 6,
+        "tick": 189133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 189000,
+        "event": "create",
+        "event_id": 2002,
+        "faction": 1,
+        "guid": 404,
+        "level": 6,
+        "tick": 189133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 189000,
+        "event": "create",
+        "event_id": 2034,
+        "faction": 2,
+        "guid": 406,
+        "level": 6,
+        "tick": 189200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 189000,
+        "event": "create",
+        "event_id": 2012,
+        "faction": 1,
+        "guid": 408,
+        "level": 6,
+        "tick": 189200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 190000,
+        "event": "create",
+        "event_id": 2041,
+        "faction": 2,
+        "guid": 410,
+        "level": 6,
+        "tick": 190066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 190000,
+        "event": "create",
+        "event_id": 2019,
+        "faction": 1,
+        "guid": 412,
+        "level": 6,
+        "tick": 190066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 190000,
+        "event": "create",
+        "event_id": 2025,
+        "faction": 2,
+        "guid": 414,
+        "level": 6,
+        "tick": 190133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 190000,
+        "event": "create",
+        "event_id": 2003,
+        "faction": 1,
+        "guid": 416,
+        "level": 6,
+        "tick": 190133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 190000,
+        "event": "create",
+        "event_id": 2035,
+        "faction": 2,
+        "guid": 418,
+        "level": 6,
+        "tick": 190200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 190000,
+        "event": "create",
+        "event_id": 2013,
+        "faction": 1,
+        "guid": 420,
+        "level": 6,
+        "tick": 190200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 191000,
+        "event": "create",
+        "event_id": 2042,
+        "faction": 2,
+        "guid": 422,
+        "level": 6,
+        "tick": 191066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 191000,
+        "event": "create",
+        "event_id": 2020,
+        "faction": 1,
+        "guid": 424,
+        "level": 6,
+        "tick": 191066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 191000,
+        "event": "create",
+        "event_id": 2026,
+        "faction": 2,
+        "guid": 426,
+        "level": 6,
+        "tick": 191133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 191000,
+        "event": "create",
+        "event_id": 2004,
+        "faction": 1,
+        "guid": 428,
+        "level": 6,
+        "tick": 191133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 191000,
+        "event": "create",
+        "event_id": 2036,
+        "faction": 2,
+        "guid": 430,
+        "level": 6,
+        "tick": 191200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 191000,
+        "event": "create",
+        "event_id": 2014,
+        "faction": 1,
+        "guid": 432,
+        "level": 6,
+        "tick": 191200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 218000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 455,
+        "level": 7,
+        "tick": 218066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 218000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 457,
+        "level": 7,
+        "tick": 218066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 218000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 459,
+        "level": 7,
+        "tick": 218133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 218000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 461,
+        "level": 7,
+        "tick": 218133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 218000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 463,
+        "level": 7,
+        "tick": 218200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 218000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 465,
+        "level": 7,
+        "tick": 218200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 219000,
+        "event": "create",
+        "event_id": 2040,
+        "faction": 2,
+        "guid": 469,
+        "level": 7,
+        "tick": 219066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 219000,
+        "event": "create",
+        "event_id": 2018,
+        "faction": 1,
+        "guid": 471,
+        "level": 7,
+        "tick": 219066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 219000,
+        "event": "create",
+        "event_id": 2024,
+        "faction": 2,
+        "guid": 473,
+        "level": 7,
+        "tick": 219133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 219000,
+        "event": "create",
+        "event_id": 2002,
+        "faction": 1,
+        "guid": 475,
+        "level": 7,
+        "tick": 219133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 219000,
+        "event": "create",
+        "event_id": 2034,
+        "faction": 2,
+        "guid": 477,
+        "level": 7,
+        "tick": 219200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 219000,
+        "event": "create",
+        "event_id": 2012,
+        "faction": 1,
+        "guid": 479,
+        "level": 7,
+        "tick": 219200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 220000,
+        "event": "create",
+        "event_id": 2041,
+        "faction": 2,
+        "guid": 482,
+        "level": 7,
+        "tick": 220066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 220000,
+        "event": "create",
+        "event_id": 2019,
+        "faction": 1,
+        "guid": 484,
+        "level": 7,
+        "tick": 220066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 220000,
+        "event": "create",
+        "event_id": 2025,
+        "faction": 2,
+        "guid": 486,
+        "level": 7,
+        "tick": 220133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 220000,
+        "event": "create",
+        "event_id": 2003,
+        "faction": 1,
+        "guid": 488,
+        "level": 7,
+        "tick": 220133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 220000,
+        "event": "create",
+        "event_id": 2035,
+        "faction": 2,
+        "guid": 491,
+        "level": 7,
+        "tick": 220200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 220000,
+        "event": "create",
+        "event_id": 2013,
+        "faction": 1,
+        "guid": 493,
+        "level": 7,
+        "tick": 220200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 221000,
+        "event": "create",
+        "event_id": 2042,
+        "faction": 2,
+        "guid": 496,
+        "level": 7,
+        "tick": 221066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 221000,
+        "event": "create",
+        "event_id": 2020,
+        "faction": 1,
+        "guid": 498,
+        "level": 7,
+        "tick": 221066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 221000,
+        "event": "create",
+        "event_id": 2026,
+        "faction": 2,
+        "guid": 500,
+        "level": 7,
+        "tick": 221133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 221000,
+        "event": "create",
+        "event_id": 2004,
+        "faction": 1,
+        "guid": 502,
+        "level": 7,
+        "tick": 221133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 221000,
+        "event": "create",
+        "event_id": 2036,
+        "faction": 2,
+        "guid": 504,
+        "level": 7,
+        "tick": 221200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 221000,
+        "event": "create",
+        "event_id": 2014,
+        "faction": 1,
+        "guid": 506,
+        "level": 7,
+        "tick": 221200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 248000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 528,
+        "level": 8,
+        "tick": 248066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 248000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 530,
+        "level": 8,
+        "tick": 248066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 248000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 532,
+        "level": 8,
+        "tick": 248133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 248000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 534,
+        "level": 8,
+        "tick": 248133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 248000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 536,
+        "level": 8,
+        "tick": 248200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 248000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 538,
+        "level": 8,
+        "tick": 248200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 249000,
+        "event": "create",
+        "event_id": 2040,
+        "faction": 2,
+        "guid": 540,
+        "level": 8,
+        "tick": 249066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 249000,
+        "event": "create",
+        "event_id": 2018,
+        "faction": 1,
+        "guid": 542,
+        "level": 8,
+        "tick": 249066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 249000,
+        "event": "create",
+        "event_id": 2024,
+        "faction": 2,
+        "guid": 544,
+        "level": 8,
+        "tick": 249133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 249000,
+        "event": "create",
+        "event_id": 2002,
+        "faction": 1,
+        "guid": 546,
+        "level": 8,
+        "tick": 249133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 249000,
+        "event": "create",
+        "event_id": 2034,
+        "faction": 2,
+        "guid": 548,
+        "level": 8,
+        "tick": 249200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 249000,
+        "event": "create",
+        "event_id": 2012,
+        "faction": 1,
+        "guid": 550,
+        "level": 8,
+        "tick": 249200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 250000,
+        "event": "create",
+        "event_id": 2041,
+        "faction": 2,
+        "guid": 552,
+        "level": 8,
+        "tick": 250066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 250000,
+        "event": "create",
+        "event_id": 2019,
+        "faction": 1,
+        "guid": 554,
+        "level": 8,
+        "tick": 250066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 250000,
+        "event": "create",
+        "event_id": 2025,
+        "faction": 2,
+        "guid": 556,
+        "level": 8,
+        "tick": 250133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 250000,
+        "event": "create",
+        "event_id": 2003,
+        "faction": 1,
+        "guid": 558,
+        "level": 8,
+        "tick": 250133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 250000,
+        "event": "create",
+        "event_id": 2035,
+        "faction": 2,
+        "guid": 560,
+        "level": 8,
+        "tick": 250200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 250000,
+        "event": "create",
+        "event_id": 2013,
+        "faction": 1,
+        "guid": 562,
+        "level": 8,
+        "tick": 250200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 251000,
+        "event": "create",
+        "event_id": 2042,
+        "faction": 2,
+        "guid": 564,
+        "level": 8,
+        "tick": 251066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 251000,
+        "event": "create",
+        "event_id": 2020,
+        "faction": 1,
+        "guid": 566,
+        "level": 8,
+        "tick": 251066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 251000,
+        "event": "create",
+        "event_id": 2026,
+        "faction": 2,
+        "guid": 568,
+        "level": 8,
+        "tick": 251133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 251000,
+        "event": "create",
+        "event_id": 2004,
+        "faction": 1,
+        "guid": 570,
+        "level": 8,
+        "tick": 251133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 251000,
+        "event": "create",
+        "event_id": 2036,
+        "faction": 2,
+        "guid": 572,
+        "level": 8,
+        "tick": 251200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 251000,
+        "event": "create",
+        "event_id": 2014,
+        "faction": 1,
+        "guid": 574,
+        "level": 8,
+        "tick": 251200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 278000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 583,
+        "level": 9,
+        "tick": 278066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 278000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 585,
+        "level": 9,
+        "tick": 278066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 278000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 587,
+        "level": 9,
+        "tick": 278133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 278000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 589,
+        "level": 9,
+        "tick": 278133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 278000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 591,
+        "level": 9,
+        "tick": 278200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 278000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 593,
+        "level": 9,
+        "tick": 278200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 279000,
+        "event": "create",
+        "event_id": 2040,
+        "faction": 2,
+        "guid": 597,
+        "level": 9,
+        "tick": 279066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 279000,
+        "event": "create",
+        "event_id": 2018,
+        "faction": 1,
+        "guid": 599,
+        "level": 9,
+        "tick": 279066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 279000,
+        "event": "create",
+        "event_id": 2024,
+        "faction": 2,
+        "guid": 601,
+        "level": 9,
+        "tick": 279133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 279000,
+        "event": "create",
+        "event_id": 2002,
+        "faction": 1,
+        "guid": 603,
+        "level": 9,
+        "tick": 279133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 279000,
+        "event": "create",
+        "event_id": 2034,
+        "faction": 2,
+        "guid": 605,
+        "level": 9,
+        "tick": 279200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 279000,
+        "event": "create",
+        "event_id": 2012,
+        "faction": 1,
+        "guid": 607,
+        "level": 9,
+        "tick": 279200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 280000,
+        "event": "create",
+        "event_id": 2041,
+        "faction": 2,
+        "guid": 611,
+        "level": 9,
+        "tick": 280066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 280000,
+        "event": "create",
+        "event_id": 2019,
+        "faction": 1,
+        "guid": 613,
+        "level": 9,
+        "tick": 280066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 280000,
+        "event": "create",
+        "event_id": 2025,
+        "faction": 2,
+        "guid": 615,
+        "level": 9,
+        "tick": 280133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 280000,
+        "event": "create",
+        "event_id": 2003,
+        "faction": 1,
+        "guid": 617,
+        "level": 9,
+        "tick": 280133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 280000,
+        "event": "create",
+        "event_id": 2035,
+        "faction": 2,
+        "guid": 619,
+        "level": 9,
+        "tick": 280200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 280000,
+        "event": "create",
+        "event_id": 2013,
+        "faction": 1,
+        "guid": 621,
+        "level": 9,
+        "tick": 280200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 281000,
+        "event": "create",
+        "event_id": 2042,
+        "faction": 2,
+        "guid": 624,
+        "level": 9,
+        "tick": 281066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 281000,
+        "event": "create",
+        "event_id": 2020,
+        "faction": 1,
+        "guid": 626,
+        "level": 9,
+        "tick": 281066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 281000,
+        "event": "create",
+        "event_id": 2026,
+        "faction": 2,
+        "guid": 628,
+        "level": 9,
+        "tick": 281133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 281000,
+        "event": "create",
+        "event_id": 2004,
+        "faction": 1,
+        "guid": 630,
+        "level": 9,
+        "tick": 281133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 281000,
+        "event": "create",
+        "event_id": 2036,
+        "faction": 2,
+        "guid": 632,
+        "level": 9,
+        "tick": 281200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 281000,
+        "event": "create",
+        "event_id": 2014,
+        "faction": 1,
+        "guid": 634,
+        "level": 9,
+        "tick": 281200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 308000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 673,
+        "level": 10,
+        "tick": 308066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 308000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 675,
+        "level": 10,
+        "tick": 308066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 308000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 677,
+        "level": 10,
+        "tick": 308133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 308000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 679,
+        "level": 10,
+        "tick": 308133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 308000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 681,
+        "level": 10,
+        "tick": 308200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 308000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 683,
+        "level": 10,
+        "tick": 308200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 309000,
+        "event": "create",
+        "event_id": 2043,
+        "faction": 2,
+        "guid": 686,
+        "level": 10,
+        "tick": 309066,
+        "unit_id": 4121,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 309000,
+        "event": "create",
+        "event_id": 2021,
+        "faction": 1,
+        "guid": 688,
+        "level": 10,
+        "tick": 309066,
+        "unit_id": 4120,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 309000,
+        "event": "create",
+        "event_id": 2027,
+        "faction": 2,
+        "guid": 690,
+        "level": 10,
+        "tick": 309133,
+        "unit_id": 4121,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 309000,
+        "event": "create",
+        "event_id": 2005,
+        "faction": 1,
+        "guid": 692,
+        "level": 10,
+        "tick": 309133,
+        "unit_id": 4120,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 309000,
+        "event": "create",
+        "event_id": 2037,
+        "faction": 2,
+        "guid": 694,
+        "level": 10,
+        "tick": 309200,
+        "unit_id": 4038,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 309000,
+        "event": "create",
+        "event_id": 2015,
+        "faction": 1,
+        "guid": 696,
+        "level": 10,
+        "tick": 309200,
+        "unit_id": 4037,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 310000,
+        "event": "create",
+        "event_id": 2044,
+        "faction": 2,
+        "guid": 699,
+        "level": 10,
+        "tick": 310066,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 310000,
+        "event": "create",
+        "event_id": 2022,
+        "faction": 1,
+        "guid": 701,
+        "level": 10,
+        "tick": 310066,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 310000,
+        "event": "create",
+        "event_id": 2028,
+        "faction": 2,
+        "guid": 703,
+        "level": 10,
+        "tick": 310133,
+        "unit_id": 4123,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 310000,
+        "event": "create",
+        "event_id": 2006,
+        "faction": 1,
+        "guid": 705,
+        "level": 10,
+        "tick": 310133,
+        "unit_id": 4125,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 310000,
+        "event": "create",
+        "event_id": 2038,
+        "faction": 2,
+        "guid": 707,
+        "level": 10,
+        "tick": 310200,
+        "unit_id": 4040,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 310000,
+        "event": "create",
+        "event_id": 2016,
+        "faction": 1,
+        "guid": 709,
+        "level": 10,
+        "tick": 310200,
+        "unit_id": 4042,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 338000,
+        "event": "create",
+        "event_id": 2039,
+        "faction": 2,
+        "guid": 737,
+        "level": 11,
+        "tick": 338066,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 338000,
+        "event": "create",
+        "event_id": 2017,
+        "faction": 1,
+        "guid": 739,
+        "level": 11,
+        "tick": 338066,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 338000,
+        "event": "create",
+        "event_id": 2023,
+        "faction": 2,
+        "guid": 741,
+        "level": 11,
+        "tick": 338133,
+        "unit_id": 4122,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 338000,
+        "event": "create",
+        "event_id": 2001,
+        "faction": 1,
+        "guid": 743,
+        "level": 11,
+        "tick": 338133,
+        "unit_id": 4124,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 338000,
+        "event": "create",
+        "event_id": 2033,
+        "faction": 2,
+        "guid": 745,
+        "level": 11,
+        "tick": 338200,
+        "unit_id": 4039,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 338000,
+        "event": "create",
+        "event_id": 2011,
+        "faction": 1,
+        "guid": 747,
+        "level": 11,
+        "tick": 338200,
+        "unit_id": 4041,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 339000,
+        "event": "create",
+        "event_id": 2043,
+        "faction": 2,
+        "guid": 750,
+        "level": 11,
+        "tick": 339066,
+        "unit_id": 4121,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 339000,
+        "event": "create",
+        "event_id": 2021,
+        "faction": 1,
+        "guid": 752,
+        "level": 11,
+        "tick": 339066,
+        "unit_id": 4120,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 3
+      },
+      {
+        "due_ms": 339000,
+        "event": "create",
+        "event_id": 2027,
+        "faction": 2,
+        "guid": 754,
+        "level": 11,
+        "tick": 339133,
+        "unit_id": 4121,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 339000,
+        "event": "create",
+        "event_id": 2005,
+        "faction": 1,
+        "guid": 756,
+        "level": 11,
+        "tick": 339133,
+        "unit_id": 4120,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 1
+      },
+      {
+        "due_ms": 339000,
+        "event": "create",
+        "event_id": 2037,
+        "faction": 2,
+        "guid": 758,
+        "level": 11,
+        "tick": 339200,
+        "unit_id": 4038,
+        "visible": [
+          false,
+          true
+        ],
+        "way": 2
+      },
+      {
+        "due_ms": 339000,
+        "event": "create",
+        "event_id": 2015,
+        "faction": 1,
+        "guid": 760,
+        "level": 11,
+        "tick": 339200,
+        "unit_id": 4037,
+        "visible": [
+          true,
+          false
+        ],
+        "way": 2
+      }
+    ],
+    "death_kinds": {
+      "soldier": 208,
+      "tower": 27
+    },
+    "duration_ms": 340000,
+    "evidence": "INTEGRATION: deterministic source reconstruction on accepted real static grid; client native RUN_ENV_SERVER is not dedicated-server parity",
+    "frames": 5100,
+    "journal_records": 9061,
+    "journal_sha256": "ae1103aa040241e97f348a7ff4de98ce811713f64096eaf7bcf85891aba9f4b8",
+    "opcodes": {
+      "NotifyAIMovement": 2796,
+      "NotifyAddBuff": 26,
+      "NotifyAddImmune": 28,
+      "NotifyAllUnitSalaryExp": 302,
+      "NotifyBuildingStopDelayShow": 72,
+      "NotifyCombineUnitMod": 68,
+      "NotifyCreateBullet": 125,
+      "NotifyCreateUnit": 276,
+      "NotifyDamage": 1,
+      "NotifyDamageList": 2648,
+      "NotifyDelUnit": 235,
+      "NotifyDestroyBullet": 124,
+      "NotifyMonsterLevelUp": 10,
+      "NotifyPosToAllList": 1,
+      "NotifyQuanshuiStatus": 10,
+      "NotifySoldierCastSpell": 1343,
+      "NotifySoldierEvent": 6,
+      "NotifySoldierStopCastSpell": 305,
+      "NotifySpellLvState": 3,
+      "NotifyTickTimeSync": 340,
+      "NotifyUnitDie": 235,
+      "NotifyUnitHealth": 30,
+      "NotifyUnitLevel": 30,
+      "NotifyUnitMana": 30,
+      "NotifyUnitMod": 17
+    },
+    "peak_alive_soldiers": 57,
+    "pool": {
+      "1": 7830,
+      "2": 7448
+    },
+    "positions_sha256": "4e2e1e23afcc0e9789d9bc9e3aa6b33161ac7eef30b912441ad82bbe37b69c44",
+    "pushes": [
+      {
+        "due_ms": 8000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 0,
+        "tick": 8000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 8000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 0,
+        "tick": 8000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 8000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 0,
+        "tick": 8000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 8000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 0,
+        "tick": 8000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 9000,
+        "event": "due",
+        "event_id": 2002,
+        "faction": 1,
+        "level": 0,
+        "tick": 9000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 9000,
+        "event": "due",
+        "event_id": 2018,
+        "faction": 1,
+        "level": 0,
+        "tick": 9000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 9000,
+        "event": "due",
+        "event_id": 2024,
+        "faction": 2,
+        "level": 0,
+        "tick": 9000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 9000,
+        "event": "due",
+        "event_id": 2040,
+        "faction": 2,
+        "level": 0,
+        "tick": 9000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 10000,
+        "event": "due",
+        "event_id": 2003,
+        "faction": 1,
+        "level": 0,
+        "tick": 10000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 10000,
+        "event": "due",
+        "event_id": 2019,
+        "faction": 1,
+        "level": 0,
+        "tick": 10000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 10000,
+        "event": "due",
+        "event_id": 2025,
+        "faction": 2,
+        "level": 0,
+        "tick": 10000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 10000,
+        "event": "due",
+        "event_id": 2041,
+        "faction": 2,
+        "level": 0,
+        "tick": 10000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 11000,
+        "event": "due",
+        "event_id": 2004,
+        "faction": 1,
+        "level": 0,
+        "tick": 11000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 11000,
+        "event": "due",
+        "event_id": 2020,
+        "faction": 1,
+        "level": 0,
+        "tick": 11000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 11000,
+        "event": "due",
+        "event_id": 2026,
+        "faction": 2,
+        "level": 0,
+        "tick": 11000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 11000,
+        "event": "due",
+        "event_id": 2042,
+        "faction": 2,
+        "level": 0,
+        "tick": 11000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 13000,
+        "event": "due",
+        "event_id": 2007,
+        "faction": 1,
+        "level": 0,
+        "tick": 13000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 13000,
+        "event": "due",
+        "event_id": 2029,
+        "faction": 2,
+        "level": 0,
+        "tick": 13000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 14000,
+        "event": "due",
+        "event_id": 2008,
+        "faction": 1,
+        "level": 0,
+        "tick": 14000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 14000,
+        "event": "due",
+        "event_id": 2030,
+        "faction": 2,
+        "level": 0,
+        "tick": 14000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 15000,
+        "event": "due",
+        "event_id": 2009,
+        "faction": 1,
+        "level": 0,
+        "tick": 15000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 15000,
+        "event": "due",
+        "event_id": 2031,
+        "faction": 2,
+        "level": 0,
+        "tick": 15000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 16000,
+        "event": "due",
+        "event_id": 2010,
+        "faction": 1,
+        "level": 0,
+        "tick": 16000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 16000,
+        "event": "due",
+        "event_id": 2032,
+        "faction": 2,
+        "level": 0,
+        "tick": 16000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 38000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 1,
+        "tick": 38000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 38000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 1,
+        "tick": 38000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 38000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 1,
+        "tick": 38000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 38000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 1,
+        "tick": 38000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 38000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 1,
+        "tick": 38000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 38000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 1,
+        "tick": 38000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 39000,
+        "event": "due",
+        "event_id": 2002,
+        "faction": 1,
+        "level": 1,
+        "tick": 39000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 39000,
+        "event": "due",
+        "event_id": 2012,
+        "faction": 1,
+        "level": 1,
+        "tick": 39000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 39000,
+        "event": "due",
+        "event_id": 2018,
+        "faction": 1,
+        "level": 1,
+        "tick": 39000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 39000,
+        "event": "due",
+        "event_id": 2024,
+        "faction": 2,
+        "level": 1,
+        "tick": 39000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 39000,
+        "event": "due",
+        "event_id": 2034,
+        "faction": 2,
+        "level": 1,
+        "tick": 39000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 39000,
+        "event": "due",
+        "event_id": 2040,
+        "faction": 2,
+        "level": 1,
+        "tick": 39000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 40000,
+        "event": "due",
+        "event_id": 2003,
+        "faction": 1,
+        "level": 1,
+        "tick": 40000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 40000,
+        "event": "due",
+        "event_id": 2013,
+        "faction": 1,
+        "level": 1,
+        "tick": 40000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 40000,
+        "event": "due",
+        "event_id": 2019,
+        "faction": 1,
+        "level": 1,
+        "tick": 40000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 40000,
+        "event": "due",
+        "event_id": 2025,
+        "faction": 2,
+        "level": 1,
+        "tick": 40000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 40000,
+        "event": "due",
+        "event_id": 2035,
+        "faction": 2,
+        "level": 1,
+        "tick": 40000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 40000,
+        "event": "due",
+        "event_id": 2041,
+        "faction": 2,
+        "level": 1,
+        "tick": 40000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 41000,
+        "event": "due",
+        "event_id": 2004,
+        "faction": 1,
+        "level": 1,
+        "tick": 41000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 41000,
+        "event": "due",
+        "event_id": 2014,
+        "faction": 1,
+        "level": 1,
+        "tick": 41000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 41000,
+        "event": "due",
+        "event_id": 2020,
+        "faction": 1,
+        "level": 1,
+        "tick": 41000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 41000,
+        "event": "due",
+        "event_id": 2026,
+        "faction": 2,
+        "level": 1,
+        "tick": 41000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 41000,
+        "event": "due",
+        "event_id": 2036,
+        "faction": 2,
+        "level": 1,
+        "tick": 41000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 41000,
+        "event": "due",
+        "event_id": 2042,
+        "faction": 2,
+        "level": 1,
+        "tick": 41000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 68000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 2,
+        "tick": 68000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 68000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 2,
+        "tick": 68000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 68000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 2,
+        "tick": 68000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 68000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 2,
+        "tick": 68000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 68000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 2,
+        "tick": 68000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 68000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 2,
+        "tick": 68000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 69000,
+        "event": "due",
+        "event_id": 2002,
+        "faction": 1,
+        "level": 2,
+        "tick": 69000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 69000,
+        "event": "due",
+        "event_id": 2012,
+        "faction": 1,
+        "level": 2,
+        "tick": 69000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 69000,
+        "event": "due",
+        "event_id": 2018,
+        "faction": 1,
+        "level": 2,
+        "tick": 69000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 69000,
+        "event": "due",
+        "event_id": 2024,
+        "faction": 2,
+        "level": 2,
+        "tick": 69000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 69000,
+        "event": "due",
+        "event_id": 2034,
+        "faction": 2,
+        "level": 2,
+        "tick": 69000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 69000,
+        "event": "due",
+        "event_id": 2040,
+        "faction": 2,
+        "level": 2,
+        "tick": 69000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 70000,
+        "event": "due",
+        "event_id": 2003,
+        "faction": 1,
+        "level": 2,
+        "tick": 70000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 70000,
+        "event": "due",
+        "event_id": 2013,
+        "faction": 1,
+        "level": 2,
+        "tick": 70000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 70000,
+        "event": "due",
+        "event_id": 2019,
+        "faction": 1,
+        "level": 2,
+        "tick": 70000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 70000,
+        "event": "due",
+        "event_id": 2025,
+        "faction": 2,
+        "level": 2,
+        "tick": 70000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 70000,
+        "event": "due",
+        "event_id": 2035,
+        "faction": 2,
+        "level": 2,
+        "tick": 70000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 70000,
+        "event": "due",
+        "event_id": 2041,
+        "faction": 2,
+        "level": 2,
+        "tick": 70000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 71000,
+        "event": "due",
+        "event_id": 2004,
+        "faction": 1,
+        "level": 2,
+        "tick": 71000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 71000,
+        "event": "due",
+        "event_id": 2014,
+        "faction": 1,
+        "level": 2,
+        "tick": 71000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 71000,
+        "event": "due",
+        "event_id": 2020,
+        "faction": 1,
+        "level": 2,
+        "tick": 71000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 71000,
+        "event": "due",
+        "event_id": 2026,
+        "faction": 2,
+        "level": 2,
+        "tick": 71000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 71000,
+        "event": "due",
+        "event_id": 2036,
+        "faction": 2,
+        "level": 2,
+        "tick": 71000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 71000,
+        "event": "due",
+        "event_id": 2042,
+        "faction": 2,
+        "level": 2,
+        "tick": 71000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 98000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 3,
+        "tick": 98000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 98000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 3,
+        "tick": 98000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 98000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 3,
+        "tick": 98000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 98000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 3,
+        "tick": 98000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 98000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 3,
+        "tick": 98000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 98000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 3,
+        "tick": 98000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 99000,
+        "event": "due",
+        "event_id": 2002,
+        "faction": 1,
+        "level": 3,
+        "tick": 99000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 99000,
+        "event": "due",
+        "event_id": 2012,
+        "faction": 1,
+        "level": 3,
+        "tick": 99000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 99000,
+        "event": "due",
+        "event_id": 2018,
+        "faction": 1,
+        "level": 3,
+        "tick": 99000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 99000,
+        "event": "due",
+        "event_id": 2024,
+        "faction": 2,
+        "level": 3,
+        "tick": 99000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 99000,
+        "event": "due",
+        "event_id": 2034,
+        "faction": 2,
+        "level": 3,
+        "tick": 99000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 99000,
+        "event": "due",
+        "event_id": 2040,
+        "faction": 2,
+        "level": 3,
+        "tick": 99000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 100000,
+        "event": "due",
+        "event_id": 2003,
+        "faction": 1,
+        "level": 3,
+        "tick": 100000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 100000,
+        "event": "due",
+        "event_id": 2013,
+        "faction": 1,
+        "level": 3,
+        "tick": 100000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 100000,
+        "event": "due",
+        "event_id": 2019,
+        "faction": 1,
+        "level": 3,
+        "tick": 100000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 100000,
+        "event": "due",
+        "event_id": 2025,
+        "faction": 2,
+        "level": 3,
+        "tick": 100000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 100000,
+        "event": "due",
+        "event_id": 2035,
+        "faction": 2,
+        "level": 3,
+        "tick": 100000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 100000,
+        "event": "due",
+        "event_id": 2041,
+        "faction": 2,
+        "level": 3,
+        "tick": 100000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 101000,
+        "event": "due",
+        "event_id": 2004,
+        "faction": 1,
+        "level": 3,
+        "tick": 101000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 101000,
+        "event": "due",
+        "event_id": 2014,
+        "faction": 1,
+        "level": 3,
+        "tick": 101000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 101000,
+        "event": "due",
+        "event_id": 2020,
+        "faction": 1,
+        "level": 3,
+        "tick": 101000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 101000,
+        "event": "due",
+        "event_id": 2026,
+        "faction": 2,
+        "level": 3,
+        "tick": 101000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 101000,
+        "event": "due",
+        "event_id": 2036,
+        "faction": 2,
+        "level": 3,
+        "tick": 101000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 101000,
+        "event": "due",
+        "event_id": 2042,
+        "faction": 2,
+        "level": 3,
+        "tick": 101000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 128000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 4,
+        "tick": 128000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 128000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 4,
+        "tick": 128000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 128000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 4,
+        "tick": 128000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 128000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 4,
+        "tick": 128000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 128000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 4,
+        "tick": 128000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 128000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 4,
+        "tick": 128000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 129000,
+        "event": "due",
+        "event_id": 2002,
+        "faction": 1,
+        "level": 4,
+        "tick": 129000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 129000,
+        "event": "due",
+        "event_id": 2012,
+        "faction": 1,
+        "level": 4,
+        "tick": 129000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 129000,
+        "event": "due",
+        "event_id": 2018,
+        "faction": 1,
+        "level": 4,
+        "tick": 129000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 129000,
+        "event": "due",
+        "event_id": 2024,
+        "faction": 2,
+        "level": 4,
+        "tick": 129000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 129000,
+        "event": "due",
+        "event_id": 2034,
+        "faction": 2,
+        "level": 4,
+        "tick": 129000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 129000,
+        "event": "due",
+        "event_id": 2040,
+        "faction": 2,
+        "level": 4,
+        "tick": 129000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 130000,
+        "event": "due",
+        "event_id": 2003,
+        "faction": 1,
+        "level": 4,
+        "tick": 130000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 130000,
+        "event": "due",
+        "event_id": 2013,
+        "faction": 1,
+        "level": 4,
+        "tick": 130000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 130000,
+        "event": "due",
+        "event_id": 2019,
+        "faction": 1,
+        "level": 4,
+        "tick": 130000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 130000,
+        "event": "due",
+        "event_id": 2025,
+        "faction": 2,
+        "level": 4,
+        "tick": 130000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 130000,
+        "event": "due",
+        "event_id": 2035,
+        "faction": 2,
+        "level": 4,
+        "tick": 130000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 130000,
+        "event": "due",
+        "event_id": 2041,
+        "faction": 2,
+        "level": 4,
+        "tick": 130000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 131000,
+        "event": "due",
+        "event_id": 2004,
+        "faction": 1,
+        "level": 4,
+        "tick": 131000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 131000,
+        "event": "due",
+        "event_id": 2014,
+        "faction": 1,
+        "level": 4,
+        "tick": 131000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 131000,
+        "event": "due",
+        "event_id": 2020,
+        "faction": 1,
+        "level": 4,
+        "tick": 131000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 131000,
+        "event": "due",
+        "event_id": 2026,
+        "faction": 2,
+        "level": 4,
+        "tick": 131000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 131000,
+        "event": "due",
+        "event_id": 2036,
+        "faction": 2,
+        "level": 4,
+        "tick": 131000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 131000,
+        "event": "due",
+        "event_id": 2042,
+        "faction": 2,
+        "level": 4,
+        "tick": 131000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 158000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 5,
+        "tick": 158000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 158000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 5,
+        "tick": 158000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 158000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 5,
+        "tick": 158000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 158000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 5,
+        "tick": 158000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 158000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 5,
+        "tick": 158000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 158000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 5,
+        "tick": 158000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 159000,
+        "event": "due",
+        "event_id": 2002,
+        "faction": 1,
+        "level": 5,
+        "tick": 159000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 159000,
+        "event": "due",
+        "event_id": 2012,
+        "faction": 1,
+        "level": 5,
+        "tick": 159000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 159000,
+        "event": "due",
+        "event_id": 2018,
+        "faction": 1,
+        "level": 5,
+        "tick": 159000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 159000,
+        "event": "due",
+        "event_id": 2024,
+        "faction": 2,
+        "level": 5,
+        "tick": 159000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 159000,
+        "event": "due",
+        "event_id": 2034,
+        "faction": 2,
+        "level": 5,
+        "tick": 159000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 159000,
+        "event": "due",
+        "event_id": 2040,
+        "faction": 2,
+        "level": 5,
+        "tick": 159000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 160000,
+        "event": "due",
+        "event_id": 2003,
+        "faction": 1,
+        "level": 5,
+        "tick": 160000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 160000,
+        "event": "due",
+        "event_id": 2013,
+        "faction": 1,
+        "level": 5,
+        "tick": 160000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 160000,
+        "event": "due",
+        "event_id": 2019,
+        "faction": 1,
+        "level": 5,
+        "tick": 160000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 160000,
+        "event": "due",
+        "event_id": 2025,
+        "faction": 2,
+        "level": 5,
+        "tick": 160000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 160000,
+        "event": "due",
+        "event_id": 2035,
+        "faction": 2,
+        "level": 5,
+        "tick": 160000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 160000,
+        "event": "due",
+        "event_id": 2041,
+        "faction": 2,
+        "level": 5,
+        "tick": 160000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 161000,
+        "event": "due",
+        "event_id": 2004,
+        "faction": 1,
+        "level": 5,
+        "tick": 161000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 161000,
+        "event": "due",
+        "event_id": 2014,
+        "faction": 1,
+        "level": 5,
+        "tick": 161000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 161000,
+        "event": "due",
+        "event_id": 2020,
+        "faction": 1,
+        "level": 5,
+        "tick": 161000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 161000,
+        "event": "due",
+        "event_id": 2026,
+        "faction": 2,
+        "level": 5,
+        "tick": 161000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 161000,
+        "event": "due",
+        "event_id": 2036,
+        "faction": 2,
+        "level": 5,
+        "tick": 161000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 161000,
+        "event": "due",
+        "event_id": 2042,
+        "faction": 2,
+        "level": 5,
+        "tick": 161000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 188000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 6,
+        "tick": 188000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 188000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 6,
+        "tick": 188000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 188000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 6,
+        "tick": 188000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 188000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 6,
+        "tick": 188000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 188000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 6,
+        "tick": 188000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 188000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 6,
+        "tick": 188000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 189000,
+        "event": "due",
+        "event_id": 2002,
+        "faction": 1,
+        "level": 6,
+        "tick": 189000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 189000,
+        "event": "due",
+        "event_id": 2012,
+        "faction": 1,
+        "level": 6,
+        "tick": 189000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 189000,
+        "event": "due",
+        "event_id": 2018,
+        "faction": 1,
+        "level": 6,
+        "tick": 189000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 189000,
+        "event": "due",
+        "event_id": 2024,
+        "faction": 2,
+        "level": 6,
+        "tick": 189000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 189000,
+        "event": "due",
+        "event_id": 2034,
+        "faction": 2,
+        "level": 6,
+        "tick": 189000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 189000,
+        "event": "due",
+        "event_id": 2040,
+        "faction": 2,
+        "level": 6,
+        "tick": 189000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 190000,
+        "event": "due",
+        "event_id": 2003,
+        "faction": 1,
+        "level": 6,
+        "tick": 190000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 190000,
+        "event": "due",
+        "event_id": 2013,
+        "faction": 1,
+        "level": 6,
+        "tick": 190000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 190000,
+        "event": "due",
+        "event_id": 2019,
+        "faction": 1,
+        "level": 6,
+        "tick": 190000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 190000,
+        "event": "due",
+        "event_id": 2025,
+        "faction": 2,
+        "level": 6,
+        "tick": 190000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 190000,
+        "event": "due",
+        "event_id": 2035,
+        "faction": 2,
+        "level": 6,
+        "tick": 190000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 190000,
+        "event": "due",
+        "event_id": 2041,
+        "faction": 2,
+        "level": 6,
+        "tick": 190000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 191000,
+        "event": "due",
+        "event_id": 2004,
+        "faction": 1,
+        "level": 6,
+        "tick": 191000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 191000,
+        "event": "due",
+        "event_id": 2014,
+        "faction": 1,
+        "level": 6,
+        "tick": 191000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 191000,
+        "event": "due",
+        "event_id": 2020,
+        "faction": 1,
+        "level": 6,
+        "tick": 191000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 191000,
+        "event": "due",
+        "event_id": 2026,
+        "faction": 2,
+        "level": 6,
+        "tick": 191000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 191000,
+        "event": "due",
+        "event_id": 2036,
+        "faction": 2,
+        "level": 6,
+        "tick": 191000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 191000,
+        "event": "due",
+        "event_id": 2042,
+        "faction": 2,
+        "level": 6,
+        "tick": 191000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 218000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 7,
+        "tick": 218000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 218000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 7,
+        "tick": 218000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 218000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 7,
+        "tick": 218000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 218000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 7,
+        "tick": 218000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 218000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 7,
+        "tick": 218000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 218000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 7,
+        "tick": 218000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 219000,
+        "event": "due",
+        "event_id": 2002,
+        "faction": 1,
+        "level": 7,
+        "tick": 219000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 219000,
+        "event": "due",
+        "event_id": 2012,
+        "faction": 1,
+        "level": 7,
+        "tick": 219000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 219000,
+        "event": "due",
+        "event_id": 2018,
+        "faction": 1,
+        "level": 7,
+        "tick": 219000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 219000,
+        "event": "due",
+        "event_id": 2024,
+        "faction": 2,
+        "level": 7,
+        "tick": 219000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 219000,
+        "event": "due",
+        "event_id": 2034,
+        "faction": 2,
+        "level": 7,
+        "tick": 219000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 219000,
+        "event": "due",
+        "event_id": 2040,
+        "faction": 2,
+        "level": 7,
+        "tick": 219000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 220000,
+        "event": "due",
+        "event_id": 2003,
+        "faction": 1,
+        "level": 7,
+        "tick": 220000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 220000,
+        "event": "due",
+        "event_id": 2013,
+        "faction": 1,
+        "level": 7,
+        "tick": 220000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 220000,
+        "event": "due",
+        "event_id": 2019,
+        "faction": 1,
+        "level": 7,
+        "tick": 220000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 220000,
+        "event": "due",
+        "event_id": 2025,
+        "faction": 2,
+        "level": 7,
+        "tick": 220000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 220000,
+        "event": "due",
+        "event_id": 2035,
+        "faction": 2,
+        "level": 7,
+        "tick": 220000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 220000,
+        "event": "due",
+        "event_id": 2041,
+        "faction": 2,
+        "level": 7,
+        "tick": 220000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 221000,
+        "event": "due",
+        "event_id": 2004,
+        "faction": 1,
+        "level": 7,
+        "tick": 221000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 221000,
+        "event": "due",
+        "event_id": 2014,
+        "faction": 1,
+        "level": 7,
+        "tick": 221000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 221000,
+        "event": "due",
+        "event_id": 2020,
+        "faction": 1,
+        "level": 7,
+        "tick": 221000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 221000,
+        "event": "due",
+        "event_id": 2026,
+        "faction": 2,
+        "level": 7,
+        "tick": 221000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 221000,
+        "event": "due",
+        "event_id": 2036,
+        "faction": 2,
+        "level": 7,
+        "tick": 221000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 221000,
+        "event": "due",
+        "event_id": 2042,
+        "faction": 2,
+        "level": 7,
+        "tick": 221000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 248000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 8,
+        "tick": 248000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 248000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 8,
+        "tick": 248000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 248000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 8,
+        "tick": 248000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 248000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 8,
+        "tick": 248000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 248000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 8,
+        "tick": 248000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 248000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 8,
+        "tick": 248000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 249000,
+        "event": "due",
+        "event_id": 2002,
+        "faction": 1,
+        "level": 8,
+        "tick": 249000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 249000,
+        "event": "due",
+        "event_id": 2012,
+        "faction": 1,
+        "level": 8,
+        "tick": 249000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 249000,
+        "event": "due",
+        "event_id": 2018,
+        "faction": 1,
+        "level": 8,
+        "tick": 249000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 249000,
+        "event": "due",
+        "event_id": 2024,
+        "faction": 2,
+        "level": 8,
+        "tick": 249000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 249000,
+        "event": "due",
+        "event_id": 2034,
+        "faction": 2,
+        "level": 8,
+        "tick": 249000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 249000,
+        "event": "due",
+        "event_id": 2040,
+        "faction": 2,
+        "level": 8,
+        "tick": 249000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 250000,
+        "event": "due",
+        "event_id": 2003,
+        "faction": 1,
+        "level": 8,
+        "tick": 250000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 250000,
+        "event": "due",
+        "event_id": 2013,
+        "faction": 1,
+        "level": 8,
+        "tick": 250000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 250000,
+        "event": "due",
+        "event_id": 2019,
+        "faction": 1,
+        "level": 8,
+        "tick": 250000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 250000,
+        "event": "due",
+        "event_id": 2025,
+        "faction": 2,
+        "level": 8,
+        "tick": 250000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 250000,
+        "event": "due",
+        "event_id": 2035,
+        "faction": 2,
+        "level": 8,
+        "tick": 250000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 250000,
+        "event": "due",
+        "event_id": 2041,
+        "faction": 2,
+        "level": 8,
+        "tick": 250000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 251000,
+        "event": "due",
+        "event_id": 2004,
+        "faction": 1,
+        "level": 8,
+        "tick": 251000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 251000,
+        "event": "due",
+        "event_id": 2014,
+        "faction": 1,
+        "level": 8,
+        "tick": 251000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 251000,
+        "event": "due",
+        "event_id": 2020,
+        "faction": 1,
+        "level": 8,
+        "tick": 251000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 251000,
+        "event": "due",
+        "event_id": 2026,
+        "faction": 2,
+        "level": 8,
+        "tick": 251000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 251000,
+        "event": "due",
+        "event_id": 2036,
+        "faction": 2,
+        "level": 8,
+        "tick": 251000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 251000,
+        "event": "due",
+        "event_id": 2042,
+        "faction": 2,
+        "level": 8,
+        "tick": 251000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 278000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 9,
+        "tick": 278000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 278000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 9,
+        "tick": 278000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 278000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 9,
+        "tick": 278000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 278000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 9,
+        "tick": 278000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 278000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 9,
+        "tick": 278000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 278000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 9,
+        "tick": 278000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 279000,
+        "event": "due",
+        "event_id": 2002,
+        "faction": 1,
+        "level": 9,
+        "tick": 279000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 279000,
+        "event": "due",
+        "event_id": 2012,
+        "faction": 1,
+        "level": 9,
+        "tick": 279000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 279000,
+        "event": "due",
+        "event_id": 2018,
+        "faction": 1,
+        "level": 9,
+        "tick": 279000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 279000,
+        "event": "due",
+        "event_id": 2024,
+        "faction": 2,
+        "level": 9,
+        "tick": 279000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 279000,
+        "event": "due",
+        "event_id": 2034,
+        "faction": 2,
+        "level": 9,
+        "tick": 279000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 279000,
+        "event": "due",
+        "event_id": 2040,
+        "faction": 2,
+        "level": 9,
+        "tick": 279000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 280000,
+        "event": "due",
+        "event_id": 2003,
+        "faction": 1,
+        "level": 9,
+        "tick": 280000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 280000,
+        "event": "due",
+        "event_id": 2013,
+        "faction": 1,
+        "level": 9,
+        "tick": 280000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 280000,
+        "event": "due",
+        "event_id": 2019,
+        "faction": 1,
+        "level": 9,
+        "tick": 280000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 280000,
+        "event": "due",
+        "event_id": 2025,
+        "faction": 2,
+        "level": 9,
+        "tick": 280000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 280000,
+        "event": "due",
+        "event_id": 2035,
+        "faction": 2,
+        "level": 9,
+        "tick": 280000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 280000,
+        "event": "due",
+        "event_id": 2041,
+        "faction": 2,
+        "level": 9,
+        "tick": 280000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 281000,
+        "event": "due",
+        "event_id": 2004,
+        "faction": 1,
+        "level": 9,
+        "tick": 281000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 281000,
+        "event": "due",
+        "event_id": 2014,
+        "faction": 1,
+        "level": 9,
+        "tick": 281000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 281000,
+        "event": "due",
+        "event_id": 2020,
+        "faction": 1,
+        "level": 9,
+        "tick": 281000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 281000,
+        "event": "due",
+        "event_id": 2026,
+        "faction": 2,
+        "level": 9,
+        "tick": 281000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 281000,
+        "event": "due",
+        "event_id": 2036,
+        "faction": 2,
+        "level": 9,
+        "tick": 281000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 281000,
+        "event": "due",
+        "event_id": 2042,
+        "faction": 2,
+        "level": 9,
+        "tick": 281000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 308000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 10,
+        "tick": 308000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 308000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 10,
+        "tick": 308000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 308000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 10,
+        "tick": 308000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 308000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 10,
+        "tick": 308000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 308000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 10,
+        "tick": 308000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 308000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 10,
+        "tick": 308000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 309000,
+        "event": "due",
+        "event_id": 2005,
+        "faction": 1,
+        "level": 10,
+        "tick": 309000,
+        "unit_id": 4120,
+        "way": 1
+      },
+      {
+        "due_ms": 309000,
+        "event": "due",
+        "event_id": 2015,
+        "faction": 1,
+        "level": 10,
+        "tick": 309000,
+        "unit_id": 4037,
+        "way": 2
+      },
+      {
+        "due_ms": 309000,
+        "event": "due",
+        "event_id": 2021,
+        "faction": 1,
+        "level": 10,
+        "tick": 309000,
+        "unit_id": 4120,
+        "way": 3
+      },
+      {
+        "due_ms": 309000,
+        "event": "due",
+        "event_id": 2027,
+        "faction": 2,
+        "level": 10,
+        "tick": 309000,
+        "unit_id": 4121,
+        "way": 1
+      },
+      {
+        "due_ms": 309000,
+        "event": "due",
+        "event_id": 2037,
+        "faction": 2,
+        "level": 10,
+        "tick": 309000,
+        "unit_id": 4038,
+        "way": 2
+      },
+      {
+        "due_ms": 309000,
+        "event": "due",
+        "event_id": 2043,
+        "faction": 2,
+        "level": 10,
+        "tick": 309000,
+        "unit_id": 4121,
+        "way": 3
+      },
+      {
+        "due_ms": 310000,
+        "event": "due",
+        "event_id": 2006,
+        "faction": 1,
+        "level": 10,
+        "tick": 310000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 310000,
+        "event": "due",
+        "event_id": 2016,
+        "faction": 1,
+        "level": 10,
+        "tick": 310000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 310000,
+        "event": "due",
+        "event_id": 2022,
+        "faction": 1,
+        "level": 10,
+        "tick": 310000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 310000,
+        "event": "due",
+        "event_id": 2028,
+        "faction": 2,
+        "level": 10,
+        "tick": 310000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 310000,
+        "event": "due",
+        "event_id": 2038,
+        "faction": 2,
+        "level": 10,
+        "tick": 310000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 310000,
+        "event": "due",
+        "event_id": 2044,
+        "faction": 2,
+        "level": 10,
+        "tick": 310000,
+        "unit_id": 4123,
+        "way": 3
+      },
+      {
+        "due_ms": 338000,
+        "event": "due",
+        "event_id": 2001,
+        "faction": 1,
+        "level": 11,
+        "tick": 338000,
+        "unit_id": 4124,
+        "way": 1
+      },
+      {
+        "due_ms": 338000,
+        "event": "due",
+        "event_id": 2011,
+        "faction": 1,
+        "level": 11,
+        "tick": 338000,
+        "unit_id": 4041,
+        "way": 2
+      },
+      {
+        "due_ms": 338000,
+        "event": "due",
+        "event_id": 2017,
+        "faction": 1,
+        "level": 11,
+        "tick": 338000,
+        "unit_id": 4124,
+        "way": 3
+      },
+      {
+        "due_ms": 338000,
+        "event": "due",
+        "event_id": 2023,
+        "faction": 2,
+        "level": 11,
+        "tick": 338000,
+        "unit_id": 4122,
+        "way": 1
+      },
+      {
+        "due_ms": 338000,
+        "event": "due",
+        "event_id": 2033,
+        "faction": 2,
+        "level": 11,
+        "tick": 338000,
+        "unit_id": 4039,
+        "way": 2
+      },
+      {
+        "due_ms": 338000,
+        "event": "due",
+        "event_id": 2039,
+        "faction": 2,
+        "level": 11,
+        "tick": 338000,
+        "unit_id": 4122,
+        "way": 3
+      },
+      {
+        "due_ms": 339000,
+        "event": "due",
+        "event_id": 2005,
+        "faction": 1,
+        "level": 11,
+        "tick": 339000,
+        "unit_id": 4120,
+        "way": 1
+      },
+      {
+        "due_ms": 339000,
+        "event": "due",
+        "event_id": 2015,
+        "faction": 1,
+        "level": 11,
+        "tick": 339000,
+        "unit_id": 4037,
+        "way": 2
+      },
+      {
+        "due_ms": 339000,
+        "event": "due",
+        "event_id": 2021,
+        "faction": 1,
+        "level": 11,
+        "tick": 339000,
+        "unit_id": 4120,
+        "way": 3
+      },
+      {
+        "due_ms": 339000,
+        "event": "due",
+        "event_id": 2027,
+        "faction": 2,
+        "level": 11,
+        "tick": 339000,
+        "unit_id": 4121,
+        "way": 1
+      },
+      {
+        "due_ms": 339000,
+        "event": "due",
+        "event_id": 2037,
+        "faction": 2,
+        "level": 11,
+        "tick": 339000,
+        "unit_id": 4038,
+        "way": 2
+      },
+      {
+        "due_ms": 339000,
+        "event": "due",
+        "event_id": 2043,
+        "faction": 2,
+        "level": 11,
+        "tick": 339000,
+        "unit_id": 4121,
+        "way": 3
+      },
+      {
+        "due_ms": 340000,
+        "event": "due",
+        "event_id": 2006,
+        "faction": 1,
+        "level": 11,
+        "tick": 340000,
+        "unit_id": 4125,
+        "way": 1
+      },
+      {
+        "due_ms": 340000,
+        "event": "due",
+        "event_id": 2016,
+        "faction": 1,
+        "level": 11,
+        "tick": 340000,
+        "unit_id": 4042,
+        "way": 2
+      },
+      {
+        "due_ms": 340000,
+        "event": "due",
+        "event_id": 2022,
+        "faction": 1,
+        "level": 11,
+        "tick": 340000,
+        "unit_id": 4125,
+        "way": 3
+      },
+      {
+        "due_ms": 340000,
+        "event": "due",
+        "event_id": 2028,
+        "faction": 2,
+        "level": 11,
+        "tick": 340000,
+        "unit_id": 4123,
+        "way": 1
+      },
+      {
+        "due_ms": 340000,
+        "event": "due",
+        "event_id": 2038,
+        "faction": 2,
+        "level": 11,
+        "tick": 340000,
+        "unit_id": 4040,
+        "way": 2
+      },
+      {
+        "due_ms": 340000,
+        "event": "due",
+        "event_id": 2044,
+        "faction": 2,
+        "level": 11,
+        "tick": 340000,
+        "unit_id": 4123,
+        "way": 3
+      }
+    ],
+    "schedule": "continuous",
+    "schema": 1,
+    "staging": "Stationary original ten-hero roster, towers and objectives; source spawn positions and times, natural base HP, real MatchEnd with ResultContext; no inputs.",
+    "state_sha256": "017ea589615f5f198ea3733d416b8569b740d3b52ba8c33151abe16fa63d1c42",
+    "survivors": 35
+  },
+  "staging": "Creation-time tower-level flag set before objective startup in unchanged J2 fixture; stationary roster, natural HP, no client.",
+  "tower_levels_enabled": true
+}

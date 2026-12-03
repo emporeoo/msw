@@ -1,0 +1,203 @@
+{
+  "baseline_head": "4109ce4871a79ea416a215f3eb068b509876b126",
+  "checkpoint": "C",
+  "authorization": "Owner Autonomous Development Assignment 1",
+  "files": {
+    "server/combat_gateway/actors.py": {
+      "reason": "7K-2 isolated internal source-roster actors with explicit selected-member names; default live callers and legacy fallback names unchanged",
+      "original_sha256": "74632dfbf68e3186041eaac40294a50a32e94014d209bd3bb89afb2bd0409daa",
+      "resulting_sha256": "c8ae477b9e24f8bea894bd94cd6544e4d93d7375740fd6a5e42dbf46f1eaed31"
+    },
+    "server/combat_gateway/tower_combat.py": {
+      "reason": "7K-1A kits attribute consumers for tower physical damage and hero attacks on buildings; prior tower scaling retained",
+      "original_sha256": "56c0bf422b1c8f9d5f5b5ddfb8fe5af9fafd73abf1d8838e8eeebf37b1026f0b",
+      "resulting_sha256": "f214236bef42262e0903f7a1703efbd635192b759e1a9e0e0e3cbf7d64e1c27f"
+    },
+    "server/combat_gateway/basic_attack.py": {
+      "reason": "7K-1A attack commands break a kit channel; no auto recast during a kit spell",
+      "original_sha256": "aa436d43bef97e53362ec6d132f34cbfae8a10a2143b88613a3810d7c356c49a",
+      "resulting_sha256": "b10003af80537bc16e552a3853ad8195d60bef934e6cccb36a1d73cb8efe9b0f"
+    },
+    "server/combat_gateway/gameplay_start.py": {
+      "reason": "7K-1A route kit input before basic attacks when kits are enabled",
+      "original_sha256": "523cc57ade6a8d0944556f0ffbfa135d6caafde208312a5d98616e301ebd860c",
+      "resulting_sha256": "2d6c6d9d15b88a7255d70eddb696bade159b1b62d9c9593ebca966d872ceed66"
+    },
+    "server/combat_gateway/combat_damage.py": {
+      "reason": "7K-1A kit engine ownership on the shared combat state; source per-hero spell hit/damage records",
+      "original_sha256": "b86a75abe67ba3a1fc4e4c450aaf545744d3b540c3e9cfd1d215ef9b387118c8",
+      "resulting_sha256": "5fa83b214903cd35ae5c57bbf5fc7e2e631fc51f316046c16b4d1f0892820c86"
+    },
+    "server/combat_gateway/match_runtime.py": {
+      "reason": "7K-1A advance kit timers on the match clock",
+      "original_sha256": "fee9fefbc9d5e96c798999ec89bd5ee89592ffb6cd5646605aa569a1b85ba07b",
+      "resulting_sha256": "a771394c3e5fc73849bcb8b857682f112a0be1c762976e005c024711ea462726"
+    },
+    "server/combat_gateway/match_economy.py": {
+      "reason": "7K-1A attribute notify codes and source mana/resource/level-up callbacks; prior tower scaling retained",
+      "original_sha256": "51082bb7c7ca31b0e7272975fa994c79786483c85f9cabdfb81d719e2bb17dc3",
+      "resulting_sha256": "97cda1cd2937c282a326320569987ba3f630059fda0939188e5d75a6d0917b87"
+    },
+    "server/combat_gateway/server.py": {
+      "reason": "7K-1A default-off --kits flag",
+      "original_sha256": "80e6c0c4a04d73b4924262d6e16865a1ad7a2abbf007d0675cc8f409e6ecb2f6",
+      "resulting_sha256": "ead7e1c8a920528508fc341d2d4c02edcb3e297b0c92bbac828bc7ff251770e6"
+    },
+    "server/combat_gateway/static_world.py": {
+      "reason": "7K-1A kit flag and 7K-2 internal source-roster birth/world state binding; live selection unchanged",
+      "original_sha256": "1acae4e31b0b7266e16d976da789c641b1c1d7257b411049ed0dfa71b235013c",
+      "resulting_sha256": "0652d4e354b7e05a0036ca5ab92aac21998f76f0c9889068d3151a12bcd2f8e2"
+    },
+    "server/combat_gateway/README.md": {
+      "reason": "7K-1A operation of the --kits flag",
+      "original_sha256": "e3989a8797029852a3d8c97e8e9ba172638f83c916ab4c1a98b143e7872fc324",
+      "resulting_sha256": "91761b4dc168da85c6522254a0a6b381ee25656d0f245b53173a1bfd8529b218"
+    }
+  },
+  "added": {
+    "server/combat_gateway/kit_buff_attribute_data.json": {
+      "reason": "7K-1A pinned source10846104/4001808 attribute buffs with constant-power caster-level bonuses; no new cast or item activation",
+      "resulting_sha256": "fd33aef8b411371697ad970ae0aca40b92cf6f41f807be933bd20e1785530262"
+    },
+    "server/combat_gateway/kit_shield_data.json": {
+      "reason": "7K-1A pinned actual1007413-1007416 armor/shield buff rows; no hero cast or roster acceptance",
+      "resulting_sha256": "44705a0a6ccc48852fb0de7c29c11ec07be991db995f0747d7c43668a870f315"
+    },
+    "server/combat_gateway/kit_buff_callbacks.py": {
+      "reason": "7K-1A pinned neutral source100130 cure and six immediate-first DOT callback lifecycles; no hero/module activation; two speed-dependent rows on reviewed human consumer",
+      "resulting_sha256": "2fc2eacf08bb6a5b649933e4e84058464c21238a196d0a2297413319022015b8"
+    },
+    "server/combat_gateway/kit_buff_callback_data.json": {
+      "reason": "7K-1A hash-gated source100130 buff/callback literals; zero cure and first tick after expiry retained",
+      "resulting_sha256": "f5b0b01aca03299eb64cbde2bd66e728f771f04698c7de44737fe0cf82989e7a"
+    },
+    "server/combat_gateway/kit_switching.py": {
+      "reason": "7K-1A source default QWER and atk1 ordinary-attack switching with automatic return on neutral unit clock; passive/custom switching and atk1 switch_gcd gated",
+      "resulting_sha256": "cc5244e25c024f39a77cf09c65967b97de65ec34089220c7d7cc019090ed6187"
+    },
+    "server/combat_gateway/kit_switch_data.json": {
+      "reason": "7K-1A pinned source default QWER switch cooldown/cancel flags and notification opcode",
+      "resulting_sha256": "413f5c9eeda7a553cddb30537367fee75064feaa5aa0214b7ce3270353781a76"
+    },
+    "server/combat_gateway/roster_learning_data.json": {
+      "reason": "7K-2 pinned all91 slot/upgrade metadata; explicitly learning-only and no new cast exposure",
+      "resulting_sha256": "80ddfbdb5b9ca1e38b7344317b2d3c992663d721a7b813c142d2a19f2accef65"
+    },
+    "server/combat_gateway/roster_birth.py": {
+      "reason": "7K-2 internal source pre-passive birth packet builder for all91, guarded initial state; no live route",
+      "resulting_sha256": "34474c449ad6b1687b7cf28c5a9fbad0887609b4cea16a8871670363bf733227"
+    },
+    "server/combat_gateway/roster_birth_data.json": {
+      "reason": "7K-2 pinned source PackBaseData/PackModData pre-passive templates for all91; no K0 acceptance",
+      "resulting_sha256": "d120ddf531dd7acfcd72ef1fd5780a421559538024d46b1139d58825d52caf41"
+    },
+    "server/combat_gateway/kit_coroutines.py": {
+      "reason": "7K-1A pinned source/bytecode neutral coroutine timers, nested waits, cancellation and animation callback bridge; scaled modes gated",
+      "resulting_sha256": "3d0fc3d1d73cbb5bc62fa450f60411f685ffc6cdd2628b48528422c993f5b08c"
+    },
+    "server/combat_gateway/roster_data.json": {
+      "reason": "7K-2 source templates and pre-passive initial states for offline all91 shell construction; no K0 or live exposure claim",
+      "resulting_sha256": "5a0b5b642ccea576cd7b72c75cd978c69104a624d28865ece3ac5f20eedabe12"
+    },
+    "server/combat_gateway/kit_animation.py": {
+      "reason": "7K-1A source animation clocks/events with neutral match-clock integration; no geometry execution",
+      "resulting_sha256": "053fc35d272103085175a94d1c92fcc902f2f22269d437822e3940d4e67b7b45"
+    },
+    "server/combat_gateway/kit_shields.py": {
+      "reason": "7K-1A source buff-owned shield effects, typed absorption, break/delete and existing attack integration",
+      "resulting_sha256": "28973064cf2685ddbe38a7e9b8a56638c8b5c4a795e793b79a593095d829a2e0"
+    },
+    "server/combat_gateway/kit_attributes.py": {
+      "reason": "7K-1A source modifier arithmetic and geometry-independent attribute triggers",
+      "resulting_sha256": "a17532ddbf964662629e7063a0685a4a74ab6d4660d871ba4475bb5fadb06c79"
+    },
+    "server/combat_gateway/kit_random.py": {
+      "reason": "7K-1A match-owned seeded roll service with explicit replacement-server seed policy",
+      "resulting_sha256": "308301e169b409cde2c99f25db19cc82c4544221bfab054e23cd4d3436c6e781"
+    },
+    "server/combat_gateway/kit_casting.py": {
+      "reason": "7K-1A source forbid/effect eligibility and resource cost checks/consumption/callbacks",
+      "resulting_sha256": "05e8224982868f2e5b27723f8f69956f53eaf49ad38f3057775486c8d39e6aea"
+    },
+    "server/combat_gateway/kit_core.py": {
+      "reason": "7K-1A spell lifecycle, learning, cooldown, animation/coroutine ownership, buff timers/groups/shields/forbids and source post-add/lifecycle/resource callbacks; source cast GUID hit correlation and five-GUID per-victim memory",
+      "resulting_sha256": "5581e4c32123097db882755d9d4c484bb00743c9b631ae959863f02377dcbe95"
+    },
+    "server/combat_gateway/kit_core_data.json": {
+      "reason": "7K-1A generated hash-locked spell/buff/attribute/cast-effect/lifesteal data",
+      "resulting_sha256": "4f597b71b82f9edd17fab3b48f411c8536432f426dca877f6de68c58af39df0c"
+    },
+    "server/combat_gateway/kit_damage.py": {
+      "reason": "7K-1A spell damage and cure pipeline (DealDamage/DealCure); source ordered hit and actual removed-health accounting",
+      "resulting_sha256": "e5129b3bda288323932cf01f7d2100a419d5ce72a2086a0dc66397d6e41c2b28"
+    },
+    "server/combat_gateway/kit_input.py": {
+      "reason": "7K-1A opcode 124 learning and 489 action-3 spell casts",
+      "resulting_sha256": "6fd7e4ecac6f50b50523d81d3fe730056a1de62d3f378747600f9733e025620b"
+    },
+    "server/combat_gateway/kit_selection.py": {
+      "reason": "7K-1A OD-A1 approved selection lifecycle with fail-closed domain",
+      "resulting_sha256": "6e0bbb13a237505c62875c6842d8adea697489ed0b4ffd64fb6c2eccc02485b3"
+    },
+    "server/combat_gateway/kit_notify.py": {
+      "reason": "7K-1A generic wire packing from pinned opcodes; retain supplied defaults and refuse four custom packers",
+      "resulting_sha256": "3fe6f20299365409315be70d55a2a3bb71106c61ca966605eabfea6ad098f7b9"
+    },
+    "server/combat_gateway/kit_notify_data.json": {
+      "reason": "7K-1A frozen629-class opcode/custom-packer inventory and installed trailing-None source contract",
+      "resulting_sha256": "69eaea0bfeade32753da97b0f38514b505f3bfdd514fd77c1516d243d135ff2e"
+    },
+    "server/combat_gateway/kit_hooks.py": {
+      "reason": "7K-1A source named-hook callback records, priority/expiry/mutation dispatch and bound-owner cleanup",
+      "resulting_sha256": "490893148c436d55fe3fcd8a4789f056ab18560020761d88c6cc2807d18f399b"
+    },
+    "server/combat_gateway/kit_hook_data.json": {
+      "reason": "7K-1A pinned ECbEvent names and event_comp/EventCallback source contracts",
+      "resulting_sha256": "96673a58708e34238462694ac5744a71b18ccb9f5b7ffe2afc705c67e1bacc9e"
+    },
+    "server/combat_gateway/kit_recall.py": {
+      "reason": "7K-1A existing bounded recall as a bound source module with neutral source generator; no new live ability or geometry",
+      "resulting_sha256": "ecf7515497de911d100aaa8aa3f6bbf8ed5ece1b98cb78d8873401092870c928"
+    },
+    "server/combat_gateway/kit_effects.py": {
+      "reason": "7K-1A real source silence membership/interruption and native-independent templates1/21/56; no native or live expansion",
+      "resulting_sha256": "58682fe7d95213d9def6043fe8bb0b972a8de0e897db35990da876c52705d0e5"
+    },
+    "server/combat_gateway/kit_effect_data.json": {
+      "reason": "7K-1A pinned source silence/guide buff rows, StatePriority and native-independent immune templates",
+      "resulting_sha256": "d38612bb98813aa83f6a85519132ba6c3a4a90c75d7e5c136bf09d6d9cd58334"
+    },
+    "server/combat_gateway/kit_lifecycle.py": {
+      "reason": "7K-1A neutral charge pre/main/cancel/refund/cache and source parallel ownership/promotion; geometry/speed guarded",
+      "resulting_sha256": "f08eee5eb65c5c6dc3e7664b17a82a30d74feff4e8048f358bc4a7d044294204"
+    },
+    "server/combat_gateway/kit_buff_dot_data.json": {
+      "reason": "7K-1A six pinned neutral periodic DOT rows; two speed-dependent rows remain gated; no new hero/module/live cast",
+      "resulting_sha256": "ce1f62d4e0b2d5985de3b78523672fcad9fe2ecaafb22da1b98fc7f4c24919e0"
+    },
+    "server/combat_gateway/kit_inborn.py": {
+      "reason": "7K-1A source FastCastSpell/CastPassiveSpellInborn, common_lv_up and Captain passive/shield_util modules; inborn refuses while 10018 home_speed_refresh is unported; shield-go speed path refused; no live allowlist",
+      "resulting_sha256": "93487c358af83330d45e6bca536fe67d66866c5d3a9e8c4f285f294c4382b9a7"
+    },
+    "server/combat_gateway/kit_inborn_data.json": {
+      "reason": "7K-1A pinned map common spells, Captain learned sequence, inborn/passive rows and module literals",
+      "resulting_sha256": "c52e90114958e1e4f6a0b0a92f91c36d0cdcc16754320cb86f39fb0981183fd1"
+    },
+    "server/combat_gateway/kit_speed.py": {
+      "reason": "7K-1A source _ModUnitAttr_Speed consumer on the human lane mover (round/floor) and kit-owned fountain damping; native SetSpeed exact on speed_k1a fixtures; AI movers and non-neutral clocks refused; source buff_reduce_speed_count bookkeeping",
+      "resulting_sha256": "fe9bf91b1d7db60e0ddf3a98308b0f5737a5df54fc312f2192a7dc08837730c4"
+    },
+    "server/combat_gateway/kit_speed_data.json": {
+      "reason": "7K-1A pinned speed consumer constants, SpeedSpecialModify limits and fountain buff 100025 damping row",
+      "resulting_sha256": "a56b70c36be56eb8589a427d2eabd25d51e631c2c392d5b5317a379305efabc5"
+    },
+    "server/combat_gateway/kit_buff_speed_dot_data.json": {
+      "reason": "7K-1A two pinned periodic DOT rows with speed reduction; neutral registered heroes only; no module activation",
+      "resulting_sha256": "4d19b256b9db5c2b1ec5f069bd8ee2061560aa36b774e160018d837630898002"
+    },
+    "server/combat_gateway/kit_triggers.py": {
+      "reason": "7K-1B C-TRIGGER unit-trigger replacement model from the reviewed ARM64 static chain; no consumer wired, prediction side of the native oracle only, unmeasured branches refuse",
+      "resulting_sha256": "6e034d8f87efeb5afd934bcd795b61f3a3901b667dc89f486f11b54dda74d73b"
+    }
+  }
+}

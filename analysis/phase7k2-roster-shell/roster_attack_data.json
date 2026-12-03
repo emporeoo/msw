@@ -1,0 +1,2390 @@
+{
+ "attacks": "analysis/phase7k2-roster-shell/attack_dependencies_sol2.json",
+ "boundary": "common_close_atk heroes with pinned kit_data only; no ranged/custom module, no projectile, no native geometry, no live allowlist",
+ "classification": "CONFIRMED pinned source attack rows; not an attack consumer or K0 acceptance",
+ "heroes": {
+  "1001": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 100101,
+   "atk_speed_pct": 0.54,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 100.0,
+    "atk_speed": 0.65,
+    "health_regen": 27.0,
+    "mana_regen": 18.0,
+    "max_health": 2140.0,
+    "max_mana": 330.0,
+    "mgc_resist": 79.0,
+    "phy_armor": 79.0,
+    "scale": 1.0,
+    "speed": 36.0,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "events": {
+    "attack1": {
+     "break": 300,
+     "end": 1000,
+     "hit": 201,
+     "pturn": 250,
+     "start": 0,
+     "turn": 270
+    },
+    "attack2": {
+     "break": 301,
+     "end": 1000,
+     "hit": 202,
+     "pturn": 251,
+     "start": 0
+    },
+    "attack3": {
+     "break": 300,
+     "end": 1000,
+     "hit": 195,
+     "pturn": 200,
+     "start": 0
+    }
+   },
+   "growth": {
+    "atk_damage": 9,
+    "atk_speed_pct": 0.01,
+    "health_regen": 2.4,
+    "mana_regen": 0.6,
+    "max_health": 254,
+    "max_mana": 45,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1001,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1100101,
+   "model_radius": 5.5,
+   "res_type": 0,
+   "source": {
+    "kit_data": "e97072bd110c83eb64bad36d0185ce1eefc2f25115cdb1c257420f0291be5031"
+   },
+   "spell": {
+    "_id": 100101,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_ring": [
+     {
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 25.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "face_type": 2,
+      "follow_type": 1,
+      "id": 3100101
+     },
+     {
+      "attach": "chest",
+      "id": 3100123
+     }
+    ],
+    "is_need_cast_ring": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "switch_id": 100102,
+    "target_type": 2
+   }
+  },
+  "1006": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 100601,
+   "atk_speed_pct": 0.67,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 100.0,
+    "atk_speed": 0.6,
+    "health_regen": 29.0,
+    "mana_regen": 18.0,
+    "max_health": 2182.0,
+    "max_mana": 300.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 83.0,
+    "scale": 1.0,
+    "speed": 35.0,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 30.0,
+   "events": {
+    "attack1": {
+     "break": 399,
+     "end": 1000,
+     "hit": 266,
+     "pturn": 299,
+     "start": 0,
+     "turn": 366
+    },
+    "attack2": {
+     "break": 399,
+     "end": 1000,
+     "hit": 267,
+     "pturn": 299,
+     "start": 0,
+     "turn": 366
+    },
+    "attack3": {
+     "break": 399,
+     "end": 1000,
+     "hit": 264,
+     "pturn": 299,
+     "start": 0,
+     "turn": 366
+    }
+   },
+   "growth": {
+    "atk_damage": 11,
+    "atk_speed_pct": 0.006,
+    "health_regen": 3.2,
+    "mana_regen": 0.6,
+    "max_health": 272,
+    "max_mana": 40,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1006,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1100601,
+   "model_radius": 5.5,
+   "res_type": 0,
+   "source": {
+    "kit_data": "38f8593df170c2bb8f1a6243b4bf0ffaa8a54a20edff335cbc5558dcd97d0241"
+   },
+   "spell": {
+    "_base_id": 106901,
+    "_id": 100601,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 30.0,
+    "distance_type": 1,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "id": 3100601,
+      "scale": 1.0
+     }
+    ],
+    "is_need_cast_ring": true,
+    "permission": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "switch_id": 100602,
+    "target_type": 2
+   }
+  },
+  "1007": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 100701,
+   "atk_speed_pct": 0.54,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 90.0,
+    "atk_speed": 0.65,
+    "health_regen": 27.0,
+    "mana_regen": 18.0,
+    "max_health": 2148.0,
+    "max_mana": 330.0,
+    "mgc_resist": 79.0,
+    "phy_armor": 79.0,
+    "scale": 1.0,
+    "speed": 36.5,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "events": {
+    "attack1": {
+     "break": 395,
+     "end": 1000,
+     "hit": 266,
+     "pturn": 295,
+     "start": 0,
+     "turn": 365
+    },
+    "attack2": {
+     "break": 399,
+     "end": 1000,
+     "hit": 265,
+     "pturn": 299,
+     "start": 0,
+     "turn": 368
+    },
+    "attack3": {
+     "break": 397,
+     "end": 1000,
+     "hit": 267,
+     "pturn": 297,
+     "start": 0,
+     "turn": 368
+    }
+   },
+   "growth": {
+    "atk_damage": 9.5,
+    "atk_speed_pct": 0.01,
+    "health_regen": 2.6,
+    "mana_regen": 0.6,
+    "max_health": 258,
+    "max_mana": 45,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1007,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1100701,
+   "model_radius": 5.5,
+   "res_type": 1,
+   "source": {
+    "kit_data": "b38f620c1d28e5b82bfcd7e3c1cb7b9b9617cc237cab6134f422800266f0c545"
+   },
+   "spell": {
+    "_id": 100701,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_priority": 0,
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 25.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "face_type": 2,
+      "follow_type": 1,
+      "id": 3100704
+     }
+    ],
+    "is_need_cast_ring": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "target_type": 2
+   }
+  },
+  "1013": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 101301,
+   "atk_speed_pct": 0.54,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 110.0,
+    "atk_speed": 0.72,
+    "health_regen": 27.0,
+    "mana_regen": 18.0,
+    "max_health": 2089.0,
+    "max_mana": 330.0,
+    "max_res": 200.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 79.0,
+    "res_regen": 50.0,
+    "scale": 1.0,
+    "speed": 36.0,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "can_crit": true,
+     "can_trigger_atk": true,
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "events": {
+    "attack1": {
+     "break": 300,
+     "end": 1000,
+     "hit": 166,
+     "pturn": 200,
+     "start": 0,
+     "turn": 240
+    },
+    "attack2": {
+     "break": 300,
+     "end": 1000,
+     "hit": 167,
+     "pturn": 200,
+     "start": 0,
+     "turn": 250
+    },
+    "attack3": {
+     "break": 300,
+     "end": 1000,
+     "hit": 166,
+     "pturn": 200,
+     "start": 0,
+     "turn": 240
+    }
+   },
+   "growth": {
+    "atk_damage": 10,
+    "atk_speed_pct": 0.01,
+    "health_regen": 2.6,
+    "mana_regen": 0.6,
+    "max_health": 238,
+    "max_mana": 45,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1013,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1101301,
+   "model_radius": 5.5,
+   "res_type": 2,
+   "source": {
+    "kit_data": "fbda7f35e527987dace1a15e02a12fb5f7f21d0158ee1ceae1d0667436c3f32b"
+   },
+   "spell": {
+    "_base_id": 100101,
+    "_id": 101301,
+    "after_cast_move_anim": 1,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_priority": 0,
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "can_crit": true,
+      "can_trigger_atk": true,
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 25.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "face_type": 2,
+      "follow_type": 1,
+      "id": 3101317,
+      "scale": 1.0
+     },
+     {
+      "attach": "chest",
+      "face_type": 2,
+      "follow_type": 1,
+      "id": 3101317,
+      "scale": 1.0
+     },
+     {
+      "attach": "chest",
+      "face_type": 2,
+      "follow_type": 1,
+      "id": 3101301,
+      "scale": 1.0
+     }
+    ],
+    "is_need_cast_ring": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "shape": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "share_cd": true,
+    "spell_type": 1,
+    "switch_id": 101302,
+    "target_type": 2
+   }
+  },
+  "1016": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 101601,
+   "atk_speed_pct": 0.48,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 108.0,
+    "atk_speed": 0.68,
+    "health_regen": 28.0,
+    "mana_regen": 18.0,
+    "max_health": 2220.0,
+    "max_mana": 300.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 77.0,
+    "scale": 1.0,
+    "speed": 37.0,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "events": {
+    "attack1": {
+     "break": 300,
+     "end": 1000,
+     "hit": 200,
+     "pturn": 200,
+     "start": 0,
+     "turn": 270
+    },
+    "attack2": {
+     "break": 300,
+     "end": 1000,
+     "hit": 200,
+     "pturn": 200,
+     "start": 0,
+     "turn": 269
+    },
+    "attack3": {
+     "break": 300,
+     "end": 1000,
+     "hit": 200,
+     "pturn": 200,
+     "start": 0,
+     "turn": 269
+    }
+   },
+   "growth": {
+    "atk_damage": 10,
+    "atk_speed_pct": 0.012,
+    "health_regen": 2.6,
+    "mana_regen": 0.6,
+    "max_health": 238,
+    "max_mana": 40,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1016,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1101601,
+   "model_radius": 5.5,
+   "res_type": 1,
+   "source": {
+    "kit_data": "5998447e1456cba9ae378e2eadaebb26c89ec5977898d900c09b4a58c7b156bc"
+   },
+   "spell": {
+    "_id": 101601,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 25.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "id": 3101602
+     },
+     {
+      "attach": "chest",
+      "id": 3101607
+     },
+     {
+      "attach": "chest",
+      "id": 3101608
+     }
+    ],
+    "is_need_cast_ring": true,
+    "permission": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "switch_id": 101602,
+    "target_type": 2
+   }
+  },
+  "1019": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 1019101,
+   "atk_speed_pct": 0.67,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 108.0,
+    "atk_speed": 0.6,
+    "health_regen": 29.0,
+    "mana_regen": 18.0,
+    "max_health": 2166.0,
+    "max_mana": 300.0,
+    "max_res": 10000.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 83.0,
+    "scale": 1.0,
+    "speed": 36.5,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "can_crit": true,
+     "can_trigger_atk": true,
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 30.0,
+   "events": {
+    "attack1": {
+     "break": 431,
+     "end": 1000,
+     "hit": 265,
+     "pturn": 331,
+     "start": 0,
+     "turn": 400
+    },
+    "attack2": {
+     "break": 432,
+     "end": 1000,
+     "hit": 260,
+     "pturn": 332,
+     "start": 0,
+     "turn": 400
+    },
+    "attack3": {
+     "break": 432,
+     "end": 1000,
+     "hit": 266,
+     "pturn": 332,
+     "start": 0,
+     "turn": 399
+    }
+   },
+   "growth": {
+    "atk_damage": 9.5,
+    "atk_speed_pct": 0.006,
+    "health_regen": 3.2,
+    "mana_regen": 0.6,
+    "max_health": 268,
+    "max_mana": 40,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1019,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1101901,
+   "model_radius": 5.5,
+   "res_type": 3,
+   "source": {
+    "kit_data": "edb7059691f2472d1780591b5e279fbc4318f66732a26291d4ec988eac8c1c16"
+   },
+   "spell": {
+    "_base_id": 100901,
+    "_id": 1019101,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_priority": 0,
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "cooldown": 0,
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "can_crit": true,
+      "can_trigger_atk": true,
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 30.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "id": 3101904,
+      "scale": 1.0
+     }
+    ],
+    "is_need_cast_ring": true,
+    "permission": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "shape": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "spell_type": 1,
+    "switch_id": 1019102,
+    "target_type": 2
+   }
+  },
+  "1022": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 102201,
+   "atk_speed_pct": 0.67,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 113.0,
+    "atk_speed": 0.6,
+    "health_regen": 29.0,
+    "mana_regen": 18.0,
+    "max_health": 2187.0,
+    "max_mana": 300.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 83.0,
+    "scale": 1.0,
+    "speed": 36.0,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 27.5,
+   "events": {
+    "attack1": {
+     "break": 560,
+     "end": 1000,
+     "hit": 298,
+     "pturn": 460,
+     "start": 0
+    },
+    "attack2": {
+     "break": 559,
+     "end": 1000,
+     "hit": 295,
+     "pturn": 459,
+     "start": 0
+    },
+    "attack3": {
+     "break": 560,
+     "end": 1000,
+     "hit": 299,
+     "pturn": 460,
+     "start": 0
+    }
+   },
+   "growth": {
+    "atk_damage": 9.5,
+    "atk_speed_pct": 0.006,
+    "health_regen": 3.2,
+    "mana_regen": 0.6,
+    "max_health": 275,
+    "max_mana": 40,
+    "mgc_resist": 6,
+    "phy_armor": 14.5
+   },
+   "hero_id": 1022,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1102201,
+   "model_radius": 5.5,
+   "res_type": 1,
+   "source": {
+    "kit_data": "1daef0aac1210f69747545035ef7a08567d82dab79f349ae99987ccab1445bc6"
+   },
+   "spell": {
+    "_id": 102201,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: 27.5"
+      },
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 27.5,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "id": 3102204
+     }
+    ],
+    "is_need_cast_ring": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "target_type": 2
+   }
+  },
+  "1025": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 102501,
+   "atk_speed_pct": 0.43,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 95.0,
+    "atk_speed": 0.7,
+    "health_regen": 27.0,
+    "mana_regen": 18.0,
+    "max_health": 2145.0,
+    "max_mana": 330.0,
+    "mgc_resist": 77.0,
+    "phy_armor": 78.0,
+    "scale": 1.0,
+    "speed": 36.5,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "can_crit": true,
+     "can_trigger_atk": true,
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "events": {
+    "attack1": {
+     "break": 300,
+     "end": 1000,
+     "hit": 199,
+     "pturn": 200,
+     "start": 0,
+     "turn": 270,
+     "xf_atk_01": 120
+    },
+    "attack2": {
+     "break": 300,
+     "end": 1000,
+     "hit": 200,
+     "pturn": 200,
+     "start": 0,
+     "turn": 270,
+     "xf_atk_02": 150
+    },
+    "attack3": {
+     "break": 300,
+     "end": 1000,
+     "hit": 198,
+     "pturn": 200,
+     "start": 0,
+     "turn": 270,
+     "xf_atk_03": 150
+    }
+   },
+   "growth": {
+    "atk_damage": 9.5,
+    "atk_speed_pct": 0.016,
+    "health_regen": 2.6,
+    "mana_regen": 0.6,
+    "max_health": 260,
+    "max_mana": 45,
+    "mgc_resist": 6,
+    "phy_armor": 12.25
+   },
+   "hero_id": 1025,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1102501,
+   "model_radius": 5.5,
+   "res_type": 1,
+   "source": {
+    "kit_data": "497b96ab31476c2c3cf0b63babf825a145fe8be3fcb469d0a3289dd050d2cb30"
+   },
+   "spell": {
+    "_id": 102501,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_priority": 0,
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 3
+     }
+    ],
+    "code": "common_close_atk",
+    "cooldown": 0,
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "can_crit": true,
+      "can_trigger_atk": true,
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 25.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "id": 3102501,
+      "scale": 1.0
+     }
+    ],
+    "is_need_cast_ring": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "shape": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "spell_category": [
+     1
+    ],
+    "spell_type": 1,
+    "switch_id": 102502,
+    "target_type": 2
+   }
+  },
+  "1026": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 102601,
+   "atk_speed_pct": 0.54,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 100.0,
+    "atk_speed": 0.65,
+    "health_regen": 27.0,
+    "mana_regen": 18.0,
+    "max_health": 2200.0,
+    "max_mana": 330.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 80.0,
+    "scale": 1.0,
+    "speed": 36.5,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "events": {
+    "attack1": {
+     "break": 466,
+     "end": 1000,
+     "hit": 300,
+     "pturn": 366,
+     "start": 0,
+     "turn": 433
+    },
+    "attack2": {
+     "break": 466,
+     "end": 1000,
+     "hit": 301,
+     "pturn": 366,
+     "start": 0,
+     "turn": 434
+    },
+    "attack3": {
+     "break": 465,
+     "end": 1000,
+     "hit": 300,
+     "pturn": 365,
+     "start": 0,
+     "turn": 432
+    }
+   },
+   "growth": {
+    "atk_damage": 9.5,
+    "atk_speed_pct": 0.01,
+    "health_regen": 2.6,
+    "mana_regen": 0.6,
+    "max_health": 275,
+    "max_mana": 45,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1026,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1102601,
+   "model_radius": 5.5,
+   "res_type": 1,
+   "source": {
+    "kit_data": "a865c43e14c24b8c845e6e62a48695c2c26c2ac37328506cc93c04e00ffd3ab5"
+   },
+   "spell": {
+    "_base_id": 1026101,
+    "_id": 102601,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_priority": 0,
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 25.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "id": 3102601
+     }
+    ],
+    "is_need_cast_ring": true,
+    "missile": [
+     {
+      "speed": 150.0,
+      "type": 3
+     }
+    ],
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "switch_gcd": 0,
+    "switch_id": 102602,
+    "target_type": 2
+   }
+  },
+  "1028": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 102801,
+   "atk_speed_pct": 0.48,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 106.0,
+    "atk_speed": 0.68,
+    "health_regen": 28.0,
+    "mana_regen": 18.0,
+    "max_health": 2095.0,
+    "max_mana": 300.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 75.0,
+    "scale": 1.0,
+    "speed": 36.5,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "can_crit": true,
+     "can_trigger_atk": true,
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "events": {
+    "attack1": {
+     "break": 300,
+     "end": 1000,
+     "hit": 200,
+     "pturn": 200,
+     "start": 0
+    },
+    "attack2": {
+     "break": 300,
+     "end": 1000,
+     "hit": 199,
+     "pturn": 200,
+     "start": 0
+    },
+    "attack3": {
+     "break": 300,
+     "end": 1000,
+     "hit": 199,
+     "pturn": 200,
+     "start": 0
+    }
+   },
+   "growth": {
+    "atk_damage": 9.5,
+    "atk_speed_pct": 0.012,
+    "health_regen": 2.6,
+    "mana_regen": 0.6,
+    "max_health": 266,
+    "max_mana": 40,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1028,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1102801,
+   "model_radius": 5.5,
+   "res_type": 5,
+   "source": {
+    "kit_data": "4fd36f06bc85300f970ceddad37fad74b6ecdfeb5f42096965b02387a49c1e3b"
+   },
+   "spell": {
+    "_id": 102801,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "data2": 150.0,
+      "type": 3
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "can_crit": true,
+      "can_trigger_atk": true,
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 25.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "follow_type": 1,
+      "id": 3102801
+     },
+     {
+      "attach": "chest",
+      "follow_type": 1,
+      "id": 3102802
+     },
+     {
+      "attach": "chest",
+      "follow_type": 1,
+      "id": 3102803
+     }
+    ],
+    "is_need_cast_ring": true,
+    "is_reset_cd_on_switch_done": false,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "shape": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "data2": {
+       "lambda": "lambda distance: 120"
+      },
+      "type": 2
+     }
+    ],
+    "spell_type": 1,
+    "switch_id": 102802,
+    "target_type": 2
+   }
+  },
+  "1035": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 103501,
+   "atk_speed_pct": 0.67,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 110.0,
+    "atk_speed": 0.6,
+    "health_regen": 27.0,
+    "mana_regen": 18.0,
+    "max_health": 2151.0,
+    "max_mana": 330.0,
+    "max_res": 3.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 79.0,
+    "scale": 1.0,
+    "speed": 37.0,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "events": {
+    "attack1": {
+     "break": 400,
+     "end": 1000,
+     "hit": 300,
+     "pturn": 300,
+     "start": 0
+    },
+    "attack2": {
+     "break": 400,
+     "end": 1000,
+     "hit": 300,
+     "pturn": 300,
+     "start": 0
+    },
+    "attack3": {
+     "break": 400,
+     "end": 1000,
+     "hit": 300,
+     "pturn": 300,
+     "start": 0
+    }
+   },
+   "growth": {
+    "atk_damage": 9,
+    "atk_speed_pct": 0.006,
+    "health_regen": 2.6,
+    "mana_regen": 0.6,
+    "max_health": 275,
+    "max_mana": 45,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1035,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1103501,
+   "model_radius": 5.5,
+   "res_type": 6,
+   "source": {
+    "kit_data": "f48aa68f1e0d0099444d9b1f1a1565770160ce536046ba907cd474b085c26fd7"
+   },
+   "spell": {
+    "_id": 103501,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 25.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "id": 3103501
+     }
+    ],
+    "is_need_cast_ring": true,
+    "permission": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "target_type": 2
+   }
+  },
+  "1040": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 104001,
+   "atk_speed_pct": 0.67,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 102.0,
+    "atk_speed": 0.6,
+    "health_regen": 29.0,
+    "mana_regen": 18.0,
+    "max_health": 2172.0,
+    "max_mana": 300.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 80.0,
+    "scale": 1.0,
+    "speed": 36.5,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 27.5,
+   "events": {
+    "attack1": {
+     "break": 431,
+     "end": 1000,
+     "hit": 367,
+     "pturn": 399,
+     "start": 0,
+     "turn": 399
+    },
+    "attack2": {
+     "break": 432,
+     "end": 1000,
+     "hit": 367,
+     "pturn": 399,
+     "start": 0,
+     "turn": 399
+    },
+    "attack3": {
+     "break": 434,
+     "end": 1000,
+     "hit": 367,
+     "pturn": 400,
+     "start": 0,
+     "turn": 401
+    }
+   },
+   "growth": {
+    "atk_damage": 9,
+    "atk_speed_pct": 0.006,
+    "health_regen": 3.2,
+    "mana_regen": 0.6,
+    "max_health": 265,
+    "max_mana": 40,
+    "mgc_resist": 6,
+    "phy_armor": 12.25
+   },
+   "hero_id": 1040,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1104001,
+   "model_radius": 5.5,
+   "res_type": 1,
+   "source": {
+    "kit_data": "4d68329b32ba3f7d2240da9411650a665db4b0bf61fc081e85307e910d1dcef9"
+   },
+   "spell": {
+    "_base_id": 104061,
+    "_id": 104001,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "data2": 150.0,
+      "type": 3
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 27.5,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "follow_type": 1,
+      "id": 3104001
+     }
+    ],
+    "is_need_cast_ring": true,
+    "is_reset_cd_on_switch_done": false,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "shape": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "data2": {
+       "lambda": "lambda distance: 120"
+      },
+      "type": 2
+     }
+    ],
+    "spell_type": 1,
+    "switch_id": 104061,
+    "target_type": 2
+   }
+  },
+  "1042": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 104201,
+   "atk_speed_pct": 0.67,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 108.0,
+    "atk_speed": 0.6,
+    "health_regen": 29.0,
+    "mana_regen": 18.0,
+    "max_health": 2187.0,
+    "max_mana": 300.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 83.0,
+    "scale": 1.0,
+    "speed": 37.0,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 28.0,
+   "events": {
+    "attack1": {
+     "break": 432,
+     "end": 1000,
+     "hit": 300,
+     "pturn": 332,
+     "start": 0
+    },
+    "attack2": {
+     "break": 432,
+     "end": 1000,
+     "hit": 300,
+     "pturn": 332,
+     "start": 0
+    },
+    "attack3": {
+     "break": 432,
+     "end": 1000,
+     "hit": 299,
+     "pturn": 332,
+     "start": 0
+    }
+   },
+   "growth": {
+    "atk_damage": 10,
+    "atk_speed_pct": 0.006,
+    "health_regen": 3.2,
+    "mana_regen": 0.6,
+    "max_health": 275,
+    "max_mana": 40,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1042,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1104201,
+   "model_radius": 5.5,
+   "res_type": 1,
+   "source": {
+    "kit_data": "2fed62cd19f4ecbcc2c332056dbcc4e7eed734af35427555b93f3cfdfb6ace3b"
+   },
+   "spell": {
+    "_id": 104201,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 28.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "id": 3104201
+     }
+    ],
+    "is_need_cast_ring": true,
+    "permission": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "switch_gcd": 0,
+    "switch_id": 104202,
+    "target_type": 2
+   }
+  },
+  "1048": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 104801,
+   "atk_speed_pct": 0.67,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 108.0,
+    "atk_speed": 0.6,
+    "health_regen": 29.0,
+    "mana_regen": 18.0,
+    "max_health": 2187.0,
+    "max_mana": 300.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 83.0,
+    "scale": 1.0,
+    "speed": 36.0,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "can_crit": true,
+     "can_trigger_atk": true,
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "events": {
+    "attack1": {
+     "atk_01": 11,
+     "break": 400,
+     "end": 1000,
+     "hit": 300,
+     "pturn": 300,
+     "start": 0
+    },
+    "attack2": {
+     "atk_02": 4,
+     "break": 400,
+     "end": 1000,
+     "hit": 300,
+     "pturn": 300,
+     "start": 0
+    },
+    "attack3": {
+     "atk_03": 4,
+     "break": 400,
+     "end": 1000,
+     "hit": 300,
+     "pturn": 300,
+     "start": 0
+    }
+   },
+   "growth": {
+    "atk_damage": 9,
+    "atk_speed_pct": 0.006,
+    "health_regen": 3.2,
+    "mana_regen": 0.6,
+    "max_health": 275,
+    "max_mana": 40,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1048,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1104801,
+   "model_radius": 5.5,
+   "res_type": 1,
+   "source": {
+    "kit_data": "68d29463c52521e62e5cd579c551d4ee00b53e1d97bc9992feb98bf47aa328e4"
+   },
+   "spell": {
+    "_base_id": 106801,
+    "_id": 104801,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_priority": 1,
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "can_crit": true,
+      "can_trigger_atk": true,
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 25.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "id": 3104801,
+      "scale": 1.0
+     },
+     {
+      "attach": "chest",
+      "id": 3104802,
+      "scale": 1.0
+     }
+    ],
+    "is_need_cast_ring": true,
+    "permission": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "switch_id": 104802,
+    "target_type": 2
+   }
+  },
+  "1058": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 105801,
+   "atk_speed_pct": 0.67,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 110.0,
+    "atk_speed": 0.6,
+    "health_regen": 29.0,
+    "mana_regen": 18.0,
+    "max_health": 2102.0,
+    "max_mana": 300.0,
+    "mgc_resist": 81.0,
+    "phy_armor": 83.0,
+    "scale": 1.0,
+    "speed": 37.0,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 27.5,
+   "events": {
+    "attack1": {
+     "break": 299,
+     "end": 1000,
+     "hit": 233,
+     "pturn": 266,
+     "start": 0
+    },
+    "attack2": {
+     "break": 300,
+     "end": 1000,
+     "hit": 200,
+     "pturn": 200,
+     "start": 0
+    },
+    "attack3": {
+     "break": 300,
+     "end": 1000,
+     "hit": 200,
+     "pturn": 200,
+     "start": 0
+    }
+   },
+   "growth": {
+    "atk_damage": 10,
+    "atk_speed_pct": 0.006,
+    "health_regen": 3.2,
+    "mana_regen": 0.6,
+    "max_health": 260,
+    "max_mana": 40,
+    "mgc_resist": 6,
+    "phy_armor": 14.5
+   },
+   "hero_id": 1058,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1105801,
+   "model_radius": 5.5,
+   "res_type": 1,
+   "source": {
+    "kit_data": "a27e23c0a8900e65c1fe14c4d4fa7ce8ade4294ecad213d922b0287554b8d514"
+   },
+   "spell": {
+    "_base_id": 105901,
+    "_id": 105801,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "base": {
+       "lambda": "lambda level: 0"
+      },
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 27.5,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "face_type": 2,
+      "follow_type": 2,
+      "id": 3105803
+     }
+    ],
+    "is_need_cast_ring": true,
+    "permission": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "switch_gcd": 0,
+    "switch_id": 105802,
+    "target_type": 2,
+    "user_defined": [
+     180.0
+    ]
+   }
+  },
+  "1075": {
+   "anim_name": "attack1",
+   "animations": [
+    "attack1",
+    "attack2",
+    "attack3"
+   ],
+   "atk1": 107501,
+   "atk_speed_pct": 0.67,
+   "attr": {
+    "atk_after": 21.0,
+    "atk_damage": 100.0,
+    "atk_speed": 0.6,
+    "health_regen": 29.0,
+    "mana_regen": 8.0,
+    "max_health": 2160.0,
+    "max_mana": 280.0,
+    "mgc_resist": 79.0,
+    "phy_armor": 79.0,
+    "scale": 1.0,
+    "speed": 36.0,
+    "turn_speed": 21.0
+   },
+   "code": "common_close_atk",
+   "damage": [
+    {
+     "is_aoe": false,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 1"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "distance": 25.0,
+   "events": {
+    "attack1": {
+     "break": 300,
+     "end": 1000,
+     "hit": 199,
+     "pturn": 200,
+     "start": 0
+    },
+    "attack2": {
+     "atk_04": 150,
+     "break": 300,
+     "end": 1000,
+     "hit": 200,
+     "pturn": 200,
+     "start": 0
+    },
+    "attack3": {
+     "break": 298,
+     "end": 1000,
+     "hit": 200,
+     "pturn": 249,
+     "start": 0
+    }
+   },
+   "growth": {
+    "atk_damage": 9,
+    "atk_speed_pct": 0.006,
+    "health_regen": 1.8,
+    "mana_regen": 0.6,
+    "max_health": 256,
+    "max_mana": 40,
+    "mgc_resist": 6,
+    "phy_armor": 13
+   },
+   "hero_id": 1075,
+   "lengths": {
+    "attack1": 1000,
+    "attack2": 1000,
+    "attack3": 1000
+   },
+   "model_id": 1107501,
+   "model_radius": 5.5,
+   "res_type": 1,
+   "source": {
+    "kit_data": "0324d904ff14470c55a0df6128a7480e0cffd25f1d68264a207a8a5cccc3e6b6"
+   },
+   "spell": {
+    "_base_id": 101601,
+    "_id": 107501,
+    "ai_distance": {
+     "lambda": "lambda distance: 77.5"
+    },
+    "anim_name": "attack1",
+    "cast_ring": [
+     {
+      "data1": {
+       "lambda": "lambda distance: distance"
+      },
+      "type": 1
+     }
+    ],
+    "code": "common_close_atk",
+    "damage": [
+     {
+      "is_aoe": false,
+      "self_bonus": [
+       {
+        "power": {
+         "lambda": "lambda level: 1"
+        },
+        "source": 20
+       }
+      ],
+      "type": 1
+     }
+    ],
+    "distance": 25.0,
+    "hit_sfx": [
+     {
+      "attach": "chest",
+      "id": 3107501
+     }
+    ],
+    "is_need_cast_ring": true,
+    "permission": true,
+    "random_anim": [
+     "attack2",
+     "attack3"
+    ],
+    "select": {
+     "faction": 1
+    },
+    "spell_type": 1,
+    "switch_id": 107502,
+    "target_type": 2
+   }
+  }
+ },
+ "roster": "server/combat_gateway/roster_data.json"
+}

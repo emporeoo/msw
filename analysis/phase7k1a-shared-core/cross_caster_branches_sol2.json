@@ -1,0 +1,60 @@
+{
+  "classification": "CONFIRMED bytecode branch proof; no recovered execution",
+  "image": "dump/script-decoder/full-recovery/original/part1/outputs/3bf1b4b8/normalized.pyc",
+  "image_sha256": "17d0b76a47152eaca0e12d086a30b77b4c5ba00eceae1abbf1d80ed4d5151323",
+  "assertions": {
+    "817": [
+      "POP_JUMP_IF_FALSE",
+      991
+    ],
+    "823": [
+      "POP_JUMP_IF_FALSE",
+      991
+    ],
+    "838": [
+      "COMPARE_OP",
+      "is-not"
+    ],
+    "841": [
+      "POP_JUMP_IF_FALSE",
+      991
+    ],
+    "865": [
+      "COMPARE_OP",
+      "=="
+    ],
+    "868": [
+      "POP_JUMP_IF_FALSE",
+      887
+    ],
+    "880": [
+      "INPLACE_ADD",
+      null
+    ],
+    "969": [
+      "LOAD_ATTR",
+      "DelBuffFromUnit"
+    ],
+    "982": [
+      "LOAD_CONST",
+      null
+    ],
+    "985": [
+      "STORE_FAST",
+      "buff"
+    ],
+    "994": [
+      "STORE_FAST",
+      "inherit_duration_list"
+    ],
+    "1000": [
+      "STORE_FAST",
+      "inherit_duration"
+    ],
+    "1006": [
+      "POP_JUMP_IF_FALSE",
+      1331
+    ]
+  },
+  "conclusion": "Different caster deletes first; only same ID carries amount; old rank and inherited timers are bypassed"
+}

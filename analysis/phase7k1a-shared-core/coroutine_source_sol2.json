@@ -1,0 +1,201 @@
+{
+  "classification": "CONFIRMED source/bytecode mechanisms; gameplay and dedicated-server parity UNKNOWN",
+  "source": {
+    "path": "recovered-client/original/py/d94c88b6.py",
+    "tier": "base",
+    "sha256": "60f10a56daddf079bafec6200d560f6fdc559e9790ee1176b67e2440e2389dcd"
+  },
+  "functions": {
+    "ReleaseYieldMgr": "b236f2a6fc86dd210c5d261c86ebdf0e9069fae2a42eccb9f3d30a1c15d90f11",
+    "RegisterCallback": "53423b159891a34a64d5d67c78a27f330f26693d9cd457e3546dbf835636a0bf",
+    "PopCallback": "bb74349e3dd335b641b5a41146edefabff1c977227401789468a4951327ffd0e",
+    "YieldFunction": "7449c84be892c220d21b6a8a091bb6b0c2b11ad634db8b8775373821c59aa10d",
+    "StopGenerator": "ba90843405661e23d6ac9cf0d2000cf85dace419d23b70858125f0dd8c2ce264",
+    "PauseGenerator": "f012609f0386d140315f09166250f0be7cf8d7b139eee8a10ddadd3dc10488e6",
+    "ReRunGenerator": "6db8a3e7e624fcb8aab80dc57e0e4847708312e6d7a78f1ff76a59211e983c71",
+    "IsWaiting": "b3c555b8d417bc637fd65ee992249d91d651481362503ba4685795369471d60d",
+    "ImmediateRunGenerator": "06d002a64c7b4b6e2d0a6e1e7cdc342af92af05a00f51b8ad3b2d495f1bcc16f",
+    "ClearGeneratorTimer": "e18bcb436e509f19d954ba6f7457eeb6873a69148936f9a36e9a57dce61f961d",
+    "RunGenerator": "88f2cf739109ca0184955b866f6b292cb10b8d4ca765d43610370c2763f1e149",
+    "_YieldCallbackEvent": "00afe715c1a1c0bc7c96fc5d65573d67592cd7109e49e410cac60bece47af999",
+    "_YieldTimerCallback": "8a45086cf3e3cab86c2a68360c2ac0670cd4487ea806fbb61fc84dae94e12805"
+  },
+  "branches": {
+    "classification": "CONFIRMED Python2 bytecode control flow; no native/live proof",
+    "image": "dump/script-decoder/full-recovery/original/part1/outputs/d94c88b6/normalized.pyc",
+    "image_sha256": "761852d570e1464c9edc57c98381ecd5b1b6c627eb7966642940447f0137c9e6",
+    "source": "recovered-client/original/py/d94c88b6.py",
+    "source_sha256": "60f10a56daddf079bafec6200d560f6fdc559e9790ee1176b67e2440e2389dcd",
+    "assertions": {
+      "294": [
+        "POP_JUMP_IF_FALSE",
+        321
+      ],
+      "318": [
+        "JUMP_FORWARD",
+        606
+      ],
+      "339": [
+        "POP_JUMP_IF_FALSE",
+        366
+      ],
+      "363": [
+        "JUMP_FORWARD",
+        606
+      ],
+      "384": [
+        "POP_JUMP_IF_FALSE",
+        420
+      ],
+      "417": [
+        "JUMP_FORWARD",
+        606
+      ],
+      "438": [
+        "POP_JUMP_IF_FALSE",
+        465
+      ],
+      "462": [
+        "JUMP_FORWARD",
+        606
+      ],
+      "480": [
+        "POP_JUMP_IF_FALSE",
+        507
+      ],
+      "504": [
+        "JUMP_FORWARD",
+        606
+      ],
+      "516": [
+        "POP_JUMP_IF_FALSE",
+        571
+      ],
+      "580": [
+        "LOAD_ATTR",
+        "NONE"
+      ],
+      "592": [
+        "LOAD_ATTR",
+        "RunGenerator"
+      ],
+      "605": [
+        "RETURN_VALUE",
+        null
+      ],
+      "606": [
+        "LOAD_FAST",
+        "yield_type"
+      ],
+      "618": [
+        "LOAD_ATTR",
+        "TIME"
+      ],
+      "676": [
+        "POP_JUMP_IF_FALSE",
+        1183
+      ],
+      "703": [
+        "LOAD_ATTR",
+        "NewTimer"
+      ],
+      "715": [
+        "LOAD_ATTR",
+        "_YieldTimerCallback"
+      ],
+      "906": [
+        "LOAD_ATTR",
+        "FUNC"
+      ],
+      "1003": [
+        "LOAD_ATTR",
+        "RegisterCallback"
+      ],
+      "1066": [
+        "LOAD_ATTR",
+        "GENETATOR_FUNC"
+      ],
+      "1078": [
+        "LOAD_ATTR",
+        "is_stop"
+      ],
+      "1125": [
+        "LOAD_ATTR",
+        "RegisterCallback"
+      ],
+      "1186": [
+        "RETURN_VALUE",
+        null
+      ]
+    },
+    "conclusion": "Numeric/tuple/list/raw-generator/handle branches jump over immediate recursive fallback into dispatch; None/unknown resume immediately; numeric zero logs then leaves no timer",
+    "boundary": "Source manager only; unit-bound scaling, unsupported yield modes and gameplay consumers need separate closure"
+  },
+  "timers": {
+    "classification": "CONFIRMED recovered source interpretation; no recovered execution",
+    "source": {
+      "virtual": "both/timer_mgr.py",
+      "path": "recovered-client/original/py/229bb32d.py",
+      "tier": "base",
+      "sha256": "4fbc6ece133f770f143c67920232ec1dd9f92d4791fc7f7e3655e0d3df20d096"
+    },
+    "functions": {
+      "Release": {
+        "line": 28,
+        "sha256": "650c6eca230167d7b358ff012d284a3f4327ef189603abcad0ad1d55ee85b21a"
+      },
+      "Reset": {
+        "line": 176,
+        "sha256": "82c3047d00c6bd5b32a7418b2e6a0e8c9cf2ead15b61c373684b3db16a4b651c"
+      },
+      "NewTimer": {
+        "line": 197,
+        "sha256": "26d7feb6b40e8a15047b88fb4728370e089e2e527c6cc547665d5408132108a1"
+      },
+      "UpdateFrame_TimerMgr": {
+        "line": 221,
+        "sha256": "cad272f3f019b2fe8d9d43dc80f7c5805971372d36408e38668111aa5b7ee765"
+      }
+    },
+    "new_timer": "int(duration), minimum one millisecond",
+    "reset": "preserves timer GUID; int(duration) without minimum; nonfuture expiry not inserted",
+    "expired_metadata": "Release clears callbacks only; expire and GUID remain readable",
+    "limitation": "Equal-deadline callback order remains the existing creation-order inference"
+  },
+  "animation": {
+    "gcore/action/spell_action.py": {
+      "source": {
+        "path": "recovered-client/original/py/e650c5e3.py",
+        "tier": "base",
+        "sha256": "f28b86745f1e2db4b7c0cd4207dff214969929347ffd0afa0066000c52e02391"
+      },
+      "functions": {
+        "Action_RegisterAnimEvent": "f243ef6b27be78afd9e6136762a5add6b0d1272d18212af1cd1faaab621f9fd7",
+        "Action_UnregisterAnimEvent": "9f7387e145b4f5a0bde1c557933f523f6b158d99fb912a2ff954ed08dd6c79d6",
+        "_DefaultAnimEventCallback": "ae039e28e8a2976ec95b2c68ab23f57c76e4e2ea9bdde70ee6e3ef70dc0686f9"
+      }
+    },
+    "gcore/components/anim_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/fb4e547b.py",
+        "tier": "base",
+        "sha256": "907ed33ee07d6e474159cfcd466599583be62e216aea7e7bef827623a40cc1c9"
+      },
+      "functions": {
+        "animUnRegisterAnimEvent": "c047b4b35f79e0430fe043b406fa0c1387bffb69f36cd61c945200e437d8ac1c"
+      }
+    },
+    "gcore/entities/anim_control.py": {
+      "source": {
+        "path": "recovered-client/original/py/2a30e8a2.py",
+        "tier": "base",
+        "sha256": "b9d1c122deab442030938cbea42826f1073b03c4778e0005c56244a363f493a4"
+      },
+      "functions": {
+        "UnregisterEvent": "40bbf231b034eae531fb395763af6740c9be5c057094fa04c639615733d1c878"
+      }
+    }
+  },
+  "boundaries": "Neutral TIME/raw-generator/handle waits and actions only; scaled unit binding and other yield modes refuse",
+  "ordering": "Existing match timer creation order at equal deadlines is INFERRED"
+}

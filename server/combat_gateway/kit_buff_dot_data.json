@@ -1,0 +1,247 @@
+{
+ "buffs": {
+  "1021131": {
+   "_id": 1021131,
+   "buff_code_name_list": [
+    "callback",
+    "damage",
+    "sfx"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 80"
+     },
+     "is_dot": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.15"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "is_debuff": true,
+   "max_amount": 1,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    3102107
+   ]
+  },
+  "1021132": {
+   "_base_id": 1021131,
+   "_id": 1021132,
+   "buff_code_name_list": [
+    "callback",
+    "damage",
+    "sfx"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 100"
+     },
+     "is_dot": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.15"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "is_debuff": true,
+   "max_amount": 1,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    3102107
+   ]
+  },
+  "1021133": {
+   "_base_id": 1021131,
+   "_id": 1021133,
+   "buff_code_name_list": [
+    "callback",
+    "damage",
+    "sfx"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 120"
+     },
+     "is_dot": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.15"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "is_debuff": true,
+   "max_amount": 1,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    3102107
+   ]
+  },
+  "1021134": {
+   "_base_id": 1021131,
+   "_id": 1021134,
+   "buff_code_name_list": [
+    "callback",
+    "damage",
+    "sfx"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 140"
+     },
+     "is_dot": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.15"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "is_debuff": true,
+   "max_amount": 1,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    3102107
+   ]
+  },
+  "1021135": {
+   "_base_id": 1021131,
+   "_id": 1021135,
+   "buff_code_name_list": [
+    "callback",
+    "damage",
+    "sfx"
+   ],
+   "callback": {
+    "cd": 1000,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 160"
+     },
+     "is_dot": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.15"
+       },
+       "source": 10
+      }
+     ],
+     "type": 2
+    }
+   ],
+   "is_debuff": true,
+   "max_amount": 1,
+   "max_duration": 4000,
+   "notify_client": true,
+   "sfx_attach": [
+    "base"
+   ],
+   "sfx_id": [
+    3102107
+   ]
+  },
+  "3011610": {
+   "_id": 3011610,
+   "buff_code_name_list": [
+    "callback",
+    "damage"
+   ],
+   "callback": {
+    "cd": 500,
+    "code": "cb_buff_tick"
+   },
+   "can_clear": false,
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_dot": true,
+     "type": 1
+    }
+   ],
+   "force_reserve_on_died": false,
+   "group_id": 3011610,
+   "is_debuff": true,
+   "notify_client": true,
+   "permission": true
+  }
+ },
+ "callbacks": {
+  "cb_buff_tick": {
+   "damage_proto_idx": [
+    0
+   ],
+   "damage_target_type": 2,
+   "damage_use_amount": true,
+   "damage_use_buff_proto": true,
+   "effect": "damage",
+   "event": "tick",
+   "tick_first_frame": true
+  }
+ }
+}

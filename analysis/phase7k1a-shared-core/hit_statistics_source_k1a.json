@@ -1,0 +1,29 @@
+{
+  "classification": "CONFIRMED recovered source; dedicated-server parity UNKNOWN",
+  "contract": "Hit after early veto and immunity, before calculation; one global hit per cast GUID; per-hero hit remembers the latest five distinct GUIDs; damage records actual removed HP",
+  "functions": {
+    "gcore/components/statistic_comp.py": {
+      "statisticGetSpellDamage2Hero": "72b5861221f68a295d201d913499ec993c322878746d1df197190a9b09ca6e48",
+      "statisticSpellDamage": "db68f4c3cecaf1ee0f8e331861386d1c141385a7b149e174604cf5b8b91d0651",
+      "statisticSpellDamage2Hero": "d49379df35890d45f4b9ab15576e776afb0fcb6915690f169c82234c3ece5ca9",
+      "statisticSpellHit": "b2a7b2f95f39a3aed056c57e514634e30ab8c768ba8367fe1186b732c22fc61a",
+      "statisticSpellHit2Hero": "642996b4d31ce1b6bd6214dc8808b58432db854794816b2c66ba6194c67f97d6"
+    },
+    "gcore/systems/damage_system.py": {
+      "DealDamage": "36bfe91daf39fd91d765de56cd8063dfeaf2b54ffb5586070f6cbaa493db7065",
+      "DoModifyHealth": "726895da8b311ead76c69d57c704798da0075bbef6f1b3034092bd8a5d50c00f"
+    }
+  },
+  "pins": {
+    "gcore/components/statistic_comp.py": {
+      "path": "recovered-client/original/py/edeeb57f.py",
+      "sha256": "decca4a28450449c71146ed10b30045c15922fb51533fc2148d97d2d2d0d43e0",
+      "tier": "base"
+    },
+    "gcore/systems/damage_system.py": {
+      "path": "recovered-client/original/py/977033b8.py",
+      "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a",
+      "tier": "base"
+    }
+  }
+}

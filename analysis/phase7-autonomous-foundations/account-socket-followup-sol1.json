@@ -1,0 +1,22 @@
+{
+  "classification": "CONFIRMED startup bind failures; exact conflicting protocol/owner UNKNOWN",
+  "failed_record": "tests-sol1-cast-effects-v1.json",
+  "failed_record_sha256": "b1b6898b986174ca44b2c0df3d58a17a289660c8cbb274e325b970b347393b1f",
+  "tests_run": 1265,
+  "successful_tests": 1262,
+  "failures": 2,
+  "expected_failures": 1,
+  "failure": "WinError10048 before listeners_bound in both AccountSocketTests",
+  "private_log": "private/behavioral-sol1-cast-effects-v1.txt",
+  "private_log_sha256": "bccc94f8b0e5922a695af997da2baf3fdf7648791d8a4ac6ab38a32a4016a255",
+  "direct_followup": {
+    "command": ".venv/Scripts/python.exe -X utf8 -m unittest server.dev_gateway.tests.test_account_bootstrap.AccountSocketTests",
+    "observed_tool_result": "2 run /2 passed in2.896s; original assertions unchanged"
+  },
+  "source": {
+    "test_sha256": "5a12a869a75f8d0ed3b4f325f056a965d429a9cc14e72b27203ccef91b8ff847",
+    "server_sha256": "7fb1972f113aa90172bf8b544d8b57c04a622383dcf1625342627626bb95d40f"
+  },
+  "inference": "Reservation covers TCP only while server binds TCP and UDP; a temporary collision is plausible, not proved",
+  "disposition": "Preserve failed full record; no accepted test, gateway code, retry or socket tolerance changed"
+}

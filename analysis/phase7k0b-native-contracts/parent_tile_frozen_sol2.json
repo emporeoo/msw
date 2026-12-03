@@ -1,0 +1,59 @@
+{
+  "classification": "INFERRED held-out forecast from static ARM64; not acceptance criteria",
+  "expected_returns": {
+    "add": true,
+    "create": true,
+    "create_subtile": true,
+    "remove": true,
+    "same_root": false,
+    "same_subtile": false,
+    "set_removed": false,
+    "to_root": true,
+    "to_subtile": true
+  },
+  "expected_tiles": {
+    "missing_tile": 0,
+    "removed_tile": 0,
+    "restored_tile": 0,
+    "root_tile": 0,
+    "subtile": 2
+  },
+  "false_explanations": {
+    "same_root": "Existing root ID equals requested root ID",
+    "same_subtile": "Existing subtile ID equals requested subtile ID",
+    "set_removed": "No registered unit remains after removal"
+  },
+  "inputs": {
+    "parent_tile_bindings_sol2.json": "d19eca7d49287370527875f341c54cfb0c623fdd887a2956c35d7551c3bfafe5",
+    "parent_tile_probe_sol2.py": "4b04869f2348a6c02f37e469ac53d16470623545661d693e07e6a07d9ca536f9",
+    "parent_tile_static_sol2.json": "6c785031dcbe7ee1184515027ae183a45e9057761a5aedee18c4fe93e795e75e"
+  },
+  "position_presence": "Registered position must be a nonempty native record",
+  "repetitions": 2,
+  "specs": [
+    [
+      900001,
+      1,
+      -290.0,
+      -350.0
+    ],
+    [
+      900002,
+      2,
+      -290.0,
+      -350.0
+    ],
+    [
+      900001,
+      1,
+      0.0,
+      -10.0
+    ],
+    [
+      900002,
+      2,
+      0.0,
+      -10.0
+    ]
+  ]
+}

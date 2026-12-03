@@ -1,0 +1,40 @@
+{
+  "classification": "CONFIRMED source creation before passive activation; live K0 coverage UNKNOWN",
+  "sources": {
+    "gcore/components/mod_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/0fed64ac.py",
+        "tier": "base",
+        "sha256": "a03b81619782aa041f7979531732ef25b8a4cf9d15b5e385d7c232f4529a0ce9"
+      },
+      "functions": {
+        "modInitAttrFromProto": "b6d191c54e9dfc89cd98f174cc66d6bb1f99f13591f474a9596eb3f125626bba"
+      }
+    },
+    "gcore/components/unit_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/61300108.py",
+        "tier": "base",
+        "sha256": "7e362724c33d333daff1b7e98a2e6fafe0404e3fc88ae1653ed5acf3163bf790"
+      },
+      "functions": {
+        "unitInitForBase": "139755af45793ec64ef640c4451a7cfb2857712733a162cd6ef1fb1aa2d8dd35",
+        "unitInitForBorn": "26570f12f689755ff82aeb8805a124486eb4ba5cded1be7adf4d6ddd987f6dbe"
+      }
+    },
+    "gcore/systems/unit_system.py": {
+      "source": {
+        "path": "dump/script-decoder/p4-folded-constants-v1/original/py/6832c884.py",
+        "tier": "base-p4",
+        "sha256": "f306fdc68f361a075af72780a747d5f29642f452e4a9377bda147408c1e2741f"
+      },
+      "functions": {
+        "InitGoldExpPerSec": "a29dfd409afc1e8607c3922ac59d05f4d055e533edfc52f0cecbca1f9d96ab7f",
+        "CreateBaseUnit": "405a084fb15e043f32a4b11559a7b5c785a13b375d6aafde5b03d441af0c4ad2",
+        "CreateServerUnit": "ef2c0fb310e948f36dafa4bdfa16ee11c953cea329e24c3d434b0e4601f2297b"
+      }
+    }
+  },
+  "resources": "modInitAttrFromProto zeros PROTECT_LIST only; unitInitForBorn fills ENERGY only",
+  "scope": "Level1 map salary/EXP; template lambdas absent on all91; no talents, skills or infinite buffs run"
+}

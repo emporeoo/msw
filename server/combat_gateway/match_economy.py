@@ -116,21 +116,32 @@ class MatchEconomy:
         if hero is None or hero.is_dead:
             return
         hero.mana = max(min(hero.mana + amount, hero.max_mana), 0)
+        core = getattr(self.combat, 'kits', None)
+        if hero.mana <= 0 and core is not None:
+            core.publish(hero.guid, 'ON_MANA_ZERO')
         if notify:
             self._emit('NotifyUnitMana', notify_frame(unit_ref(hero.guid), hero.mana,
                                                       OPCODES['NotifyUnitMana']))
 
-    def modify_resource(self, hero, amount, notify=True):
+    def modify_resource(self, hero, amount, notify=True, ignore_die=False):
         """``mod_system.ModifyUnitResource``."""
-        if hero is None or hero.is_dead:
+        if hero is None or hero.is_dead and not ignore_die:
             return 0
         previous = hero.resource
         hero.resource = max(min(hero.resource + amount, hero.max_res), 0)
-        # ON_RESOURCE_CHANGE / ON_MAX_RESOURCE have no subscriber in this runtime.
+        current = hero.resource
+        real = current - previous
+        core = getattr(self.combat, 'kits', None)
+        if core is not None:
+            if previous != current:
+                core.publish(hero.guid, 'ON_RESOURCE_CHANGE', old_value=previous, new_value=current)
+            # Source tests the captured value even if the change callback modifies resource.
+            if current == hero.max_res:
+                core.publish(hero.guid, 'ON_MAX_RESOURCE')
         if notify:
             self._emit('NotifyUnitResource', notify_frame(unit_ref(hero.guid), hero.resource,
                                                           OPCODES['NotifyUnitResource']))
-        return hero.resource - previous
+        return real
 
     # -- salary ------------------------------------------------------------
 
@@ -226,6 +237,9 @@ class MatchEconomy:
         self._emit('NotifyUnitLevel', notify_frame(
             hero.guid, hero.level, hero.fake_level, hero.exp, hero.health, hero.max_health,
             hero.mana, OPCODES['NotifyUnitLevel']))
+        core = getattr(self.combat, 'kits', None)
+        if core is not None:
+            core.publish(hero.guid, 'ON_UNIT_LV_UP')
         self.add_spell_point(hero)
         self.calc_average_level()
 
@@ -246,24 +260,35 @@ class MatchEconomy:
             queued.append(attr)
 
     def flush_mods(self):
-        """``UpdateFrame_NotifyUnitMod``: one 261 for every queued hero."""
+        """``UpdateFrame_NotifyUnitMod``: one combined 261 for queued living units."""
         if not self.mod_queue:
             return
         rows = []
         for guid in sorted(self.mod_queue):
             hero = self.combat.heroes.get(guid)
+            building_mods = None
             if hero is None:
                 hero = self.combat.wave_units.get(guid)
                 if hero is not None and (hero.is_dead or hero.health <= 0):
                     continue
             if hero is None:
-                continue
+                towers = self.combat.towers
+                if towers is not None and towers.levels is not None:
+                    unit = towers.buildings.units.get(guid)
+                    if unit is not None and not unit['is_dead']:
+                        building_mods = towers.levels.mods.get(guid)
+                if building_mods is None:
+                    continue
             mods = []
             for attr in self.mod_queue[guid]:
                 code = CODES.get(attr)
+                if code is None and self.combat.kits is not None:
+                    from .kit_attributes import CODES as KIT_CODES
+                    code = KIT_CODES.get(attr)
                 if code is None:
                     continue
-                mods.append([code, hero.attributes.mods[attr].notify_data()])
+                attributes = hero.attributes.mods if hero is not None else building_mods
+                mods.append([code, attributes[attr].notify_data()])
             if mods:
                 rows.append([guid, mods])
         self.mod_queue.clear()

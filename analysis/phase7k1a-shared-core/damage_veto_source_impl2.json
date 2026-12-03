@@ -1,0 +1,19 @@
+{
+  "classification": "CONFIRMED source damage veto, no gameplay/native approval",
+  "source": {
+    "path": "recovered-client/original/py/977033b8.py",
+    "tier": "base",
+    "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a"
+  },
+  "functions": {
+    "_CheckGeDangEffect": "a10bfc00b15784f0a48d027943be8489e27251b2b0f10e0392dd33b57ee02956",
+    "DealDamage": "36bfe91daf39fd91d765de56cd8063dfeaf2b54ffb5586070f6cbaa493db7065"
+  },
+  "arguments": [
+    "attacker",
+    "victim",
+    "event_spell",
+    "hanle_result"
+  ],
+  "result": "First list item only; truthy veto returns zero damage/origin before immunity/critical/shields"
+}

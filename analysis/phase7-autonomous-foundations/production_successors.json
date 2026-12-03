@@ -1,0 +1,61 @@
+{
+  "added": {
+    "server/combat_gateway/tower_levels.py": {
+      "reason": "Source timer and yielding building attribute level updates; empty boss notification.",
+      "resulting_sha256": "5fdb0c8edd29cf55293da6a41ddd0f561eb6d495611206c1cffae79e64945579"
+    }
+  },
+  "authorization": "Owner Autonomous Development Assignment 1",
+  "baseline_head": "4109ce4871a79ea416a215f3eb068b509876b126",
+  "checkpoint": "B",
+  "files": {
+    "server/combat_gateway/README.md": {
+      "original_blob_sha256": "c1d79b50a79327fc26bc688f7fe51f71a77c23803234c6c93fdc1f5b9ecbdb5f",
+      "original_sha256": "9e05e4beea53009cfae70763066f4850190abbcd8bd24c386e43cd5b63e975ff",
+      "reason": "Document default-off tower-level flag and current assignment runner.",
+      "resulting_sha256": "e3989a8797029852a3d8c97e8e9ba172638f83c916ab4c1a98b143e7872fc324"
+    },
+    "server/combat_gateway/combat_damage.py": {
+      "original_blob_sha256": "166893d1771a430b999e1c9be6bb2683598931d4e75d5beaedfa22b752098649",
+      "original_sha256": "ad20bf00fe8ac18651513d1dff42c613e16941843d05f5a60cc3953b3a0c1c69",
+      "reason": "Own default-off tower-level setting in the shared combat state.",
+      "resulting_sha256": "b86a75abe67ba3a1fc4e4c450aaf545744d3b540c3e9cfd1d215ef9b387118c8"
+    },
+    "server/combat_gateway/match_economy.py": {
+      "original_blob_sha256": "9125f41b2c7b7484719528098678aeeb4c277525998619ffd15748dcb4f4daf7",
+      "original_sha256": "9125f41b2c7b7484719528098678aeeb4c277525998619ffd15748dcb4f4daf7",
+      "reason": "Include living building lambda mods in the existing combined261.",
+      "resulting_sha256": "51082bb7c7ca31b0e7272975fa994c79786483c85f9cabdfb81d719e2bb17dc3"
+    },
+    "server/combat_gateway/match_runtime.py": {
+      "original_blob_sha256": "4d3b8d66f361e8ca896c482c9421563f0a484333bf827843ff04d8f7e9810da9",
+      "original_sha256": "cc0617a40bc2d754cd9ebc67b098bd66dca1290b0cebf88965e52f171edece78",
+      "reason": "Run the map-unit level timer after salary and before sync/261 flush.",
+      "resulting_sha256": "fee9fefbc9d5e96c798999ec89bd5ee89592ffb6cd5646605aa569a1b85ba07b"
+    },
+    "server/combat_gateway/paired_match.py": {
+      "original_blob_sha256": "23848378035e53eae3b7a2234b60fc3b24e13e775509d000c8660dbd3dcf4e5c",
+      "original_sha256": "162f3b4763e532eaf28dcbd9ca48fbf40d4d644d7ad44ad9b96d65d41b43fe41",
+      "reason": "Propagate default-off setting and refuse inconsistent peer configuration.",
+      "resulting_sha256": "3f8535cbbdd0b2c7ed4479b206a3d3d6f127800a7cc1f32612a369559c34701c"
+    },
+    "server/combat_gateway/server.py": {
+      "original_blob_sha256": "a1e52020ff440ac4ac0de6838a0688fe884aff3792d796b4c33c25079194de1c",
+      "original_sha256": "838c4e72006fd032597b6fdfca6f28aed225ef0c08ddd7907506dfc8324d0081",
+      "reason": "Expose default-off --tower-levels for movement-stage gameplay.",
+      "resulting_sha256": "80e6c0c4a04d73b4924262d6e16865a1ad7a2abbf007d0675cc8f409e6ecb2f6"
+    },
+    "server/combat_gateway/static_world.py": {
+      "original_blob_sha256": "205d4681a9c1d376ef5ba0b2c48340ca2c26b78a5b38b53c3662c3c3701f753b",
+      "original_sha256": "dfabb8645562ff1481639c48aff52670ca0e25686dbd53a7e75e506afb0da53f",
+      "reason": "Propagate the CLI setting into single/shared combat construction.",
+      "resulting_sha256": "1acae4e31b0b7266e16d976da789c641b1c1d7257b411049ed0dfa71b235013c"
+    },
+    "server/combat_gateway/tower_combat.py": {
+      "original_blob_sha256": "edcbc612e02ab2fa4e5796f76a32ceeb899a05428c61b6db655c2562c5603659",
+      "original_sha256": "c9de4d9902b6bed6b62f1371dc20eda77c29182bc6c67877b7669ecc30940810",
+      "reason": "Use authoritative level and applied lambda values, resume source batches in timer phase.",
+      "resulting_sha256": "56c0bf422b1c8f9d5f5b5ddfb8fe5af9fafd73abf1d8838e8eeebf37b1026f0b"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "classification": "CONFIRMED source control duration/retiming; neutral-clock bounded implementation",
+  "sources": {
+    "gcore/systems/buff_system.py": {
+      "functions": {
+        "_CheckControlReduce": "e4c55f7cb6b804aaa5c2a409102ae40615fd6108368adff3d95799d5b728fe48",
+        "ResetBuffDuration": "315c37dc484d2474d38b1bddde54f426ca80688a4eb6d04b4f94e5c5aeb417b1",
+        "ModifyEffectDuration": "ccf62633e68323d39cf76865214e0b30e66731137db69238b2e31b8d86f52d39"
+      },
+      "source": {
+        "path": "recovered-client/original/py/3bf1b4b8.py",
+        "tier": "base",
+        "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f"
+      }
+    },
+    "gcore/action/buff_action.py": {
+      "functions": {
+        "Action_ResetBuffDuration": "408248d4ca4a4ba6f98ef8533c9ddbc1843e68fa3131f900b8c7756e3ce8b879"
+      },
+      "source": {
+        "path": "recovered-client/original/py/9bdb43e4.py",
+        "tier": "base",
+        "sha256": "d33a196f535866a9cf519852531e54883131a8bb5248245b0105babc06267b93"
+      }
+    },
+    "gcore/entities/buff.py": {
+      "functions": {
+        "IsControlBuff": "2edc44105cbdfba4ecebf9da4e51e2359e7f30fe24fc745e31a6773b6e87b7da",
+        "Buff.__init__": "b03b8012f772740db1890e598f16dab3c3a88872eaa25a1bb6105ee9b41fa4f8"
+      },
+      "source": {
+        "path": "recovered-client/original/py/22e8e966.py",
+        "tier": "base",
+        "sha256": "7e2c8d5afc8e90093d4fc714f2f8f56390b1494da822aa7ed39ab1348c2bde79"
+      }
+    },
+    "gcore/events/attr_trigger.py": {
+      "path": "dump/script-decoder/p4-folded-constants-v1/original/py/4bf6b2f4.py",
+      "tier": "base-p4",
+      "sha256": "4216204488469a4650b74322d364bad2b0b1897cac8cc18408937a9e00956177",
+      "function_sha256": "90360d22f246fad2156020dffa1ff49d16392bf1d2c2f82871fd1e824f7b9472"
+    }
+  },
+  "timer_runtime": {
+    "classification": "CONFIRMED recovered source interpretation; no recovered execution",
+    "source": {
+      "virtual": "both/timer_mgr.py",
+      "path": "recovered-client/original/py/229bb32d.py",
+      "tier": "base",
+      "sha256": "4fbc6ece133f770f143c67920232ec1dd9f92d4791fc7f7e3655e0d3df20d096"
+    },
+    "functions": {
+      "Release": {
+        "line": 28,
+        "sha256": "650c6eca230167d7b358ff012d284a3f4327ef189603abcad0ad1d55ee85b21a"
+      },
+      "Reset": {
+        "line": 176,
+        "sha256": "82c3047d00c6bd5b32a7418b2e6a0e8c9cf2ead15b61c373684b3db16a4b651c"
+      },
+      "NewTimer": {
+        "line": 197,
+        "sha256": "26d7feb6b40e8a15047b88fb4728370e089e2e527c6cc547665d5408132108a1"
+      },
+      "UpdateFrame_TimerMgr": {
+        "line": 221,
+        "sha256": "cad272f3f019b2fe8d9d43dc80f7c5805971372d36408e38668111aa5b7ee765"
+      }
+    },
+    "new_timer": "int(duration), minimum one millisecond",
+    "reset": "preserves timer GUID; int(duration) without minimum; nonfuture expiry not inserted",
+    "expired_metadata": "Release clears callbacks only; expire and GUID remain readable",
+    "limitation": "Equal-deadline callback order remains the existing creation-order inference"
+  },
+  "rules": {
+    "initial": "Scale nonzero left/proto durations, minimum1; skip friendly source spells or explicit ignore",
+    "retime": "Skip old0/ignored/noncontrol/nonpositive remaining; scale remaining by new/old",
+    "maximum": "ResetBuffDuration restores max_duration_origin after the temporary scale",
+    "expiry": "int(duration), minimum1; nonpositive Action_ResetBuffDuration deletes",
+    "effect": "Publish ON_MODIFY_EFFECT_DURATION and NotifyModifyEffectDuration for active longest effect"
+  }
+}

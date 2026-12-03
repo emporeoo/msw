@@ -1,0 +1,7017 @@
+{
+  "classification": "Diagnostic observations, not accepted crash contract",
+  "all_identities_and_frames_exact": true,
+  "identical_repetitions": true,
+  "cases": [
+    {
+      "id": "crash-00",
+      "mode": "early",
+      "first_crash_frame": 0,
+      "expected_first_crash_frame": 0,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 0.0,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 0,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -235.43545532226562,
+          "r": 0.0,
+          "z": -462.9848327636719,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -235.43545532226562,
+          "r": 0.0,
+          "z": -462.9848327636719,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": -235.43545532226562,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -462.9848327636719,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -235.43545532226562,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -462.9848327636719,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -235.80081176757812,
+          -462.3293762207031,
+          14.249606132507324,
+          10.0,
+          2.0793066024780273
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-01",
+      "mode": "early",
+      "first_crash_frame": 0,
+      "expected_first_crash_frame": 0,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 0,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -309.62127685546875,
+          "r": 0.0,
+          "z": -32.206947326660156,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -309.62127685546875,
+          "r": 0.0,
+          "z": -32.206947326660156,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": -309.62127685546875,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -32.206947326660156,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -309.62127685546875,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -32.206947326660156,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -310.15838623046875,
+          -31.68291473388672,
+          14.249603748321533,
+          10.0,
+          2.3685154914855957
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-02",
+      "mode": "early",
+      "first_crash_frame": 0,
+      "expected_first_crash_frame": 0,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 0,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -363.43115234375,
+          "r": 0.0,
+          "z": 298.3287048339844,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -363.43115234375,
+          "r": 0.0,
+          "z": 298.3287048339844,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": -363.43115234375,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": 298.3287048339844,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -363.43115234375,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": 298.3287048339844,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -363.8252868652344,
+          297.6901550292969,
+          14.249599933624268,
+          10.0,
+          -2.1237785816192627
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-03",
+      "mode": "early",
+      "first_crash_frame": 0,
+      "expected_first_crash_frame": 0,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 0,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -156.5967559814453,
+          "r": 0.0,
+          "z": -484.0596618652344,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -156.5967559814453,
+          "r": 0.0,
+          "z": -484.0596618652344,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": -156.5967559814453,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -484.0596618652344,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -156.5967559814453,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -484.0596618652344,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -155.96670532226562,
+          -483.6520690917969,
+          14.249597072601318,
+          10.0,
+          0.5742061734199524
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-04",
+      "mode": "late",
+      "first_crash_frame": 2,
+      "expected_first_crash_frame": 2,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 1.430511474609375e-06,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 2,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": 47.899295806884766,
+          "r": 0.0,
+          "z": -472.9696960449219,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": 47.899295806884766,
+          "r": 0.0,
+          "z": -472.9696960449219,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": 47.899295806884766,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -472.9696960449219,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": 47.899295806884766,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -472.9696960449219,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": [
+            {
+              "x1": 47.899295806884766,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -472.9696960449219,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": 47.899295806884766,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -472.9696960449219,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        "query": [
+          49.50886154174805,
+          -474.001708984375,
+          13.088001728057861,
+          10.0,
+          -0.570141077041626
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 3.814697265625e-06,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 3.814697265625e-06,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-05",
+      "mode": "late",
+      "first_crash_frame": 2,
+      "expected_first_crash_frame": 2,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 2,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -230.18765258789062,
+          "r": 0.0,
+          "z": -475.5508728027344,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -230.18765258789062,
+          "r": 0.0,
+          "z": -475.5508728027344,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": -230.18765258789062,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -475.5508728027344,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -230.18765258789062,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -475.5508728027344,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": [
+            {
+              "x1": -230.18765258789062,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -475.5508728027344,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -230.18765258789062,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -475.5508728027344,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        "query": [
+          -228.29107666015625,
+          -475.7931823730469,
+          13.088005542755127,
+          10.0,
+          -0.1270785927772522
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-06",
+      "mode": "late",
+      "first_crash_frame": 2,
+      "expected_first_crash_frame": 2,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 1.9073486328125e-06,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 2,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -306.3622131347656,
+          "r": 0.0,
+          "z": -4.5844268798828125,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -306.3622131347656,
+          "r": 0.0,
+          "z": -4.5844268798828125,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": -306.3622131347656,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -4.5844268798828125,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -306.3622131347656,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -4.5844268798828125,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": [
+            {
+              "x1": -306.3622131347656,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -4.5844268798828125,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -306.3622131347656,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -4.5844268798828125,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        "query": [
+          -307.8172607421875,
+          -3.3440380096435547,
+          13.087996006011963,
+          10.0,
+          2.4356682300567627
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 1.9073486328125e-06,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 1.9073486328125e-06,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-07",
+      "mode": "late",
+      "first_crash_frame": 2,
+      "expected_first_crash_frame": 2,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 3.814697265625e-06,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 2,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": 47.0612678527832,
+          "r": 0.0,
+          "z": 114.37555694580078,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": 47.0612678527832,
+          "r": 0.0,
+          "z": 114.37555694580078,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": 47.0612678527832,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": 114.37555694580078,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": 47.0612678527832,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": 114.37555694580078,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": [
+            {
+              "x1": 47.0612678527832,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": 114.37555694580078,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": 47.0612678527832,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": 114.37555694580078,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        "query": [
+          45.57493209838867,
+          115.57828521728516,
+          13.088000774383545,
+          10.0,
+          2.4612741470336914
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 3.814697265625e-06,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 3.814697265625e-06,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-08",
+      "mode": "final-update",
+      "first_crash_frame": 6,
+      "expected_first_crash_frame": 6,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 3.0517578125e-05,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 6,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": 435.4167785644531,
+          "r": 0.0,
+          "z": -315.5107727050781,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": 435.4167785644531,
+          "r": 0.0,
+          "z": -315.5107727050781,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          441.8800048828125,
+          -312.1482238769531,
+          7.7144017070531845,
+          10.0,
+          0.479721337556839
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 3.0517578125e-05,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 3.0517578125e-05,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-09",
+      "mode": "final-update",
+      "first_crash_frame": 6,
+      "expected_first_crash_frame": 6,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 5.7220458984375e-05,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 6,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -57.62459182739258,
+          "r": 0.0,
+          "z": 154.46533203125,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -57.62459182739258,
+          "r": 0.0,
+          "z": 154.46533203125,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -60.331512451171875,
+          147.70126342773438,
+          7.714398562908173,
+          10.0,
+          -1.9514678716659546
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 1.52587890625e-05,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 1.52587890625e-05,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-10",
+      "mode": "final-update",
+      "first_crash_frame": 6,
+      "expected_first_crash_frame": 6,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 6,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -333.705810546875,
+          "r": 0.0,
+          "z": 430.04278564453125,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -333.705810546875,
+          "r": 0.0,
+          "z": 430.04278564453125,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -335.992919921875,
+          436.9600830078125,
+          7.714405909180641,
+          10.0,
+          1.8901163339614868
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-11",
+      "mode": "final-update",
+      "first_crash_frame": 6,
+      "expected_first_crash_frame": 6,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 1.52587890625e-05,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 6,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": 126.38595581054688,
+          "r": 0.0,
+          "z": -102.00001525878906,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": 126.38595581054688,
+          "r": 0.0,
+          "z": -102.00001525878906,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          133.58868408203125,
+          -100.90425872802734,
+          7.714398592710495,
+          10.0,
+          0.15097327530384064
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 1.52587890625e-05,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 1.52587890625e-05,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-12",
+      "mode": "miss-lateral",
+      "first_crash_frame": null,
+      "expected_first_crash_frame": null,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 3.0517578125e-05,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": null,
+      "prefix_position_max_xz_residual": 3.0517578125e-05,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 3.0517578125e-05,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-13",
+      "mode": "miss-lateral",
+      "first_crash_frame": null,
+      "expected_first_crash_frame": null,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": null,
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-14",
+      "mode": "miss-lateral",
+      "first_crash_frame": null,
+      "expected_first_crash_frame": null,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": null,
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-15",
+      "mode": "miss-lateral",
+      "first_crash_frame": null,
+      "expected_first_crash_frame": null,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 3.0517578125e-05,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": null,
+      "prefix_position_max_xz_residual": 1.9073486328125e-06,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 1.9073486328125e-06,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-16",
+      "mode": "friendly",
+      "first_crash_frame": null,
+      "expected_first_crash_frame": null,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 3.814697265625e-06,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": null,
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-17",
+      "mode": "friendly",
+      "first_crash_frame": null,
+      "expected_first_crash_frame": null,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 7.62939453125e-06,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": null,
+      "prefix_position_max_xz_residual": 7.62939453125e-06,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 1.52587890625e-05,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-18",
+      "mode": "friendly",
+      "first_crash_frame": null,
+      "expected_first_crash_frame": null,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 3.0517578125e-05,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": null,
+      "prefix_position_max_xz_residual": 1.52587890625e-05,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 3.0517578125e-05,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-19",
+      "mode": "friendly",
+      "first_crash_frame": null,
+      "expected_first_crash_frame": null,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": null,
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-20",
+      "mode": "multiple",
+      "first_crash_frame": 0,
+      "expected_first_crash_frame": 0,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        },
+        "900102": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 0,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -227.4456024169922,
+          "r": 0.0,
+          "z": -178.48951721191406,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -227.4456024169922,
+          "r": 0.0,
+          "z": -178.48951721191406,
+          "o": 0.0
+        },
+        "raw": [
+          900102,
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": -227.4456024169922,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -178.48951721191406,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -227.4456024169922,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -178.48951721191406,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -227.8179168701172,
+          -179.1410369873047,
+          14.249600887298584,
+          10.0,
+          -2.0899529457092285
+        ],
+        "targets": [
+          900102,
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-21",
+      "mode": "multiple",
+      "first_crash_frame": 0,
+      "expected_first_crash_frame": 0,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        },
+        "900102": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 0,
+        "nearest": null,
+        "after_stop": {
+          "y": 12.0,
+          "x": -511.6954345703125,
+          "r": 0.0,
+          "z": -476.49005126953125,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 12.0,
+          "x": -511.6954345703125,
+          "r": 0.0,
+          "z": -476.49005126953125,
+          "o": 0.0
+        },
+        "raw": [
+          900102,
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": -511.6954345703125,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -476.49005126953125,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -511.6954345703125,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -476.49005126953125,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -510.9866027832031,
+          -476.7362976074219,
+          14.249598979949951,
+          10.0,
+          -0.3343673646450043
+        ],
+        "targets": [
+          900102,
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-22",
+      "mode": "multiple",
+      "first_crash_frame": 0,
+      "expected_first_crash_frame": 0,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        },
+        "900102": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 0,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -152.00587463378906,
+          "r": 0.0,
+          "z": 195.8339080810547,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -152.00587463378906,
+          "r": 0.0,
+          "z": 195.8339080810547,
+          "o": 0.0
+        },
+        "raw": [
+          900102,
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": -152.00587463378906,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": 195.8339080810547,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -152.00587463378906,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": 195.8339080810547,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -152.19886779785156,
+          195.10874938964844,
+          14.249598026275635,
+          10.0,
+          -1.8309110403060913
+        ],
+        "targets": [
+          900102,
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-23",
+      "mode": "multiple",
+      "first_crash_frame": 0,
+      "expected_first_crash_frame": 0,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 0.0,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        },
+        "900102": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 0,
+        "nearest": null,
+        "after_stop": {
+          "y": 0.0,
+          "x": -460.2760009765625,
+          "r": 0.0,
+          "z": -188.53094482421875,
+          "o": 0.0
+        },
+        "transport_return": null,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -460.2760009765625,
+          "r": 0.0,
+          "z": -188.53094482421875,
+          "o": 0.0
+        },
+        "raw": [
+          900102,
+          900101
+        ],
+        "obstacle": false,
+        "post_records": {
+          "1": [
+            {
+              "x1": -460.2760009765625,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -188.53094482421875,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -460.2760009765625,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -188.53094482421875,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -459.8466491699219,
+          -187.91552734375,
+          14.249602317810059,
+          10.0,
+          0.9616326689720154
+        ],
+        "targets": [
+          900102,
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-24",
+      "mode": "blocked-stop-diagnostic",
+      "first_crash_frame": 1,
+      "expected_first_crash_frame": 1,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 1,
+        "nearest": {
+          "x": 162.0,
+          "z": -266.0
+        },
+        "nearest_obstacle": false,
+        "after_stop": {
+          "y": 0.0,
+          "x": 162.0,
+          "r": 0.0,
+          "z": -266.0,
+          "o": 0.0
+        },
+        "transport_return": true,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": 162.0,
+          "r": 0.0,
+          "z": -266.0,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": true,
+        "post_records": {
+          "1": [
+            {
+              "x1": 162.0,
+              "type": 3,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -266.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": 162.0,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -266.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": 162.0,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -266.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": [
+            {
+              "x1": 162.0,
+              "type": 3,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -266.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        "query": [
+          173.81602478027344,
+          -256.5472106933594,
+          11.65670919418335,
+          10.0,
+          0.718250036239624
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-25",
+      "mode": "blocked-stop-diagnostic",
+      "first_crash_frame": 3,
+      "expected_first_crash_frame": 3,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 1.52587890625e-05,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 3,
+        "nearest": {
+          "x": 218.0,
+          "z": 142.0
+        },
+        "nearest_obstacle": false,
+        "after_stop": {
+          "y": 0.0,
+          "x": 218.0,
+          "r": 0.0,
+          "z": 142.0,
+          "o": 0.0
+        },
+        "transport_return": true,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": 218.0,
+          "r": 0.0,
+          "z": 142.0,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": true,
+        "post_records": {
+          "1": [
+            {
+              "x1": 218.0,
+              "type": 3,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": 142.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": 218.0,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": 142.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": 218.0,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": 142.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": [
+            {
+              "x1": 218.0,
+              "type": 3,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": 142.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": 218.0,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": 142.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": 218.0,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": 142.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        "query": [
+          224.59336853027344,
+          142.35891723632812,
+          11.032498359680176,
+          10.0,
+          -1.0836244821548462
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 1.52587890625e-05,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 1.52587890625e-05,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-26",
+      "mode": "blocked-stop-diagnostic",
+      "first_crash_frame": 3,
+      "expected_first_crash_frame": 3,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 4.76837158203125e-07,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 3,
+        "nearest": {
+          "x": -426.0,
+          "z": -378.0
+        },
+        "nearest_obstacle": false,
+        "after_stop": {
+          "y": 0.0,
+          "x": -426.0,
+          "r": 0.0,
+          "z": -378.0,
+          "o": 0.0
+        },
+        "transport_return": true,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -426.0,
+          "r": 0.0,
+          "z": -378.0,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": true,
+        "post_records": {
+          "1": [
+            {
+              "x1": -426.0,
+              "type": 3,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -378.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -426.0,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -378.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -426.0,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -378.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": [
+            {
+              "x1": -426.0,
+              "type": 3,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -378.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -426.0,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -378.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -426.0,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -378.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ]
+        },
+        "query": [
+          -424.6333312988281,
+          -378.35858154296875,
+          10.919838666915894,
+          10.0,
+          -1.9715694189071655
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 0.0,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 0.0,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    },
+    {
+      "id": "crash-27",
+      "mode": "blocked-stop-diagnostic",
+      "first_crash_frame": 0,
+      "expected_first_crash_frame": 0,
+      "identities_and_frames_exact": true,
+      "query_max_residual": 1.52587890625e-05,
+      "raw_aggregate_hypothesis_exact": true,
+      "setup_returns": {
+        "sub_tile": true,
+        "buildings": [
+          {
+            "id": 21,
+            "value": true
+          },
+          {
+            "id": 22,
+            "value": true
+          },
+          {
+            "id": 23,
+            "value": true
+          },
+          {
+            "id": 24,
+            "value": true
+          },
+          {
+            "id": 25,
+            "value": true
+          },
+          {
+            "id": 26,
+            "value": true
+          },
+          {
+            "id": 27,
+            "value": true
+          },
+          {
+            "id": 28,
+            "value": true
+          },
+          {
+            "id": 29,
+            "value": true
+          },
+          {
+            "id": 30,
+            "value": true
+          },
+          {
+            "id": 31,
+            "value": true
+          },
+          {
+            "id": 32,
+            "value": true
+          },
+          {
+            "id": 33,
+            "value": true
+          },
+          {
+            "id": 34,
+            "value": true
+          },
+          {
+            "id": 35,
+            "value": true
+          },
+          {
+            "id": 36,
+            "value": true
+          },
+          {
+            "id": 37,
+            "value": true
+          },
+          {
+            "id": 38,
+            "value": true
+          },
+          {
+            "id": 39,
+            "value": true
+          },
+          {
+            "id": 40,
+            "value": true
+          },
+          {
+            "id": 41,
+            "value": true
+          },
+          {
+            "id": 42,
+            "value": true
+          },
+          {
+            "id": 43,
+            "value": true
+          },
+          {
+            "id": 44,
+            "value": true
+          },
+          {
+            "id": 45,
+            "value": true
+          },
+          {
+            "id": 46,
+            "value": true
+          },
+          {
+            "id": 47,
+            "value": true
+          },
+          {
+            "id": 48,
+            "value": true
+          },
+          {
+            "id": 49,
+            "value": true
+          },
+          {
+            "id": 50,
+            "value": true
+          },
+          {
+            "id": 51,
+            "value": true
+          },
+          {
+            "id": 52,
+            "value": true
+          },
+          {
+            "id": 53,
+            "value": true
+          },
+          {
+            "id": 54,
+            "value": true
+          },
+          {
+            "id": 55,
+            "value": true
+          },
+          {
+            "id": 56,
+            "value": true
+          },
+          {
+            "id": 57,
+            "value": true
+          },
+          {
+            "id": 58,
+            "value": true
+          },
+          {
+            "id": 59,
+            "value": true
+          },
+          {
+            "id": 60,
+            "value": true
+          },
+          {
+            "id": 61,
+            "value": true
+          },
+          {
+            "id": 62,
+            "value": true
+          }
+        ],
+        "create": true
+      },
+      "source_configuration_return": {
+        "no_obstacle": true,
+        "add": true
+      },
+      "target_configuration_returns": {
+        "900101": {
+          "no_obstacle": true,
+          "add": true
+        }
+      },
+      "stop_observation": {
+        "frame": 0,
+        "nearest": {
+          "x": -466.0,
+          "z": -214.0
+        },
+        "nearest_obstacle": false,
+        "after_stop": {
+          "y": 0.0,
+          "x": -466.0,
+          "r": 0.0,
+          "z": -214.0,
+          "o": 0.0
+        },
+        "transport_return": true,
+        "stop_return": true,
+        "final_position": {
+          "y": 0.0,
+          "x": -466.0,
+          "r": 0.0,
+          "z": -214.0,
+          "o": 0.0
+        },
+        "raw": [
+          900101
+        ],
+        "obstacle": true,
+        "post_records": {
+          "1": [
+            {
+              "x1": -466.0,
+              "type": 3,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -214.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -466.0,
+              "type": 5,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 4,
+              "z1": -214.0,
+              "z2": 0.0,
+              "z3": 0.0
+            },
+            {
+              "x1": -466.0,
+              "type": 2,
+              "id": 900001,
+              "x2": 0.0,
+              "x3": 0.0,
+              "guid": 0,
+              "speed": 0,
+              "z1": -214.0,
+              "z2": 0.0,
+              "z3": 0.0
+            }
+          ],
+          "0": [],
+          "2": []
+        },
+        "query": [
+          -460.60028076171875,
+          -212.7489471435547,
+          13.754248142242432,
+          10.0,
+          -1.5641992092132568
+        ],
+        "targets": [
+          900101
+        ]
+      },
+      "prefix_position_max_xz_residual": 1.52587890625e-05,
+      "prefix_position_max_y_residual": 0.0,
+      "prefix_trans_position_max_residual": 1.52587890625e-05,
+      "prefix_other_fields_and_counts_exact": true,
+      "prefix_matches_prior_crash_free_bounds": true
+    }
+  ],
+  "capture_sha256": "9a2ccf690de96dfab7922ff8371dc3fecc7a46097a30931737d7f3b46a2b1641",
+  "frozen_sha256": "61a6cb0148fb358f7687b666006d3783a3b2db50d519746835088d088a9b8c9c",
+  "owner_approved": false
+}

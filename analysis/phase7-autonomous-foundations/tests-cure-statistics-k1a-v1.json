@@ -1,0 +1,326 @@
+{
+  "phase": "Assignment 1",
+  "label": "cure-statistics-k1a-v1",
+  "timestamp_utc": "2026-10-24T09:01:51.065755+00:00",
+  "baseline_head": "4109ce4871a79ea416a215f3eb068b509876b126",
+  "runner_sha256": "aa65d3ad42417261cc5e7a62f05c6d185d67c018def78fe3f8a4475260066692",
+  "tests_run": 1907,
+  "successful_tests": 1906,
+  "inherited_tests": 983,
+  "k0_tool_tests": 14,
+  "native_tool_tests": 11,
+  "tie_provenance_tests": 3,
+  "capture_integrity_tests": 3,
+  "force_forecast_tests": 3,
+  "selection_lifecycle_tests": 18,
+  "kit_core_tests": 818,
+  "roster_shell_tests": 35,
+  "successor_guard_tests": 7,
+  "tower_level_tests": 12,
+  "tower_test_sha256": "3dea3566dac7678f6f641fd646d3eaedf981a14434dd34c98b87ffea4ac7b942",
+  "behavioral_runner_sha256": "ee9602e2a68e3cc02497fa972de126c1088881f59d6c517ff95152983811197f",
+  "successor_guard_sha256": "587555a795d731113c550be73881917a4a2c6ce1a1bb18d79b65b2ec1285ee69",
+  "force_test_sha256": "10d1a028f1a4408da5c8792d122a2139ec94a4e364ebdeb8abfce5f4c368cfca",
+  "force_verifier_sha256": "21074c9b980243e9cf4d41b0fd848cd35256e3254268cc9c3d983d3fbf6d64c7",
+  "baseline_byte_guard": {
+    "original_source": "50f940557b88d6986292bf44f55cc85b58459c1ba5b5c02945a9004219577b99",
+    "original_entry_sha256": "ac09a98a8201f6a08a40d673298a6a1ca98c06d4800d132247fbf749752d0fdb",
+    "context": "Original K0 pure-byte test body in isolated verified snapshot; all behavioral tests current tree.",
+    "snapshot_guard_sha256": "7c31ed1c2418e0345930ecd461e25513d397d32d20cac9f387de07d80e364560"
+  },
+  "scoped_production_successors": {
+    "server/combat_gateway/README.md": "91761b4dc168da85c6522254a0a6b381ee25656d0f245b53173a1bfd8529b218",
+    "server/combat_gateway/combat_damage.py": "a4f2dc4c58d64790a7d7d15d3a7cf540d49ebab956fe53963554a95231b494b2",
+    "server/combat_gateway/match_economy.py": "97cda1cd2937c282a326320569987ba3f630059fda0939188e5d75a6d0917b87",
+    "server/combat_gateway/match_runtime.py": "a771394c3e5fc73849bcb8b857682f112a0be1c762976e005c024711ea462726",
+    "server/combat_gateway/paired_match.py": "3f8535cbbdd0b2c7ed4479b206a3d3d6f127800a7cc1f32612a369559c34701c",
+    "server/combat_gateway/server.py": "ead7e1c8a920528508fc341d2d4c02edcb3e297b0c92bbac828bc7ff251770e6",
+    "server/combat_gateway/static_world.py": "0652d4e354b7e05a0036ca5ab92aac21998f76f0c9889068d3151a12bcd2f8e2",
+    "server/combat_gateway/tower_combat.py": "f214236bef42262e0903f7a1703efbd635192b759e1a9e0e0e3cbf7d64e1c27f",
+    "server/combat_gateway/tower_levels.py": "5fdb0c8edd29cf55293da6a41ddd0f561eb6d495611206c1cffae79e64945579",
+    "server/combat_gateway/actors.py": "c8ae477b9e24f8bea894bd94cd6544e4d93d7375740fd6a5e42dbf46f1eaed31",
+    "server/combat_gateway/basic_attack.py": "b10003af80537bc16e552a3853ad8195d60bef934e6cccb36a1d73cb8efe9b0f",
+    "server/combat_gateway/gameplay_start.py": "2d6c6d9d15b88a7255d70eddb696bade159b1b62d9c9593ebca966d872ceed66",
+    "server/combat_gateway/kit_buff_attribute_data.json": "fd33aef8b411371697ad970ae0aca40b92cf6f41f807be933bd20e1785530262",
+    "server/combat_gateway/kit_shield_data.json": "44705a0a6ccc48852fb0de7c29c11ec07be991db995f0747d7c43668a870f315",
+    "server/combat_gateway/kit_buff_callbacks.py": "2fc2eacf08bb6a5b649933e4e84058464c21238a196d0a2297413319022015b8",
+    "server/combat_gateway/kit_buff_callback_data.json": "f5b0b01aca03299eb64cbde2bd66e728f771f04698c7de44737fe0cf82989e7a",
+    "server/combat_gateway/kit_switching.py": "3abb86f43e7e5eda5124910ec5771d6cd7148c604f575a75ce0bda42a6bd8f66",
+    "server/combat_gateway/kit_switch_data.json": "413f5c9eeda7a553cddb30537367fee75064feaa5aa0214b7ce3270353781a76",
+    "server/combat_gateway/roster_learning_data.json": "80ddfbdb5b9ca1e38b7344317b2d3c992663d721a7b813c142d2a19f2accef65",
+    "server/combat_gateway/roster_birth.py": "34474c449ad6b1687b7cf28c5a9fbad0887609b4cea16a8871670363bf733227",
+    "server/combat_gateway/roster_birth_data.json": "d120ddf531dd7acfcd72ef1fd5780a421559538024d46b1139d58825d52caf41",
+    "server/combat_gateway/kit_coroutines.py": "3d0fc3d1d73cbb5bc62fa450f60411f685ffc6cdd2628b48528422c993f5b08c",
+    "server/combat_gateway/roster_data.json": "5a0b5b642ccea576cd7b72c75cd978c69104a624d28865ece3ac5f20eedabe12",
+    "server/combat_gateway/kit_animation.py": "053fc35d272103085175a94d1c92fcc902f2f22269d437822e3940d4e67b7b45",
+    "server/combat_gateway/kit_shields.py": "28973064cf2685ddbe38a7e9b8a56638c8b5c4a795e793b79a593095d829a2e0",
+    "server/combat_gateway/kit_attributes.py": "a17532ddbf964662629e7063a0685a4a74ab6d4660d871ba4475bb5fadb06c79",
+    "server/combat_gateway/kit_random.py": "308301e169b409cde2c99f25db19cc82c4544221bfab054e23cd4d3436c6e781",
+    "server/combat_gateway/kit_casting.py": "05e8224982868f2e5b27723f8f69956f53eaf49ad38f3057775486c8d39e6aea",
+    "server/combat_gateway/kit_core.py": "a42ed5593eb1a329f4d2db55fb09cd78fd9e8d7e3c9c09090c7a7f009613e88d",
+    "server/combat_gateway/kit_core_data.json": "4f597b71b82f9edd17fab3b48f411c8536432f426dca877f6de68c58af39df0c",
+    "server/combat_gateway/kit_damage.py": "a39d1952c02f0efcc7da471abe4e9d328968f2bacb9c4b3b38abb2cc6f00fbbf",
+    "server/combat_gateway/kit_input.py": "6fd7e4ecac6f50b50523d81d3fe730056a1de62d3f378747600f9733e025620b",
+    "server/combat_gateway/kit_selection.py": "6e0bbb13a237505c62875c6842d8adea697489ed0b4ffd64fb6c2eccc02485b3",
+    "server/combat_gateway/kit_notify.py": "3fe6f20299365409315be70d55a2a3bb71106c61ca966605eabfea6ad098f7b9",
+    "server/combat_gateway/kit_notify_data.json": "69eaea0bfeade32753da97b0f38514b505f3bfdd514fd77c1516d243d135ff2e",
+    "server/combat_gateway/kit_hooks.py": "490893148c436d55fe3fcd8a4789f056ab18560020761d88c6cc2807d18f399b",
+    "server/combat_gateway/kit_hook_data.json": "96673a58708e34238462694ac5744a71b18ccb9f5b7ffe2afc705c67e1bacc9e",
+    "server/combat_gateway/kit_recall.py": "ecf7515497de911d100aaa8aa3f6bbf8ed5ece1b98cb78d8873401092870c928",
+    "server/combat_gateway/kit_effects.py": "58682fe7d95213d9def6043fe8bb0b972a8de0e897db35990da876c52705d0e5",
+    "server/combat_gateway/kit_effect_data.json": "d38612bb98813aa83f6a85519132ba6c3a4a90c75d7e5c136bf09d6d9cd58334",
+    "server/combat_gateway/kit_lifecycle.py": "f08eee5eb65c5c6dc3e7664b17a82a30d74feff4e8048f358bc4a7d044294204",
+    "server/combat_gateway/kit_buff_dot_data.json": "ce1f62d4e0b2d5985de3b78523672fcad9fe2ecaafb22da1b98fc7f4c24919e0",
+    "server/combat_gateway/kit_inborn.py": "b2c3d827870839e59efbe8843da88abc29150f2f84ee757e8c9542027b6c0170",
+    "server/combat_gateway/kit_inborn_data.json": "c52e90114958e1e4f6a0b0a92f91c36d0cdcc16754320cb86f39fb0981183fd1",
+    "server/combat_gateway/kit_speed.py": "fe9bf91b1d7db60e0ddf3a98308b0f5737a5df54fc312f2192a7dc08837730c4",
+    "server/combat_gateway/kit_speed_data.json": "a56b70c36be56eb8589a427d2eabd25d51e631c2c392d5b5317a379305efabc5",
+    "server/combat_gateway/kit_buff_speed_dot_data.json": "4d19b256b9db5c2b1ec5f069bd8ee2061560aa36b774e160018d837630898002"
+  },
+  "capture_test_sha256": "0e4925f04230be89d5c13a981e2a946e74bbb30e7bc4bbad6f98b5a978aa7b1c",
+  "capture_verifier_sha256": "6e320ae83f7b205c7cb790615ad3af9e5ece4e900780bdc90867e056b8df6ba5",
+  "passed": true,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit"
+  ],
+  "unexpected_successes": [],
+  "inherited_record": "analysis/phase7-autonomous-foundations/behavioral-cure-statistics-k1a-v1.json",
+  "inherited_sha256": "211731b5f2f4072f0109ce936a9822fd77b0b4033856222e70005eef7772fb45",
+  "head_adapter": "Committed descendant HEAD only; original successor baseline and all byte guards preserved.",
+  "superseded_test_sources": {
+    "analysis/phase7-autonomous-foundations/test_successors.py": {
+      "original_sha256": "d2da33ac1e887cb12c3cd5b4ba666fca7bd6f71654b002a676cb1f164e0f08d8",
+      "successor": "test_successors_c.py",
+      "successor_sha256": "47a3ac17fefd8eb609fc008c8738375d6069ccd212f23996f7878e487bb312cd",
+      "reason": "Checkpoint C production layer; only the current-guard allowlist widens to declared C paths"
+    }
+  },
+  "checkpoint_c_test_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_kit_core.py",
+    "original_sha256": "5d65f47ddf5eb88eda79f7279aad455d7bc1849b943fe8f06d21be229ed66879",
+    "successor": "analysis/phase7k1a-shared-core/test_kit_core_v2.py",
+    "successor_sha256": "18dc4be2370acea2946f4b679546b6199a402280a3d563629449e06fdf65d711",
+    "reason": "Unaccepted checkpoint C tests: add missing source effect notifications; preserve original assertions on disk"
+  },
+  "checkpoint_c_damage_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_kit_damage.py",
+    "original_sha256": "321c30c164515eed9151ac9c823e07fe28fdcee4523c358dd153d2ceca4e08f4",
+    "successor": "analysis/phase7k1a-shared-core/test_kit_damage_v2.py",
+    "successor_sha256": "c0e48646874821ee8700bf4cd4f51c3c4d0f45336565764f5298a17d8864fb5d",
+    "reason": "Unaccepted checkpoint C tests: can_crit critical hits are now ported, so the original \"can_crit must refuse\" assertion is superseded; original assertions preserved on disk"
+  },
+  "checkpoint_c_vamp_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_damage_immunity_vamp.py",
+    "original_sha256": "5276fbf22da3ef31fe6b2319911219d51eb05221f5764639c41e6b6f45b5585c",
+    "successor": "analysis/phase7k1a-shared-core/test_damage_immunity_vamp_v3.py",
+    "successor_sha256": "29a757e7b8369f5051ace05e259d6a3acc30e2e99ec735f202b5147b71e91381",
+    "intermediate": "analysis/phase7k1a-shared-core/test_damage_immunity_vamp_v2.py",
+    "intermediate_sha256": "1d18434afc75ed4f1f780936469c1e7541df3c9e9d2c09ff65f25ad93b24e8fb",
+    "reason": "Correct unaccepted ADDITION exemption to NORMAL_RANGE, then implement pinned AoE attenuation; original and v2 preserved"
+  },
+  "checkpoint_c_buff_refresh_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_buff_refresh.py",
+    "original_sha256": "ad71471fc70615cd0adecd02859db65327a124593e9524502f344d9c586ace2a",
+    "successor": "analysis/phase7k1a-shared-core/test_buff_refresh_v3.py",
+    "successor_sha256": "775de427602316be2dc1e76c1882de6664d35407ed6a381503ed89ef61ae6b93",
+    "intermediate": "analysis/phase7k1a-shared-core/test_buff_refresh_v2.py",
+    "intermediate_sha256": "cb4dd953378d586d4e294f87f08fbfa64fedb367922d848d4ea58930beb772b2",
+    "reason": "Known timer shapes and source non-reset replacement now ported after pinned bytecode proof; original and v2 preserved"
+  },
+  "checkpoint_c_casting_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_kit_casting.py",
+    "original_sha256": "7f28b61b9952bfb94dc4d4689164f5181e10cf88e34497ca182b23d5339011ee",
+    "successor": "analysis/phase7k1a-shared-core/test_kit_casting_v2.py",
+    "successor_sha256": "6cb6ec00402d650c0f2a4ea8d8b05f2106d9468c02db3522e5a367404c870759",
+    "reason": "Source cost and amount callbacks now implemented; obsolete blanket refusal cases superseded; original preserved"
+  },
+  "checkpoint_c_resource_cure_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_resource_cure.py",
+    "original_sha256": "d3490458a139dce7eadcbbd1a01757fe0caeadc46d36eb79e713c13e17d40914",
+    "successor": "analysis/phase7k1a-shared-core/test_resource_cure_v2.py",
+    "successor_sha256": "0c0fa438e821bd946948ca0d00d1901b471f5c82b9afc7f7a2294dc42b91a804",
+    "reason": "Source mana-zero/resource-change callbacks now implemented; obsolete refusal tests superseded; originals preserved"
+  },
+  "checkpoint_c_reduce_resource_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_reduce_resource.py",
+    "original_sha256": "04f3e5311c2f3afc91c4bd3cd5981d4fd25e3876da5084be0d68f12098f87700",
+    "successor": "analysis/phase7k1a-shared-core/test_reduce_resource_v2.py",
+    "successor_sha256": "3ad03a843d8e196d50e6cf922bafdf90292f0684af097e6e43224ed133af875c",
+    "reason": "Source mana-zero/resource-change callbacks now implemented; obsolete refusal tests superseded; originals preserved"
+  },
+  "checkpoint_c_shield_amount_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_shield_lifecycle_sol2.py",
+    "original_sha256": "4462283083e9f238bdf4e577bee5b8a0d36da13adb25afe9684c076aae87734f",
+    "successor": "analysis/phase7k1a-shared-core/test_shield_lifecycle_sol2_v2.py",
+    "successor_sha256": "3229d1d10d904abef7090cf17c807d9fd4725f86c2d8e5e8d88707e0744b47c7",
+    "reason": "Unaccepted shield suite: source amount hooks now supported; keep attribute hook refusal and original suite bytes"
+  },
+  "checkpoint_c_break_clock_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_cast_forbid_icon.py",
+    "original_sha256": "2c890dbb8d99c8f0fd20640739f42f40cbf63ab576d8c8f91224ee5d315878e8",
+    "successor": "analysis/phase7k1a-shared-core/test_cast_forbid_icon_v2.py",
+    "successor_sha256": "947632b1040a4c0f44e27ca674d62aa83ed40b5488e1e3d8aa036d4d12d453b7",
+    "reason": "Unaccepted cast-forbid suite: source animation clock now supports break_cd; retain original refusal bytes separately"
+  },
+  "checkpoint_c_buff_add_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_buff_delete_callbacks.py",
+    "original_sha256": "c541066d1e2657b8e9cec4e78c72ead20659f67d6a70e634135b9d96ef08d00b",
+    "successor": "analysis/phase7k1a-shared-core/test_buff_delete_callbacks_v3.py",
+    "successor_sha256": "2d50e32c3904076be61af5e872985215cef9b24ac258f1897eadc192ac1bd404",
+    "intermediate": "analysis/phase7k1a-shared-core/test_buff_delete_callbacks_v2.py",
+    "intermediate_sha256": "58aaba621cc59f1993ee6eae0ec403674f5c13aeb4acc8a51f965ade1a5e24c6",
+    "reason": "Unaccepted buff lifecycle suite: pre-add events now supported; replace obsolete refusal with positive source contract; original and v2 bytes unchanged"
+  },
+  "checkpoint_c_unit_bound_wait_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_kit_coroutines_sol2.py",
+    "original_sha256": "0e238d60eb20d784593838c73effd77d5b473eec628af0652935aef0175d7ae1",
+    "successor": "analysis/phase7k1a-shared-core/test_kit_coroutines_sol2_v2.py",
+    "successor_sha256": "0576036cb77db4e99f73bd6292014325abc411ec46eb5774903ddacacfa41fb4",
+    "reason": "Source BIND_UNIT unit-bound waits are now ported, so the original \"scaled waits must refuse\" assertion is superseded by positive source-yield assertions; original bytes preserved"
+  },
+  "checkpoint_c_unit_bound_refusal_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_coroutine_refusal_lifecycle_sol2.py",
+    "original_sha256": "262cf6534cd75d0515029e4b84ab522cd5c334712c04477d7001b108fc1bee3b",
+    "successor": "analysis/phase7k1a-shared-core/test_coroutine_refusal_lifecycle_sol2_v2.py",
+    "successor_sha256": "949768db5e51b4d08c2225ad70859c024b0428c20d39aa40a6d21aa8a91e62bf",
+    "reason": "Refusal fixtures now use malformed unit-bound yields instead of the newly supported well-formed BIND_UNIT wait; original bytes preserved"
+  },
+  "checkpoint_c_animation_refusal_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_callback_refusals_sol1.py",
+    "original_sha256": "9aba3e37d2f129aa0c07848bc4a9d9d955be6e85336fc38557d6cde83c6440f8",
+    "successor": "analysis/phase7k1a-shared-core/test_callback_refusals_sol1_v2.py",
+    "successor_sha256": "4a90acea6b021fbbfa37f491b77e7fd0075c36c8a237f3938cf33584998e1a68",
+    "reason": "Animation-bridge refusal case now uses a malformed unit-bound yield because the well-formed BIND_UNIT wait is supported; original bytes preserved"
+  },
+  "checkpoint_c_post_damage_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_sol1_damage_review.py",
+    "original_sha256": "d62ff4141265d0eb29bfc7dd16faf91087faff7a4f510b2d69c17873f4662b26",
+    "successor": "analysis/phase7k1a-shared-core/test_damage_review_sol1_v3.py",
+    "successor_sha256": "d815d9cae0bd1b22afd1ac345a1e5137afc9e778fc520c2c35ff4925530eb881",
+    "intermediate": "analysis/phase7k1a-shared-core/test_damage_review_sol3_v2.py",
+    "intermediate_sha256": "641d6d8f3f93f03d66fd5f1ed0205415efd3dd21a46d24ede53d83168b4b2671",
+    "reason": "Source _OnDamage publishes ON_MAKE_/ON_TAKE_DAMAGE (and the ADDITION pair) after health resolves, so the two \"any take-damage subscriber must refuse\" assertions are superseded; v2 inherits all ten original cases and overrides only those two; v3 additionally preserves the source None subtype instead of normalizing it to zero; original and v2 files stay byte-identical"
+  },
+  "checkpoint_c_damage_hook_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_core_corrections.py",
+    "original_sha256": "7e24c5e996ded8c62c76507c8b71d301e6dbf74061f96e9242bfaeba8ad44366",
+    "successor": "analysis/phase7k1a-shared-core/test_core_corrections_v2.py",
+    "successor_sha256": "e002dbf03eab294416cd7eb735cc03bf52145c2bb2e5308f4b1ad9874f0b1fa3",
+    "reason": "ON_MAKE_DAMAGE is now a post-resolution observer, so that event is dropped from the fail-closed loop and replaced by still-unported pre-calculation events; original bytes preserved"
+  },
+  "checkpoint_c_dispatch_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_cast_dispatch_impl2.py",
+    "original_sha256": "cac9ce7b50d119d7edce0e3e98c08704a09cc6e26f65d581f5abc29ff6b7332a",
+    "successor": "analysis/phase7k1a-shared-core/test_cast_dispatch_impl2_v2.py",
+    "successor_sha256": "ffd7caa3600b243c1d707fbade04f34a56d0ddd9c955f1369cbe1eb24fbf6122",
+    "reason": "Pinned _InitSpellById allocates before SpellCheck; require distinct positive failure GUIDs, retain original unaccepted assertion bytes"
+  },
+  "checkpoint_c_predefense_successors": [
+    {
+      "original": "analysis/phase7k1a-shared-core/test_kit_damage_v2.py",
+      "original_sha256": "c0e48646874821ee8700bf4cd4f51c3c4d0f45336565764f5298a17d8864fb5d",
+      "successor": "analysis/phase7k1a-shared-core/test_kit_damage_v3.py",
+      "successor_sha256": "000f582c57a4edd722f54f3254bec96d56ee84b84f2919143e7601d324c226a4",
+      "reason": "Unaccepted pre-defense refusal assertion superseded by pinned source callback implementation; all original bytes and other assertions retained"
+    },
+    {
+      "original": "analysis/phase7k1a-shared-core/test_core_corrections_v2.py",
+      "original_sha256": "e002dbf03eab294416cd7eb735cc03bf52145c2bb2e5308f4b1ad9874f0b1fa3",
+      "successor": "analysis/phase7k1a-shared-core/test_core_corrections_v3.py",
+      "successor_sha256": "99bdb5316a80d322e170dd44d18c326a807df373caaaf2067b59de895c122f8d",
+      "reason": "Unaccepted pre-defense refusal assertion superseded by pinned source callback implementation; all original bytes and other assertions retained"
+    },
+    {
+      "original": "analysis/phase7k1a-shared-core/test_damage_review_sol1_v3.py",
+      "original_sha256": "d815d9cae0bd1b22afd1ac345a1e5137afc9e778fc520c2c35ff4925530eb881",
+      "successor": "analysis/phase7k1a-shared-core/test_damage_review_sol1_v4.py",
+      "successor_sha256": "fdc43b22beabeaf495d0115de5564abf09d71e6f823999550ffe2f7372bff9e3",
+      "reason": "Unaccepted pre-defense refusal assertion superseded by pinned source callback implementation; all original bytes and other assertions retained"
+    },
+    {
+      "original": "analysis/phase7k1a-shared-core/test_organic_attack_damage_sol1.py",
+      "original_sha256": "2f1d7a45e03b915c8ea5b1264a0696a714b859b680f905088ba32d34ed75f201",
+      "successor": "analysis/phase7k1a-shared-core/test_organic_attack_damage_sol1_v2.py",
+      "successor_sha256": "4358ea05642a33af6d60bb211e7e982c1403fd7645daa30d8ca1cf8487ba14ec",
+      "reason": "Unaccepted pre-defense refusal assertion superseded by pinned source callback implementation; all original bytes and other assertions retained"
+    }
+  ],
+  "checkpoint_c_callback_successors": [
+    {
+      "original": "analysis/phase7k1a-shared-core/test_kit_damage_v3.py",
+      "original_sha256": "000f582c57a4edd722f54f3254bec96d56ee84b84f2919143e7601d324c226a4",
+      "successor": "analysis/phase7k1a-shared-core/test_kit_damage_c3.py",
+      "successor_sha256": "993e2b1a35900f13f95ed22e7f2f3b6485b110d00b653451b1226bb15aef335f",
+      "reason": "Unaccepted blanket refusal superseded only for pinned source critical/attack/health/cure stages; positive C3 cases added and all originals retained"
+    },
+    {
+      "original": "analysis/phase7k1a-shared-core/test_core_corrections_v3.py",
+      "original_sha256": "99bdb5316a80d322e170dd44d18c326a807df373caaaf2067b59de895c122f8d",
+      "successor": "analysis/phase7k1a-shared-core/test_core_corrections_c3.py",
+      "successor_sha256": "6e59dcdd89c8c52a7a8976d4045122af5038dbfa84a4b897feefa887823f6508",
+      "reason": "Unaccepted blanket refusal superseded only for pinned source critical/attack/health/cure stages; positive C3 cases added and all originals retained"
+    },
+    {
+      "original": "analysis/phase7k1a-shared-core/test_damage_review_sol1_v4.py",
+      "original_sha256": "fdc43b22beabeaf495d0115de5564abf09d71e6f823999550ffe2f7372bff9e3",
+      "successor": "analysis/phase7k1a-shared-core/test_damage_review_c3.py",
+      "successor_sha256": "2be0f4757cbd2ac1414f0c0126a6b62df2789cad722b2e2dab31d1456c44f339",
+      "reason": "Unaccepted blanket refusal superseded only for pinned source critical/attack/health/cure stages; positive C3 cases added and all originals retained"
+    },
+    {
+      "original": "analysis/phase7k1a-shared-core/test_organic_attack_damage_sol1_v2.py",
+      "original_sha256": "4358ea05642a33af6d60bb211e7e982c1403fd7645daa30d8ca1cf8487ba14ec",
+      "successor": "analysis/phase7k1a-shared-core/test_organic_damage_c3.py",
+      "successor_sha256": "c8341edb6aaf5b24c1f6f304e3efeafdfad2b41da617310a1edcf68bdc4294f8",
+      "reason": "Unaccepted blanket refusal superseded only for pinned source critical/attack/health/cure stages; positive C3 cases added and all originals retained"
+    },
+    {
+      "original": "analysis/phase7k1a-shared-core/test_damage_limits_cure.py",
+      "original_sha256": "9e02fe6048ffb326b7e767ad65a56542662651c9a8d93af2c9ca4564ba73123b",
+      "successor": "analysis/phase7k1a-shared-core/test_cure_limits_c3.py",
+      "successor_sha256": "4fd4093079e1893ac7c1fe934ad087340f4ff315fd439ec1a2c2d49897fe4387",
+      "reason": "Unaccepted blanket refusal superseded only for pinned source critical/attack/health/cure stages; positive C3 cases added and all originals retained"
+    }
+  ],
+  "checkpoint_c_cannot_forbid_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_kit_casting_v2.py",
+    "original_sha256": "6cb6ec00402d650c0f2a4ea8d8b05f2106d9468c02db3522e5a367404c870759",
+    "successor": "analysis/phase7k1a-shared-core/test_kit_casting_v3.py",
+    "successor_sha256": "38d8c6bfb6a127c99bdd5ae27739e4e18872f1a00798dda78722e816cf8f9f4e",
+    "reason": "Unaccepted blanket cannot_forbid refusal superseded where the pure parent-tile getter is unobservable; refusal retained when the outcome depends on it; v2 bytes unchanged"
+  },
+  "checkpoint_c_speed_consumer_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_kit_attributes.py",
+    "original_sha256": "b5f49f32db655b89a6a0a01ecbbe834380fc2e4f5f9d9bc2c5966a425e71d58f",
+    "successor": "analysis/phase7k1a-shared-core/test_kit_attributes_v2.py",
+    "successor_sha256": "cd1d7df7e8c829aa35f8f3117e764f08afcf2b7091fdc4683497c21df7a2c8ca",
+    "reason": "Speed now has a source consumer; the multi-attribute refusal fixture uses still-unported atk_distance; all other cases and v1 bytes unchanged"
+  },
+  "checkpoint_c_speed_repair_successors": [
+    {
+      "original": "analysis/phase7k1a-shared-core/test_buff_groups.py",
+      "original_sha256": "15814dcfb88185dccc5aec3dd425f8e16201b160e011a77d083ba75c0f23cc50",
+      "successor": "analysis/phase7k1a-shared-core/test_buff_groups_v2.py",
+      "successor_sha256": "276dfa27a177fd1805b6a2e49eba0974439dc0e2cc93a2bd1aa14ca758dceaef",
+      "reason": "Unaccepted speed-refusal fixture now uses still-unported atk_distance; all original bytes and other assertions retained"
+    },
+    {
+      "original": "analysis/phase7k1a-shared-core/test_speed_k1a.py",
+      "original_sha256": "f39a62d304ca2558dad1b6a9519c0ff02bd10612d5f08d3d66904c609f60b036",
+      "successor": "analysis/phase7k1a-shared-core/test_speed_repair.py",
+      "successor_sha256": "22b7e9accbf9c17840bdb279a10f5f1291ac53f677bd45f271e929ae39f7c509",
+      "reason": "Unaccepted fountain-owner API assertion superseded by byte-identical Fountain adapter integration; all original bytes and other cases retained"
+    }
+  ],
+  "checkpoint_c_speed_dot_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_dot_callbacks_c3.py",
+    "original_sha256": "b36c25f755090630494c2e478e8780e674d06f82c503bcb0dd3b7f3c85e66a5d",
+    "successor": "analysis/phase7k1a-shared-core/test_speed_dot.py",
+    "successor_sha256": "2a5510a2e4483231547dd80eccaabd0710152c6b5b896eb9dc5af8f1bf1b5fa4",
+    "reason": "Two source speed-dependent DOT rows now load through the reviewed human speed consumer; only obsolete unloaded-speed assertion overridden, all original bytes and other cases retained"
+  },
+  "new_supersessions": 30
+}

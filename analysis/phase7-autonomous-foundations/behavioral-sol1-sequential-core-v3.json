@@ -1,0 +1,137 @@
+{
+  "phase": "Assignment 1 behavioral",
+  "original_runner_sha256": "296b2e14ee9e7cdfc893c987b9079b6f77d08f29685e754e0ea8bd61cda95873",
+  "scoped_production_successors": {
+    "server/combat_gateway/README.md": "35ef4313b689e922b12cf60151581011a605ef8fd9a2ae710e64e508be72c2b5",
+    "server/combat_gateway/combat_damage.py": "3e1ef440f962f82e024681df35fb274a6d020da00d44c43407c918f4595465a6",
+    "server/combat_gateway/match_economy.py": "97cda1cd2937c282a326320569987ba3f630059fda0939188e5d75a6d0917b87",
+    "server/combat_gateway/match_runtime.py": "fee9fefbc9d5e96c798999ec89bd5ee89592ffb6cd5646605aa569a1b85ba07b",
+    "server/combat_gateway/paired_match.py": "3f8535cbbdd0b2c7ed4479b206a3d3d6f127800a7cc1f32612a369559c34701c",
+    "server/combat_gateway/server.py": "ead7e1c8a920528508fc341d2d4c02edcb3e297b0c92bbac828bc7ff251770e6",
+    "server/combat_gateway/static_world.py": "0652d4e354b7e05a0036ca5ab92aac21998f76f0c9889068d3151a12bcd2f8e2",
+    "server/combat_gateway/tower_combat.py": "a76282916be1ce1f9d391fdffc0fff8be15c0544c624a64c455ad6768b2da15d",
+    "server/combat_gateway/tower_levels.py": "5fdb0c8edd29cf55293da6a41ddd0f561eb6d495611206c1cffae79e64945579",
+    "server/combat_gateway/actors.py": "c8ae477b9e24f8bea894bd94cd6544e4d93d7375740fd6a5e42dbf46f1eaed31",
+    "server/combat_gateway/basic_attack.py": "2e2176d272d61121219052a43f426348cfbaae1125eb765ec813f1cf1bf87f90",
+    "server/combat_gateway/gameplay_start.py": "2d6c6d9d15b88a7255d70eddb696bade159b1b62d9c9593ebca966d872ceed66",
+    "server/combat_gateway/kit_buff_attribute_data.json": "fd33aef8b411371697ad970ae0aca40b92cf6f41f807be933bd20e1785530262",
+    "server/combat_gateway/kit_shield_data.json": "44705a0a6ccc48852fb0de7c29c11ec07be991db995f0747d7c43668a870f315",
+    "server/combat_gateway/kit_buff_callbacks.py": "e5d383234f1dc03dd287e8c36cdaa811e176b2b33587edb2b4cfb0f8d525fca7",
+    "server/combat_gateway/kit_buff_callback_data.json": "f5b0b01aca03299eb64cbde2bd66e728f771f04698c7de44737fe0cf82989e7a",
+    "server/combat_gateway/kit_switching.py": "3abb86f43e7e5eda5124910ec5771d6cd7148c604f575a75ce0bda42a6bd8f66",
+    "server/combat_gateway/kit_switch_data.json": "413f5c9eeda7a553cddb30537367fee75064feaa5aa0214b7ce3270353781a76",
+    "server/combat_gateway/roster_learning_data.json": "80ddfbdb5b9ca1e38b7344317b2d3c992663d721a7b813c142d2a19f2accef65",
+    "server/combat_gateway/roster_birth.py": "34474c449ad6b1687b7cf28c5a9fbad0887609b4cea16a8871670363bf733227",
+    "server/combat_gateway/roster_birth_data.json": "d120ddf531dd7acfcd72ef1fd5780a421559538024d46b1139d58825d52caf41",
+    "server/combat_gateway/kit_coroutines.py": "3d0fc3d1d73cbb5bc62fa450f60411f685ffc6cdd2628b48528422c993f5b08c",
+    "server/combat_gateway/roster_data.json": "5a0b5b642ccea576cd7b72c75cd978c69104a624d28865ece3ac5f20eedabe12",
+    "server/combat_gateway/kit_animation.py": "053fc35d272103085175a94d1c92fcc902f2f22269d437822e3940d4e67b7b45",
+    "server/combat_gateway/kit_shields.py": "28973064cf2685ddbe38a7e9b8a56638c8b5c4a795e793b79a593095d829a2e0",
+    "server/combat_gateway/kit_attributes.py": "3210f29c9e81a3a0a35d7cf5b05e3372f1ecd9959a0e17cfa85ed6881dac545e",
+    "server/combat_gateway/kit_random.py": "308301e169b409cde2c99f25db19cc82c4544221bfab054e23cd4d3436c6e781",
+    "server/combat_gateway/kit_casting.py": "4926466759b9bb6afee049a72ffec22c4a9238a9dacae73ed614eb42f75f8f22",
+    "server/combat_gateway/kit_core.py": "ccf57b798dc76a9bb12abffca2f9a528204cc3f458a72923275c7bff801bf6a3",
+    "server/combat_gateway/kit_core_data.json": "4f597b71b82f9edd17fab3b48f411c8536432f426dca877f6de68c58af39df0c",
+    "server/combat_gateway/kit_damage.py": "18c208c34712e378ed9e79c377d3a24ae054b0f00bd0286bc7c5379724ad10b1",
+    "server/combat_gateway/kit_input.py": "de68c301b8826e17d4f8416661b095e4d66a0aa0c35d38368db4dc675266880b",
+    "server/combat_gateway/kit_selection.py": "6e0bbb13a237505c62875c6842d8adea697489ed0b4ffd64fb6c2eccc02485b3",
+    "server/combat_gateway/kit_notify.py": "3fe6f20299365409315be70d55a2a3bb71106c61ca966605eabfea6ad098f7b9",
+    "server/combat_gateway/kit_notify_data.json": "69eaea0bfeade32753da97b0f38514b505f3bfdd514fd77c1516d243d135ff2e",
+    "server/combat_gateway/kit_hooks.py": "490893148c436d55fe3fcd8a4789f056ab18560020761d88c6cc2807d18f399b",
+    "server/combat_gateway/kit_hook_data.json": "96673a58708e34238462694ac5744a71b18ccb9f5b7ffe2afc705c67e1bacc9e"
+  },
+  "label": "sol1-sequential-core-v3",
+  "timestamp_utc": "2026-10-23T11:04:40.077410+00:00",
+  "baseline_head": "4109ce4871a79ea416a215f3eb068b509876b126",
+  "runner_sha256": "ee9602e2a68e3cc02497fa972de126c1088881f59d6c517ff95152983811197f",
+  "discovered_tests": 983,
+  "implementation_pins": "implementation_pins_v11.json",
+  "implementation_pins_sha256": "298a31c62aa9ef69ac402e6add96dde7112a41abf00e287b2d956165da88d67b",
+  "authorized_production_supersessions": [
+    "server/combat_gateway/basic_attack.py",
+    "server/combat_gateway/building_entities.py",
+    "server/combat_gateway/combat_damage.py",
+    "server/combat_gateway/gameplay_start.py",
+    "server/combat_gateway/match_economy.py",
+    "server/combat_gateway/match_runtime.py",
+    "server/combat_gateway/paired_match.py",
+    "server/combat_gateway/server.py",
+    "server/combat_gateway/soldier_combat.py",
+    "server/combat_gateway/static_world.py",
+    "server/combat_gateway/tower_combat.py",
+    "server/combat_gateway/wave_rewards.py",
+    "server/combat_gateway/wave_spawn.py"
+  ],
+  "supersession_authorization": "Owner request for Opus independent final review and fix of Phase 7J-2 (builds on Sol v9: owner request naming Sol and PHASE7J2_DEEPSEEK_IMPLEMENTATION_HANDOFF.md)",
+  "tests_run": 983,
+  "successful_tests": 982,
+  "passed": true,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit"
+  ],
+  "unexpected_successes": [],
+  "excluded_tests": [],
+  "superseded_tests": {
+    "server.combat_gateway.tests.test_phase7f2_attack.TargetTests.test_secondary_enemy_rejected_before_any_cast_effect": "server.combat_gateway.tests.test_phase7h2_hero_combat.SecondaryTests.test_fan_and_rear_extension_hit_independently_and_exclude_invalid_units",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_repeat_hero_kill_is_refused_before_settlement": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_repeated_kills_pay_bounty_rows_and_first_blood_only_once",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_scheduled_repeat_hero_kill_is_recorded_as_rejected": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_duplicate_scheduled_identity_and_late_damage_cannot_settle_twice",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_assist_in_window_is_refused_before_settlement": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_distant_dead_damager_gets_assist_but_expired_history_does_not",
+    "server.combat_gateway.tests.test_phase7h1_hero_death.HeroDeathTests.test_nearby_ally_is_refused_before_settlement": "server.combat_gateway.tests.test_phase7h2_hero_combat.RepeatAssistTests.test_proximity_rewards_do_not_grant_damage_assist_statistics",
+    "server.combat_gateway.tests.test_phase7i1_tower.StartupTests.test_no_soldier_defence_and_opening_protection_follow_the_source_pctr": "server.combat_gateway.tests.test_phase7i2_structure.SourceTests.test_map_spell_defence_v1",
+    "server.combat_gateway.tests.test_frame_loop.FrameLoopTests.test_gameplay_snapshot_cadence_and_frames_independent_of_capture_history": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_capture_cadence_with_structure_notices_v2",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_single_session_frames_match_the_sealed_prechange_bytes": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_single_stream_successor_and_isolated_history_v2",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.JournalTests.test_paired_frames_match_the_sealed_prechange_bytes": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_paired_stream_successor_and_isolated_history_v2",
+    "server.combat_gateway.tests.test_phase7g2a_runtime.OwnershipTests.test_recipient_scope_is_not_shared_between_two_humans": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_recipient_isolation_with_global_structure_notices_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_partial_health_uses_delta_over_5000": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_health_regen_outside_well_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_death_energy_caps_regen": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_death_energy_outside_well_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_mana_and_energy_regenerate": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_resource_regen_outside_well_v2",
+    "server.combat_gateway.tests.test_phase7g2b_economy.RegenTests.test_regen_emits_no_notifications": "server.combat_gateway.tests.test_phase7i2_contracts_v2.SuccessorTests.test_passive_regen_silent_outside_well_v2"
+  },
+  "new_supersessions": 0,
+  "protected_paths": 1886,
+  "golden": {
+    "phase7i2_scenarios": 15,
+    "phase7i2_seal": "v2",
+    "phase7i2_sha256": "52bb4f63cff9d6f4ad8aa656c13676b5f70507a01e7005e2af9bd4de4dc0fafb",
+    "phase7i2_v1_preserved_sha256": "2e7373433d4da8300ba39ecf4e3f38963abafa3f0b0d7229e05f8e594ed400f1",
+    "legacy_7g2b_mode": "explicit isolated pre-structure fixture; not current production bytes",
+    "legacy_7g2b_sha256": "2df0c2dbc059ae731c0ca0e8482d99383d0d601522a09dcfaecd6ecdec497689",
+    "phase7h1_scenarios": 3,
+    "phase7h1_unchanged": true,
+    "source_notice_counts": {
+      "NotifyAddBuff": 390,
+      "NotifyAddImmune": 420,
+      "NotifyQuanshuiStatus": 154
+    },
+    "EQ-1": {
+      "scenarios": 5,
+      "sha256": "a2a36871f1855c4eaeee92a5f8542f60ab3651a0728027ec925a02dc29b5a96b",
+      "filtered_frames": 0
+    },
+    "phase7h2-organic-hero-combat": "6a16aa905e9c4c61709537e713d2afaa5470a46721ae11e5f4b4ec908a263022",
+    "phase7i1-tower-combat": "4c18dbce4e2dce92f884d8e5fdc994a55937f029c4ff19f10e2676ed508e1e1b"
+  },
+  "golden_error": null,
+  "clock_cleanup": [
+    "server.combat_gateway.tests.test_phase7g2a_runtime.RaceTests.test_two_clients_poll_while_input_and_teardown_race"
+  ],
+  "postgresql_tests_included": true,
+  "coverage_complete": true,
+  "database": {
+    "accounts": {
+      "count": 2,
+      "sha256": "a1012a94e64f27968fcdeb996061de00350f3d2f6f9494a4baea808d726ce5d7"
+    },
+    "players": {
+      "count": 2,
+      "sha256": "af33382467b9ce09182045a9e8fcffe2b03c3a81c3affd206d3ad772be6dd99f"
+    },
+    "schema_migrations": {
+      "count": 1,
+      "sha256": "72f2db045f6cb511e9c9db917dd7d6315deee757eafb5632fc1c0bdc7a0002ee"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "classification": "CONFIRMED source pre-defense mutable callback contract",
+  "source": {
+    "path": "recovered-client/original/py/977033b8.py",
+    "tier": "base",
+    "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a"
+  },
+  "function_sha256": "36bfe91daf39fd91d765de56cd8063dfeaf2b54ffb5586070f6cbaa493db7065",
+  "order": [
+    "critical",
+    "ON_BEFORE_MAKE_DAMAGE",
+    "ON_BEFORE_TAKE_DAMAGE",
+    "defense/resistance"
+  ],
+  "snapshot": "Victim damage is attacker-adjusted; event_damage retains the pre-attacker snapshot",
+  "addition": "ADDITION skips both stages",
+  "minimum": "Later defense stage floors to one"
+}

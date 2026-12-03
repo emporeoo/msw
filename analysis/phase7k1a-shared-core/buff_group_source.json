@@ -1,0 +1,67 @@
+{
+  "classification": "CONFIRMED recovered client source references; dedicated-server parity UNKNOWN",
+  "server_buff_code_handlers": [
+    "anim_hack",
+    "buff_spell",
+    "model"
+  ],
+  "sources": {
+    "gcore/systems/buff_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/3bf1b4b8.py",
+        "tier": "base",
+        "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f"
+      },
+      "functions": {
+        "AddBuffFromProto": {
+          "line": 57,
+          "sha256": "67eca452dda4832c994073f45ba34f004df2081dba65b8a5512079ac7129d2da"
+        },
+        "ResetBuffDuration": {
+          "line": 353,
+          "sha256": "448b05481efe0eeacff1beba013c958a604d5d5a086cfb2951d072b7a90a6409"
+        },
+        "CallAllBuffCodeFunc": {
+          "line": 1232,
+          "sha256": "82524c71ca5cc7f96744612318f0e218bf7bbd99f15c38c5b4ec58dd8f380a45"
+        }
+      }
+    },
+    "gcore/components/buff_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/8468b8d5.py",
+        "tier": "base",
+        "sha256": "db1364c7701730f41488dbca679d8ddbc400a28a56a4bed50dbde4a32eac0650"
+      },
+      "functions": {
+        "buffAddBuff": {
+          "line": 201,
+          "sha256": "d1f3a2ad1af5d75d944f6e6f4170568e496188a1dd1ded723de418e9fc87b228"
+        },
+        "buffDelBuff": {
+          "line": 208,
+          "sha256": "f02f20245ee8844766e4b4d309a2c5deead5c9d0858e3a6a2dc7a10638481745"
+        }
+      }
+    },
+    "gcore/entities/buff.py": {
+      "source": {
+        "path": "recovered-client/original/py/22e8e966.py",
+        "tier": "base",
+        "sha256": "7e2c8d5afc8e90093d4fc714f2f8f56390b1494da822aa7ed39ab1348c2bde79"
+      },
+      "functions": {
+        "Buff.GetLeftDurationList": {
+          "line": 175,
+          "sha256": "7252be93bbfd22986e591d052780c4b5626edbda2343ec2a7d1f1c9f6cb40e44"
+        },
+        "Buff.GetExpire": {
+          "line": 133,
+          "sha256": "80ffff1d60f3ffc28d4d2a07b189856131badd93bda04f5b634fa7780491c7b5"
+        }
+      }
+    }
+  },
+  "scenarios": "BUFF_GROUP_CONTRACT_SOL1.md",
+  "unsupported": "Same-id is_reset_timer=False replacement and scaled clocks remain refused"
+}

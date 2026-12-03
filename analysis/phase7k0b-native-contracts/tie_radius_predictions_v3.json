@@ -1,0 +1,162 @@
+{
+  "status": "PRE_CAPTURE, NO V3 DEVICE RUN YET",
+  "cases": [
+    {
+      "id": "radius-800-normal",
+      "kind": "static",
+      "reverse": false,
+      "radius": 800.0,
+      "predicted": [
+        38,
+        60,
+        39,
+        61,
+        31,
+        54,
+        24
+      ],
+      "rejected_padding_prediction": [
+        38,
+        60,
+        39,
+        61,
+        31,
+        54,
+        24
+      ]
+    },
+    {
+      "id": "radius-810-normal",
+      "kind": "static",
+      "reverse": false,
+      "radius": 810.0,
+      "predicted": [
+        38,
+        60,
+        39,
+        61,
+        31,
+        54,
+        48,
+        24
+      ],
+      "rejected_padding_prediction": [
+        38,
+        60,
+        39,
+        61,
+        54,
+        31,
+        24,
+        48
+      ]
+    },
+    {
+      "id": "radius-820-normal",
+      "kind": "static",
+      "reverse": false,
+      "radius": 820.0,
+      "predicted": [
+        38,
+        60,
+        39,
+        61,
+        54,
+        31,
+        24,
+        48
+      ],
+      "rejected_padding_prediction": [
+        38,
+        60,
+        39,
+        61,
+        54,
+        31,
+        24,
+        48
+      ]
+    },
+    {
+      "id": "radius-800-reverse",
+      "kind": "static",
+      "reverse": true,
+      "radius": 800.0,
+      "predicted": [
+        38,
+        60,
+        39,
+        61,
+        54,
+        31,
+        24
+      ],
+      "rejected_padding_prediction": [
+        38,
+        60,
+        39,
+        61,
+        54,
+        31,
+        24
+      ]
+    },
+    {
+      "id": "radius-810-reverse",
+      "kind": "static",
+      "reverse": true,
+      "radius": 810.0,
+      "predicted": [
+        38,
+        60,
+        39,
+        61,
+        54,
+        31,
+        24,
+        48
+      ],
+      "rejected_padding_prediction": [
+        38,
+        60,
+        39,
+        61,
+        31,
+        54,
+        48,
+        24
+      ]
+    },
+    {
+      "id": "radius-820-reverse",
+      "kind": "static",
+      "reverse": true,
+      "radius": 820.0,
+      "predicted": [
+        38,
+        60,
+        39,
+        61,
+        31,
+        54,
+        48,
+        24
+      ],
+      "rejected_padding_prediction": [
+        38,
+        60,
+        39,
+        61,
+        31,
+        54,
+        48,
+        24
+      ]
+    }
+  ],
+  "dependencies": {
+    "analysis/phase7k0b-native-contracts/tie_order_v2.py": "e3d0245c2d88cb079029087e861daaecccb42daf6fe3cf5bf2976b3faf3a7666",
+    "analysis/phase7c9-collision-replication/mapper_buildings.json": "e8fe5859089baa854692a67dba47150f1462b4ec55744d8f9bd4b49ecaf0a696"
+  },
+  "owner_approved": false
+}

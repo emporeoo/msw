@@ -1,0 +1,42 @@
+{
+  "boundary": "Supported non-debuff hero buffs, neutral clock; negative adjusted duration refused",
+  "classification": "CONFIRMED recovered pre-add ordering/duration arithmetic",
+  "functions": {
+    "gcore/components/event_comp.py": {
+      "eventPublish": "1ab841de3294e1aa58f3cb2c908b4f18f7c9f18481f8642fad1a408bdd1385eb"
+    },
+    "gcore/entities/buff.py": {
+      "Buff.__init__": "b03b8012f772740db1890e598f16dab3c3a88872eaa25a1bb6105ee9b41fa4f8"
+    },
+    "gcore/systems/buff_system.py": {
+      "AddBuffFromProto": "912f918019da104ee378538bd6ce127363376d6bcebc96298008314a44d7566d",
+      "CheckCanAddBuff": "8e20083f44832356ed18ffe5aadf51bd4d98e6cd0dfeaacc06117a773257bf2f",
+      "ResetBuffDuration": "315c37dc484d2474d38b1bddde54f426ca80688a4eb6d04b4f94e5c5aeb417b1"
+    }
+  },
+  "initial_display_max": "max(left_duration, proto_max_duration)",
+  "order": [
+    "ON_BEFORE_BUFF",
+    "CheckCanAddBuff",
+    "ON_BEFORE_ADDED_BUFF",
+    "sum extra_duration_list",
+    "lookup existing buff"
+  ],
+  "source_pins": {
+    "gcore/components/event_comp.py": {
+      "path": "recovered-client/original/py/c9371aa4.py",
+      "sha256": "ce9c61b7ec4ba947f8ccc1da02c7e73112fd3c554e56cae070e24d19509fcc29",
+      "tier": "base"
+    },
+    "gcore/entities/buff.py": {
+      "path": "recovered-client/original/py/22e8e966.py",
+      "sha256": "7e2c8d5afc8e90093d4fc714f2f8f56390b1494da822aa7ed39ab1348c2bde79",
+      "tier": "base"
+    },
+    "gcore/systems/buff_system.py": {
+      "path": "recovered-client/original/py/3bf1b4b8.py",
+      "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f",
+      "tier": "base"
+    }
+  }
+}

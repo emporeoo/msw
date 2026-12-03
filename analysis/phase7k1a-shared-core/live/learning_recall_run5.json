@@ -1,0 +1,120 @@
+{
+  "status": "CONFIRMED narrow original-client learning and recall completion/move interruption",
+  "traffic_origin": "live-client",
+  "learning": [
+    {
+      "method": "NotifyUpgradeSpell",
+      "opcode": 124,
+      "unit_guid": 11,
+      "slot": "spl2",
+      "applied": true,
+      "persisted": false
+    }
+  ],
+  "recall_commands": [
+    {
+      "method": "NotifySetInputAction",
+      "opcode": 489,
+      "unit_guid": 11,
+      "actor_guid": 1,
+      "action": 3,
+      "spell_id": 10000,
+      "slot": "common10000",
+      "applied": true,
+      "ignored_reason": null,
+      "persisted": false
+    },
+    {
+      "method": "NotifySetInputAction",
+      "opcode": 489,
+      "unit_guid": 11,
+      "actor_guid": 1,
+      "action": 3,
+      "spell_id": 10000,
+      "slot": "common10000",
+      "applied": true,
+      "ignored_reason": null,
+      "persisted": false
+    }
+  ],
+  "receiver_counts": {
+    "92": {
+      "entered": 2,
+      "completed": 2
+    },
+    "85": {
+      "entered": 2,
+      "completed": 2
+    },
+    "183": {
+      "entered": 2,
+      "completed": 2
+    },
+    "90": {
+      "entered": 4,
+      "completed": 4
+    },
+    "661": {
+      "entered": 28,
+      "completed": 28
+    },
+    "662": {
+      "entered": 2,
+      "completed": 2
+    },
+    "466": {
+      "entered": 4,
+      "completed": 4
+    },
+    "2": {
+      "entered": 1,
+      "completed": 1
+    },
+    "84": {
+      "entered": 2,
+      "completed": 2
+    },
+    "320": {
+      "entered": 4,
+      "completed": 4
+    },
+    "57": {
+      "entered": 2,
+      "completed": 2
+    },
+    "666": {
+      "entered": 2,
+      "completed": 2
+    },
+    "667": {
+      "entered": 2,
+      "completed": 2
+    }
+  },
+  "traceback_count": 0,
+  "guest_proof_verified": true,
+  "visual": {
+    "learned_blink_icon": true,
+    "recall_channel_bar_and_label": true,
+    "teleported_to_well": true,
+    "channel_bar_removed": true,
+    "overhead_channeling_label_removed": true,
+    "movement_interrupt_label_cleared": true
+  },
+  "limitations": [
+    "No live cooldown88 consumer; F1 remains open.",
+    "Damage/death interruption remains offline test evidence.",
+    "No spl2 cast/full kit/summoner proof.",
+    "No persistent client-state trace after combat reload; visual confirmation and original receiver completion are separate evidence."
+  ],
+  "production_snapshot": "analysis/phase7-autonomous-foundations/tests-sol-core-corrections-v2.json",
+  "restoration": "live/device_integrity-k1a-live-run5.json",
+  "private_hashes": {
+    "game-runtime.txt": "b7329a7fd9ba50e007ffa05085cbf677ee14e4d7b62b6ce65aa6df0a662e0336",
+    "events.jsonl": "fec04864fab9916b4ae2da0de132c09d1a98cbb1048541c7c51d1a5cfb0455d7",
+    "game.png": "efa4b4001294574b07bcb729a739e7b44f558cbe912e8fdd84421de327ed4908",
+    "recall-channel.png": "909177b49caa565cf60c3bb16c7dc17e7825a73f40d0a14e48900cb8a1a39f53",
+    "recall-complete.png": "b7d08d0848dd927d58bbf78b070be1838a201b2e4bc7ab6a0a863f225ea29dd9",
+    "recall-interrupted.png": "97e5f8f0d02bc03b2ab469130ee75084171227b1c90d5425b7e193a3c9bc97cd"
+  }
+}

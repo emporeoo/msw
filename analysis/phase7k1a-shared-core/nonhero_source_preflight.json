@@ -1,0 +1,115 @@
+{
+  "classification": "CONFIRMED recovered client source references; dedicated-server parity UNKNOWN",
+  "sources": {
+    "gcore/action/damage_action.py": {
+      "source": {
+        "path": "recovered-client/original/py/0e910edd.py",
+        "tier": "base",
+        "sha256": "f1ac1fddfff92a87ff62f5af28f7c914ea53b16a1315c97635ae920c730a989c"
+      },
+      "functions": {
+        "Action_DealDamage": {
+          "line": 7,
+          "sha256": "4a46284af1aebf248f4395d96fc9b371dcb6be0f70f537adb8c63bcdad38aa8c"
+        }
+      }
+    },
+    "gcore/systems/damage_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/977033b8.py",
+        "tier": "base",
+        "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a"
+      },
+      "functions": {
+        "LimitDamage": {
+          "line": 78,
+          "sha256": "9b7565f9b9f4cfe73711255e5b4ced060f13ee2d4cae53892bc90b5b22ff5c80"
+        },
+        "DealDamage": {
+          "line": 153,
+          "sha256": "c6533ea5aa7cfffeafd675084e14eecb14ce673c3d9857b362bebe72ce42ddef"
+        },
+        "DirectKill": {
+          "line": 330,
+          "sha256": "9ec7fe27db9f86b0a5cab7bf53b53740c80dc35ab627720f413562c72f2e908a"
+        },
+        "_SoldierMonsterDamageRatio": {
+          "line": 344,
+          "sha256": "ef0cd95bfd99c9ff15dc4fa67e5c7ab814dbf29cab635d281fecd863817a4a2a"
+        },
+        "_CalcBuildingRatio": {
+          "line": 353,
+          "sha256": "8239af3cc065b523815741153d75d60bc78c0114ca601430c213db4ee7ebb3ea"
+        },
+        "DoModifyHealth": {
+          "line": 376,
+          "sha256": "233590531b531e5671a8b3ff15231f0357f0d5876460a69946fca452c074e2d0"
+        },
+        "CalcSelfADBonus": {
+          "line": 436,
+          "sha256": "c6f23c25207623668757b0307511364403c621f391e8ae7bb3335095d5d2f3f3"
+        },
+        "CalcTotalBonus": {
+          "line": 456,
+          "sha256": "d647b605c9ebc38f5b71b008b9929d70e6d68e5557c01e18db8c7f9d748666cd"
+        },
+        "CalcVictimInherentShield": {
+          "line": 625,
+          "sha256": "5813d56f3ed4cc06cfa833e9d311ca07037ca622b2f142a228602b50b7b50213"
+        },
+        "CalcAttackerVamp": {
+          "line": 637,
+          "sha256": "5498a1ffe1ffdd62bd165edf877f03550566c5b85485ebcddf5c358cbcef394a"
+        },
+        "_OnDamage": {
+          "line": 675,
+          "sha256": "cd8bf7bface59d944494b1026553bbf452c651e825d49ebabe499aed4b72faef"
+        }
+      }
+    },
+    "gcore/components/statistic_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/edeeb57f.py",
+        "tier": "base",
+        "sha256": "decca4a28450449c71146ed10b30045c15922fb51533fc2148d97d2d2d0d43e0"
+      },
+      "functions": {
+        "_statisticGetUnitRecordType": {
+          "line": 276,
+          "sha256": "0b53b17802e0dae5649dd26127df4d6617759095a5c5973757d64ae765df019a"
+        },
+        "statisticMakeDamage": {
+          "line": 305,
+          "sha256": "f51e09205bdb9520cab71cd2da46d3378dfb7a3267c619d8aa8eec8dad2618cd"
+        },
+        "statisticTakeDamage": {
+          "line": 331,
+          "sha256": "c26fad2b9de5cf5c0f100fcd37a320668c7d48239d59b9b49b75e3752648966f"
+        },
+        "statisticSpellDamage": {
+          "line": 979,
+          "sha256": "8ffc22621b40621ca75e34902c0ed803b0906bee753dc48407f8cb6110ebb0c3"
+        }
+      }
+    },
+    "gcore/systems/building_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/1a331826.py",
+        "tier": "base",
+        "sha256": "17e20113acd83cecf2f1a7f613aca4d500ffd7d1b7ff56772db48a9dd90fd903"
+      },
+      "functions": {
+        "_OnTownBeforeTakeDamage": {
+          "line": 318,
+          "sha256": "7afc97cf9f7ff5ec6dcb291d111e733cef2ea3ab6cf2f816577051dcb4a6c47f"
+        },
+        "_ModifyBuildingDefenseAttr": {
+          "line": 856,
+          "sha256": "1c116b3cf43d9a78ab1f3b19acf5970907ac0e92d0c430c49bffe557a0d68d1a"
+        }
+      }
+    }
+  },
+  "scenarios": "NONHERO_DAMAGE_PLAN.md",
+  "unsupported": "Monsters have no authoritative lifecycle or reward owner; refused"
+}

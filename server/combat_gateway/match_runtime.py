@@ -126,6 +126,9 @@ class MatchRuntime:
                 raise ValueError('unit lane is already bound to another movement owner')
             lane = Lane(movement.unit_guid, movement.actor_guid, faction, movement,
                         intro_layers, fountain, wall_origin, assets)
+            kits = self.combat.kits if self.combat is not None else None
+            if kits is not None and movement.unit_guid in kits.heroes:
+                kits.speed.bind_lane(lane)
             self.lanes[movement.unit_guid] = lane
             self.journal_consumers.setdefault(('lane', movement.unit_guid), self.journal_base)
             self.bound_humans.add(movement.unit_guid)
@@ -262,7 +265,11 @@ class MatchRuntime:
             if frame is not None:
                 self._append(RECIPIENT(guid), 'NotifyPosToAllList', frame)
             if lane.fountain is not None:
-                for name, frame in lane.fountain.update(lane.movement, self.total_tick):
+                kits = self.combat.kits
+                frames = (kits.speed.update_fountain(lane, self.total_tick)
+                          if kits is not None and guid in kits.heroes
+                          else lane.fountain.update(lane.movement, self.total_tick))
+                for name, frame in frames:
                     if (name == 'NotifyQuanshuiStatus' and self.combat.towers is not None
                             and self.combat.towers.structures is not None):
                         continue
@@ -369,6 +376,8 @@ class MatchRuntime:
             self.sync_sent += 1
             if self.combat is not None:
                 self.combat.economy.salary(delta, self.total_tick)
+                if self.combat.towers is not None and self.combat.towers.levels is not None:
+                    self.combat.towers.levels.update(self.total_tick)
                 # 366 and the level-up chain are journaled before 235.
                 self._copy_combat()
             self._append(ALL, 'NotifyTickTimeSync',

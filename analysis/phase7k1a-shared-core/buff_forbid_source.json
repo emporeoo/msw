@@ -1,0 +1,45 @@
+{
+  "classification": "CONFIRMED recovered client source references; dedicated-server parity UNKNOWN",
+  "sources": {
+    "gcore/systems/buff_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/3bf1b4b8.py",
+        "tier": "base",
+        "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f"
+      },
+      "functions": {
+        "AddBuffFromProto": {
+          "line": 57,
+          "sha256": "67eca452dda4832c994073f45ba34f004df2081dba65b8a5512079ac7129d2da"
+        },
+        "DelBuffFromUnit": {
+          "line": 476,
+          "sha256": "3e76ac72dc3937ae6e92d1fa38508411d77c39029dfb3a80a49767450a19184f"
+        }
+      }
+    },
+    "gcore/components/spell_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/f3484e0b.py",
+        "tier": "base",
+        "sha256": "cf89176aab9f390888dc27403727d5887713a75519a160fe68047a679bf382b7"
+      },
+      "functions": {
+        "spellGetSlotsByIndexes": {
+          "line": 1522,
+          "sha256": "f8d1e868b4bcc9cd27a792e9f6cfe8856d00f652d441b924d0535b6db5cbe3fb"
+        },
+        "spellSetForbidByIndexes": {
+          "line": 1543,
+          "sha256": "43175e418d9c36ff830420054c3559b43df9e2dfcfef349edbd545c5272e2028"
+        },
+        "spellCancelForbidByIndexes": {
+          "line": 1550,
+          "sha256": "0bdc9f12d6b9b3749e65b830a2e8e8e33fc635cb362dcd01f9ff917f2a134fa7"
+        }
+      }
+    }
+  },
+  "scenarios": "BUFF_FORBID_CONTRACT_SOL1.md",
+  "unsupported": "Unmodelled slot groups remain refused"
+}

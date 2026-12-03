@@ -1,0 +1,40 @@
+{
+  "phase": "Assignment 1",
+  "label": "successor-baseline-v2",
+  "timestamp_utc": "2026-10-22T03:33:37.195023+00:00",
+  "baseline_head": "4109ce4871a79ea416a215f3eb068b509876b126",
+  "runner_sha256": "4d4709ecb86f69a8aa627693a9ec88f6227a21eb57f7afd36e8103eaf5d4e00d",
+  "tests_run": 1018,
+  "successful_tests": 1017,
+  "inherited_tests": 983,
+  "k0_tool_tests": 14,
+  "native_tool_tests": 9,
+  "tie_provenance_tests": 3,
+  "capture_integrity_tests": 3,
+  "force_forecast_tests": 3,
+  "successor_guard_tests": 3,
+  "behavioral_runner_sha256": "afaff0321fd4313eb0975e4b3ca548cd29b71d2497c83513aba20dc39a396ab1",
+  "successor_guard_sha256": "fe726f698a0d92a69a6deda26ae53f86b555b4a48bae92e15ce8ac2d64780e74",
+  "force_test_sha256": "10d1a028f1a4408da5c8792d122a2139ec94a4e364ebdeb8abfce5f4c368cfca",
+  "force_verifier_sha256": "21074c9b980243e9cf4d41b0fd848cd35256e3254268cc9c3d983d3fbf6d64c7",
+  "baseline_byte_guard": {
+    "original_source": "50f940557b88d6986292bf44f55cc85b58459c1ba5b5c02945a9004219577b99",
+    "context": "Original K0 pure-byte test body in isolated verified snapshot; all behavioral tests current tree.",
+    "snapshot_guard_sha256": "900cfcf153bdf30849676a6a1bff47565fc7bf8bfb77a19a336ee2d7a789fdc1"
+  },
+  "scoped_production_successors": {},
+  "capture_test_sha256": "0e4925f04230be89d5c13a981e2a946e74bbb30e7bc4bbad6f98b5a978aa7b1c",
+  "capture_verifier_sha256": "6e320ae83f7b205c7cb790615ad3af9e5ece4e900780bdc90867e056b8df6ba5",
+  "passed": true,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit"
+  ],
+  "unexpected_successes": [],
+  "inherited_record": "analysis/phase7-autonomous-foundations/behavioral-successor-baseline-v2.json",
+  "inherited_sha256": "798074689390874172df4fe8cec54c39b5794ea6c2e61f0a190991cd88f3ac2f",
+  "head_adapter": "Committed descendant HEAD only; original successor baseline and all byte guards preserved.",
+  "new_supersessions": 0
+}

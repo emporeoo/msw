@@ -136,7 +136,7 @@ class BasicAttack:
                     or engine.hero_identities[target.guid] != (target.unit_id, target.actor_guid, target.faction)
                     or target.faction == hero.faction or target is hero
                     or target.is_dead or target.health <= 0 or not target.attributes.matches(target)
-                    or target.model_radius != HERO_COMBAT['heroes'][str(target.unit_id)]['model_radius']):
+                    or target.model_radius != HERO_COMBAT['heroes'].get(str(target.unit_id), {}).get('model_radius')):
                 raise UnsupportedCombat('unsupported hero attack target')
         elif not wave_target and (target is None or target is not engine.target or engine.units.get(target.guid) is not target
                 or (target.unit_id, target.unit_type, target.sub_type, target.level,
@@ -151,7 +151,9 @@ class BasicAttack:
         expected_armor = engine.waves.data['units'][str(target.unit_id)]['levels'][target.level]['attrs']['phy_armor'] if scaled_wave else DATA['armor']
         if ((not hero_target and (target.model_radius != expected_radius or target.armor != expected_armor))
                 or hero.modifiers != DATA['defaults'] or target.modifiers != DATA['defaults']
-                or hero.active_combat_effects or target.active_combat_effects
+                or (hero.active_combat_effects or target.active_combat_effects) and
+                    (engine.kits is None or not all(engine.kits.effects.damage_supported(unit)
+                                                    for unit in (hero, target)))
                 or target.shield or target.health_callbacks or target.fatal_proxy or target.before_kill_proxy
                 or target.invincible or target.immune_damage or target.immune_physical
                 or target.immune_health_pct):
@@ -319,6 +321,15 @@ class BasicAttack:
                 if cast is not None and cast.post_cast:
                     self._end(guid, 1)
                 continue
+            kits = engine.kits
+            if kits is not None and kits.active(guid):
+                # 7K-1A ``_CheckSpellBreakSpell``: a different spell breaks a channel;
+                # otherwise the attack command is dropped while the kit spell runs.
+                if not kits.heroes[guid].in_channel:
+                    self.results.append(dict(event='command', caster=guid, tick=engine.tick,
+                                             result='kit_spell_busy'))
+                    continue
+                kits.break_channel(guid, 6)
             try:
                 result = self._command(guid, target)
             except UnsupportedCombat as error:
@@ -331,6 +342,8 @@ class BasicAttack:
                 self.chase.pop(guid, None)
                 self.entered.pop(guid, None)
                 continue
+            if engine.kits is not None and engine.kits.active(guid):
+                continue  # INFERRED: no auto-attack recast while a kit spell runs (7K-1A)
             if engine.tick >= self.cooldowns.get(guid, 0):
                 try:
                     self._command(guid, target)

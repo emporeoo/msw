@@ -1,5 +1,92 @@
 # Bounded combat startup, movement, melee attack and structures
 
+## Assignment 1: opt-in shared kit core
+
+Add `--kits` to a movement-stage run for opcode124 learning and recall on the human1001
+hero. Other ability casts remain gated. Existing basic, soldier and tower damage paths
+consume the supported effective attributes when this flag is enabled. This is recovered
+client-source reconstruction; original dedicated-server parity is unknown.
+
+The match owns cooldown/charge timers, bounded attribute buffs and damage/cure services.
+Offline spell services support registered wave soldiers and attackable buildings through
+their existing death/reward paths, plus source-scaled lifesteal and simple buff stack
+decrement/zero-delete and per-amount timers on the neutral unit clock. Monsters refuse.
+Owned shield buffs now support typed absorption, amount changes, break/deletion,
+expiry/death cleanup, source creation-ratio callbacks and the existing attack paths.
+Single-amount combined attribute/shield buffs support represented attributes, including
+source1007413-1007416 armor and magic resistance. Stacked combined buffs, conditional
+shields, scaled clocks and unported callback paths refuse.
+Attribute buffs also support constant-power caster-level bonuses, frozen at creation,
+including source10846104 and4001808. Other bonus sources and dynamic powers refuse.
+Supported buff services retain explicit source caster ownership and replace cross-caster
+instances with source amount/timer rules; targets still require a registered kit hero.
+Shield/notify-only amount callbacks publish in source order. Attribute-buff amount hooks,
+same-buff callback mutation and conditional shield checks remain gated.
+Supported buffs publish source caster/target post-add events after effects and notification;
+same-ID refreshes publish the target event only. Source pre-add duration hooks can
+adjust supported neutral-clock buffs.
+Eight pinned periodic DOT buff rows support source immediate-first ticks, neutral
+unit-bound waits, debuff vetoes and existing damage/death cleanup. The two speed-reduction rows use the human lane speed consumer and retain source
+slow-count bookkeeping. These are internal buff services and
+do not activate their hero modules or add live casts.
+The represented kit animation clock runs source events and interruption cooldown reentry.
+animation action callbacks can use match-owned neutral coroutine waits. Kit teardown
+closes pending coroutine and animation callbacks. Neutral unit-bound waits are supported;
+live scaled-clock rebasing remains gated. The actual recall module owns its source TIME
+coroutine and callbacks. Internal neutral charge/pre/main/cancel/refund, guide/timeout,
+parallel ownership/promotion and command-cache mechanisms are supported; real charge and
+parallel ability activation, native displacement/geometry and projectile consumers remain gated.
+Human kit speed modifiers update the lane mover with source soft limits and rounding.
+Late lanes bind at the current effective speed. The historical fountain keeps its
+bytes and trigger clock through a kit adapter; real damping buffs and AI speed remain gated.
+Actual silence buffs own effect membership, interruption and native-independent immunity
+templates1/21/56. Hostile control durations and control_reduce retiming follow source rules;
+owned silence permits existing normal attacks. Other control handlers remain gated.
+Spell-distance modifiers update known slot/switch ranges and notify their owner; learning
+notifications use current source ranges. Attack-distance triggers remain gated.
+Default QWER switching now supports source variant notification, shared cooldowns and
+neutral-clock automatic return through the internal kit API. Attack/passive switching,
+custom switch overrides and scaled unit clocks remain gated.
+With kits enabled, existing Captain100101 organic hits now use source spell damage,
+including critical wire flags and primary-hit lifesteal. Secondary range hits suppress
+lifesteal; numeric soldier/tower helpers still refuse unsupported crit/vamp inputs.
+Source-shaped spell and organic100101 damage also support the early veto, attacker/victim
+pre-defense adjustments, post-resistance observer, final ratio, reduction before shields
+and post-absorption reduction stages. Source health-calculation ratios and fatal proxy
+vetoes suppress later observers, bookkeeping and death. Source critical/attack-effect,
+post-health and healing/vampire callbacks are supported. DOT/debuff/text/exposure/nonlethal
+options and extra_info reach the source callbacks and wire owner. Direct, repeated-target,
+noncritical-extra and addition actions retain their source calculation order. Captain's
+ordinary attacks apply the source AP magic addition only to buildings and siege units.
+Death-only checks evaluate final unsuppressed reductions; callback-free ordinary paths
+retain early refusal before shield spending. Numeric helpers retain missing-context guards.
+These services do not enable additional live ability casts.
+The roll service retains its
+replacement-server seed and draw count in the kit snapshot and in gameplay evidence
+under `combat.kit_random`; the original seed policy is
+unknown. `combat.enable_kits(seed=<unsigned 64-bit integer>)` gives a repeatable local
+stream for offline fixtures. No command-line seed option is provided.
+
+See [shared-core evidence](../../analysis/phase7k1a-shared-core/REPORT.md) for exact current
+coverage, independent reviews and separate original-client verification.
+
+## Assignment 1: opt-in tower levels
+
+Add `--tower-levels` to a movement-stage combat gateway run to enable source map-unit
+level scaling. It is off by default and works with either wave schedule. The shared
+match owns the timer, level50 cap and yielding attribute updates. The first batch
+reinitializes four buildings, then five per frame; level assignment precedes the
+yield. Empty boss level changes send267, and tower attributes share the combined261.
+This is reconstructed source behavior; original dedicated-server parity is unknown.
+
+Current full regression runner, with retained PostgreSQL running and a fresh label:
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 analysis/phase7-autonomous-foundations/run_tests.py review-new-label
+```
+
+See [tower scaling evidence](../../analysis/phase7j3-tower-scaling/REPORT.md).
+
 ## EQ-1: bounded equipment candidate
 
 Online 496/497 now support exactly 1001,1004,1011,1027,1029,1030,1031. Buy,
@@ -16,7 +103,7 @@ empty [] results. Original-client staged proof covers 1001 -> 1004 -> sell, two 
 [EQ-1 report](../../analysis/phase-eq1-equipment-core/REPORT.md) and
 [review entry point](../../analysis/phase-eq1-equipment-core/REVIEW_PACKAGE.md).
 
-Current full runner, with retained PostgreSQL running:
+Historical EQ-1 runner, superseded by Assignment 1 above:
 
 ```powershell
 .\.venv\Scripts\python.exe analysis/phase-eq1-equipment-core/run_tests.py review-new-label
@@ -858,6 +945,14 @@ private evidence directories. Reports/catalogs redact them. See the
 
 
 ## First-wave reconstruction (7J-1)
+
+Assignment1 checkpoint E has an internal `CombatDamage(..., roster_shells=True)` path for
+offline all91 pre-passive birth packets, source state models and active slot learning.
+StaticWorld also accepts this internal mode for actor/selection birth integration; shared
+matches refuse it. No gateway or live selection route enables it. New metadata permits
+learning only and refuses casts.
+It does not provide complete K0 scenarios, attacks, passives or additional playable kits.
+See [roster evidence](../../analysis/phase7k2-roster-shell/REPORT.md).
 
 Add `--waves` to the ordinary `--stage move --mapper-assets <verified-maps>` server
 command to enable the source first wave: 24 soldiers across all three lanes, both

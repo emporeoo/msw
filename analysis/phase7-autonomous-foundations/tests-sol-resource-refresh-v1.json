@@ -1,0 +1,79 @@
+{
+  "phase": "Assignment 1",
+  "label": "sol-resource-refresh-v1",
+  "timestamp_utc": "2026-10-22T09:50:40.255551+00:00",
+  "baseline_head": "4109ce4871a79ea416a215f3eb068b509876b126",
+  "runner_sha256": "d41e2c352321580257aadef82610827264c8b4eac9b0e9e5278ef6b0f251e175",
+  "tests_run": 1130,
+  "successful_tests": 1129,
+  "inherited_tests": 983,
+  "k0_tool_tests": 14,
+  "native_tool_tests": 9,
+  "tie_provenance_tests": 3,
+  "capture_integrity_tests": 3,
+  "force_forecast_tests": 3,
+  "selection_lifecycle_tests": 18,
+  "kit_core_tests": 78,
+  "successor_guard_tests": 7,
+  "tower_level_tests": 12,
+  "tower_test_sha256": "3dea3566dac7678f6f641fd646d3eaedf981a14434dd34c98b87ffea4ac7b942",
+  "behavioral_runner_sha256": "ee9602e2a68e3cc02497fa972de126c1088881f59d6c517ff95152983811197f",
+  "successor_guard_sha256": "587555a795d731113c550be73881917a4a2c6ce1a1bb18d79b65b2ec1285ee69",
+  "force_test_sha256": "10d1a028f1a4408da5c8792d122a2139ec94a4e364ebdeb8abfce5f4c368cfca",
+  "force_verifier_sha256": "21074c9b980243e9cf4d41b0fd848cd35256e3254268cc9c3d983d3fbf6d64c7",
+  "baseline_byte_guard": {
+    "original_source": "50f940557b88d6986292bf44f55cc85b58459c1ba5b5c02945a9004219577b99",
+    "original_entry_sha256": "ac09a98a8201f6a08a40d673298a6a1ca98c06d4800d132247fbf749752d0fdb",
+    "context": "Original K0 pure-byte test body in isolated verified snapshot; all behavioral tests current tree.",
+    "snapshot_guard_sha256": "7c31ed1c2418e0345930ecd461e25513d397d32d20cac9f387de07d80e364560"
+  },
+  "scoped_production_successors": {
+    "server/combat_gateway/README.md": "25ff6fc6f148f01c232956c693bd0c1c7937a67d947db28e1e9916abdbf20612",
+    "server/combat_gateway/combat_damage.py": "01bfb8272ffb823b958bf2f379b3ba2a05c369302a5ab67c28bf45735da40b5b",
+    "server/combat_gateway/match_economy.py": "d6ef4a6316affbe868cd82aa6b996cd21e82e9b09def8c1466e989d79d234ace",
+    "server/combat_gateway/match_runtime.py": "fee9fefbc9d5e96c798999ec89bd5ee89592ffb6cd5646605aa569a1b85ba07b",
+    "server/combat_gateway/paired_match.py": "3f8535cbbdd0b2c7ed4479b206a3d3d6f127800a7cc1f32612a369559c34701c",
+    "server/combat_gateway/server.py": "ead7e1c8a920528508fc341d2d4c02edcb3e297b0c92bbac828bc7ff251770e6",
+    "server/combat_gateway/static_world.py": "e41f25dcba920f955cbab3d006cbd270ed65d9547c731d98bfb3f5a3bd35d0c1",
+    "server/combat_gateway/tower_combat.py": "a411d72af0a8c90f125e0a808ae46731ffcbe8ca34bc1e0be80b01b80c118144",
+    "server/combat_gateway/tower_levels.py": "5fdb0c8edd29cf55293da6a41ddd0f561eb6d495611206c1cffae79e64945579",
+    "server/combat_gateway/basic_attack.py": "2c41f3d863b890df15e20b6f0909a7da4b2f4b86a0e34f5b6f652e79c508aa03",
+    "server/combat_gateway/gameplay_start.py": "2d6c6d9d15b88a7255d70eddb696bade159b1b62d9c9593ebca966d872ceed66",
+    "server/combat_gateway/kit_attributes.py": "5b37af68e3fec8f5e2b16eb827792e7038096bbdfcd1e2d5bf752f72a8984d51",
+    "server/combat_gateway/kit_random.py": "49a22bf7b52ed3349255b045931344955dbc68372291fabed9b5aa90dfc368d7",
+    "server/combat_gateway/kit_core.py": "6e044e19ff710d10958f1ea7a64ed2c7a2880e72ff47c14b2f22aac7f0fa68f1",
+    "server/combat_gateway/kit_core_data.json": "596be1483942187e0be262f49f2aced04aae2a3efe1c787127dd1cffbafa5836",
+    "server/combat_gateway/kit_damage.py": "b36c5153557abb47996200a67c149a267dacf9b57dfc7dda16dd1d64067f2710",
+    "server/combat_gateway/kit_input.py": "de68c301b8826e17d4f8416661b095e4d66a0aa0c35d38368db4dc675266880b",
+    "server/combat_gateway/kit_selection.py": "6e0bbb13a237505c62875c6842d8adea697489ed0b4ffd64fb6c2eccc02485b3"
+  },
+  "capture_test_sha256": "0e4925f04230be89d5c13a981e2a946e74bbb30e7bc4bbad6f98b5a978aa7b1c",
+  "capture_verifier_sha256": "6e320ae83f7b205c7cb790615ad3af9e5ece4e900780bdc90867e056b8df6ba5",
+  "passed": true,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "expected_failures": [
+    "server.combat_gateway.tests.test_phase7d1_review.Phase7D1ReviewTests.test_peer_disconnect_before_intro_deadlines_still_reparents_peer_unit"
+  ],
+  "unexpected_successes": [],
+  "inherited_record": "analysis/phase7-autonomous-foundations/behavioral-sol-resource-refresh-v1.json",
+  "inherited_sha256": "b2a5a117e9af944677c24c9a14325e9f8cafef6aacd07093a2de427765b0c195",
+  "head_adapter": "Committed descendant HEAD only; original successor baseline and all byte guards preserved.",
+  "superseded_test_sources": {
+    "analysis/phase7-autonomous-foundations/test_successors.py": {
+      "original_sha256": "d2da33ac1e887cb12c3cd5b4ba666fca7bd6f71654b002a676cb1f164e0f08d8",
+      "successor": "test_successors_c.py",
+      "successor_sha256": "47a3ac17fefd8eb609fc008c8738375d6069ccd212f23996f7878e487bb312cd",
+      "reason": "Checkpoint C production layer; only the current-guard allowlist widens to declared C paths"
+    }
+  },
+  "checkpoint_c_test_successor": {
+    "original": "analysis/phase7k1a-shared-core/test_kit_core.py",
+    "original_sha256": "5d65f47ddf5eb88eda79f7279aad455d7bc1849b943fe8f06d21be229ed66879",
+    "successor": "analysis/phase7k1a-shared-core/test_kit_core_v2.py",
+    "successor_sha256": "18dc4be2370acea2946f4b679546b6199a402280a3d563629449e06fdf65d711",
+    "reason": "Unaccepted checkpoint C tests: add missing source effect notifications; preserve original assertions on disk"
+  },
+  "new_supersessions": 1
+}

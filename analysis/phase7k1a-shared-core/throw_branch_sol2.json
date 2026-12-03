@@ -1,0 +1,100 @@
+{
+  "classification": "CONFIRMED Python2 bytecode control flow; no native/live proof",
+  "image": "dump/script-decoder/full-recovery/original/part6/outputs/bd3b1ef4/normalized.pyc",
+  "image_sha256": "77ac6ab101aa83516df4c958c11fb040e642719e3093c1c98068b5d6df0363ce",
+  "function": "_TryCreateNextGoBullet",
+  "assertions": {
+    "9": [
+      "LOAD_FAST",
+      "last_target"
+    ],
+    "12": [
+      "POP_JUMP_IF_TRUE",
+      21
+    ],
+    "15": [
+      "LOAD_CONST",
+      null
+    ],
+    "18": [
+      "JUMP_FORWARD",
+      27
+    ],
+    "21": [
+      "LOAD_FAST",
+      "last_target"
+    ],
+    "24": [
+      "BUILD_TUPLE",
+      1
+    ],
+    "27": [
+      "STORE_FAST",
+      "ignore_list"
+    ],
+    "154": [
+      "STORE_FAST",
+      "target_list"
+    ],
+    "157": [
+      "LOAD_FAST",
+      "target_list"
+    ],
+    "160": [
+      "POP_JUMP_IF_TRUE",
+      254
+    ],
+    "163": [
+      "LOAD_FAST",
+      "last_target"
+    ],
+    "166": [
+      "POP_JUMP_IF_FALSE",
+      188
+    ],
+    "169": [
+      "LOAD_GLOBAL",
+      "CreateExtraBullet"
+    ],
+    "185": [
+      "JUMP_FORWARD",
+      250
+    ],
+    "228": [
+      "LOAD_GLOBAL",
+      "CreateBackBullet"
+    ],
+    "253": [
+      "RETURN_VALUE",
+      null
+    ],
+    "254": [
+      "LOAD_FAST",
+      "target_list"
+    ],
+    "257": [
+      "LOAD_ATTR",
+      "sort"
+    ],
+    "279": [
+      "LOAD_FAST",
+      "target_list"
+    ],
+    "285": [
+      "BINARY_SUBSCR",
+      null
+    ],
+    "355": [
+      "LOAD_ATTR",
+      "Action_CreateSmartGuidedBullet"
+    ]
+  },
+  "conclusion": {
+    "ignore_list": "None without last_target, otherwise tuple containing last_target",
+    "selection": "always performed before testing whether target_list is empty",
+    "targets_present": "sort targets then create guided bullet, regardless of last_target truth",
+    "empty_with_last": "create extra bullet then return",
+    "empty_without_last": "rotate movement direction and create back bullet then return"
+  },
+  "limitation": "Bullet geometry/replication/animation closure remains unimplemented; no live allowlist expansion"
+}

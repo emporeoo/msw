@@ -1,0 +1,318 @@
+{
+ "captain_passive": {
+  "EVENT_ID_SPL2": "meiguoduizhang_passive_spl2_event_id",
+  "INDEX_EFFECT_BUFF": 1,
+  "INDEX_SHIELD_BUFF_DICT": [
+   [
+    1,
+    5,
+    2
+   ],
+   [
+    6,
+    10,
+    3
+   ],
+   [
+    11,
+    15,
+    4
+   ],
+   [
+    16,
+    18,
+    5
+   ]
+  ],
+  "INDEX_SHIELD_GO_BUFF": 6,
+  "INDEX_SPEED_BUFF": 0,
+  "UI_SFX_INDEX": 7
+ },
+ "common_lv_up": {
+  "LEVEL_UP_SPELL": "level_up_spell",
+  "LVUP_CURE_LIMIT_LEVEL": 6
+ },
+ "events": {
+  "ON_CAST_SPELL": 14,
+  "ON_SET_WEAPON_VISIBLE": 99,
+  "ON_SPELL_END": 16,
+  "ON_SWITCH_SPELL": 38,
+  "ON_TAKE_DAMAGE": 5,
+  "ON_UNIT_LV_UP": 32
+ },
+ "fixed_spell_ids": {
+  "BMXF_SPELL_ID": 10002,
+  "HERO_BORN_SPEED_UP": 10014,
+  "LVUP_SPELL_ID": 10013,
+  "TAUNT": 10030,
+  "TAUNT_SKIN": 10033,
+  "XF_SPELL_ID": 10001
+ },
+ "heroes": {
+  "1001": {
+   "inborn": [
+    100151,
+    10013,
+    10018
+   ],
+   "learned": [
+    [
+     100101,
+     "atk1",
+     false
+    ],
+    [
+     100102,
+     "atk1",
+     false
+    ],
+    [
+     100103,
+     "atk1",
+     false
+    ],
+    [
+     100111,
+     "spl1",
+     true
+    ],
+    [
+     100121,
+     "spl2",
+     true
+    ],
+    [
+     100161,
+     "spl2",
+     true
+    ],
+    [
+     100131,
+     "spl4",
+     true
+    ],
+    [
+     100151,
+     "splp",
+     false
+    ],
+    [
+     10000,
+     "common10000",
+     false
+    ],
+    [
+     10013,
+     "10013",
+     false
+    ],
+    [
+     10018,
+     "10018",
+     false
+    ],
+    [
+     10039,
+     "common10039",
+     false
+    ],
+    [
+     10009,
+     "summoner10009",
+     false
+    ],
+    [
+     10005,
+     "summoner10005",
+     false
+    ],
+    [
+     10030,
+     "interact10030",
+     false
+    ],
+    [
+     10033,
+     "interact10033",
+     false
+    ]
+   ],
+   "summoner_spells": [
+    10009,
+    10005
+   ],
+   "talent_spells": []
+  }
+ },
+ "map": {
+  "common_spells": [
+   10000,
+   10013,
+   10018,
+   10039
+  ],
+  "map_hero_spell": null,
+  "name": "pvp_5v5_match_pre_com"
+ },
+ "shield_util": {
+  "EVENT_ON_SHIELD_BACK": "meiguoduizhang_shield_back",
+  "EVENT_ON_SHIELD_GO": "meiguoduizhang_shield_go",
+  "NORMAL_ATK_INDEX_NOT_SHIELD": 2,
+  "NORMAL_ATK_INDEX_WITH_SHIELD": 0,
+  "SPECIAL_ATI_INDEX": 1
+ },
+ "spells": {
+  "10000": {
+   "code": "common_town_portal",
+   "has_active": false,
+   "passive": false,
+   "spell_type": 3
+  },
+  "10005": {
+   "code": "summoner_shanxian",
+   "has_active": false,
+   "parallel": true,
+   "passive": false,
+   "spell_type": 3
+  },
+  "10009": {
+   "buff_id": [
+    100041,
+    100050
+   ],
+   "casting_immune_effect": 2,
+   "code": "summoner_zhiliao",
+   "has_active": false,
+   "parallel": true,
+   "passive": false,
+   "spell_type": 3
+  },
+  "100101": {
+   "code": "common_close_atk",
+   "has_active": false,
+   "passive": false,
+   "spell_type": 1,
+   "switch_id": 100102
+  },
+  "100102": {
+   "buff_id": [
+    1001511
+   ],
+   "code": "meiguoduizhang_atk2",
+   "has_active": false,
+   "passive": false,
+   "spell_type": 1,
+   "switch_id": 100103
+  },
+  "100103": {
+   "code": "common_close_atk",
+   "has_active": false,
+   "passive": false,
+   "spell_type": 1,
+   "switch_id": 100101
+  },
+  "100111": {
+   "buff_id": [
+    1001116,
+    1001118
+   ],
+   "code": "meiguoduizhang_spl1",
+   "has_active": false,
+   "need_lv": 1,
+   "parallel": false,
+   "passive": false,
+   "spell_type": 2
+  },
+  "100121": {
+   "code": "meiguoduizhang_spl2",
+   "has_active": false,
+   "need_lv": 1,
+   "parallel": false,
+   "passive": false,
+   "spell_type": 2,
+   "switch_id": 100161
+  },
+  "10013": {
+   "buff_id": [
+    100130
+   ],
+   "cannot_forbid": true,
+   "code": "common_lv_up",
+   "has_active": true,
+   "parallel": true,
+   "passive": true,
+   "spell_type": 3
+  },
+  "100131": {
+   "buff_id": [
+    1001311,
+    1001312,
+    1001313
+   ],
+   "casting_immune_effect": 3,
+   "code": "meiguoduizhang_spl3",
+   "has_active": false,
+   "need_lv": 4,
+   "parallel": false,
+   "passive": false,
+   "spell_type": 2
+  },
+  "100151": {
+   "buff_id": [
+    1001111,
+    1001117,
+    1001112,
+    1001113,
+    1001114,
+    1001115,
+    1001512
+   ],
+   "code": "meiguoduizhang_passive",
+   "has_active": true,
+   "parallel": true,
+   "passive": true,
+   "spell_type": 2
+  },
+  "100161": {
+   "code": "meiguoduizhang_spl2",
+   "has_active": false,
+   "need_lv": 1,
+   "parallel": false,
+   "passive": false,
+   "spell_type": 2,
+   "switch_id": 100121
+  },
+  "10018": {
+   "buff_id": [
+    100024
+   ],
+   "code": "home_speed_refresh",
+   "has_active": true,
+   "passive": true,
+   "spell_type": 3
+  },
+  "10030": {
+   "code": "interact",
+   "has_active": false,
+   "passive": false,
+   "spell_type": 3
+  },
+  "10033": {
+   "code": "interact_skin",
+   "has_active": false,
+   "passive": false,
+   "spell_type": 3
+  },
+  "10039": {
+   "buff_id": [
+    100037
+   ],
+   "cannot_forbid": true,
+   "code": "monster_jump",
+   "has_active": false,
+   "parallel": true,
+   "passive": false,
+   "spell_type": 3
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+  "boundary": "Spell-distance consumer only; ordinary attack-distance changes remain refused",
+  "classification": "CONFIRMED recovered source arithmetic and player notification; no native geometry",
+  "functions": {
+    "gcore/bases/mod_data.py": {
+      "UpdateResult": [
+        "6ba8db9ea0d25b255a540686342b8828fe77002e260e0e41f2bc619f2cedefac"
+      ]
+    },
+    "gcore/components/spell_comp.py": {
+      "spellExecDistanceFormula": [
+        "3bfc696e8fa5fe9313ee674af6c45f83f3cb3ef9478af7c34942270fcdff8c14"
+      ],
+      "spellOnModifyDistance": [
+        "68afd4dfc6df558cd7a99a3e151f0d255e9aaae3fe88155bc4215ffc080b3d67"
+      ]
+    },
+    "gcore/entities/spell.py": {
+      "__init__": [
+        "0a01456fa5cea75cd5671856948486718bb74c660b8fe6189ff28ac6d309cdc1",
+        "86b7eb33c382dfc561267b0bc244836464a7e3b9411dad14f81579f3707fd709"
+      ],
+      "init_from_dict": [
+        "c83246e6916470db1392f0ebe50339ae92081bd1402d108a499ce6508fedf059"
+      ]
+    },
+    "gcore/events/attr_trigger.py": {
+      "_ModUnitAttr_AtkDistance": [
+        "ad5fbb75f03b7885dc48082d13ab7b42db4ba32cd7b16cd7ccc55304c168b23f"
+      ],
+      "_ModUnitAttr_SpellDistance": [
+        "654ba25942662152b04c12992183dfc6ad36d58c18554e4c299b4db2906f6a52"
+      ]
+    }
+  },
+  "notify": {
+    "IS_SYNC_branching": false,
+    "call_sites": [],
+    "custom_pack": false,
+    "custom_unpack": false,
+    "inherited_RunNotify": false,
+    "line": 648,
+    "opcode": 109,
+    "parameters": [
+      {
+        "attributes": [
+          "reScaleAtkCastRing",
+          "spellModifyDistance",
+          "spell_id_dict"
+        ],
+        "default": null,
+        "label": "CONFIRMED receiver object usage",
+        "name": "unit",
+        "type": "unit-reference",
+        "wire": "MessagePack ExtType 43"
+      },
+      {
+        "default": null,
+        "label": "INFERRED structured domain; nested value types remain source-specific",
+        "name": "spell_infos",
+        "receiver_keys": [],
+        "type": "map | array | null",
+        "wire": "recursive project encoders"
+      }
+    ],
+    "scoped_reachable": false,
+    "signature_method": "RunNotify",
+    "source": "gcore/notifys/spell_notify.py",
+    "source_sha256": "f6c86086b7948399bcc3af8ab8bf39d06c12ec68544e2accb02e04ff12d708e0"
+  },
+  "schema_sha256": "cd10923e59392a0d78820bf8ba80ca8bf7482c57813cd5a83ee944c4f1e6751a",
+  "source_pins": {
+    "gcore/bases/mod_data.py": {
+      "path": "recovered-client/original/py/84b05cb8.py",
+      "sha256": "c341ae8e83a06a81c1f0b9bb67b2192aa74a3d3d96a562dcb30ff6232d417172",
+      "tier": "base"
+    },
+    "gcore/components/spell_comp.py": {
+      "path": "recovered-client/original/py/f3484e0b.py",
+      "sha256": "cf89176aab9f390888dc27403727d5887713a75519a160fe68047a679bf382b7",
+      "tier": "base"
+    },
+    "gcore/entities/spell.py": {
+      "path": "recovered-client/original/py/598332bf.py",
+      "sha256": "eddcbee9dcb6b6403f8152cf94de198c183d6f51869304e35ae48cc25f51e225",
+      "tier": "base"
+    },
+    "gcore/events/attr_trigger.py": {
+      "path": "dump/script-decoder/p4-folded-constants-v1/original/py/4bf6b2f4.py",
+      "sha256": "4216204488469a4650b74322d364bad2b0b1897cac8cc18408937a9e00956177",
+      "tier": "base-p4"
+    }
+  }
+}

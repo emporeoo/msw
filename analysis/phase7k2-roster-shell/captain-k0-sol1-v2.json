@@ -1,0 +1,72 @@
+{
+  "timestamp_utc": "2026-10-23T01:31:30.261611+00:00",
+  "passed": true,
+  "status": "K0_INTEGRATION_CANDIDATE_PENDING_INDEPENDENT_REVIEW",
+  "accepted_k0": 0,
+  "original_client_proof": false,
+  "classification": "CONFIRMED offline integration; dedicated-server parity UNKNOWN",
+  "scenario": {
+    "hero": 1001,
+    "level": 18,
+    "death_tick": 47800,
+    "reborn_tick": 87600,
+    "birth_health": 2140.0,
+    "max_health": 6458.000000000001,
+    "max_mana": 1095.0,
+    "res_type": 0,
+    "attack_hits": 47,
+    "learned_slots": {
+      "spl1": 7,
+      "spl2": 7,
+      "spl4": 4
+    },
+    "notifications": [
+      "NotifyAllUnitSalaryExp",
+      "NotifyCombineCreateFxTypeHit",
+      "NotifyCombineUnitMod",
+      "NotifyDamage",
+      "NotifyDamageList",
+      "NotifyDelUnit",
+      "NotifyFacingTarget",
+      "NotifyHitedByHero",
+      "NotifyModifyEquipment",
+      "NotifyPlaySpellImpl",
+      "NotifyPosToAllList",
+      "NotifyRegisterUnitReborn",
+      "NotifySpellEnd",
+      "NotifySpellLvState",
+      "NotifySpellStart",
+      "NotifyTickTimeSync",
+      "NotifyUIKillHeroEvent",
+      "NotifyUltraSpellAdd",
+      "NotifyUnitDie",
+      "NotifyUnitHealth",
+      "NotifyUnitLevel",
+      "NotifyUnitMana",
+      "NotifyUnitReborn",
+      "NotifyVisionBlown"
+    ],
+    "unsupported_refusals": 0
+  },
+  "tests_run": 1,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "boundaries": [
+    "Source pre-passive birth, no passive-kit initialization",
+    "Spawn means authoritative constructor/registry and lane binding",
+    "Initial creation replication and original-client receivers not rerun",
+    "Fixture grants EXP via authoritative economy API",
+    "Only existing EQ1 item1001 buy/sell; full equipment remains open",
+    "No K1/K2, new live allowlist or geometry approval"
+  ],
+  "files": {
+    "analysis/phase7k2-roster-shell/test_roster_captain_k0.py": "5519afb85bff89df997d756c30ec061db6d5e1f7dbe3bf1a89968d2864810f4b",
+    "analysis/phase7k2-roster-shell/roster_templates_v2.json": "249cc848be1337d2d877fac9479c4f01b738c2fbd467e2e9c04b0946ac460c5b",
+    "server/combat_gateway/roster_data.json": "5a0b5b642ccea576cd7b72c75cd978c69104a624d28865ece3ac5f20eedabe12",
+    "server/combat_gateway/basic_attack.py": "2e2176d272d61121219052a43f426348cfbaae1125eb765ec813f1cf1bf87f90",
+    "server/combat_gateway/combat_damage.py": "982204c7f192b44e048b38de6fee5b1eeaf362a6b7b9e8dd6dfeed288c2fc220",
+    "server/combat_gateway/kit_core.py": "3d6b39b525a63c48b835944e8edd5f9a64731c3dc567255be894fd84e78920c4",
+    "server/combat_gateway/equipment.py": "e8d5e45b22ccb11a1f52a6e72ef8ddab9ebc60289ad4546779264ceb6c600a64"
+  }
+}

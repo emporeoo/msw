@@ -1,0 +1,62 @@
+{
+  "classification": "CONFIRMED recovered client source references; dedicated-server parity UNKNOWN",
+  "sources": {
+    "gcore/systems/mod_system.py": {
+      "source": {
+        "path": "dump/script-decoder/p4-folded-constants-v1/original/py/51b65e1b.py",
+        "tier": "base-p4",
+        "sha256": "94f72d9e1302f77d7b3afb7a0c82c4b4f4812d820c7f3c4b1de1fa51102b6642"
+      },
+      "functions": {
+        "ModifyUnitMana": {
+          "line": 84,
+          "sha256": "b89833bb575b55dd5c2f75cc41c452e309441192461e56b5dba80d63105d7ecb"
+        },
+        "ModifyUnitResource": {
+          "line": 94,
+          "sha256": "eca044236da4df45d1741870c55b0f24c62a03687b757465505f7afe43d5d397"
+        }
+      }
+    },
+    "gcore/systems/exp_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/775572af.py",
+        "tier": "base",
+        "sha256": "7accdaf75969f110ddf7b4596f17c3f6a0248dab2defaaf339f5ee0b321b0aaa"
+      },
+      "functions": {
+        "UnitLvlUp": {
+          "line": 75,
+          "sha256": "b8acd3558367b1dd66b568e480cecd6e612da081487847aa31e1a6f7d512c3e7"
+        }
+      }
+    },
+    "gcore/spells/common_lv_up.py": {
+      "source": {
+        "path": "recovered-client/original/py/005aeba5.py",
+        "tier": "base",
+        "sha256": "44fa77e4ed0792588c44959bdf1d2e32d09d4c0c9029a02a1a6c60c40a6dde95"
+      },
+      "functions": {
+        "SpellStart": {
+          "line": 9,
+          "sha256": "6cead18beb48f2660d7391f3ab5f7e23872cdd779bf0025428accc9261e160ba"
+        },
+        "OnLevelUp": {
+          "line": 17,
+          "sha256": "ea8ca73caef7d09cdb21297bfa8f188a31548ec3f90d7244f4e3552a975340d4"
+        },
+        "OnDelCallback": {
+          "line": 34,
+          "sha256": "7ace2b3b2bc18d2da7781a130f24027f3a1b63ad144ce3baa57ea664c3f548c0"
+        },
+        "OnTakeDamage": {
+          "line": 39,
+          "sha256": "60e1912c77b8208d82b5d94b41c4be026336ebeed8065daa13bd822059c52f75"
+        }
+      }
+    }
+  },
+  "scenarios": "RESOURCE_CALLBACK_CONTRACT_SOL1.md",
+  "unsupported": "common_lv_up remains unported pending buff callback support"
+}

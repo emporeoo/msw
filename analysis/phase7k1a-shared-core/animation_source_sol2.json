@@ -1,0 +1,66 @@
+{
+  "classification": "CONFIRMED recovered source clock; dedicated-server parity UNKNOWN",
+  "sources": {
+    "gcore/entities/anim_control.py": {
+      "source": {
+        "path": "recovered-client/original/py/2a30e8a2.py",
+        "tier": "base",
+        "sha256": "b9d1c122deab442030938cbea42826f1073b03c4778e0005c56244a363f493a4"
+      },
+      "functions": {
+        "ReleaseAnimEvent": "152237db16e31123aa9879c5b41a9014abe0d36003f06b6d0b335d2150e7ebe8",
+        "TryTrigger": "e611e27ae9489ad7b5c811b078d54f343995c92ae462fc9b97fd845fd02a4f7a",
+        "ExecuteCallback": "71adc16104c6eec8aaf2185636372c80819a283d44f9f5599317c4099ab1fe98",
+        "RegisterEvent": "fce248e4d5f3433fb43fc6760f58f5342aa7ddf820604db262bdee52d41d7cec",
+        "TriggerEvent": "a204d3884fdd4ebe2ba628e263e3eb0f3257cbaa3537159494742ff89915bfbb",
+        "SetRate": "3aa6c9ec69f62939d41fc3c3d02182b0568d9ac88093bb52f9fbeed56146a81c",
+        "SetRangeRate": "3db50a832a71f1460db737e50450f0a35c12abc0605fa7f192e07030d3e16100",
+        "SetAnimRateScale": "96d39fc1841777ff1e89bcc8cbc3be6d93f1f48b8bc188f874816dfca0eb5f2b",
+        "UpdateAnim": "c4d89e85c4a4778aad14e3b47334429a03384be3146ce3564405948f6bf70920",
+        "IsStop": "3fded352da1442468510a96cc3d40cce228c603ab4cf387133e609524cd74a6f",
+        "PlayAnim": "c24b8495b7bb941cb385542d75f96b6179985ca1436981b6127538586eef9709",
+        "StopAnim": "6d77337a6c9e310859fb1ce24cf5b9b64f5f2b7e7b241276595690829596e4f6"
+      }
+    },
+    "gcore/components/anim_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/fb4e547b.py",
+        "tier": "base",
+        "sha256": "907ed33ee07d6e474159cfcd466599583be62e216aea7e7bef827623a40cc1c9"
+      },
+      "functions": {
+        "animPlayAnim": "b44bd87d974735a69a3876af6b4b2758a25e6040ee939054281334ff10ffddf6",
+        "_animChooseAnimControl": "edd2821761c54bfc22dd318b2c3471ca1c21c4c572a3393acc6b0a2031a5bcd7",
+        "animStopAnim": "ed62feb4de743a2d34bb003143d7ee1c32a1e153235a893dd8e6864051e21a52",
+        "animRegisterAnimEvent": "6312c2d2ce1ba46b7bf5ded24726ade25e6fa7b03a31fd14e69d00f611a74fa2",
+        "_UpdateAnimControl": "9541a08d3f7406b5324373441234f541c9ce35642bcf427c099667f0703113ee",
+        "animGetAnimPassedTime": "044201ce11fe4d3c4cef5c5dce0f60d95ce240d75c5f8b234660a3f3ed3dc8c6"
+      }
+    },
+    "gcore/systems/anim_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/95dbd484.py",
+        "tier": "base",
+        "sha256": "9555d2a6deeeb0cc85c34413ab29505c03c48628ad9d3586eb2187773b11b947"
+      },
+      "functions": {
+        "UpdateFrame_Anim": "ba04c5b1faaa3a40012d08be374c1c50d15cefa1bf9dca3ea3b153edab8b240c"
+      }
+    },
+    "gcore/action/spell_action.py": {
+      "source": {
+        "path": "recovered-client/original/py/e650c5e3.py",
+        "tier": "base",
+        "sha256": "f28b86745f1e2db4b7c0cd4207dff214969929347ffd0afa0066000c52e02391"
+      },
+      "functions": {
+        "Action_PlayMainAnimation": "1051c2e5c7096fd9d9aac7646b2d09cf88cf5e92b08a6cc3f2ff41429cf252f9",
+        "_UnitPlayAnim": "a82e2064e455e28274f3f23b0ad3bd72f405be3c3b86ee97b1dc3057c696ae37",
+        "DefaultRegAnimEvent": "3fa3acba22c5f42aeadc54edb68fe8ab4ebecf19565ea1976f9ee562e7889400",
+        "Action_RegisterAnimEvent": "f243ef6b27be78afd9e6136762a5add6b0d1272d18212af1cd1faaab621f9fd7"
+      }
+    }
+  },
+  "boundaries": "Clock/event service only; no new live spell, geometry, charge or parallel cast eligibility",
+  "unit_order": "INFERRED project order by GUID; source unit set order is not reproduced"
+}

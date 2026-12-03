@@ -1,0 +1,34 @@
+{
+  "timestamp_utc": "2026-10-23T03:12:22.435253+00:00",
+  "passed": true,
+  "status": "K0_WORLD_CANDIDATE_PENDING_INDEPENDENT_REVIEW",
+  "accepted_k0": 0,
+  "original_client_proof": false,
+  "tests_run": 1,
+  "failures": 0,
+  "errors": 0,
+  "scenario": {
+    "hero": 1001,
+    "source_world_birth": true,
+    "birth_opcode": 245,
+    "death_tick": 19466,
+    "reborn_tick": 59266,
+    "death_owner": "tower24",
+    "level": 18,
+    "attack_hits": 2
+  },
+  "boundaries": [
+    "Offline fixture positions and EXP grant, actual world actors and birth packets",
+    "Pre-passive source state, existing EQ1 item1001 only",
+    "No K1/K2 or live selection expansion"
+  ],
+  "files": {
+    "analysis/phase7k2-roster-shell/test_roster_captain_world.py": "2c79433195cadb47b23dbdb165581768daf0dd041d6dc8226d584cd65a8edb1e",
+    "server/combat_gateway/static_world.py": "0652d4e354b7e05a0036ca5ab92aac21998f76f0c9889068d3151a12bcd2f8e2",
+    "server/combat_gateway/roster_birth.py": "34474c449ad6b1687b7cf28c5a9fbad0887609b4cea16a8871670363bf733227",
+    "server/combat_gateway/roster_birth_data.json": "d120ddf531dd7acfcd72ef1fd5780a421559538024d46b1139d58825d52caf41",
+    "server/combat_gateway/combat_damage.py": "2389bd6cb51f243883340e41c15448815af9b417b16cae9d0e487d3046a37fd9",
+    "server/combat_gateway/kit_core.py": "560fdc5c38155272853efd41682734643a8e0e1a08558ebe13e28554e85cf546",
+    "server/combat_gateway/tower_combat.py": "a76282916be1ce1f9d391fdffc0fff8be15c0544c624a64c455ad6768b2da15d"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "cases": [
+    {
+      "input": [
+        1,
+        -500.0,
+        -500.0
+      ],
+      "native": {
+        "nearest": {
+          "x": -500.0,
+          "z": -500.0
+        },
+        "nearest_height": 12.0,
+        "is_obstacle2": false,
+        "height": 12.0,
+        "add": true,
+        "is_obstacle": false,
+        "input": [
+          1,
+          -500.0,
+          -500.0
+        ]
+      },
+      "forecast": {
+        "input": [
+          1,
+          -500.0,
+          -500.0
+        ],
+        "height": 12.0,
+        "is_obstacle": false,
+        "nearest": {
+          "x": -500.0,
+          "z": -500.0
+        },
+        "nearest_height": 12.0
+      },
+      "height_exact": true,
+      "is_obstacle_matches": true,
+      "nearest_exact": null
+    },
+    {
+      "input": [
+        2,
+        501.0,
+        500.01
+      ],
+      "native": {
+        "nearest": {
+          "x": 501.0,
+          "z": 500.010009765625
+        },
+        "nearest_height": 11.0,
+        "is_obstacle2": false,
+        "height": 11.0,
+        "add": true,
+        "is_obstacle": false,
+        "input": [
+          2,
+          501.0,
+          500.01
+        ]
+      },
+      "forecast": {
+        "input": [
+          2,
+          501.0,
+          500.01
+        ],
+        "height": 11.0,
+        "is_obstacle": true,
+        "nearest": {
+          "x": 446.0,
+          "z": 446.0
+        },
+        "nearest_height": 11.0
+      },
+      "height_exact": true,
+      "is_obstacle_matches": false,
+      "nearest_exact": null
+    }
+  ],
+  "identical_repetitions": true,
+  "capture_sha256": "44463bba6e0e3b8423f0e29c7a8fe3f30abf7cc2073423d59c5066174217eb2b",
+  "owner_approved": false
+}

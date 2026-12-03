@@ -1,0 +1,11 @@
+{
+  "classification": "CONFIRMED bytecode control flow; no recovered execution",
+  "image": "dump/script-decoder/full-recovery/original/part1/outputs/3bf1b4b8/normalized.pyc",
+  "image_sha256": "17d0b76a47152eaca0e12d086a30b77b4c5ba00eceae1abbf1d80ed4d5151323",
+  "function": "ResetBuffDuration",
+  "multi_loop_exit": 289,
+  "decrement_refresh_exit": 352,
+  "shared_return_true": 666,
+  "ordinary_expiry_branch": 391,
+  "conclusion": "Both per-amount branches bypass ordinary whole-buff expiry creation"
+}

@@ -1,0 +1,275 @@
+{
+  "api": {
+    "Choice": "choice",
+    "RandInt": "randint",
+    "RollChance": "roll_chance",
+    "Sample": "sample",
+    "Shuffle": "shuffle",
+    "Uniform": "uniform"
+  },
+  "classification": "CONFIRMED source API/call census; original seed and dedicated-server parity UNKNOWN",
+  "content_and_services": {
+    "gcore/action/damage_action.py": {
+      "calls": [
+        {
+          "call": "core_env.random_system.RollChance(caster.crit + extra_crit)",
+          "function": "Action_DealCure",
+          "line": 139
+        }
+      ]
+    },
+    "gcore/spells/common_close_atk.py": {
+      "calls": [],
+      "checklist_sha256": "429bc4142948018a759b28a434dce47730302450d0c79baa4e8d08c1f1be6f0c"
+    },
+    "gcore/spells/common_lv_up.py": {
+      "calls": [],
+      "checklist_sha256": "34391cd31be493ee106b774e98787817d22291157b2385b169ee2bbb418625f6"
+    },
+    "gcore/spells/common_town_portal.py": {
+      "calls": [],
+      "checklist_sha256": "2e586e9a08a4b5e3a9f68309b11f9127cc8f87d299a8753468885a7917a65fa4"
+    },
+    "gcore/spells/home_speed_refresh.py": {
+      "calls": [],
+      "checklist_sha256": "170c219b125ef7f465217a5c7e5278ea416f227cc909c79e7a8d74f79c4283e4"
+    },
+    "gcore/spells/meiguoduizhang_passive.py": {
+      "calls": [],
+      "checklist_sha256": "7652cb5e841c15c4c9f84ab3735bd2666490299fa0b4c547a60377fe5f8b5bd1"
+    },
+    "gcore/spells/meiguoduizhang_shield_util.py": {
+      "calls": [],
+      "checklist_sha256": "e0ac3b98cc6006c469b742bd74b69983087b2a051e86cf8918101b09ebf3e6f7"
+    },
+    "gcore/spells/meiguoduizhang_spl2.py": {
+      "calls": [],
+      "checklist_sha256": "741f99f4a1f1699bf4c238b886a0b99c207a05eace912f25cb2581a29b1a6b9a"
+    },
+    "gcore/spells/return_end.py": {
+      "calls": [],
+      "checklist_sha256": "e49417c679addd605aca3b6933ef6eec69cd7fc52b4f542a529a2e84ee6ca6f1"
+    },
+    "gcore/spells/summoner_shanxian.py": {
+      "calls": [],
+      "checklist_sha256": "9141fe0dcbc39480caf322df77bc16dd5138128b24af0a53be859c84d2621f34"
+    },
+    "gcore/spells/summoner_zhiliao.py": {
+      "calls": [],
+      "checklist_sha256": "2deb3899a51ee1a683282509b597585f2778c00068d84b4dc30720f90a530e37"
+    },
+    "gcore/systems/buff_system.py": {
+      "calls": []
+    },
+    "gcore/systems/cure_system.py": {
+      "calls": []
+    },
+    "gcore/systems/damage_system.py": {
+      "calls": [
+        {
+          "call": "self.cur_env.random_system.RollChance(hit)",
+          "function": "_CheckCanDodge",
+          "line": 60
+        },
+        {
+          "call": "self.cur_env.random_system.RollChance(spell.caster.crit)",
+          "function": "CalcSpellCrit",
+          "line": 73
+        },
+        {
+          "call": "random.random()",
+          "function": "DamageIsDodge",
+          "line": 148
+        },
+        {
+          "call": "self.cur_env.random_system.RollChance(attacker.crit)",
+          "function": "DealDamage",
+          "line": 195
+        }
+      ]
+    },
+    "gcore/systems/select_system.py": {
+      "calls": [
+        {
+          "call": "self.cur_env.random_system.Choice(unit_list)",
+          "function": "SelectOneTarget",
+          "line": 485
+        }
+      ]
+    },
+    "gcore/systems/sfx_system.py": {
+      "calls": []
+    },
+    "gcore/systems/spell_system.py": {
+      "calls": []
+    }
+  },
+  "lifecycle": {
+    "Release": "Core teardown stops owned consumers; standalone RNG invalidation is not implemented or claimed",
+    "initialization": "MatchRandom constructor fixes one replacement-server unsigned integer seed",
+    "seed": "No reseed API exposed; existing core refuses a changed seed after attachment"
+  },
+  "python2_random": {
+    "sha256": "2d2f46bf85b4155a11189cbe6f67dcaf4cc3d79a3bbdf70b026d4932b7fa452b",
+    "tier": "base-p4"
+  },
+  "required_calls": {
+    "Action_DealCure": "roll_chance: one shared roll using caster.crit plus extra_info.extra_crit",
+    "CalcSpellCrit": "roll_chance: source pre-calculation critical helper",
+    "DamageIsDodge": "Direct module random.random is autocard-only; autocard is outside the accepted Phase7 map",
+    "DealDamage": "roll_chance: calculated damage per eligible victim",
+    "SelectOneTarget": "Choice exists; RANDOM selector remains gated and is not used by the ten C content scripts",
+    "_CheckCanDodge": "Source helper remains unported/refused, not a completed C damage branch"
+  },
+  "runtime_calls": {
+    "kit_core.py": [
+      {
+        "call": "MatchRandom(seed)",
+        "function": "__init__",
+        "line": 179
+      },
+      {
+        "call": "self.random.snapshot()",
+        "function": "snapshot",
+        "line": 1512
+      }
+    ],
+    "kit_damage.py": [
+      {
+        "call": "self.core.random.roll_chance(attribute(caster, 'crit'))",
+        "function": "calc_spell_crit",
+        "line": 201
+      },
+      {
+        "call": "self.core.random.roll_chance(attribute(attacker, 'crit'))",
+        "function": "_deal_one",
+        "line": 465
+      },
+      {
+        "call": "self.core.random.roll_chance(attribute(caster, 'crit') + extra_crit)",
+        "function": "deal_cure",
+        "line": 961
+      }
+    ],
+    "kit_random.py": [
+      {
+        "call": "random.Random(self.seed)",
+        "function": "__init__",
+        "line": 12
+      },
+      {
+        "call": "self._generator.random()",
+        "function": "uniform",
+        "line": 29
+      }
+    ]
+  },
+  "runtime_pins": {
+    "kit_core.py": "5581e4c32123097db882755d9d4c484bb00743c9b631ae959863f02377dcbe95",
+    "kit_damage.py": "e5129b3bda288323932cf01f7d2100a419d5ce72a2086a0dc66397d6e41c2b28",
+    "kit_random.py": "308301e169b409cde2c99f25db19cc82c4544221bfab054e23cd4d3436c6e781"
+  },
+  "source_functions": {
+    "Choice": "8c00a2100a7c1d18e2a9ee9ece5e5386635e44497e5d4b80390dba9d72747f08",
+    "RandInt": "5672444502487f2e4520ecb6468491fff777029dff4aa9137c1e93e87ea60c78",
+    "Release": "e62e556c4a039b575a7496eeaacba4d253b662ed76e0fec802dd7ab3a91f4d21",
+    "RollChance": "497cb303106d01776e8608c9074a9de684b6da382b2700cf71cbb2ce2cd68d16",
+    "Sample": "a49222bbd5bc9e007e0a15a3518c24628fcab74e4bdbee05e2795a4cd38e1e38",
+    "Shuffle": "e0f8ee6fc4b0d50b321a946732657c46fa7c494a79e98173c03fa43af49285ec",
+    "Uniform": "8ee05b57c12db12a09021424c7a1074c6a57de39297a5b7307460df2773d6cb5",
+    "__init__": "0d2cddbb4a9b8952d10249506536f67c491bdbf7db0ec89efaf67160c22b02cc",
+    "seed": "8b7a090f04c32d3d5905a5ff56d7e82f9bd616fa599228de841c34fe567aa84d"
+  },
+  "source_pins": {
+    "gcore/action/damage_action.py": {
+      "path": "recovered-client/original/py/0e910edd.py",
+      "sha256": "f1ac1fddfff92a87ff62f5af28f7c914ea53b16a1315c97635ae920c730a989c",
+      "tier": "base"
+    },
+    "gcore/spells/common_close_atk.py": {
+      "path": "recovered-client/original/py/7640e35a.py",
+      "sha256": "620fde5e8e6404e813fee46492277c1fd1eb90f6ccab1f19ac9df9999460b9ce",
+      "tier": "base"
+    },
+    "gcore/spells/common_lv_up.py": {
+      "path": "recovered-client/original/py/005aeba5.py",
+      "sha256": "44fa77e4ed0792588c44959bdf1d2e32d09d4c0c9029a02a1a6c60c40a6dde95",
+      "tier": "base"
+    },
+    "gcore/spells/common_town_portal.py": {
+      "path": "recovered-client/original/py/862f3428.py",
+      "sha256": "179480ac20ac74427c81b59c726bc85384f4358b7e83ea6b88c282589b75fb6f",
+      "tier": "base"
+    },
+    "gcore/spells/home_speed_refresh.py": {
+      "path": "recovered-client/original/py/66f23867.py",
+      "sha256": "c028c7497e66d20028f5656bf463fdd581f269b80d250354d1fdf7e6e450d83a",
+      "tier": "base"
+    },
+    "gcore/spells/meiguoduizhang_passive.py": {
+      "path": "analysis/phase7k-eq2-master-investigation/private/active-source/6702b516/meiguoduizhang_passive.py",
+      "sha256": "2d15eb264a29f18794845c2c4f5535570c20df4d7ac2541a516fa82c5ed6ac3b",
+      "tier": "active-1327"
+    },
+    "gcore/spells/meiguoduizhang_shield_util.py": {
+      "path": "recovered-client/original/py/7c1ee455.py",
+      "sha256": "6b3dac23b0da4618bdf897d6e285bd2054f0321dbbf17ec9a008b93657e638ef",
+      "tier": "base"
+    },
+    "gcore/spells/meiguoduizhang_spl2.py": {
+      "path": "recovered-client/original/py/e3ab06bd.py",
+      "sha256": "2efe74ccb4aea3cfc627e1d78a7b040ad2384cb02c6b7dd1322387cd8f1746c3",
+      "tier": "base"
+    },
+    "gcore/spells/return_end.py": {
+      "path": "recovered-client/original/py/5035fb7b.py",
+      "sha256": "0ceb00e269f599ba688763904b5ca571e416d101e294d7eb24e672fcf3e039d9",
+      "tier": "base"
+    },
+    "gcore/spells/summoner_shanxian.py": {
+      "path": "recovered-client/original/py/b70ec316.py",
+      "sha256": "1e8bd5a58e03f47449f5ffeb5c33405234d469cbb9245ad59775140978c1c4fa",
+      "tier": "base"
+    },
+    "gcore/spells/summoner_zhiliao.py": {
+      "path": "recovered-client/original/py/9ef03344.py",
+      "sha256": "78139f077bc83d2436146e2d1daec84dd3d08ffd8397e22f948182ba13c8778f",
+      "tier": "base"
+    },
+    "gcore/systems/buff_system.py": {
+      "path": "recovered-client/original/py/3bf1b4b8.py",
+      "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f",
+      "tier": "base"
+    },
+    "gcore/systems/cure_system.py": {
+      "path": "recovered-client/original/py/2c24cb1b.py",
+      "sha256": "8b53558f5faadbdea459c311bc1e2ced70c76216a0c372e39a3d71a8abeafb4f",
+      "tier": "base"
+    },
+    "gcore/systems/damage_system.py": {
+      "path": "recovered-client/original/py/977033b8.py",
+      "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a",
+      "tier": "base"
+    },
+    "gcore/systems/random_system.py": {
+      "path": "recovered-client/original/py/c2527c8e.py",
+      "sha256": "7785fa4de601c3672061faa07fa296c9d2fb0e730a5ef85dba0c01b0a4a72541",
+      "tier": "base"
+    },
+    "gcore/systems/select_system.py": {
+      "path": "recovered-client/original/py/8abb5d16.py",
+      "sha256": "2433882c6fb863f7ae5b108d3b8488741d2697c8b1981b3d1faf81344248552a",
+      "tier": "base"
+    },
+    "gcore/systems/sfx_system.py": {
+      "path": "recovered-client/original/py/38a00685.py",
+      "sha256": "6c262f8fca4f32b9392cd179a2bb578823912a10d5103415377e17ce60b4b7b2",
+      "tier": "base"
+    },
+    "gcore/systems/spell_system.py": {
+      "path": "dump/script-decoder/p4-folded-constants-v1/original/py/a5e7d797.py",
+      "sha256": "649e83893dbb9b5490437dcf4d13f41e4cf9dece982b973e11305f0e73f12d48",
+      "tier": "base-p4"
+    }
+  }
+}

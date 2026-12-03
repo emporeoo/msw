@@ -172,6 +172,9 @@ class GameplayStart:
                 return dict(method='OVER', applied=False, persisted=False), None
         request, response = self.sync.receive(frame, session)
         combat = session.startup.world.combat
+        if request is None and self.movement is not None and combat is not None and combat.kits is not None:
+            from .kit_input import receive as kit_receive
+            request = kit_receive(frame, self.movement, combat)
         if request is None and self.movement is not None:
             from .attack_input import receive
             request = receive(frame, self.movement, combat)
@@ -184,6 +187,9 @@ class GameplayStart:
                     return dict(method='dead_unit', applied=False, persisted=False), None
                 request = self.movement.receive(frame, time.monotonic_ns() // 1000000)
             if request and request.get('applied') and request.get('action') == 1:
+                if combat.kits is not None:
+                    with combat.lock:
+                        combat.kits.move_input(self.movement.unit_guid)
                 combat.attacks.enqueue(self.movement, 'move')
             elif request and request.get('applied') and request.get('action') == 2 and combat is not None:
                 # A rocker release only affects a hero chase; auto-attack repeats keep running.

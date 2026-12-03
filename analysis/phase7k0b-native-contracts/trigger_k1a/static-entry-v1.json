@@ -1,0 +1,38 @@
+{
+  "classification": "Unreviewed static prerequisite investigation; not an accepted geometry contract",
+  "exports": {
+    "sight-export-trigger-bindings-k1a-v1.json": "ab07ab3f8c6e72073cac28373478ecb6270fe2d8f34e9e83cf49e65f0692b0d4",
+    "sight-export-trigger-implementations-k1a-v1.json": "89b398d0fc30a914e374c6fd4a25f734d85f78a666be0fbaf6c64c9a8fc34b56",
+    "sight-export-trigger-factory-k1a-v1.json": "c2684bc0a0599da3f792edf6ba6c4f7efa3b680247c6f3a7546e4f2fbce5eb30",
+    "sight-export-trigger-unit-membership-k1a-v1.json": "c5b4e432af72c718aa447a2a0da66779a8cebe9adb1a126cdb22a1d8b598ef4b"
+  },
+  "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "mapped_sha256": "cc69ceb71f043935514b81f97e064cd523c7482c2cee3236326ea0051046f07c",
+  "program": "arm64-final:/arm64-mapped.bin",
+  "bindings": {
+    "AddGadgets": "0xa13234 -> mapper slot0x48 ->0xa26374 -> manager0xa4ace8 -> factory0xa494e4",
+    "UpdateTrigger": "0xa214a8 -> mapper slot0x5e8 ->0xa3062c -> manager0xa49074 -> trigger slot0x40"
+  },
+  "unit_trigger": {
+    "constant_entry": "0x276b7e8",
+    "constant_name": "GADGET_TRIGGER_UNIT",
+    "constant_value": 5,
+    "vtable": "0x276d598",
+    "rtti": "N4game11TriggerUnitE",
+    "membership": "0xa4d7e0",
+    "event_difference": "0xa4c648",
+    "radius_offset": "0x78",
+    "owner_id_offset": "0x80",
+    "candidate_radius_offset": "0x34",
+    "broadphase_padding": 64.0,
+    "predicate": "strict float32 squared-distance less than squared trigger radius plus candidate radius",
+    "self_exclusion": true
+  },
+  "open": [
+    "Bind candidate radius offset back to Python model_radius input before semantic claim",
+    "Independently scrutinize static chain",
+    "Fresh prospective asymmetric radii/boundary/owner-movement/building/lifecycle matrix",
+    "No new runtime probe, native contract or production consumer"
+  ],
+  "owner_approved": false
+}

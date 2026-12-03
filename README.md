@@ -1,74 +1,60 @@
 # MSW Revival Project
 
-A fan-led preservation and revival project for Marvel Super War (MSW), the discontinued NetEase game. The goal is to understand the client, recover enough behavior to document and recreate it, and build a replacement server so the game can be experienced again. The project is not planned for commercialization.
+**Development ended. This repository preserves the work for anyone who wants to study it or continue it.** The original maintainer is no longer working on the project. There is no hosted server or supported public build.
 
-The work includes client and protocol research, script and asset analysis, server implementation, and eventually connecting a compatible client to the replacement service. The project should distinguish observed behavior from guesses and keep original game files unchanged.
+This was a noncommercial fan preservation project for Marvel Super War. It documents the original Android client and implements a replacement server using recovered client behavior and ARM64 observations. The original dedicated server was unavailable. Server behavior is reconstructed, and parity with the original dedicated server is unknown.
 
-## Current Status
+## What works
 
-This is an in-progress research and development effort. It is **not** publicly playable,
-and nothing here is production-ready.
+- **CONFIRMED · Original-client runs.** The replacement gateway demonstrated guest login, a minimal hall, match handoff, and bounded combat. Two original clients were shown in the same match. Individual experiments verified movement and synchronization, basic attacks, waves, structure combat, a seven-item equipment core, and match results and re-queue. The phase reports record the setup and limits of each result.
+- **CONFIRMED · Source and regression evidence.** The final work adds opt-in tower scaling and a shared hero kit core for learning, recall, and selected cooldown, buff, damage, and healing behavior. The roster shell and native geometry work cover narrower cases. See the [shared-core report](analysis/phase7k1a-shared-core/REPORT.md), [roster report](analysis/phase7k2-roster-shell/REPORT.md), and [test history](analysis/phase7-autonomous-foundations/TEST_STATUS.md).
+- **UNKNOWN · Full playability.** The proposed five-human PvE match, the complete roster and equipment set, and original-server parity were never demonstrated. Native probes of the installed ARM64 client in `RUN_ENV_SERVER` establish behavior only for that client and tested inputs.
 
-Established so far, at a high level:
+## Roadmap for a fork
 
-- **Client research.** The client is NetEase NeoX with embedded Python 2.7.3. The script
-  pipeline is recovered (11,484/11,485 original and 988/988 revival sources, with validated
-  normalized bytecode); the one gap is stdlib `py_compile.py`.
-- **Replacement login and hall.** A bounded development gateway takes the original client
-  through login, a minimal hall and the vs-computer match handoff, with project-owned
-  guest/account/player records persisted in a local PostgreSQL database.
-- **Combat bootstrap and movement.** A bounded combat gateway brings original clients into
-  a PvE map, synchronizes movement over TCP, reproduces native static collision exactly,
-  and has a development-only dynamic-obstacle mechanism. Two real clients have been shown
-  in one match.
-- **Building/entity lifecycle.** Tower and base collision persists through death.
-  The runtime models delayed building visibility and six collision-neutral tower cures;
-  an opt-in development lifecycle trigger exercises conditional cure clearing and
-  sight-only building release through the original client's ordinary unit notifications.
+The [roadmap](ROADMAP.md) and [accepted Phase 7 scope](analysis/phase7-master-scope/SCOPING_v2.md) preserve the original plan. They are a backlog for future maintainers.
 
-Combat now has one match-owned runtime with economy, levelling, hero death and respawn,
-organic basic attacks, tower combat, structure victory, continuous minion waves and a
-seven-item equipment core. Original clients confirm surrender, base-kill victory on a
-staged structure chain, results, hall return and re-queue. There are still no hero
-skills, computer-hero behaviour, jungle or five-human matches; those are the remaining
-Phase 7 milestones. The original dedicated server is unavailable, so server behaviour is
-reconstructed from the client and its native library.
-The current technical state and the next bounded action are in HANDOFF.md and
-ROADMAP.md.
+1. Make the clean-clone setup reproducible, including the extraction tools, local map inputs, and regression harness.
+2. Finish [7K-1A and 7K-1B](HANDOFF.md). Review the shared kit changes and finish native trigger, projectile, displacement, and sight validation before wiring the dependent gameplay paths. The trigger oracle was prepared for capture.
+3. Finish hero integrations, item effects, Easy bot skills, jungle, matchmaking, and five-human match support. The original Phase 7 target was five humans against five skill-using Easy bots, with all 91 hero kits and 100 items covered.
+4. Carry forward the existing integration gates, including disconnect handling, UDP/KCP and reconnect, dynamic collision, and startup. See the [technical handoff](HANDOFF.md) and the phase reports for exact dispositions.
 
-This repository contains research notes, original tooling, and replacement-server work. Proprietary game binaries, assets, and bulk recovered game source are not distributed here.
+## Fork and set up the server
 
-## Project notes
+Use GitHub’s **Fork** button, then clone your fork with its history. Keep the existing commits if you intend to reproduce historical evidence. On Windows, use Python 3.13 and PostgreSQL 18, then run these commands from the repository root.
 
-- Keep this a noncommercial fan preservation effort.
-- Noncommercial intent does not by itself grant rights to use or distribute copyrighted code, assets, trademarks, or services. Record provenance and permissions, and avoid presenting the project as official.
-- Keep original APK, OBB, and extracted files intact. Put generated and modified artifacts in separate working directories.
-- Record evidence and confidence for reverse-engineering conclusions. Mark unknowns as unknown instead of silently treating guesses as facts.
-- Do not commit credentials, private keys, account data, or captured personal information.
+```powershell
+git clone -c core.autocrlf=false https://github.com/YOUR-ACCOUNT/msw.git
+Set-Location msw
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r server/dev_gateway/requirements.txt -r server/persistence/requirements.txt
+.\.venv\Scripts\python.exe -m server.persistence.dev_db start
+.\.venv\Scripts\python.exe -m server.persistence.dev_db status
+.\.venv\Scripts\python.exe -m server.dev_gateway.server --help
+.\.venv\Scripts\python.exe -m server.combat_gateway.server --help
+```
 
-## Documentation
+The [database guide](server/persistence/README.md) covers PostgreSQL installation paths, migrations, and shutdown. The project uses a separate local database and creates local credentials for it.
 
-- [HANDOFF.md](HANDOFF.md): current technical state and next actions (start here).
-- [ROADMAP.md](ROADMAP.md): short milestone index (detailed history lives in `analysis/<phase>/`).
-- [CLAUDE.md](CLAUDE.md): operating rules for AI agents working in this repository.
-- [AI_WORKFLOW.md](AI_WORKFLOW.md): how AI agents contribute and hand work off.
-- [ARCHITECTURE.md](ARCHITECTURE.md): project boundaries and design principles.
-- [REVERSE_ENGINEERING_SUMMARY.md](REVERSE_ENGINEERING_SUMMARY.md): script-recovery summary.
-- Server operations: [dev gateway](server/dev_gateway/README.md),
-  [combat gateway](server/combat_gateway/README.md),
-  [persistence](server/persistence/README.md),
-  [device overrides](dev-overrides/README.md).
-- Per-phase evidence: `analysis/<phase>/REPORT.md` and `REVIEW_PACKAGE.md`.
+To connect a client, supply your own compatible game installation. The historical device setup used the 3.23.1327 script runtime, ARM64 engine 3.23.0, and a MuMu emulator with ADB. Use the [device setup and restoration guide](dev-overrides/README.md), [hall gateway guide](server/dev_gateway/README.md), and [combat gateway guide](server/combat_gateway/README.md) for the corresponding development runs. Keep the original packages and extracted masters intact.
 
-## Workspace map
+Some combat modes and full regression tests require local map data under ignored paths. The original extraction used the client to read map entries compressed with Oodle. See the [map extraction findings](analysis/phase7c9-collision-replication/collision_model.md) and [script recovery notes](REVERSE_ENGINEERING_SUMMARY.md). The `tools/denpk2` Git link has no tracked submodule configuration. Recover the pinned MSW fork revision separately if you need that unpacker. A fresh clone provides the source and setup references, with the asset and tool reconstruction still open.
 
-- apk and obb: source packages, if present
-- extracted-apk and extracted-obb: extracted game contents
-- tools: unpacking and analysis utilities
-- dump and unpacked: working outputs
-- recovered-client: local recovered sources, normalized bytecode, manifests, and recovery report
-- server: bounded development gateway, combat gateway and project PostgreSQL persistence
-- analysis: per-phase reports, review packages and analysis tooling (private evidence is ignored)
-- dev-overrides: reversible development overlays for the retained test client
+The [Assignment 1 runner](analysis/phase7-autonomous-foundations/run_tests.py) pins the pre-assignment Git HEAD, an empty index, and historical source bytes. Its recorded results come from the retained development workspace with local inputs and PostgreSQL. A future maintainer will need to reconstruct that baseline workspace or update the verifier for this commit while preserving the historical checks. Original-client and native measurements have separate reproduction requirements.
 
-Update these notes as the project changes. Do not treat the proposed architecture as confirmed protocol behavior.
+## Documentation and evidence
+
+| Start here | What it contains |
+| --- | --- |
+| [HANDOFF.md](HANDOFF.md) | Final technical state, latest evidence, and the first unfinished tasks |
+| [ROADMAP.md](ROADMAP.md) | Milestones and unresolved acceptance gates |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Replacement server boundaries and design |
+| [REVERSE_ENGINEERING_SUMMARY.md](REVERSE_ENGINEERING_SUMMARY.md) | Client script recovery and tooling |
+| [Assignment 1 report](analysis/phase7-autonomous-foundations/REPORT.md) | Final work and links into the phase evidence |
+| [CLAUDE.md](CLAUDE.md) and [AI_WORKFLOW.md](AI_WORKFLOW.md) | Research and contribution conventions used during development |
+
+Git preserves source, reports, fixtures, and reproduction tools. Keep original APKs and OBBs, bulk recovered game code, raw captures, Ghidra databases, local credentials, and retained account data in a private backup. Before republishing this history, review older client-derived evidence for embedded third-party credentials and redistribution rights. When publishing new findings, label them confirmed, inferred, or unknown and record the evidence tier.
+
+## License
+
+This snapshot has no project-wide open-source license. GitHub’s fork feature is available under its terms. For redistribution or reuse outside those terms, obtain permission from the relevant rights holders. Marvel Super War, its game assets, and trademarks belong to their respective rights holders. Third-party tooling is subject to its own licensing terms. This fan project is unaffiliated with the game’s rights holders.

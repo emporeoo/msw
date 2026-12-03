@@ -1,0 +1,71 @@
+{
+  "classification": "CONFIRMED pinned source dispatch/order; dedicated-server parity UNKNOWN",
+  "sources": {
+    "gcore/systems/spell_system.py": {
+      "source": {
+        "path": "dump/script-decoder/p4-folded-constants-v1/original/py/a5e7d797.py",
+        "tier": "base-p4",
+        "sha256": "649e83893dbb9b5490437dcf4d13f41e4cf9dece982b973e11305f0e73f12d48"
+      },
+      "functions": {
+        "StartCastSpell": "a9ab7ec59a8dc42d338a673b9a864a40cf468597da8c92a05ad4bab8a938f777",
+        "SpellEnd": "2f8b6158707f83b87b08d592ea89528a17ab88561ca6b30fa4eabdd573c7c159",
+        "BreakChannel": "99506fd8b5c94e7e389178d0b2612f603fc9bf90394975f33622cdf1bdf9ac23",
+        "SpellChannelEnd": "965055ec5bec22786ba1b7f8816229243e8e1e008170abd362c1308103ce3f6d"
+      }
+    },
+    "gcore/spells/common_town_portal.py": {
+      "source": {
+        "path": "recovered-client/original/py/862f3428.py",
+        "tier": "base",
+        "sha256": "179480ac20ac74427c81b59c726bc85384f4358b7e83ea6b88c282589b75fb6f"
+      },
+      "functions": {
+        "SpellCheck": "0b509d50d7b3eb7fcece17d4c1067a22c4ce062f5459233eaeb2dcaf9bfa9d79",
+        "SpellStart": "d3a883584baa520ec47adc4e0573836b7001db93ada255e8e0604cb30c20c24d",
+        "SpellEnd": "07bc7ec9b40fa52d3d4aa3b76ea0944015a4f6856ab5cf8260114ca760ee9739",
+        "OnTakeDamage": "0331cf47fa51fd9e1776e02bf68dc83534380c26c6db496592d79e565de5908b",
+        "SpellChannelBreak": "25f2a5989d5e5789e6fe416c8fa2fe3eaf86979f21c08fc07c1e8773c6fa0c10",
+        "SpellChannelEnd": "3dfde674b2eda46d4e3dd00f6f9d53c0487e1c4f01f798e3900d39cdd7c3c536"
+      }
+    },
+    "gcore/systems/damage_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/977033b8.py",
+        "tier": "base",
+        "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a"
+      },
+      "functions": {
+        "DoModifyHealth": "726895da8b311ead76c69d57c704798da0075bbef6f1b3034092bd8a5d50c00f",
+        "_OnDamage": "d4ba82afebc4855517a6ecf664e6936a7492b7f360e09d70d3a80e91f9acc5f5"
+      }
+    },
+    "gcore/components/statistic_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/edeeb57f.py",
+        "tier": "base",
+        "sha256": "decca4a28450449c71146ed10b30045c15922fb51533fc2148d97d2d2d0d43e0"
+      },
+      "functions": {
+        "statisticMakeDamage": "ed50604672ca28dc60bd08a19ba7cf46c0440c3feb7f0c184413c9a2a87b5885",
+        "statisticTakeDamage": "b0d1c4810be5f126895896bf81d7ea412a14ca57d4b710d1140751b24b895bdc"
+      }
+    }
+  },
+  "source_recall_yields": [
+    "channel_time"
+  ],
+  "post_damage_order": [
+    "_OnDamage",
+    "timestamps",
+    "statisticMakeDamage",
+    "statisticTakeDamage"
+  ],
+  "boundary": "Existing bounded recall module and neutral TIME coroutine only; charge/parallel/immunity open",
+  "excluded": [
+    "new live abilities",
+    "summons/return_end",
+    "new geometry consumers",
+    "native approval"
+  ]
+}

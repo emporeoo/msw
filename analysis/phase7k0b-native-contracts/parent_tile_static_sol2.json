@@ -1,0 +1,21 @@
+{
+  "bindings_sha256": "d19eca7d49287370527875f341c54cfb0c623fdd887a2956c35d7551c3bfafe5",
+  "classification": "CONFIRMED static ARM64 getter structure; runtime/domain UNKNOWN",
+  "consumer_implemented": false,
+  "device_touched": false,
+  "exports": {
+    "parent-tile-sol2-v1": "97f47d75b1d1fe2197147e3f08258e000e838e95fb03e7485aa5143107ae1419",
+    "parent-tile-sol2-v2": "a31be4216b02bcc8dd69deae0b18d2cb302f477a2fabd3d6b9112328125c9c7a"
+  },
+  "getter": "0xa3046c",
+  "gx_gb_gm_contract_approved": false,
+  "native_oracle_run": false,
+  "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "passed": true,
+  "static_findings": [
+    "Integer unit lookup; tile descriptor ID field +0xa8",
+    "Missing unit/null unit record returns0 as well as possible root0"
+  ],
+  "verifier_sha256": "d52ecc35304dc34d014c35dd89bb3f5734010ab00350de31d5d3927bed2f90b6",
+  "wrapper_dispatch_slot": "0x4d8"
+}

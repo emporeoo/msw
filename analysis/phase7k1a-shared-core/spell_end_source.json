@@ -1,0 +1,37 @@
+{
+  "classification": "CONFIRMED recovered client source references; dedicated-server parity UNKNOWN",
+  "sources": {
+    "gcore/systems/spell_system.py": {
+      "source": {
+        "path": "dump/script-decoder/p4-folded-constants-v1/original/py/a5e7d797.py",
+        "tier": "base-p4",
+        "sha256": "649e83893dbb9b5490437dcf4d13f41e4cf9dece982b973e11305f0e73f12d48"
+      },
+      "functions": {
+        "SpellEnd": {
+          "line": 556,
+          "sha256": "96a98acca5a8432d6e7a0ae96f54ba47022ae98029e30e1d84219e624d4aaf2d"
+        },
+        "BreakChannel": {
+          "line": 772,
+          "sha256": "d62d17a377a2e7ec20b6bc60f36ac59d03ff432a489a40652c460ae9da057905"
+        }
+      }
+    },
+    "gcore/spells/common_town_portal.py": {
+      "source": {
+        "path": "recovered-client/original/py/862f3428.py",
+        "tier": "base",
+        "sha256": "179480ac20ac74427c81b59c726bc85384f4358b7e83ea6b88c282589b75fb6f"
+      },
+      "functions": {
+        "SpellChannelBreak": {
+          "line": 117,
+          "sha256": "c96841b6b2050adf5e1e35d6069b8e2646c932c4341b5151967d46d0daf40bd3"
+        }
+      }
+    }
+  },
+  "scenarios": "SPELL_END_CALLBACK_CONTRACT_SOL1.md",
+  "unsupported": "Animation-time break cooldowns and PRE_CAST remain unported"
+}

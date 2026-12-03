@@ -1,0 +1,31 @@
+{
+  "classification": "CONFIRMED recovered source interpretation; no recovered execution",
+  "source": {
+    "virtual": "both/timer_mgr.py",
+    "path": "recovered-client/original/py/229bb32d.py",
+    "tier": "base",
+    "sha256": "4fbc6ece133f770f143c67920232ec1dd9f92d4791fc7f7e3655e0d3df20d096"
+  },
+  "functions": {
+    "Release": {
+      "line": 28,
+      "sha256": "650c6eca230167d7b358ff012d284a3f4327ef189603abcad0ad1d55ee85b21a"
+    },
+    "Reset": {
+      "line": 176,
+      "sha256": "82c3047d00c6bd5b32a7418b2e6a0e8c9cf2ead15b61c373684b3db16a4b651c"
+    },
+    "NewTimer": {
+      "line": 197,
+      "sha256": "26d7feb6b40e8a15047b88fb4728370e089e2e527c6cc547665d5408132108a1"
+    },
+    "UpdateFrame_TimerMgr": {
+      "line": 221,
+      "sha256": "cad272f3f019b2fe8d9d43dc80f7c5805971372d36408e38668111aa5b7ee765"
+    }
+  },
+  "new_timer": "int(duration), minimum one millisecond",
+  "reset": "preserves timer GUID; int(duration) without minimum; nonfuture expiry not inserted",
+  "expired_metadata": "Release clears callbacks only; expire and GUID remain readable",
+  "limitation": "Equal-deadline callback order remains the existing creation-order inference"
+}

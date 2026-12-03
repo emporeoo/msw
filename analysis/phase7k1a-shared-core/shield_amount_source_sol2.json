@@ -1,0 +1,30 @@
+{
+  "classification": "CONFIRMED recovered source order; dedicated-server parity UNKNOWN",
+  "sources": {
+    "gcore/systems/buff_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/3bf1b4b8.py",
+        "tier": "base",
+        "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f"
+      },
+      "functions": {
+        "ModifyBuffAmount": "cd26032462d11924d777554b16d24b8ed34b3b4297a01c10a765c6e72e67b131",
+        "ModifyBuffShield": "37ea0e85fafce864afbae27bea0cf85a3c089271d80adbc0d173aceb383ff3ce",
+        "DelBuffShields": "f68486d045d74b37fc8e44d79ed1475ca9bf80978341f1e1ca7f5f7a54d8400d"
+      }
+    },
+    "gcore/entities/buff.py": {
+      "source": {
+        "path": "recovered-client/original/py/22e8e966.py",
+        "tier": "base",
+        "sha256": "7e2c8d5afc8e90093d4fc714f2f8f56390b1494da822aa7ed39ab1348c2bde79"
+      },
+      "functions": {
+        "Release_Effect": "cb3faf2a192e76a6f28a89eea38f733f78b3e839be5ec54d120fa8675421976e",
+        "Release_Buff": "05eb090897c8fa9f3333ed27515488efa272371114c70e2c1faf0ab910f5479e"
+      }
+    }
+  },
+  "order": "Set amount, local callback, release check, shield/attr delta, event, notify, timer/delete",
+  "boundary": "Only shield and notify-only amount callbacks; attribute/reentrant mutation still gated"
+}

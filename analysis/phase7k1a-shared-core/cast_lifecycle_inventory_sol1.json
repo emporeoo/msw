@@ -1,0 +1,103 @@
+{
+  "classification": "CONFIRMED source/bytecode dependency inventory; implementation remains open",
+  "image": "dump/script-decoder/full-recovery/original/part6/outputs/6618fc92/normalized.pyc",
+  "image_sha256": "4256782c8038946f8a0be179b588babf21c67de5fd54dcaf5dc01ab9a4d5dba0",
+  "source_functions": {
+    "gcore/systems/cmd_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/6618fc92.py",
+        "tier": "base",
+        "sha256": "5be58d90d5594746f2b14880ca15f109d52ca732fc87fb677978b784d385d5be"
+      },
+      "functions": {
+        "_ProcCastChargeSpell": "da727ecd378192edb78c47e933a1b3f7a711939d22f4c84c6ab2917c3237edb7",
+        "_ProcCastParallelSpell": "52aa0615b51272dc3f84b35eccabc3fb0e888b659a28c32757e156d040a166fb",
+        "_ProcSpellCommand": "89a62cda111f9dd205ae74c019eb1d233e2dbeb5f7eab7ef29519c1c8365b6b8",
+        "_ConvertChargeSpell": "8b1da81c85b77e8fb9c9a7466db0b68bb30c3f86d68f4fa61dec0147b9ea99c5"
+      }
+    },
+    "gcore/systems/spell_system.py": {
+      "source": {
+        "path": "dump/script-decoder/p4-folded-constants-v1/original/py/a5e7d797.py",
+        "tier": "base-p4",
+        "sha256": "649e83893dbb9b5490437dcf4d13f41e4cf9dece982b973e11305f0e73f12d48"
+      },
+      "functions": {
+        "StartCastSpell": "a9ab7ec59a8dc42d338a673b9a864a40cf468597da8c92a05ad4bab8a938f777",
+        "SpellEnd": "2f8b6158707f83b87b08d592ea89528a17ab88561ca6b30fa4eabdd573c7c159",
+        "CancelPreCast": "b81b0fe69e0c61bc6890e12790a7e238908cfe3fd9c2d221b682e83f13880bcb",
+        "EndPreCast": "d5a5b360b0d0e6d2992769788dee2b284ef8f9392114914844cf10c0d6a1af7b",
+        "StartMainCast": "da034381e697fe8bb492b442a6319ac4e31646e5539f533823911f0d11b925aa",
+        "_StartSpellCharge": "4888adb24fabda461b17c8da5716312d23131bf70b69c1b7b1c5ce416dd69993",
+        "CheckSpellCaster": "ae623d5c69b238ee8905e533445a8d4850eb5a69cca4bf892687259a3cfeb9d0",
+        "PromoteParallelSpell": "a6cf1520fb33f4e976556d338195aaddf83ca2edda195c9edff8b278d933adc7",
+        "SyncParallelToCurSpell": "5b40fecdea79777019076933eef69291c354a19fe497d7366408a727ec8c4b0a"
+      }
+    }
+  },
+  "assertions": {
+    "77": [
+      "LOAD_ATTR",
+      "is_exchange_parallel"
+    ],
+    "80": [
+      "POP_JUMP_IF_TRUE",
+      98
+    ],
+    "92": [
+      "LOAD_ATTR",
+      "NORMAL"
+    ],
+    "95": [
+      "JUMP_FORWARD",
+      110
+    ],
+    "107": [
+      "LOAD_ATTR",
+      "SWITCH"
+    ],
+    "110": [
+      "STORE_FAST",
+      "parallel_type"
+    ],
+    "131": [
+      "POP_JUMP_IF_FALSE",
+      165
+    ],
+    "140": [
+      "LOAD_ATTR",
+      "ExChangeCurParallel"
+    ],
+    "174": [
+      "LOAD_ATTR",
+      "CommandCastSpell"
+    ],
+    "250": [
+      "POP_JUMP_IF_FALSE",
+      305
+    ],
+    "271": [
+      "POP_JUMP_IF_FALSE",
+      305
+    ],
+    "280": [
+      "LOAD_ATTR",
+      "ExChangeCurParallel"
+    ],
+    "295": [
+      "LOAD_ATTR",
+      "NONE"
+    ]
+  },
+  "corrected_branch": "SWITCH if spell.is_exchange_parallel else NORMAL",
+  "failure_restore": "After a failed SWITCH cast, exchange back to NONE",
+  "implementation_started": false,
+  "live_enabled": false,
+  "open_dependencies": [
+    "charge input/status/timers/cancel refunds",
+    "parallel spell/animation ownership",
+    "immune template lifetime",
+    "default module dispatch",
+    "native speed/target geometry where source invokes them"
+  ]
+}

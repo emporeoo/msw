@@ -1,0 +1,54 @@
+{
+  "classification": "CONFIRMED recovered source; dedicated-server parity UNKNOWN",
+  "sources": {
+    "gcore/systems/buff_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/3bf1b4b8.py",
+        "tier": "base",
+        "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f"
+      },
+      "functions": {
+        "ClearBuffShield": "1aa34ac5b34a25823853c8bf9427bac2d66ace06c640a90a42f553ed31e8366a",
+        "ApplyBuffShield": "45e95a7dc42b94950f164b6dda8dbc4269f86e1c68a0e5dd457497d3ed828149",
+        "ModifyBuffShield": "37ea0e85fafce864afbae27bea0cf85a3c089271d80adbc0d173aceb383ff3ce",
+        "ApplyShieldEffect": "d4503d4d8537adbc9b148a1b9a4bf1ddc5f9a2bc3fb724bc2e4f5a2aeec614a8",
+        "OnShieldEffect": "24edb3ed6ce2b0af22cf984340b6a24b911ce255b54ccaa7686e50758acd177c",
+        "DelBuffShields": "f68486d045d74b37fc8e44d79ed1475ca9bf80978341f1e1ca7f5f7a54d8400d",
+        "DelBuffShield": "de4f00e2d7174e82607c79d9f9c241fe26ce5a1dcf66bbfd36798cd7a3c1b909"
+      }
+    },
+    "gcore/systems/damage_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/977033b8.py",
+        "tier": "base",
+        "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a"
+      },
+      "functions": {
+        "_CalcVictimShield": "79af6024ac32d3e3a3067186347018e85118c9d4b67c19b7b9db9cdfce5d9b7e",
+        "CalcVictimShield": "a513952fc4b2520a0bd759a1d268961c86db274d02f7bec1f27ace3ad7c31202",
+        "CalcVictimInherentShield": "c70053ff9dff7bfaeac116a4b1c85218a412f1f26543dc3a764d0fce3622b2d7"
+      }
+    },
+    "gcore/components/buff_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/8468b8d5.py",
+        "tier": "base",
+        "sha256": "db1364c7701730f41488dbca679d8ddbc400a28a56a4bed50dbde4a32eac0650"
+      },
+      "functions": {
+        "buffAddShield": "f411804431e502851b1b9188c5c08bfdc7efa34ae126dab9dafac74b791b4936",
+        "buffDelShield": "649bc8447463141e4566c0d2b0c9f644b252586f06cef2472a8d0f2c16aed34d"
+      }
+    },
+    "gcore/components/statistic_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/edeeb57f.py",
+        "tier": "base",
+        "sha256": "decca4a28450449c71146ed10b30045c15922fb51533fc2148d97d2d2d0d43e0"
+      },
+      "functions": {
+        "statisticShieldDamage": "f27049b55144673d280c5771e1b163596fad1ad4935564f406ee99a5ee662db1"
+      }
+    }
+  }
+}

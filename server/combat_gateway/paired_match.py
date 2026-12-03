@@ -37,13 +37,14 @@ class PairedMatch:
         # Entities whose hall loop has exited; their owner thread can no longer run callbacks.
         self.departed = set()
 
-    def bind_combat(self, heroes, human_guids, *, origin_ms=None, multi_tick_times=1, waves_enabled=False, wave_schedule='first'):
+    def bind_combat(self, heroes, human_guids, *, origin_ms=None, multi_tick_times=1, waves_enabled=False, wave_schedule='first', tower_levels_enabled=False):
         from .combat_damage import CombatDamage
         from .match_runtime import MatchRuntime
         with self.lock:
             if self.combat is None:
                 self.combat = CombatDamage(heroes, human_guids, self.building_entities.guids,
-                                           waves_enabled=waves_enabled, wave_schedule=wave_schedule)
+                                           waves_enabled=waves_enabled, wave_schedule=wave_schedule,
+                                           tower_levels_enabled=tower_levels_enabled)
                 self.combat.attacks.world = self.building_entities
                 origin = self.gameplay_ms if origin_ms is None else origin_ms
                 if origin is None:
@@ -58,6 +59,8 @@ class PairedMatch:
                 self.combat.towers.start(origin_ms if origin_ms is not None
                                         else self.combat.runtime.start_ms)
                 self.combat.towers.start_objectives()
+            elif self.combat.tower_levels_enabled != tower_levels_enabled:
+                raise ValueError('peer tower-level configuration differs')
             elif [(h['guid'], h['unit_id'], h['actor_guid'], h['faction']) for h in heroes] != [
                     (h.guid, h.unit_id, h.actor_guid, h.faction) for h in self.combat.heroes.values()]:
                 raise ValueError('peer hero startup differs from match combat state')

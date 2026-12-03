@@ -1,0 +1,76 @@
+{
+  "classification": "CONFIRMED source/bytecode; native callback ordering UNKNOWN",
+  "source": {
+    "path": "recovered-client/original/py/bd3b1ef4.py",
+    "tier": "base",
+    "sha256": "d23caa29c7e8039aabc3a286d9f0db6143596f1a22df51cbe9cbb6d560f07d23"
+  },
+  "image": "dump/script-decoder/full-recovery/original/part6/outputs/bd3b1ef4/normalized.pyc",
+  "image_sha256": "77ac6ab101aa83516df4c958c11fb040e642719e3093c1c98068b5d6df0363ce",
+  "function": "DistanceCheckAndBack",
+  "assertions": {
+    "0": [
+      "SETUP_LOOP",
+      108
+    ],
+    "9": [
+      "LOAD_CONST",
+      100
+    ],
+    "12": [
+      "YIELD_VALUE",
+      null
+    ],
+    "48": [
+      "COMPARE_OP",
+      "<"
+    ],
+    "51": [
+      "POP_JUMP_IF_FALSE",
+      60
+    ],
+    "54": [
+      "JUMP_ABSOLUTE",
+      3
+    ],
+    "60": [
+      "LOAD_GLOBAL",
+      "CreateBackBullet"
+    ],
+    "91": [
+      "LOAD_ATTR",
+      "Action_DestroyBullet"
+    ],
+    "104": [
+      "JUMP_ABSOLUTE",
+      3
+    ],
+    "108": [
+      "LOAD_GLOBAL",
+      "ClearDistanceCheck"
+    ]
+  },
+  "functions": {
+    "SpellLaunchMissile": "cc4c197a38d8791fdae65b2f162a7e903e9ff2eb67bd59248c94a91d8d1dd4ed",
+    "DistanceCheckAndBack": "50534338ce20384f0646194746fb35098caedf8a3358260806dd65c73e794969",
+    "ClearDistanceCheck": "07863fd7ecb08d529250b20df7c6e881ab993df55dab8838efdd1af7912039d6",
+    "_OnGoBulletDestroyCb": "34facb3fc4930bb34fbfbf70d27b833b6fc337256af2d6e0a46b5535f7adafa3",
+    "CreateBackBullet": "938cee2cd50669eb50af4143ca07769867046d1db12fe7610da59b8a5965ed8c"
+  },
+  "conclusions": {
+    "wait_ms": 100,
+    "comparison": "3D length < supplied distance; equality returns",
+    "inside": "continue polling",
+    "outside": "create return bullet, destroy outbound, jump back to loop",
+    "explicit_loop_break": false,
+    "teardown": "outbound destroy callback calls ClearDistanceCheck, which stops/deletes target and caster handles"
+  },
+  "required_gates": [
+    "Native destroy callback timing and self-cancellation ownership",
+    "Crash-unit projectile, obstacle/unit collision and target socket positions",
+    "Smart-guided and physical-acceleration return bullets",
+    "Bullet create/update/destroy replication and default spell event dispatch"
+  ],
+  "approval": "OD-A1 option A approves selection and crash-free spl2 only, not these bullet consumers",
+  "limitations": "No production skill port, live input, native probe or new geometry approval"
+}

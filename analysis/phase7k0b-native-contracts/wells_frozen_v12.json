@@ -1,0 +1,63 @@
+{
+  "specs": [
+    [
+      1,
+      -500.0,
+      -500.0
+    ],
+    [
+      2,
+      501.0,
+      500.01
+    ]
+  ],
+  "forecast": [
+    {
+      "input": [
+        1,
+        -500.0,
+        -500.0
+      ],
+      "height": 12.0,
+      "is_obstacle": false,
+      "nearest": {
+        "x": -500.0,
+        "z": -500.0
+      },
+      "nearest_height": 12.0
+    },
+    {
+      "input": [
+        2,
+        501.0,
+        500.01
+      ],
+      "height": 11.0,
+      "is_obstacle": true,
+      "nearest": {
+        "x": 446.0,
+        "z": 446.0
+      },
+      "nearest_height": 11.0
+    }
+  ],
+  "owner_approved": false,
+  "dependencies": {
+    "analysis/phase7k0b-native-contracts/wells_v12.py": "0f508562bfd2b185874b1b473d210f08f8d73d53874c0e0b0bba69b8458df90b",
+    "analysis/phase7k0b-native-contracts/wells_probe_v12.py": "4b7a657c433896b33138b86de0e4027e5c065f244d06e7b8f51fdb310f1afdc9",
+    "server/combat_gateway/hero_lifecycle.py": "7d58392064182492d188fbd31fbe2c609a47ee81718a7495bf9ec7a5626d5306",
+    "analysis/phase7k0-kit-contract/reference_models.py": "27b36ede90f8deabfc684535b7ab236d523e638d70be89940fbb0d81381316f5",
+    "analysis/phase7k0b-native-contracts/domain_sweep_v9.py": "30744e2ae948053f89decd8eb519483846899b9fe8fca20a88a3feb05f6d032f",
+    "analysis/phase7k0b-native-contracts/selection_model_v8.py": "4a7d3a373c45ea3ee1585ed5433f8b880f0eb110e0f03fcc7fb714c797ff9875",
+    "analysis/phase7k0b-native-contracts/selection_shapes_v9.py": "05e60f5efa156face2a763962e83f2359753db0f74a9c91643718de641ec2b98",
+    "analysis/phase7k0b-native-contracts/selection_probe_v9.py": "4fdc23fb2e01b1a93f50f26aa1e91e7077741c7ad83652f72962674980bfd69e",
+    "analysis/phase7k0b-native-contracts/force_probe_v9.py": "f466a10ba2ae05cc5ae1b8e609fefa324196877c03f2865349c74839eca7abbe",
+    "analysis/phase7k0b-native-contracts/force_forecast_v7.py": "eb7de83bce959cc2f1a364367d86676055a90cca27899c29fef6393eece7ced5",
+    "analysis/phase7k0b-native-contracts/force_model_v5.py": "03a4b5eb2de04740c0103f004dc5bb9bb95fd946b7171de42efd1667c5b92079",
+    "analysis/phase7k0b-native-contracts/terrain_model_v4.py": "6bdf76035cc8ff1ff3946c66e152624a5a7d5810e18c04a0238b90674907b488",
+    "analysis/phase7k0b-native-contracts/circle_grid_v6.py": "7ffb48b37a359b1d1c60fbdfd0da6b01d3b96da76ef5f9a8ab10a4e4c5162ce9",
+    "analysis/phase7k0b-native-contracts/reference_models_v1.py": "4ee928fcd6b3ada4745c3d9a7393bac85d99be866b15b2f879e34149a1a5f20a",
+    "server/combat_gateway/collision.py": "8dcb7252fabac4f5f550d8fa3fe09511b7f9a332a9bc97f42a376192c3c3b02b",
+    "analysis/phase7c9-collision-replication/mapper_buildings.json": "e8fe5859089baa854692a67dba47150f1462b4ec55744d8f9bd4b49ecaf0a696"
+  }
+}

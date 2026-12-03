@@ -85,6 +85,34 @@ class HeroState:
     reward_proxy: bool = False
     chengjie_penalty: bool = False
     damage_made: int = 0
+    burst_damage: float = 0
+    make_building_total_damage: float = 0
+    make_damage_detail: dict = field(default_factory=dict)
+    # ``statistic_comp.statisticMakeDamage``/``statisticTakeDamage`` totals. The source
+    # records them under ``_statisticGetUnitRecordType`` (a hero GUID or a unit-type
+    # bucket), which the port represents the same way in ``make_damage_detail``.
+    make_total_damage: float = 0
+    make_hero_total_damage: float = 0
+    take_total_damage: float = 0
+    take_hero_total_damage: float = 0
+    take_damage_detail: dict = field(default_factory=dict)
+    take_damage_recent: deque = field(default_factory=deque)
+    # ``statistic_comp.statisticMakeCure``/``statisticTakeCure`` totals. ``improve_detail``
+    # starts with the three source ``EImproveType`` counters at zero (HERO_CURE/CURE/
+    # ADD_BUFF); the achievement counters that consume them are not ported.
+    make_total_cure: float = 0
+    make_hero_total_cure: float = 0
+    make_cure_detail: dict = field(default_factory=dict)
+    improve_detail: dict = field(default_factory=lambda: {1: 0, 2: 0, 3: 0})
+    be_supported_dict: dict = field(default_factory=dict)
+    # ``statisticTakeBuff`` recency maps, read by the source assist resolver.
+    take_recent_friend_buff: dict = field(default_factory=dict)
+    take_recent_enemy_buff: dict = field(default_factory=dict)
+    # ``statisticSetAssistStartTickTime``; only the unported wangrenheiya_passive sets it,
+    # so it stays None and the source default window applies.
+    assist_start_tick_time: int | None = None
+    spell_detail: dict = field(default_factory=dict)
+    spell_2_hero_detail: dict = field(default_factory=dict)
     kill_soldier_cnt: int = 0
     kill_any_unit_cnt: int = 0
     health: float = 0
@@ -102,6 +130,11 @@ class HeroState:
     attack_speed: float = 0
     attack_enabled: bool = True
     active_combat_effects: bool = False
+    control_time_detail: dict = field(default_factory=dict)
+    be_controlled_time_detail: dict = field(default_factory=dict)
+    buff_reduce_speed_count: int = 0
+    combat_status_detail: list = field(default_factory=list)
+    last_enter_combat_tick: int = 0
     fake_level: int = 0
     lock_exp: bool = False
     attributes: object = None
@@ -140,6 +173,11 @@ class HeroState:
     immune_special_attack_select: bool = False
     immune_spell_select: bool = False
     immune_physical: bool = False
+    # ``immuneLevel1`` branches of ``damage_system._CheckCanImmune`` represented by this
+    # project (magic/true). ``immune_tower`` is refused, not modelled, in kit_damage.
+    immune_magic: bool = False
+    immune_true_damage: bool = False
+    immune_tower: bool = False
     shield: int = 0
     health_callbacks: bool = False
     fatal_proxy: bool = False
@@ -204,8 +242,13 @@ class SoldierState:
     immune_special_attack_select: bool = False
     immune_spell_select: bool = False
     immune_physical: bool = False
+    immune_magic: bool = False
     active_combat_effects: bool = False
     modifiers: dict = field(default_factory=dict)
+    # ``DoModifyHealth`` stamps ``last_take_damage_tick`` on every victim, but source calls
+    # ``statisticTakeDamage`` only for hero/building/boss victims, so a soldier keeps no
+    # take-damage totals, window or attacker recency (damage_system.py:416-426).
+    last_take_damage_tick: int = 0
 
 
 @dataclass(frozen=True)
@@ -221,19 +264,31 @@ class ActionContext:
 
 
 class CombatDamage:
-    def __init__(self, heroes, human_guids, guids, *, waves_enabled=False, wave_schedule='first'):
+    def __init__(self, heroes, human_guids, guids, *, waves_enabled=False, wave_schedule='first', tower_levels_enabled=False,
+                 roster_shells=False):
         from .basic_attack import BasicAttack, DATA as ATTACK
         from .static_world import DATA as STARTUP
         self.lock = RLock()
         self.guids = guids
         self.heroes = {}
+        if type(roster_shells) is not bool:
+            raise UnsupportedCombat('roster shell mode must be boolean')
+        self.roster_shells = roster_shells
+        roster = None
+        if roster_shells:
+            roster = json.loads(Path(__file__).with_name('roster_data.json').read_text(encoding='utf-8'))['heroes']
         codes = ECONOMY['constants']['attr_codes']
         for hero in heroes:
-            template = STARTUP['unit_templates'][str(hero['unit_id'])]
-            base = template['base']
-            row = ECONOMY['heroes'].get(str(hero['unit_id']))
+            hero_id = str(hero['unit_id'])
+            row = (roster if roster is not None else ECONOMY['heroes']).get(hero_id)
             if row is None:
                 raise UnsupportedCombat('no source attribute model for hero %s' % hero['unit_id'])
+            if roster is None:
+                base = STARTUP['unit_templates'][hero_id]['base']
+            else:
+                initial = row['initial']
+                base = {'0': initial['level'], '1': initial['exp'], '2': initial['health'] * 100,
+                        '3': initial['mana'], '4': initial['gold'], '5': initial['gold'], '13': initial['resource']}
             attributes = HeroAttributes.from_row(row, base['0'], codes)
             state = HeroState(**{k: hero[k] for k in ('guid', 'unit_id', 'actor_guid', 'faction', 'x', 'z')},
                 human=hero['guid'] in human_guids, level=base['0'], exp=base['1'],
@@ -247,19 +302,27 @@ class CombatDamage:
                 res_type=row['res_type'], unit_type=row['unit_type'], attributes=attributes)
             if state.unit_id == ATTACK['hero_id']:
                 state.current_atk1 = ATTACK['spell_id']
-                state.modifiers = dict(ATTACK['defaults'])
-            state.model_radius = HERO_COMBAT['heroes'][str(state.unit_id)]['model_radius']
+            if roster is not None:
+                state.current_atk1 = row['basic_attack']['spell_id'] or 0
+            state.model_radius = (row['model_radius'] if roster is not None
+                                  else HERO_COMBAT['heroes'][hero_id]['model_radius'])
             state.modifiers = dict(ATTACK['defaults'])
             state.pos_snapshot.append((state.x, state.z))
             self.heroes[state.guid] = state
         self.hero_identities = {h.guid: (h.unit_id, h.actor_guid, h.faction) for h in self.heroes.values()}
         self.economy = MatchEconomy(self)
         for hero in self.heroes.values():
-            self.economy.init_spells(hero, ECONOMY['heroes'][str(hero.unit_id)])
+            self.economy.init_spells(hero, (roster if roster is not None else ECONOMY['heroes'])[str(hero.unit_id)])
         self.target = None
         # Like `units`/`mapper_units`, empty until a caller registers a unit, so the
         # accepted fixtures and goldens are unchanged when no tower is bound.
         self.attacks = BasicAttack(self)
+        # 7K-1A shared spell core; None unless the default-off ``--kits`` flag enables it.
+        self.kits = None
+        # ``sfx_system`` combined hit-FX buffers: one pending row per target, plus the
+        # append list for ``is_coexistence`` rows. Published once per frame as opcode 58.
+        self.hit_fx = []
+        self.hit_fx_by_target = {}
         self.units = {}
         self.mapper_units = {}
         self.contexts = {}
@@ -294,6 +357,7 @@ class CombatDamage:
         self.reborn_frames = 0
         # Phase 7I-1: tower combat shares this lock, journal and GUID allocator.
         self.towers = None
+        self.tower_levels_enabled = tower_levels_enabled
         from .equipment import Equipment
         self.equipment = Equipment(self)
         from .ai_movement import AIMovement
@@ -304,6 +368,19 @@ class CombatDamage:
             self.enable_waves(schedule=wave_schedule)
         elif wave_schedule != 'first':
             raise UnsupportedCombat('continuous schedule requires waves')
+
+    def enable_kits(self, *, seed=None):
+        """7K-1A: attach the default-off shared spell core (``--kits``)."""
+        from .kit_core import KitCore
+        from .kit_random import MatchRandom
+        with self.lock:
+            if seed is not None:
+                MatchRandom.validate_seed(seed)
+            if self.kits is None:
+                self.kits = KitCore(self, seed)
+            elif seed is not None and seed != self.kits.random.seed:
+                raise UnsupportedCombat('match random seed already selected')
+            return self.kits
 
     def enable_waves(self, *, schedule='first'):
         if self.waves is not None:
@@ -354,6 +431,14 @@ class CombatDamage:
         if self.waves.scheduler is not None and victim.unit_type != 1:
             base *= getattr(attacker, 'enhance_ratio', 1.0)
         amount = max(int(max(base, 1) * (1 - calc_victim_resist(victim.armor, 1.0))), 1)
+        if self.kits is not None:
+            from .kit_damage import KitDamage
+            if victim.immune_physical:
+                return dict(applied=False, reason='immune_physical')
+            amount = KitDamage(self.kits).physical_attack(attacker, victim, base)
+        unshielded = amount
+        if self.kits is not None:
+            amount = KitDamage(self.kits).attack_shields(attacker, victim, amount)
         if isinstance(victim, HeroState) and amount >= victim.health:
             self._tower_death_state(victim)
         context = ActionContext(attacker, spell_id, 1, True, False,
@@ -367,7 +452,10 @@ class CombatDamage:
             except Exception:
                 self.soldier_combat.damage_contexts.pop(id(context), None)
                 raise
-        result = self._apply_health(context, victim, amount, 1, True, True)
+        if self.kits is not None:
+            amount = KitDamage(self.kits).attack_shields(attacker, victim, unshielded, commit=True)
+        result = self._apply_health(context, victim, amount, 1, True, True,
+                                    touch_shield=amount != unshielded)
         if getattr(victim, 'tower_target', False):
             result['tower_killed'] = self.towers.after_tower_hit(victim, attacker.guid)
         if launched and victim.health > 0:
@@ -515,6 +603,8 @@ class CombatDamage:
             cast.hit_consumed = True
             self.attacks.validate(cast.context.caster, cast.target, at_hit=True)
             targets = [cast.target] + self.attacks.secondary_targets(cast)
+            if self.kits is not None:
+                return self._apply_kit_physical_damage(cast, targets)
             planned = []
             for target in targets:
                 if getattr(target, 'tower_target', False):
@@ -544,13 +634,108 @@ class CombatDamage:
                 results.append(result)
             return results[0] | dict(victims=results)
 
-    def _apply_health(self, context, victim, base, damage_type, hit_flash, make_death):
+    def _apply_kit_physical_damage(self, cast, targets):
+        from .kit_core import Spell
+        from .kit_damage import KitDamage, PHYSIC, SOURCE_DAMAGE_EVENTS
+        context, attacker = cast.context, cast.context.caster
+        if (context.spell_id != 100101 or type(context.cast_guid) is not int or context.cast_guid <= 0
+                or context.spell_type != 1 or not context.is_normal_attack or context.is_passive):
+            raise UnsupportedCombat('organic kit damage requires its original normal-attack context')
+        spell = Spell(context.spell_id, 'atk1', context.cast_guid, caster_guid=attacker.guid)
+        damage = KitDamage(self.kits)
+        proto = spell.proto['damage'][0]
+        damage._hero(attacker)
+        for target in targets:
+            damage._victim(attacker, target, spell)
+            damage._refuse_subscribers(attacker, target, modeled=SOURCE_DAMAGE_EVENTS)
+            damage.core.shields.validate(target)
+            damage.vamp_rate(attacker, target, spell, PHYSIC, proto,
+                             7 if target is not cast.target else None, consume=False)
+            if target.guid in self.wave_units:
+                from .wave_rewards import validate
+                validate(self, attacker, target, context)
+        base = damage.total_bonus(attacker, None, proto, calc_target=False)
+        results = []
+        secondary_first = True
+        for target in targets:
+            if target.is_dead or target.invincible or target.immune_damage:
+                continue
+            sub_type = 7 if target is not cast.target else None
+            amount, origin, vamp, critical, touch_shield, without_shield = damage._deal_one(
+                attacker, target, spell, base, 1., 0, proto, sub_type=sub_type,
+                is_first=True if target is cast.target else secondary_first)
+            if target is not cast.target:
+                secondary_first = False
+            if target.is_dead or target.invincible or target.immune_damage:
+                continue
+            result = self._apply_health(context, target, amount, PHYSIC, True, True,
+                                        is_crit=critical, damage_sub_type=sub_type,
+                                        touch_shield=touch_shield, origin=origin,
+                                        source_spell=spell, damage_without_shield=without_shield)
+            if not result.get('source_suppressed'):
+                damage._statistics(attacker, target, spell, PHYSIC, result['real_reduce'])
+            damage.normal_attack_magic(attacker, target, spell)
+            result.update(victim=target.guid, secondary=target is not cast.target,
+                          damage_sub_type=sub_type or 0, is_crit=critical, vamp_cure=vamp)
+            if getattr(target, 'tower_target', False) and not result.get('source_suppressed'):
+                result['tower_killed'] = target.is_dead or self.towers.after_tower_hit(target, attacker.guid)
+            results.append(result)
+        return results[0] | dict(victims=results) if results else dict(applied=False, victims=[])
+
+    def _apply_health(self, context, victim, base, damage_type, hit_flash, make_death, *, is_crit=False,
+                      damage_sub_type=None, touch_shield=False, origin=None,
+                      source_spell=None, damage_without_shield=None, is_dot=False,
+                      is_debuff=False, show_text=True, extra_info=None):
+        if source_spell is not None:
+            if (source_spell.spell_id != context.spell_id or source_spell.guid != context.cast_guid
+                    or source_spell.caster_guid not in (None, context.caster.guid)
+                    or type(damage_without_shield) not in (int, float)
+                    or not math.isfinite(damage_without_shield) or damage_without_shield < 0):
+                raise UnsupportedCombat('invalid source damage event context')
+        if self.kits is not None:
+            self.kits.shields.validate(victim)
+            if source_spell is None:
+                kit = self.kits.heroes.get(victim.guid)
+                if kit is not None and any(kit.hooks.get(event) for event in
+                        ('ON_BEFORE_CAL_HEALTH', 'ON_BEFORE_TAKE_FATAL_DAMAGE', 'ON_CAL_HEALTH')):
+                    raise UnsupportedCombat('health callbacks require the source Spell context')
         attacker = context.caster
         reduction = base
         if victim.immune_health_pct and victim.health - base < victim.max_health * victim.immune_health_pct:
             reduction = max(victim.health - victim.max_health * victim.immune_health_pct, 0)
+        suppressed = False
+        if source_spell is not None and self.kits is not None:
+            ratios = []
+            self.kits._publish_source_event(victim.guid, 'ON_BEFORE_CAL_HEALTH',
+                event_dmg_type=damage_type, event_real_damage=base, event_health_reduce=reduction,
+                event_reduce_calc_lst=ratios, event_attacker=attacker, event_spell=source_spell)
+            for ratio in ratios:
+                if type(ratio) not in (int, float) or not math.isfinite(ratio):
+                    raise UnsupportedCombat('health calculation ratios must be finite numbers')
+                reduction *= ratio
+                suppressed |= ratio <= 0
+            if not math.isfinite(reduction):
+                raise UnsupportedCombat('health calculation overflow')
         if not make_death and reduction >= victim.health:
             reduction = victim.health - 1
+        if source_spell is not None and self.kits is not None and not suppressed:
+            if reduction >= victim.health:
+                proxies = []
+                self.kits._publish_source_event(victim.guid, 'ON_BEFORE_TAKE_FATAL_DAMAGE',
+                    is_proxy_list=proxies, event_spell=source_spell,
+                    event_attacker=attacker, death_damage=reduction)
+                suppressed = bool(proxies)
+            if not suppressed:
+                from .kit_damage import KitDamage
+                KitDamage(self.kits)._preflight_reduction(attacker, victim, reduction)
+        if suppressed:
+            result = dict(applied=False, health_before=victim.health, health=victim.health,
+                          requested=base, reduction=0, real_reduce=0, spell_id=context.spell_id,
+                          tick=self.tick, source_suppressed=True)
+            if context.cast_guid is not None:
+                result.update(cast_guid=context.cast_guid, hit_event=context.hit_event,
+                              origin=context.origin, damage_type=damage_type)
+            return result
         before = victim.health
         real_reduce = 0
         if reduction > 0:
@@ -560,13 +745,53 @@ class CombatDamage:
                 # accepted signed-overkill value, which its own tests pin.
                 victim.health = max(0.0, victim.health)
             real_reduce = max(0, max(before, 0) - max(victim.health, 0))
+            if source_spell is not None and self.kits is not None:
+                self.kits._publish_source_event(victim.guid, 'ON_CAL_HEALTH',
+                    event_dmg_type=damage_type, event_real_damage=base,
+                    event_health_reduce=reduction, event_real_health_reduce=real_reduce)
             self.damage_health[victim.guid] = victim.health
-            args = (damage_type, reduction, False, hit_flash, False, True)
+            args = (damage_type, reduction, is_crit, hit_flash, touch_shield, show_text)
             if victim.health == 0:
                 self.events.append(('NotifyDamage', notify_frame(unit_ref(attacker.guid),
                     unit_ref(victim.guid), 0, *args, 253)))
             else:
                 self.damage_batch.append((attacker.guid, victim.guid, 0, *args))
+        elif touch_shield and self.kits is not None and getattr(victim, 'human', False):
+            from .kit_core import E
+            self.kits._emit('NotifyCombatText', unit_ref(victim.guid), E['ECombatText']['ABSORB'],
+                            recipient=victim.guid)
+        if source_spell is None:
+            self._record_damage(context, victim, reduction, real_reduce)
+        if self.kits is not None:
+            # Source observers see resolved damage before HP floors, including lethal hits.
+            details = {}
+            if source_spell is not None:
+                details = dict(event_spell=source_spell, event_damage_without_shield=damage_without_shield,
+                               event_health_reduce=reduction, event_is_debuff=is_debuff,
+                               weather_dot=is_dot, extra_info=extra_info)
+            self.kits.take_damage(
+                victim.guid, addition=damage_sub_type == 5, event_caster=attacker,
+                event_target=victim, event_real_damage=base,
+                event_dmg_type=damage_type,
+                event_sub_type=damage_sub_type if source_spell is not None else damage_sub_type or 0,
+                event_is_crit=is_crit,
+                event_origin_damage=base if origin is None else origin, **details)
+        if source_spell is not None and attacker is not victim:
+            self._record_damage(context, victim, reduction, real_reduce)
+        if self.waves is not None and real_reduce > 0:
+            self.soldier_ai.on_damage(attacker, victim, self.tick)
+        if victim.health <= 0:
+            self.death_queue.append((attacker, victim, context))
+        result = dict(applied=reduction > 0, health_before=before, health=victim.health,
+                      requested=base, reduction=reduction, real_reduce=real_reduce,
+                      spell_id=context.spell_id, tick=self.tick)
+        if context.cast_guid is not None:
+            result.update(cast_guid=context.cast_guid, hit_event=context.hit_event,
+                          origin=context.origin, damage_type=damage_type)
+        return result
+
+    def _record_damage(self, context, victim, reduction, real_reduce):
+        attacker = context.caster
         attacker.damage_made += real_reduce
         attacker.last_make_damage_tick = self.tick
         attacker.enter_combat_status = True
@@ -589,17 +814,6 @@ class CombatDamage:
             victim.exclusive_owner = attacker.guid
             if getattr(victim, 'tower_target', False) and real_reduce > 0:
                 victim.be_attacked[attacker.guid] = self.tick
-        if self.waves is not None and real_reduce > 0:
-            self.soldier_ai.on_damage(attacker, victim, self.tick)
-        if victim.health <= 0:
-            self.death_queue.append((attacker, victim, context))
-        result = dict(applied=reduction > 0, health_before=before, health=victim.health,
-                      requested=base, reduction=reduction, real_reduce=real_reduce,
-                      spell_id=context.spell_id, tick=self.tick)
-        if context.cast_guid is not None:
-            result.update(cast_guid=context.cast_guid, hit_event=context.hit_event,
-                          origin=context.origin, damage_type=damage_type)
-        return result
 
     def schedule_damage(self, event_id, due, context, victim, base, **options):
         with self.lock:
@@ -785,7 +999,7 @@ class CombatDamage:
             self.submitted.add(event_id)
             return True
 
-    def apply_tower_damage(self, spell, victim, amount):
+    def apply_tower_damage(self, spell, victim, amount, *, shield_addition=0):
         """Phase 7I-1: one authoritative tower attack on a hero.
 
         This is an *entry point*, not a second pipeline. The tower module computes the
@@ -798,6 +1012,9 @@ class CombatDamage:
         """
         with self.lock:
             self._open()
+            if (type(shield_addition) is not int or shield_addition < 0
+                    or shield_addition > amount):
+                raise UnsupportedCombat('invalid tower addition damage')
             if self.wave_units.get(victim.guid) is victim:
                 if type(amount) is not int or not 0 < amount <= 2147483647:
                     raise UnsupportedCombat('positive integral tower damage required')
@@ -826,6 +1043,11 @@ class CombatDamage:
                     or not math.isfinite(victim.immune_health_pct)
                     or not 0 <= victim.immune_health_pct <= 1):
                 raise UnsupportedCombat('invalid immune_health_pct')
+            unshielded = amount - shield_addition
+            if self.kits is not None:
+                from .kit_damage import KitDamage
+                amount = KitDamage(self.kits).attack_shields(
+                    self._tower_context(spell).caster, victim, unshielded, addition=shield_addition)
             if amount >= victim.health:
                 # Decide the unsupported branches before any health mutation.
                 credited = self._tower_kill_credit(victim)
@@ -834,7 +1056,17 @@ class CombatDamage:
                 else:
                     self._hero_death_state(credited, victim)
             context = self._tower_context(spell)
-            return self._apply_health(context, victim, amount, 1, True, True)
+            if self.kits is not None:
+                amount = KitDamage(self.kits).attack_shields(
+                    context.caster, victim, unshielded, commit=True, addition=shield_addition)
+                if amount >= victim.health:
+                    credited = self._tower_kill_credit(victim)
+                    if credited is None:
+                        self._tower_death_state(victim)
+                    else:
+                        self._hero_death_state(credited, victim)
+            return self._apply_health(context, victim, amount, 1, True, True,
+                                      touch_shield=amount != unshielded + shield_addition)
 
     def _tower_context(self, spell):
         """The source spell context of the tower's own attack (not a hero attack)."""
@@ -906,6 +1138,8 @@ class CombatDamage:
         """
         was_chasing = victim.guid in self.attacks.chase
         self.attacks.cancel(victim.guid)
+        if self.kits is not None:
+            self.kits.died(victim.guid)
         lane = self.runtime.lanes.get(victim.guid) if self.runtime else None
         if lane is not None:
             if lane.movement.direction is not None or was_chasing:
@@ -990,17 +1224,62 @@ class CombatDamage:
                 raise UnsupportedCombat('unsupported hero reward recipient')
 
     def _hero_reward_recipients(self, attacker, victim):
+        """``ExtractAssistsInfo``: damage history, then the source enhance maps.
+
+        Source order (``statistic_system.py:140-208``): every damage maker inside the
+        assist window, then the attacker itself, then the three recency maps folded into
+        an ``enhance_dict`` and appended newest-first. The port keeps its existing
+        recipient expansion (proximity) for the reward split, which source does not have
+        here; that is the accepted 7H-2 behaviour and is unchanged.
+
+        ``victim.assist_start_tick_time`` is always ``None`` in 7K-1A because only the
+        unported ``wangrenheiya_passive`` sets it, so the window is
+        ``tick - MAKE_DAMAGE_EFFECT_DURATION`` as the source default. Source applies the
+        same start to the damage history and the enhance maps (``:146-150``).
+        """
+        start = self.tick - MAKE_DAMAGE_EFFECT_DURATION
+        override = getattr(victim, 'assist_start_tick_time', None)
+        if override is not None:
+            start = override
         recent = sorted(victim.be_attacked.items(), key=lambda row: row[1], reverse=True)
         assists = [self.heroes[guid] for guid, tick in recent
                    if guid in self.heroes and guid != attacker.guid
                    and self.heroes[guid].faction != victim.faction
-                   and tick + MAKE_DAMAGE_EFFECT_DURATION >= self.tick]
+                   and tick >= start]
+        assists.extend(self._assist_enhance(attacker, victim, start, assists))
         recipients = list(assists)
         recipients.extend(hero for hero in self.heroes.values()
             if hero is not attacker and hero.faction == attacker.faction
             and hero not in recipients
             and math.hypot(hero.x - victim.x, hero.z - victim.z) <= hero_lifecycle.ASSIST_DISTANCE)
         return assists, recipients
+
+    def _assist_enhance(self, attacker, victim, start, existing):
+        """``enhance_dict``: the three recency maps, appended newest-tick-first.
+
+        Source filters each map by ``assist_start_tick_time``, keeps the newest tick per
+        GUID, sorts descending by that tick, and appends units not already present. Only
+        registered heroes can become assists, and the source's later pass removes
+        same-faction and self entries, which the faction filter here reproduces.
+        """
+        enhance = {}
+        for source in (attacker.take_recent_friend_buff, attacker.be_supported_dict,
+                       victim.take_recent_enemy_buff):
+            for guid, tick in source.items():
+                if tick < start:
+                    continue
+                if enhance.get(guid, tick) <= tick:
+                    enhance[guid] = tick
+        known = {hero.guid for hero in existing}
+        known.add(attacker.guid)
+        found = []
+        for guid, _ in sorted(enhance.items(), key=lambda row: (-row[1], row[0])):
+            hero = self.heroes.get(guid)
+            if hero is None or hero.guid in known or hero.faction == victim.faction:
+                continue
+            found.append(hero)
+            known.add(guid)
+        return found
 
     def _kill_hero_event(self, attacker, victim, assists=()):
         """``RecordKillHeroCount`` event list for the bounded branch."""
@@ -1074,6 +1353,8 @@ class CombatDamage:
         rewards[str(attacker.guid)] = dict(gold=gold, exp=exp)
         was_chasing = victim.guid in self.attacks.chase
         self.attacks.cancel(victim.guid)
+        if self.kits is not None:
+            self.kits.died(victim.guid)
         lane = self.runtime.lanes.get(victim.guid) if self.runtime else None
         if lane is not None:
             if lane.movement.direction is not None or was_chasing:
@@ -1272,9 +1553,12 @@ class CombatDamage:
             if self.waves is not None:
                 self.soldier_combat.advance_animations(now, delta_ms)
                 self.waves.push_due(now)
+            if self.kits is not None:
+                self.kits.advance(now)
             self.attacks.advance(delta_ms)
             self._flush_damage()
             self.attacks.flush_fx()
+            self.flush_hit_fx()
             self._drain_deaths()
             if self.waves is not None:
                 self.soldier_combat.damage_contexts.clear()
@@ -1367,6 +1651,23 @@ class CombatDamage:
             self._compact_events()
             return end, rows
 
+    def flush_hit_fx(self):
+        """``sfx_system.UpdateFrame_NotifyCreateHitFx``: one opcode-58 frame per flush.
+
+        Source publishes the per-target dict first, then the coexistence list, and clears
+        only what it sent. Each row is ``(caster_guid, target_guid, spell_id, index)``.
+        Source returns before the list when the dict is empty (``sfx_system.py:52``), so
+        coexistence-only rows stay buffered until a frame that also has a dict row.
+        """
+        if not self.hit_fx_by_target:
+            return
+        self.events.append(('NotifyCombineCreateFxTypeHit',
+                            notify_frame(list(self.hit_fx_by_target.values()), 58)))
+        self.hit_fx_by_target.clear()
+        if self.hit_fx:
+            self.events.append(('NotifyCombineCreateFxTypeHit', notify_frame(self.hit_fx, 58)))
+            self.hit_fx = []
+
     def gold_rows(self):
         with self.lock:
             return [[h.guid, int(h.gold * 100), int(h.total_gold * 100),
@@ -1375,8 +1676,30 @@ class CombatDamage:
 
     def snapshot(self):
         with self.lock:
-            return dict(target=asdict(self.target) if self.target else None,
-                heroes=[asdict(h) | dict(pos_snapshot=list(h.pos_snapshot)) for h in self.heroes.values()],
+            heroes = []
+            for hero in self.heroes.values():
+                info = asdict(hero) | dict(pos_snapshot=list(hero.pos_snapshot))
+                # ``take_damage_recent`` is a deque; the evidence writers serialize this
+                # snapshot with ``json.dumps``, so publish it as a list like ``pos_snapshot``.
+                info['take_damage_recent'] = list(hero.take_damage_recent)
+                # ``KitAttrMod.mutex`` is keyed by the ``(mutex, field)`` pair, which is a
+                # tuple and therefore not JSON-serializable. The evidence writers serialize
+                # this snapshot with ``json.dumps``, so publish the pair as an ordered list.
+                attributes = info.get('attributes')
+                mods = attributes.get('mods') if isinstance(attributes, dict) else None
+                for mod in mods.values() if isinstance(mods, dict) else ():
+                    mutex = mod.get('mutex') if isinstance(mod, dict) else None
+                    if mutex:
+                        mod['mutex'] = [dict(key=list(key), values=list(values))
+                                        for key, values in sorted(mutex.items())]
+                if hero.spell_detail:
+                    info['spell_detail'] = {sid: [*row[:3], sorted(row[3])]
+                                            for sid, row in hero.spell_detail.items()}
+                if isinstance(hero.active_combat_effects, (set, frozenset)):
+                    info['active_combat_effects'] = sorted(hero.active_combat_effects)
+                heroes.append(info)
+            result = dict(target=asdict(self.target) if self.target else None,
+                heroes=heroes,
                 mapper_units=deepcopy(self.mapper_units), unit_guids=list(self.units),
                 results=deepcopy(self.results), deaths=deepcopy(self.deaths),
                 event_count=len(self.events), pending_delete=list(self.pending_delete),
@@ -1388,10 +1711,15 @@ class CombatDamage:
                 faction_die_info=dict(self.faction_die_info),
                 attacks=self.attacks.snapshot(),
                 closed=self.closed, persisted=False)
+            if self.kits is not None:
+                result['kit_random'] = self.kits.random.snapshot()
+            return result
 
     def close(self):
         with self.lock:
             self.closed = True
+            if self.kits is not None:
+                self.kits.close()
             self.equipment.close()
             if self.waves is not None:
                 self.soldier_ai.close()

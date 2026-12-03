@@ -1,0 +1,12 @@
+{
+  "classification": "CONFIRMED development regression, corrected in implementation",
+  "tests_run": 326,
+  "failures": 0,
+  "errors": 1,
+  "skips": 0,
+  "test": "test_buff_amount_timers.BuffAmountTimers.test_remain_and_none_keep_original_deadline_on_additions mode=2",
+  "error": "UnsupportedCombat: animation clock moved backwards",
+  "cause": "New empty animation service incorrectly imposed its active clock invariant on unrelated buff-only fixture time",
+  "correction": "Reject backwards animation updates only with a playing control; resynchronize idle service when playback begins",
+  "historical_test_modified": false
+}

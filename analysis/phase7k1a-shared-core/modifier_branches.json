@@ -1,0 +1,29 @@
+{
+  "evidence": "CONFIRMED bytecode control flow only; no recovered code execution",
+  "functions": {
+    "UpdateAttr": {
+      "incoming_jumps": [
+        155,
+        234,
+        262,
+        329,
+        357,
+        386,
+        423,
+        461,
+        570
+      ],
+      "return_true_offset": 593
+    },
+    "_UpdateMutexAttr": {
+      "incoming_jumps": [
+        322,
+        456,
+        717,
+        753
+      ],
+      "return_true_offset": 858
+    }
+  },
+  "image_sha256": "3fef64a0999ad8afb80e57bc763fd759c501e61fa79c35eb953db62278ddf6d1"
+}

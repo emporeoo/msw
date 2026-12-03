@@ -1,0 +1,33 @@
+{
+  "classification": "CONFIRMED recovered client source references; dedicated-server parity UNKNOWN",
+  "sources": {
+    "gcore/systems/buff_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/3bf1b4b8.py",
+        "tier": "base",
+        "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f"
+      },
+      "functions": {
+        "DelBuffFromUnit": {
+          "line": 476,
+          "sha256": "3e76ac72dc3937ae6e92d1fa38508411d77c39029dfb3a80a49767450a19184f"
+        }
+      }
+    },
+    "gcore/entities/buff.py": {
+      "source": {
+        "path": "recovered-client/original/py/22e8e966.py",
+        "tier": "base",
+        "sha256": "7e2c8d5afc8e90093d4fc714f2f8f56390b1494da822aa7ed39ab1348c2bde79"
+      },
+      "functions": {
+        "Buff.Release_Buff": {
+          "line": 104,
+          "sha256": "c5ac151c85ca1f89d3c7ae42d9daaf3d46a97ef9fac985a3eeb6acedfc8f9f35"
+        }
+      }
+    }
+  },
+  "scenarios": "BUFF_DELETE_CONTRACT_SOL1.md",
+  "unsupported": "Pre-delete and other unported lifecycle handlers remain open"
+}

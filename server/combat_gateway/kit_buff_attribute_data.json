@@ -1,0 +1,113 @@
+{
+ "buffs": {
+  "10846104": {
+   "_base_id": 1074003,
+   "_id": 10846104,
+   "attr": [
+    {
+     "id": 1009,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 4"
+       },
+       "source": 110
+      }
+     ],
+     "value": 40.0
+    },
+    {
+     "id": 1010,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 4"
+       },
+       "source": 110
+      }
+     ],
+     "value": 40.0
+    }
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx"
+   ],
+   "icon": [
+    60777
+   ],
+   "max_amount": 1,
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "unit_info"
+   ],
+   "sfx_id": [
+    3108432
+   ]
+  },
+  "4001808": {
+   "_id": 4001808,
+   "attr": [
+    {
+     "id": 1001,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 3"
+       },
+       "source": 110
+      }
+     ],
+     "value": 30.0
+    },
+    {
+     "id": 1020,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 3"
+       },
+       "source": 110
+      }
+     ],
+     "value": 40.0
+    }
+   ],
+   "bind_type": [
+    1
+   ],
+   "buff_code_name_list": [
+    "attr",
+    "sfx",
+    "shield"
+   ],
+   "force_reserve_on_died": true,
+   "icon": [
+    69071
+   ],
+   "notify_client": true,
+   "permission": true,
+   "sfx_attach": [
+    "chest"
+   ],
+   "sfx_id": [
+    80383
+   ],
+   "shield": {
+    "base": {
+     "lambda": "lambda level: 120"
+    },
+    "self_bonus": [
+     {
+      "power": {
+       "lambda": "lambda level: 35"
+      },
+      "source": 110
+     }
+    ],
+    "type": 1
+   }
+  }
+ }
+}

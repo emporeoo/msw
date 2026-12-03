@@ -30,8 +30,14 @@ class Actor:
                     is_pc_engine=self.is_pc_engine, hero_id=self.hero_id, position=self.position)
 
 
-def create_actors(session, hall):
+def create_actors(session, hall, *, roster_shells=False):
     session.selection.check_owner(session, hall)
+    if type(roster_shells) is not bool or roster_shells and getattr(hall, 'shared_match', None) is not None:
+        raise ValueError('source roster actors require an isolated match')
+    source_heroes = None
+    if roster_shells:
+        from .roster_birth import ROSTER
+        source_heroes = ROSTER
     startup = session.startup
     if (session.state != 'PLAYING' or session.bootstrap.game_info[b'stat'] != 4
             or startup is None or not startup.tick_sync_sent or startup.actors):
@@ -51,7 +57,8 @@ def create_actors(session, hall):
                 or kind != (1 if member_guid.decode() in humans else 2)
                 or member.get(6) != 2 or type(member.get(7)) is not int
                 or member[7] not in CATALOGUE['select_hero_pool']
-                or str(member[7]) not in NAMES
+                or str(member[7]) not in NAMES and not (roster_shells and member.get(1))
+                or source_heroes is not None and str(member[7]) not in source_heroes
                 or type(member.get(1)) is not bytes or type(member.get(30, False)) is not bool):
             raise ValueError('invalid actor member association')
         if kind == 1:

@@ -1,0 +1,97 @@
+{
+  "status": "PARTIAL live proof; visual effect cleanup failed",
+  "traffic_origin": "live-client",
+  "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "learning": [
+    {
+      "method": "NotifyUpgradeSpell",
+      "opcode": 124,
+      "unit_guid": 11,
+      "slot": "spl2",
+      "applied": true,
+      "persisted": false
+    }
+  ],
+  "recall_commands": [
+    {
+      "method": "NotifySetInputAction",
+      "opcode": 489,
+      "unit_guid": 11,
+      "actor_guid": 1,
+      "action": 3,
+      "spell_id": 10000,
+      "slot": "common10000",
+      "applied": true,
+      "ignored_reason": null,
+      "persisted": false
+    }
+  ],
+  "receiver_counts": {
+    "92": {
+      "entered": 1,
+      "completed": 1
+    },
+    "85": {
+      "entered": 1,
+      "completed": 1
+    },
+    "183": {
+      "entered": 1,
+      "completed": 1
+    },
+    "90": {
+      "entered": 2,
+      "completed": 2
+    },
+    "661": {
+      "entered": 27,
+      "completed": 27
+    },
+    "662": {
+      "entered": 1,
+      "completed": 1
+    },
+    "466": {
+      "entered": 2,
+      "completed": 2
+    },
+    "2": {
+      "entered": 1,
+      "completed": 1
+    },
+    "84": {
+      "entered": 1,
+      "completed": 1
+    },
+    "320": {
+      "entered": 2,
+      "completed": 2
+    },
+    "57": {
+      "entered": 1,
+      "completed": 1
+    }
+  },
+  "traceback_count": 0,
+  "guest_proof_verified": true,
+  "visual": {
+    "learned_blink_icon": true,
+    "channel_bar_and_label": true,
+    "teleported_to_well": true,
+    "channel_bar_removed": true,
+    "overhead_channeling_label_removed": false
+  },
+  "limitations": [
+    "Client timer/position trace observer did not attach after combat module reload; only receiver entry/completion observer worked.",
+    "Run3 exercised pre-correction entry production snapshot from tests-sol-continuation-entry-v2.json.",
+    "No notification88 consumer was exercised. spl2 cast not attempted."
+  ],
+  "restoration": "live/device_integrity-k1a-live-run3.json",
+  "private_hashes": {
+    "game-runtime.txt": "4223ad92f57d1d52ff87b09d736cd87ac775e229a48409786fa8f0da2375ab2b",
+    "events.jsonl": "23a93001d64653f5f17301603684c7da517b6180282f7c3858988277cffd003f",
+    "game-now.png": "f905325cf0412782d85ab83a072fef2d74126b0aea66a09b31881a9af4bb9f78",
+    "recall-channel.png": "27846b8086ac79719f2dc667e99d4ba2f159e17ebd6a6a52dc2bb48da86e63ae",
+    "recall-complete.png": "1d0899945cff9d41f1404ee22107e0495e83f2d54682adb00570d121944d685e"
+  }
+}

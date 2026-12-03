@@ -1,0 +1,38 @@
+{
+  "classification": "GX CANDIDATE: registered root-parent metadata only; independent review required",
+  "native_sha256": "63a1f6e417cae3abb6ccf68f6d9489ce8f8a3f6d577d53b49253e7bd94914e9f",
+  "exports": {
+    "sight-export-spatial-create.json": "680a6ffbf753d97947ffe51d04ccfda9df67b6d90f77ff4a3f84a535b27ab34a",
+    "sight-export-spatial-config.json": "f26923e6150f5351b75149b2315eeece036afdc9fad1d3f3261156620f7019c2",
+    "sight-export-spatial-init.json": "c4c613d4d299f00d6daa0c25770c65b858dbf68ea03c0e7df5874acf3b40a0a5",
+    "sight-export-parent-root-entry-sol1-v1.json": "e0c2fe867fcbc6853cb68da7fb49b2ce378b852cbf0b44382f0079c5e67ca6e9",
+    "sight-export-parent-root-register-sol1-v1.json": "8fa11645d6ce63bd97c432e6751793c523bee53b68d966fb60b8dd9bf228a1d3",
+    "sight-export-parent-root-base-sol1-v1.json": "267fd43e89368149a2adfa264560371498cbefa42579deb99b11b122b108f48e",
+    "sight-export-parent-root-owner-sol1-v1.json": "d82e6f339b74e22923ec9bebb608a1a52c9d48b5a0ae5eb1ceb5a211c1d9ced2",
+    "sight-export-parent-root-create-sol1-v1.json": "9edf58d39749d52d7c42bc725677f2b857a968053e54dacaf6ab991e1d5d54d1",
+    "sight-export-parent-root-descriptor-sol1-v1.json": "29c53229021c44a3b5bc198cac4b3711793551a45d9c33ed0978d11374b622b7"
+  },
+  "frozen_oracle": "parent_tile_frozen_sol2.json",
+  "oracle_cases": 8,
+  "scope": "Successful AddUnit with tile_id0, registered unit identity, existing root descriptor; no tile mutation",
+  "chain": [
+    "AddUnit wrapper0xa0f854 -> mapper slot0x10 ->0xa25bf8",
+    "Registry value+0x28 stores unit constructed by0xa65b44",
+    "0xa65b44 ->0xa6f6a0 ->0xa6f2e4 selects mapper root+0x50 for tile_id0",
+    "Root constructor0xa52bb4 initializes root descriptor ID+0xa8 to0",
+    "GetParentTileId0xa3046c reads registered unit+0x18 -> descriptor+0xa8"
+  ],
+  "missing_root_ambiguity": "Missing and registered-root getters both return0; membership must be checked separately",
+  "excluded": [
+    "arbitrary parenting",
+    "flying",
+    "different space",
+    "movement",
+    "teleport",
+    "positions or collision parity"
+  ],
+  "consumer_approved": false,
+  "production_changed": false,
+  "new_device_run": false,
+  "verifier_sha256": "b55908cba23952459f2ad49a79c97edb09aff3531fd7a8daed77454de2f23ea1"
+}

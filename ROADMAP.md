@@ -5,12 +5,15 @@ history, acceptance criteria and evidence for every phase are in `analysis/<phas
 (`REPORT.md`, `REVIEW_PACKAGE.md`); agent rules are in [CLAUDE.md](CLAUDE.md). Earlier,
 longer versions of this file are in git history (up to commit `e416173`).
 
-## Current
+Development ended during Assignment 1. The remaining milestones below describe the original plan and may guide a fork.
+
+## Status at project close
 
 | Milestone | Status |
 |---|---|
-| Phase 7 master scope v2 | **ACCEPTED by the owner and published (2026-10-21); owner-committed at `d13025f`.** Target: PvE Clash Easy with exactly five humans against five skill-using Easy bots; all 91 kits and 100 items; five genuine original clients; 27 milestones in the accepted plan. Current: owner decisions on reviewed 7K-0 (7J-3 may run beside it). [Scope v2](analysis/phase7-master-scope/SCOPING_v2.md), [acceptance](analysis/phase7-master-scope-revision-v1/OWNER_ACCEPTANCE.md) |
-| 7K-0 kit contract and oracle spike | **Opus-reviewed: READY FOR OWNER CONTRACT DECISIONS; research only, uncommitted.** Source pipeline, 13 checklists, input receipts, 149 repeated ARM64 native cases. Review corrected the claims: 38 GX / 50 GB / 61 GM-candidate projections on a narrow measured domain (±x headings, orientation-0 shapes); crowding fixture defect; non-penetrate force move (1001 spl2) and C-SHAPE rotation/ties/`IS_SIGHT` unmeasured. Seven GM groups open; no bound approved. Tier T NO-GO. 997/996/N1; restorations and retained DB pass. 7K-1A blocked pending owner decisions O1-O13 (targeted continuation recommended). [Final review](analysis/phase7k0-kit-contract/FINAL_REVIEW.md), [report](analysis/phase7k0-kit-contract/REPORT.md), [contract](analysis/phase7k0-kit-contract/CONTRACT.md) |
+| Phase 7 master scope v2 | **ACCEPTED by the owner and published (2026-10-21); owner-committed at `d13025f`.** Target: PvE Clash Easy with exactly five humans against five skill-using Easy bots; all 91 kits and 100 items; five genuine original clients; 27 milestones in the accepted plan. Current: autonomous Assignment 1 (7K-0B, 7J-3, 7K-1A/1B, 7K-2), one modifying implementer; geometry approvals remain mandatory. [Scope v2](analysis/phase7-master-scope/SCOPING_v2.md), [acceptance](analysis/phase7-master-scope-revision-v1/OWNER_ACCEPTANCE.md) |
+| Assignment 1: Gameplay Foundations | **Discontinued in progress.** Tower scaling, the shared kit core, partial roster integration, and native research are preserved. 7K-1A and 7K-1B remain incomplete. The C-TRIGGER oracle is prepared and awaits capture. [Technical handoff](HANDOFF.md), [assignment report](analysis/phase7-autonomous-foundations/REPORT.md), [acceptance checklist](analysis/phase7k1a-shared-core/ACCEPTANCE_CHECKLIST.md) |
+| 7K-0 kit contract and oracle spike | **Owner-committed at `4109ce4`; corrected Opus review READY FOR OWNER CONTRACT DECISIONS.** Research only. 149 repeated ARM64 native cases, 38 GX / 50 GB / 61 GM-candidate projections on a narrow domain; 997/996/N1. No GB/GM criteria approved. C-SHAPE rotation/ties/sight and 1001 spl2 non-penetrate movement investigated in Assignment 1 checkpoint A. [Final review](analysis/phase7k0-kit-contract/FINAL_REVIEW.md), [report](analysis/phase7k0-kit-contract/REPORT.md), [contract](analysis/phase7k0-kit-contract/CONTRACT.md) |
 | 7J-2 continuous minion waves | **Independently reviewed (FIXED); owner-committed at `94ae3ce`.** Explicit opt-in source schedule, scaling/rewards, siege/super minions, passives and bounded retention. Review fixed late-binding paired-lane journal loss under continuous compaction and tightened live-evaluator caster matching (verdicts unchanged). 983/982/N1; first-wave v4 and continuous v2 goldens byte-identical to predecessors; original-client LW1-LW8 (attempt 3) valid for final code; 30-minute benchmark within budget (base HP staging disclosed). Restorations/DB pass. [Final review](analysis/phase7j2-continuous-waves/FINAL_REVIEW.md), [report](analysis/phase7j2-continuous-waves/REPORT.md) |
 | 7J-1 source first wave | **Independently reviewed, owner committed at `2133472`.** All 24 soldiers, both mid lanes; default-off first-wave cap. Review fixed death-path 128s/lost retick and three AI node deviations (golden v2). 926/925/N1; historical protections preserved. Original-client L1-L6 (attempt 7) and L2-L6 on final production (attempt 8); restorations/DB pass. Ten ARM64 oracle cases; explicit movement/sight/trigger/bullet residuals. [Final review](analysis/phase7j1-first-wave/FINAL_REVIEW.md), [report](analysis/phase7j1-first-wave/REPORT.md) |
 | 7J-0 scripted native movement fixture | **Independently reviewed: ACCEPTED (no fixes needed); committed by owner at `7810efd`.** [Final review](analysis/phase7j0-native-movement/FINAL_REVIEW.md). Owner addendum v2: all 11 trajectories/34 own WALK/STOP records exact; source-supported explicit entitlement and scoped opcode 6. Original client: three segments, 32 intermediate positions over 3.401 s, run/idle, stop within 0.6603 units, zero receiver exceptions. 826/825/N1; all five device restorations and retained DB hashes pass. Full sight/AOI and C8 observer parity remain deferred; the subsequent first wave is scoped separately in 7J-1. [Completion report](analysis/phase7j0-native-movement/COMPLETION_REPORT_2026-10-20.md), [review package](analysis/phase7j0-native-movement/COMPLETION_REVIEW_PACKAGE.md) |
@@ -111,17 +114,19 @@ bounded 7F-1 direct-damage milestone above. Its successor 7F-2 is complete withi
 Before any authentic collision-changing runtime object (hero-skill summon door 68, OBB): align D1/D2/D3,
 add OBB native differentials, bind a fresh registry per match.
 
-## Remaining Phase 7 plan (master scope v2, accepted)
+## Unfinished Phase 7 plan (master scope v2, accepted)
 
 Authoritative detail, gates and dependencies are in
-[SCOPING_v2.md](analysis/phase7-master-scope/SCOPING_v2.md) §3 and §11
+[SCOPING_v2.md](analysis/phase7-master-scope/SCOPING_v2.md) Â§3 and Â§11
 ([dependency_map_v2.json](analysis/phase7-master-scope/dependency_map_v2.json)). Sol scopes and
-executes each milestone from it (§18); each is independently reviewed and owner-committed first.
+executes from it (Â§18). For Assignment 1 only, the owner-authorized
+[workflow addendum](analysis/phase7-autonomous-foundations/WORKFLOW_ADDENDUM.md) consolidates
+five checkpoints into one final review package; native approval gates remain unchanged.
 
 | Order | Milestones |
 |---|---|
-| 1 | **7K-0** kit contract and oracle spike (no production) — **next**; 7J-3 map-unit level timer may run beside it |
-| 2 | 7K-1A cast/damage/attribute/buff core; 7K-1B projectile/displacement/trigger/sight core (1001 kit, recall, summoner spells) |
+| 1 | **7K-0 committed**; Assignment 1 begins with 7K-0B continuation, then 7J-3 sequentially |
+| 2 | 7K-1A cast/damage/attribute/buff core (**INCOMPLETE AT CLOSE**, default-off `--kits`: learning, recall, cooldowns/charges, casting, attributes, buffs incl. stacking, damage immunity/crit/vamp/shield/inherent shield, cure, RNG, `forbid_icon`); 7K-1B projectile/displacement/trigger/sight core (1001 kit, recall, summoner spells) |
 | 3 | 7K-2 roster shell (91 heroes); 7N-1 five-human combat container |
 | 4 | EQ-2A stat items; 7K-3, 7K-4 PvE-pool batches; EQ-2B effect items |
 | 5 | 7M-1 Easy AI with skills; 7K-5A/5B PvE-pool gated heroes; 7L jungle; 7M-2; EQ-2C; 7N-2 party/queue/matchmaking |
@@ -187,7 +192,7 @@ that the joystick could not break a chase (R1, repaired) and three smaller issue
 repaired). Live proof remains on pre-repair bytes whose exercised path is unaffected.
 See the [7H-2 report](analysis/phase7h2-organic-hero-combat/REPORT.md).
 
-**7I-1 is independently reviewed** (master scope §12): SOUND WITH REQUIRED FIXES, with the
+**7I-1 is independently reviewed** (master scope Â§12): SOUND WITH REQUIRED FIXES, with the
 fixes applied, owner-accepted and committed at `3b47b2a`. Towers start their real `tower_atk` spell and
 the 7E-1 hook. They follow the source frame order, target priority, hate, warm-up and
 cooldown. They fire EBulletData smart-guided bullets with the source damage, the 2 %
@@ -210,7 +215,7 @@ and integration hardening. **7I-2 is implemented, independently reviewed and cor
 (owner-authorized F1/F2), with the bounded historical-contract exceptions and staged live
 proofs described in its report, and committed at `b5602c1`. The owner separately
 authorized the bounded EQ-1 equipment core. EQ-1 does not amend the frozen master
-acceptance gate. EQ-1 is independently reviewed and committed at `e4279e4`. The owner subsequently authorized bounded 7J-0 completion, independently reviewed ACCEPTED under addendum v2 and committed at `7810efd`. The owner then authorized full 24-soldier 7J-1 end to end; it is implemented, independently reviewed (FIXED) and ready for owner final acceptance. 7J-2 was subsequently implemented, reviewed and owner-committed at `94ae3ce`, and master scope v2 was accepted. No EQ-2 or 7K work has begun.
+acceptance gate. EQ-1 is independently reviewed and committed at `e4279e4`. The owner subsequently authorized bounded 7J-0 completion, independently reviewed ACCEPTED under addendum v2 and committed at `7810efd`. The owner then authorized full 24-soldier 7J-1 end to end; it is implemented, independently reviewed (FIXED) and ready for owner final acceptance. 7J-2 was subsequently implemented, reviewed and owner-committed at `94ae3ce`, and master scope v2 was accepted. 7K-0 research is committed; Assignment 1 is active. No EQ-2 work has begun.
 Phase 8 settlement, progression, history and live-service systems remain separate.
 
 The original dedicated server is unavailable, so server behaviour remains reconstructed from the
@@ -221,3 +226,64 @@ client and its native library, and is labelled as such.
 - [HANDOFF.md](HANDOFF.md): current technical state and gates.
 - `analysis/<phase>/`: phase reports and review packages.
 - [CLAUDE.md](CLAUDE.md): agent operating rules.
+
+## Control duration and producer continuation (implementer2)
+
+CONFIRMED source: hostile control-duration scaling, explicit ignore, friendly initial exemption,
+attribute retiming and original maximum restoration are implemented on neutral clocks.
+13 duration cases and four organic attack/ownership cases pass. Four reproduced lifecycle
+boundary defects are fixed and pass; failed SpellCheck now retains its source allocated GUID.
+The original unaccepted dispatcher assertion is preserved with a hash-guarded successor.
+Current full `implementer2-duration-v1` is RUNNING: selected592 C/35 E and41 production hashes.
+The preceding full `implementer2-lifecycle-v1` passed1660/1659/N1, but predates these changes.
+No native/device evidence tier was rerun. All authored changes remain pending independent review.
+PostgreSQL remains running for regression work; retained data is not reset.
+Continue immediately into source pre/during-damage events after this verification.
+
+## Verified duration checkpoint and late-damage continuation
+
+Full implementer2-duration-v1 PASSED1681 run/1680 successful/N1 only,592 C/35 E,
+41 production hashes. Zero other failures/errors/skips/unexpected successes.
+Retained rows match; secret audit passes965 scanned files, no secret hits,866
+incoming analysis Python files unchanged except declared runner selection.
+PostgreSQL stays running for continuing regression work; no device/native rerun.
+Two extra decoded tower attack/ownership cases pass outside that full selection.
+Three pinned source late-damage stages now pass ten focused cases: post-resistance
+observer, final attacker ratio list and reductions before shields. ADDITION behavior,
+first-target flag, shield spending, payload/order and exception policy are covered.
+The initial probes reproduced unsupported stages. All authored code remains pending
+another reviewer. Current full predates late-damage code. Continue source-ready C.
+
+Current full implementer2-late-damage-v1 RUNNING:608 C/35 E,41 production hashes.
+C/DAMAGE_STAGES_IMPL2.md owns three implemented late stages and decoded100101
+integration,14 source/mechanism cases plus two tower cases. Production/selection
+held fixed. The last completed full remains1681/1680/N1 (duration-v1).
+Next source-ready gap: ON_BEFORE_DEAL_DAMAGE veto before immunity/critical/shields.
+Authored work is pending a different reviewer; no self-approval or milestone closure.
+
+## Pre-defense verification and immediate health-stage continuation
+
+Latest completed full implementer2-late-damage-v1 PASSED1697/1696/N1 only,
+608 C/35 E. Early veto, post-absorption and pre-defense callbacks now add23
+passing source cases; focused current631/631 passes. First focused pass had
+one generated fixture NameError, fixed; stage-skipping assertions now record
+visits outside the source exception boundary. Four guarded unaccepted-test
+successors preserve all incoming files and retain other refusal assertions.
+Full implementer2-predefense-v1 RUNNING with631 C/35 E,41 production hashes.
+Current production/selection held fixed. Health/fatal source callbacks are next:
+nine new unselected probes reproduce seven unsupported-stage errors; two pass.
+No native/device evidence tier rerun. No approval, no source scope reduction.
+
+## Source health/fatal callbacks implemented, pending review
+
+Full implementer2-predefense-v1 PASSED1720 run/1719 successful/N1 sole expected
+failure,631 C/35 E. Audit passed994 scanned files, no secret hits or incoming
+analysis drift; retained database rows match. Health-calculation ratios and fatal
+proxy vetoes now pass11 source cases plus two decoded organic integration cases.
+They suppress post-observers, timestamps, stats, vision and death queue; earlier
+source vampire cure remains intact. Amplified reductions recheck existing fatal
+state safeguards. Raw/opaque proxy flags and numeric missing-context guards remain.
+Focused current644/644 passes. Full implementer2-health-v1 is selected next,
+644 C/35 E,41 production hashes. Next acceptance gap is complete source DOT/debuff/
+notification/vision/options context; no new module/native/live allowlist is enabled.
+Authored code remains pending a different reviewer. No milestone self-approval.

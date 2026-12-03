@@ -1,0 +1,86 @@
+{
+  "classification": "CONFIRMED source/bytecode post-add branches, no native/live proof",
+  "source": {
+    "path": "recovered-client/original/py/3bf1b4b8.py",
+    "tier": "base",
+    "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f"
+  },
+  "functions": {
+    "AddBuffFromProto": "912f918019da104ee378538bd6ce127363376d6bcebc96298008314a44d7566d",
+    "_OnAddedBuff": "aeee90a73c5596e0dc6798ff39a2b9e26fafc3b047c439a8e8c363b9dc21e21a"
+  },
+  "image": "dump/script-decoder/full-recovery/original/part1/outputs/3bf1b4b8/normalized.pyc",
+  "image_sha256": "17d0b76a47152eaca0e12d086a30b77b4c5ba00eceae1abbf1d80ed4d5151323",
+  "assertions": {
+    "1202": [
+      "LOAD_ATTR",
+      "_OnAddedBuff"
+    ],
+    "1218": [
+      "LOAD_FAST",
+      "buff"
+    ],
+    "1221": [
+      "RETURN_VALUE",
+      null
+    ],
+    "1286": [
+      "LOAD_ATTR",
+      "_OnAddedBuff"
+    ],
+    "1302": [
+      "LOAD_FAST",
+      "buff"
+    ],
+    "1305": [
+      "RETURN_VALUE",
+      null
+    ],
+    "1850": [
+      "JUMP_IF_FALSE_OR_POP",
+      1895
+    ],
+    "1871": [
+      "LOAD_ATTR",
+      "ON_ADD_BUFF"
+    ],
+    "1874": [
+      "LOAD_CONST",
+      "event_spell"
+    ],
+    "1880": [
+      "LOAD_CONST",
+      "event_buff_id"
+    ],
+    "1886": [
+      "LOAD_CONST",
+      "event_target"
+    ],
+    "1899": [
+      "LOAD_ATTR",
+      "is_released"
+    ],
+    "1902": [
+      "POP_JUMP_IF_FALSE",
+      1909
+    ],
+    "1908": [
+      "RETURN_VALUE",
+      null
+    ],
+    "2492": [
+      "LOAD_ATTR",
+      "_OnAddedBuff"
+    ],
+    "2508": [
+      "LOAD_FAST",
+      "buff"
+    ],
+    "2511": [
+      "RETURN_VALUE",
+      null
+    ]
+  },
+  "conclusion": "New/replaced instances notify then caster ON_ADD_BUFF, release check, target ON_ADDED_BUFF; refresh/amount branches publish target only and return original buff",
+  "boundary": "Supported non-debuff timed buffs only; pre-add/duration/proxy hooks remain gated"
+}

@@ -1,0 +1,108 @@
+{
+  "classification": "CONFIRMED pinned source dependency inventory; implementation remains open",
+  "source_functions": {
+    "gcore/systems/immune_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/747f619f.py",
+        "tier": "base",
+        "sha256": "8cc4e3763beed26511cb6e1176a55581b90d28d6dea6e03d24054d32cc0f9d65"
+      },
+      "functions": {
+        "AddImmune": "cb9b7eecdee654bdecc067e9df69dbe73f5467c06c9acba2b7ed64ebedda35b8",
+        "DelImmune": "341599acb38b4e63d6abee09cd1280a6ddf9efb6b85dcb749494299d397a36df"
+      }
+    },
+    "gcore/components/immune_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/5c898e40.py",
+        "tier": "base",
+        "sha256": "d7811e99888078613c38b2663fdb55603e0091edb0f9fc8240bb1aa81cf77f7b"
+      },
+      "functions": {
+        "immuneAdd": "6b7c5642ec61e308d0f3831e494c921bbacb0d0ea664a3b9891979bbf9ed1076",
+        "immuneDel": "90ad9fffbee6e4112429787382cd69f715e28c4a428b4c631db8806e99c57998",
+        "_MergeImmuneData": "933ab86557db3bcd25272ad7f9f5fc2e846f2de5fb95a127f207547a44c5ae40",
+        "_RefreshImmuneData": "43da10592fcf8abf2031534a970abf3d7c3583cc08fcd69c43f76f93a72373c3",
+        "immuneLevel1": "93c60c93cb857947b38a870da84965d11fc5c9169a77013a02b9d7786d6cc737",
+        "immuneLevel2": "fb66ca0ffed9ba7de8ccb3dd4ed03320fa95e91177b58d8e8c64020263c6a777",
+        "immuneLevel3": "19cf36233f7ad3182688731a21329725fec16132e07e7eb3ea204ae82d652eac"
+      }
+    },
+    "gcore/systems/buff_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/3bf1b4b8.py",
+        "tier": "base",
+        "sha256": "b9ec3b5005f8783a96bf20079d0636c1698362612ee12ba2be7e9478ae7bb30f"
+      },
+      "functions": {
+        "CheckCanAddBuff": "8e20083f44832356ed18ffe5aadf51bd4d98e6cd0dfeaacc06117a773257bf2f",
+        "ApplyBuffEffects": "2119eae0af66755b918ba380f4aab47af70b229a3743e48f00a3e4cb1cdb9055",
+        "ApplyBuffEffect": "c0bd411379c8da40cdb94b3ed57241609ad0f6b6fe75f2aade3b374a3b50ba6f",
+        "_GetActiveEffectByPriority": "d20d0d2149e13ee3ce453f6dd5a2a9cc1fc8a9e73279457710a66498f7338079",
+        "RefreshActiveEffectByPriority": "f8768480d24bff3014939ae2360cbb490c54f067acb49cc65c8478d9f004d7fe",
+        "DoAddEffectAction": "bd619f479c235054ae720ee4c830ab06f83d48312173a7c043f14c6d35482635",
+        "DoDelEffectAction": "500dab53c60947df98416e208a23ace8d777a608bfd6779c0f62a4a3acf44c0f"
+      }
+    },
+    "gcore/components/buff_comp.py": {
+      "source": {
+        "path": "recovered-client/original/py/8468b8d5.py",
+        "tier": "base",
+        "sha256": "db1364c7701730f41488dbca679d8ddbc400a28a56a4bed50dbde4a32eac0650"
+      },
+      "functions": {
+        "buffHasEffect": "c836dfcaf377860e8c0050587648c887a1ae268c479d7f3c4cb930e6dc6f793f",
+        "buffGetLongestEffectByName": "ac8e94e0915e257f2c06005f823cc19900b72228be336018358b78c4c40a108a"
+      }
+    },
+    "gcore/systems/spell_system.py": {
+      "source": {
+        "path": "dump/script-decoder/p4-folded-constants-v1/original/py/a5e7d797.py",
+        "tier": "base-p4",
+        "sha256": "649e83893dbb9b5490437dcf4d13f41e4cf9dece982b973e11305f0e73f12d48"
+      },
+      "functions": {
+        "StartCastSpell": "a9ab7ec59a8dc42d338a673b9a864a40cf468597da8c92a05ad4bab8a938f777",
+        "SpellEnd": "2f8b6158707f83b87b08d592ea89528a17ab88561ca6b30fa4eabdd573c7c159",
+        "CancelPreCast": "b81b0fe69e0c61bc6890e12790a7e238908cfe3fd9c2d221b682e83f13880bcb",
+        "EndPreCast": "d5a5b360b0d0e6d2992769788dee2b284ef8f9392114914844cf10c0d6a1af7b",
+        "StartMainCast": "da034381e697fe8bb492b442a6319ac4e31646e5539f533823911f0d11b925aa",
+        "_StartSpellCharge": "4888adb24fabda461b17c8da5716312d23131bf70b69c1b7b1c5ce416dd69993"
+      }
+    }
+  },
+  "default_template": {
+    "charm": 1,
+    "fear": 1,
+    "frozen": 1,
+    "glass": 1,
+    "knockdown": 1,
+    "knockup": 1,
+    "no_attack": 1,
+    "no_move": 1,
+    "silence": 1,
+    "sleep": 1,
+    "stone": 1,
+    "stun": 1,
+    "taunt": 1
+  },
+  "template_source": {
+    "path": "recovered-client/original/py/a3598319.py",
+    "tier": "base",
+    "sha256": "f9bf74310b484a38d29a80a24c314e61a8fa7cea16af9df2d816d97549ff0584"
+  },
+  "interruption_condition": "not unit.immuneLevel1(effect.effect_name) and effect.effect_name in gdata.GetBuffEffectsByFlag(both.consts.EBuffEffectClass.CONTROL_EFFECT) or gdata.FindProtoById('StatePriorityProto', effect.effect_name, 'break_spell', False)",
+  "rules": {
+    "level1": "Control-effect spell interruption guard, with explicit break_spell override",
+    "level2": "DoAddEffectAction suppression and ON_IMMUNE_EFFECT publication",
+    "level3": "Dispellable debuff rejection/visibility and transition dispels",
+    "duration": "Associated buff lifetime only; membership removed by source spell lifecycle"
+  },
+  "implementation_started": false,
+  "live_enabled": false,
+  "open_dependencies": [
+    "Cast pre/main/end/parallel ownership",
+    "Actual control-buff/effect consumers",
+    "Native speed/force-move consumers when selected by the template"
+  ]
+}

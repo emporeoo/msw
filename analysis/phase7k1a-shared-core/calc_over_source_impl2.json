@@ -1,0 +1,17 @@
+{
+  "classification": "CONFIRMED source post-absorption stage; no native/live claim",
+  "source": {
+    "path": "recovered-client/original/py/977033b8.py",
+    "tier": "base",
+    "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a"
+  },
+  "function_sha256": "36bfe91daf39fd91d765de56cd8063dfeaf2b54ffb5586070f6cbaa493db7065",
+  "order": [
+    "shield",
+    "inherent shield",
+    "direct kill",
+    "ON_ALL_DAMAGE_CALC_OVER",
+    "vampire cure"
+  ],
+  "rule": "Subtract the same list sum from post-shield real and pre-shield damage separately, floor each at zero"
+}

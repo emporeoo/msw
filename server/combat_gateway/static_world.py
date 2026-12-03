@@ -39,6 +39,7 @@ class StaticWorld:
     lifecycle: object = None
     shared_lifecycle: bool = False
     combat: object = None
+    roster_shells: bool = False
 
     @classmethod
     def create(cls, session, hall):
@@ -59,10 +60,16 @@ class StaticWorld:
         if session.startup.world is not self:
             raise ValueError('static world is detached from the active startup')
 
-    def create_heroes(self, session, hall):
+    def create_heroes(self, session, hall, *, roster_shells=False):
         self.check_owner(session, hall)
         if self.heroes:
             raise ValueError('heroes already created')
+        if type(roster_shells) is not bool or roster_shells and getattr(hall, 'shared_match', None) is not None:
+            raise ValueError('source roster birth requires an isolated world')
+        templates = None
+        if roster_shells:
+            from .roster_birth import TEMPLATES
+            templates = TEMPLATES
         records, frames = [], []
         for actor in session.startup.actors.values():
             member = session.selection.members[actor.member_guid]
@@ -73,10 +80,11 @@ class StaticWorld:
                           actor_guid=actor.guid, member_guid=actor.member_guid.decode(),
                           x=round(float(x), 2), z=round(float(z), 2), yaw=round(-math.radians(angle), 2))
             records.append(record)
-            frames.append(('NotifyCreateUnit', unit_frame(record)))
+            frames.append(('NotifyCreateUnit', unit_frame(record, templates)))
             if not actor.is_computer and actor.member_guid == session.member_guid:
                 frames.append(('NotifySetMainUnit', notify_frame(msgpack.ExtType(43, str(record['guid']).encode()), 246)))
         self.heroes = records
+        self.roster_shells = roster_shells
         return frames
 
     def create_buildings(self, session, hall, *, is_autocard=False):
@@ -126,13 +134,16 @@ class StaticWorld:
                 self.heroes, humans, origin_ms=origin_ms,
                 multi_tick_times=session.startup.multi_tick_times,
                 waves_enabled=getattr(hall, 'waves_enabled', False),
-                wave_schedule=getattr(hall, 'wave_schedule', 'first'))
+                wave_schedule=getattr(hall, 'wave_schedule', 'first'),
+                tower_levels_enabled=getattr(hall, 'tower_levels_enabled', False))
         elif self.combat is None:
             from .combat_damage import CombatDamage
             from .match_runtime import MatchRuntime
             self.combat = CombatDamage(self.heroes, humans, self.lifecycle.guids,
+                roster_shells=self.roster_shells,
                                        waves_enabled=getattr(hall, 'waves_enabled', False),
-                wave_schedule=getattr(hall, 'wave_schedule', 'first'))
+                wave_schedule=getattr(hall, 'wave_schedule', 'first'),
+                tower_levels_enabled=getattr(hall, 'tower_levels_enabled', False))
             self.combat.attacks.world = self.lifecycle
             self.combat.runtime = MatchRuntime(
                 self.combat, origin_ms, lifecycle=self.lifecycle,
@@ -144,6 +155,8 @@ class StaticWorld:
             self.combat.towers = TowerCombat(self.combat, self.lifecycle)
             self.combat.towers.start(origin_ms)
             self.combat.towers.start_objectives()
+        if getattr(hall, 'kits_enabled', False):
+            self.combat.enable_kits()
         return self.combat
 
     def snapshot(self):
@@ -163,3 +176,4 @@ class StaticWorld:
         self.buildings.clear()
         self.grasses.clear()
         self.buildings_initialized = self.grasses_initialized = False
+        self.roster_shells = False

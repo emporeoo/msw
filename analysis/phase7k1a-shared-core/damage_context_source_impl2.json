@@ -1,0 +1,37 @@
+{
+  "classification": "CONFIRMED source damage context/notification options; no new live producer",
+  "sources": {
+    "gcore/action/damage_action.py": {
+      "source": {
+        "path": "recovered-client/original/py/0e910edd.py",
+        "tier": "base",
+        "sha256": "f1ac1fddfff92a87ff62f5af28f7c914ea53b16a1315c97635ae920c730a989c"
+      },
+      "functions": {
+        "Action_DealDamage": "77c34c2f916f7bdc69d5b6ba33503f3936909a2fccecd612401c6b8d7d615037"
+      }
+    },
+    "gcore/systems/damage_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/977033b8.py",
+        "tier": "base",
+        "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a"
+      },
+      "functions": {
+        "DealDamage": "36bfe91daf39fd91d765de56cd8063dfeaf2b54ffb5586070f6cbaa493db7065",
+        "DoModifyHealth": "726895da8b311ead76c69d57c704798da0075bbef6f1b3034092bd8a5d50c00f",
+        "_OnDamage": "d4ba82afebc4855517a6ecf664e6936a7492b7f360e09d70d3a80e91f9acc5f5"
+      }
+    }
+  },
+  "options": [
+    "is_debuff",
+    "show_text",
+    "expose_vision",
+    "make_death",
+    "extra_info"
+  ],
+  "dot": "Proto is_dot disables hit flash and exposure; post observer weather_dot preserves it",
+  "vision": "Passive/debuff/DOT damage does not call visionBlown",
+  "extra_info": "Same object propagated at source stages that supply it"
+}

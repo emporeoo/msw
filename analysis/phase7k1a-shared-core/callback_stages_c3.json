@@ -1,0 +1,153 @@
+{
+  "classification": "CONFIRMED source callback contracts; no native/live approval",
+  "sources": {
+    "gcore/systems/damage_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/977033b8.py",
+        "tier": "base",
+        "sha256": "185e86cf7df2ab8507fc0e0802e5d74aa3f3cb9ed7b7173a71b628de7a04917a"
+      },
+      "functions": {
+        "DealDamage": "36bfe91daf39fd91d765de56cd8063dfeaf2b54ffb5586070f6cbaa493db7065",
+        "DoModifyHealth": "726895da8b311ead76c69d57c704798da0075bbef6f1b3034092bd8a5d50c00f"
+      }
+    },
+    "gcore/systems/cure_system.py": {
+      "source": {
+        "path": "recovered-client/original/py/2c24cb1b.py",
+        "tier": "base",
+        "sha256": "8b53558f5faadbdea459c311bc1e2ced70c76216a0c372e39a3d71a8abeafb4f"
+      },
+      "functions": {
+        "DealVampireCure": "b96227fa106ef78cc9525b4f41ed8de41bbe2e6399b27b99f8e44d9587b04f4f",
+        "DealHealthCure": "64337ec43b7558b2763a3cbf9a899655498c7eb89ec143f20a0337782e566520",
+        "CalcCureBeforeModifyHealth": "4e80247c9be1704d87ade693ac9e18be4f22f3591751f508e6eb952e80354b3d"
+      }
+    }
+  },
+  "events": {
+    "ON_MAKE_CRIT": {
+      "function": "DealDamage",
+      "line": 66,
+      "receiver": "attacker",
+      "keywords": {
+        "**": "params"
+      }
+    },
+    "ON_TAKE_CRIT": {
+      "function": "DealDamage",
+      "line": 67,
+      "receiver": "victim",
+      "keywords": {
+        "**": "params"
+      }
+    },
+    "ON_TAKE_ATK_DAMAGE": {
+      "function": "DealDamage",
+      "line": 75,
+      "receiver": "victim",
+      "keywords": {
+        "**": "params"
+      }
+    },
+    "ON_SPL_EFFECT_DAMAGE": {
+      "function": "DealDamage",
+      "line": 79,
+      "receiver": "attacker",
+      "keywords": {
+        "**": "params"
+      }
+    },
+    "ON_ATK_DAMAGE": {
+      "function": "DealDamage",
+      "line": 71,
+      "receiver": "attacker",
+      "keywords": {
+        "**": "params"
+      }
+    },
+    "ON_ATK_EFFECT_DAMAGE": {
+      "function": "DealDamage",
+      "line": 72,
+      "receiver": "attacker",
+      "keywords": {
+        "**": "params"
+      }
+    },
+    "ON_ATK_DAMAGE_OTHERS": {
+      "function": "DealDamage",
+      "line": 74,
+      "receiver": "attacker",
+      "keywords": {
+        "**": "params"
+      }
+    },
+    "ON_CAL_HEALTH": {
+      "function": "DoModifyHealth",
+      "line": 34,
+      "receiver": "victim",
+      "keywords": {
+        "event_dmg_type": "damage_type",
+        "event_real_damage": "real_damage",
+        "event_health_reduce": "health_reduce",
+        "event_real_health_reduce": "real_reduce_health"
+      }
+    },
+    "ON_VAMPIRE_CURE": {
+      "function": "DealVampireCure",
+      "line": 10,
+      "receiver": "target",
+      "keywords": {
+        "event_org_cure": "cure",
+        "event_real_cure": "real_cure"
+      }
+    },
+    "ON_MAKE_CURE": {
+      "function": "DealHealthCure",
+      "line": 17,
+      "receiver": "caster",
+      "keywords": {
+        "event_caster": "caster",
+        "event_target": "target",
+        "event_spell": "spell",
+        "event_org_cure": "cure",
+        "event_real_cure": "real_cure"
+      }
+    },
+    "ON_TAKE_CURE": {
+      "function": "DealHealthCure",
+      "line": 18,
+      "receiver": "target",
+      "keywords": {
+        "event_caster": "caster",
+        "event_target": "target",
+        "event_spell": "spell",
+        "event_org_cure": "cure",
+        "event_real_cure": "real_cure"
+      }
+    },
+    "ON_CURE_CRIT": {
+      "function": "DealHealthCure",
+      "line": 7,
+      "receiver": "caster",
+      "keywords": {
+        "event_caster": "caster",
+        "event_target": "target",
+        "event_spell": "spell",
+        "event_crit_ratio": "caster.crit_bonus",
+        "event_cure_before": "cure"
+      }
+    },
+    "ON_BEFORE_MAKE_CURE": {
+      "function": "CalcCureBeforeModifyHealth",
+      "line": 6,
+      "receiver": "caster",
+      "keywords": {
+        "event_caster": "caster",
+        "event_target": "unit",
+        "event_org_cure": "cure",
+        "event_ratio_change_list": "ratio_change_list"
+      }
+    }
+  }
+}

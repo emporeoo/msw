@@ -1,0 +1,118 @@
+{
+ "buffs": {
+  "1010041101": {
+   "_base_id": 101007412,
+   "_id": 1010041101,
+   "attr": [
+    {
+     "id": 1012,
+     "value": -0.35
+    }
+   ],
+   "bind_type": [
+    1,
+    0
+   ],
+   "buff_code_name_list": [
+    "callback",
+    "attr",
+    "sfx",
+    "damage"
+   ],
+   "callback": {
+    "cd": 300,
+    "code": "cb_buff_tick"
+   },
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_dot": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.2"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "group_id": 10041101,
+   "is_debuff": true,
+   "max_duration": 1500,
+   "notify_client": true,
+   "sfx_attach": [
+    "base",
+    "chest"
+   ],
+   "sfx_id": [
+    3100403,
+    3100414
+   ],
+   "sfx_scale": [
+    1.0,
+    1.0
+   ]
+  },
+  "1010041201": {
+   "_base_id": 1010041101,
+   "_id": 1010041201,
+   "attr": [
+    {
+     "id": 1012,
+     "value": -0.35
+    }
+   ],
+   "bind_type": [
+    1,
+    0
+   ],
+   "buff_code_name_list": [
+    "callback",
+    "attr",
+    "sfx",
+    "damage"
+   ],
+   "callback": {
+    "cd": 300,
+    "code": "cb_buff_tick"
+   },
+   "damage": [
+    {
+     "base": {
+      "lambda": "lambda level: 0"
+     },
+     "is_dot": true,
+     "self_bonus": [
+      {
+       "power": {
+        "lambda": "lambda level: 0.3"
+       },
+       "source": 20
+      }
+     ],
+     "type": 1
+    }
+   ],
+   "group_id": 10041101,
+   "is_debuff": true,
+   "max_duration": 1500,
+   "notify_client": true,
+   "sfx_attach": [
+    "base",
+    "chest"
+   ],
+   "sfx_id": [
+    3100403,
+    3100414
+   ],
+   "sfx_scale": [
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

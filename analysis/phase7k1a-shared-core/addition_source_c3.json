@@ -1,0 +1,23 @@
+{
+  "classification": "CONFIRMED source addition action and normal attack magic consumer",
+  "source": {
+    "path": "recovered-client/original/py/0e910edd.py",
+    "tier": "base",
+    "sha256": "f1ac1fddfff92a87ff62f5af28f7c914ea53b16a1315c97635ae920c730a989c"
+  },
+  "functions": {
+    "_CalcNormalAttackMagicDamage": "2c3475edf1ce7e10ebd4b906a6cb4cd50f6a98f3e8132b6720b133554fc67b25",
+    "Action_AdditionDamage": "4243fe4e113bd99a524059677ceff73db87f2f2a6c404ba374bf1dddd9f2d7b5"
+  },
+  "soldier_subtypes": {
+    "SOLDIER_SUPER": 43,
+    "SOLDIER_TANK": 44
+  },
+  "rules": [
+    "Addition calculation uses subtype ADDITION, bypassing pre-defense trigger callbacks",
+    "Same type or force merge appends the limited resolved damage to extra_damage_list",
+    "Different type modifies health independently, preserving source Spell",
+    "extra_info reaches health observers, but source does not forward it to DealDamage",
+    "Normal attacks add40% AP magic only to buildings or super/tank soldiers"
+  ]
+}
